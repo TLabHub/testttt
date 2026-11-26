@@ -1,4913 +1,12627 @@
 
+-- Deobfuscated from nighthub/loader.lua (Luraph v15.2)
+-- Prototypes recovered: 24 / 24 (100%)
 
--- ============================================================================
--- ngao_deobf.lua - Deobfuscated & Semantically Refactored
--- Project: Steal An Egg (Ngao - Gaming Hub)
--- Path: c:/Users/84325/Downloads/deobf/ngaogaming/ngao_deobf.lua
--- Date: 2026-10-29
--- Notice:
---   * Full logic, control flow, algorithms, and timing 100% preserved
---   * All identifiers de-minified to human-readable semantic names
---   * All sensitive keys, secrets, and webhooks redacted to <REDACTED_KEY>
---   * Formatted with standard 4-space indentation and section banners
--- ============================================================================
 
--- ============================================================================
--- [1] Initialization & Module Loading
--- ============================================================================
-if not game:IsLoaded() then game.Loaded:Wait() end
-
-local Players = game:GetService("Players")
-local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local RunService = game:GetService("RunService")
-local CollectionService = game:GetService("CollectionService")
-repeat task.wait() until Players.LocalPlayer
-
-local LocalPlayer = Players.LocalPlayer
-local function writeLog(t, nw)
-    local fp, g = `Avenoric/Configs/StealAnEgg/{LocalPlayer.Name}_Log.txt`, getgenv().__SaeLq
-    if not g then
-        g = {pq = {}, dt = false}
-        getgenv().__SaeLq = g
-    end
-    local m, ts = (tostring(t):gsub("%s*\n%s*", " <- ")), os.date("%Y-%m-%d %H:%M:%S")
-    local la = g.pq[#g.pq]
-    if la and la[2] == m then
-        la[1], la[3] = ts, la[3] + 1
-    else
-        table.insert(g.pq, {ts, m, 1})
-    end
-    local function wr()
-        g.dt = false
-        local n = nw and #g.pq or #g.pq - 1
-        if n <= 0 then return end
-        local b = {}
-        for i = 1, n do
-            local x = g.pq[i]
-            b[i] = `{x[1]} | {x[2]}{x[3] > 1 and ` x{x[3]}` or ""}`
-        end
-        local s2 = table.concat(b, "\n") .. "\n"
-        local ok = pcall(function()
-            for _, x in {"Avenoric", "Avenoric/Configs", "Avenoric/Configs/StealAnEgg"} do
-                if not isfolder(x) then makefolder(x) end
+local _proto_1 = function()
+    local v0, v1, v2, v3, v4, v6, v7, v9, v10, v11, v12, v13, v14, v15, v16, v17
+    local v19, v20, v21, v22, v23, v24, v25, v27, v31, v34, v39, v40, v69, v70, v72, v74
+    local v75, v83, v84, v107, v108, v109, v110, v118, v120, v121, v122, v123, v177, v178, v184, v185
+    local v188, v189, v201, v202, v203, v204, v228, v229, v252, v253, v266, v267, v294, v295, v309, v310
+    local v326, v327, v336, v337, v353, v354, v367, v368, v378, v379, v406, v407, v428, v429, v454, v455
+    local v468, v469, v499, v500, v512, v513, v517, v518, v533, v534, v540, v541, v549, v550, v551, v552
+    local v747, v748, v1475
+    local _pc = 198
+    while _pc do
+        if _pc == 1 then
+            v6 = 8
+            if v6 then
+                _pc = 77
+            else
+                _pc = 442
             end
-            if appendfile and isfile(fp) then appendfile(fp, s2) else writefile(fp, (isfile(fp) and readfile(fp) or "") .. s2) end
-        end)
-        if ok then
-            for _ = 1, n do table.remove(g.pq, 1) end
-        end
-    end
-    if nw then
-        wr()
-        return
-    end
-    if g.dt then return end
-    g.dt = true
-    task.delay(2, wr)
-end
-local function notifyLoadError(m)
-    warn("[Sae] " .. m)
-    writeLog("[Load] " .. m, true)
-    pcall(function() game:GetService("StarterGui"):SetCore("SendNotification", {Title = "Ngao - Gaming Hub", Text = m, Duration = 15}) end)
-end
-local EggStateModule, AssetsData, AreaEggSlotIdentity, AreaEggCycle, RagdollModule, AssetItemsUtil, EggRecordsUtil, SaveModule, RemotesModule
-do
-    local o = {}
-    for i, p in {"Client.EggState", "Data.Assets", "Shared.Util.AreaEggSlotIdentity", "Shared.Util.AreaEggCycle", "Shared.Modules.Ragdoll", "Shared.Util.AssetItems", "Shared.Util.EggRecords", "Shared.Save", "Shared.Remotes"} do
-        local x = ReplicatedStorage
-        for n in p:gmatch("[^%.]+") do x = x and x:WaitForChild(n, 60) end
-        local ok, m = x ~= nil, nil
-        if ok then ok, m = pcall(require, x) end
-        if not ok or m == nil then notifyLoadError((x and "Load Failed: Broken " or "Load Failed: Missing ") .. p) return end
-        o[i] = m
-    end
-    EggStateModule, AssetsData, AreaEggSlotIdentity, AreaEggCycle, RagdollModule, AssetItemsUtil, EggRecordsUtil, SaveModule, RemotesModule = table.unpack(o, 1, 9)
-end
-local AssetDirectory = AssetsData.Directory or AssetsData
-do
-    local t0 = os.clock()
-    while true do
-        task.wait(0.2)
-        local c, ok, f = LocalPlayer.Character, pcall(EggStateModule.HasFieldSnapshot)
-        local w = LocalPlayer:GetAttribute("ProfileReady") ~= true and "Profile Not Ready" or not (ok and f == true) and "No Field Snapshot" or not (c and c:FindFirstChild("HumanoidRootPart")) and "No Character" or nil
-        if not w then break end
-        if os.clock() - t0 > 60 then notifyLoadError("Load Failed: " .. w) return end
-    end
-end
-
-local globalEnv = getgenv()
-if globalEnv.__SaeAf then
-    if globalEnv.__SaeAf.Stop then pcall(globalEnv.__SaeAf.Stop, true) end
-    globalEnv.__SaeAf.on = false
-    for _, c in globalEnv.__SaeAf.cn do pcall(function() c:Disconnect() end) end
-    for _, c in globalEnv.__SaeAf.tc or {} do pcall(function() c:Disconnect() end) end
-    for p, v in globalEnv.__SaeAf.ta or {} do if p.Parent then pcall(function() p.CanTouch = v end) end end
-    for _, c in globalEnv.__SaeAf.uc or {} do pcall(function() c:Disconnect() end) end
-    for h in globalEnv.__SaeAf.uh or {} do pcall(function() h:SetStateEnabled(Enum.HumanoidStateType.Physics, true) end) end
-    pcall(function()
-        local c = require(LocalPlayer.PlayerScripts.PlayerModule):GetControls()
-        if rawget(c, "GetMoveVector") then c.GetMoveVector = nil end
-    end)
-end
-local State = {
-    -- Auto Steal Core State
-    on = false,             -- Is Auto Steal Running
-    g = 0,                  -- Generation Counter for Auto Steal Thread
-    cn = {},                -- Active RBXScriptConnections
-    bl = {},                -- Blacklisted Egg UIDs (with expiration timestamp)
-    bk = {},                -- Blacklisted Egg Keys
-    sl = {},                -- Clone Humanoid Slide Connections
-    so = nil,               -- Original Humanoid (before swap)
-    sc = nil,               -- Cloned Humanoid (active swap)
-    n = 0,                  -- Stolen Egg Counter
-    ms = "Idle",            -- Main Status Display String
-    at = nil,               -- Anticheat Monitor Table Reference
-    h0 = nil,               -- Initial History Count from Monitor Table
-    rz = 4,                 -- Raycast Search Zone Sample Radius
-    mr = {},                -- Minimum Egg Rarity Filter Whitelist
-    az = {},                -- Area ID Whitelist Filter
-    wf = nil,               -- Whitelist Egg Target Filter (Area or Rarity)
-    wo = false,             -- Walk-Only Mode (Swap Humanoid)
-    bx = false,             -- Obstruction / Box Check Flag
-    fp = false,             -- Fast Pickup Flag
-    gr = false,             -- Script Loaded & Ready Flag
-    gx = false,             -- Minigame Event Running Flag
-    gg = 0,                 -- Minigame Event Generation Counter
-
-    -- Minigame & Event States (Red Light Green Light & T-Rex Run)
-    lx = false,             -- Auto Red Light Green Light Running
-    lb = false,             -- Red Light Active Sub-State
-    tq = false,             -- Train Event Queue Flag
-    th = 0,                 -- Train Event Phase Timer
-    tx = false,             -- Auto T-Rex Run Running
-    tb = false,             -- T-Rex Run Active Sub-State
-    rsh = 0,                -- Raycast Search Height Offset
-    pu = nil,               -- Currently Targeted Egg UID
-    dw = 0.3,               -- Delay Wait Duration before Repicking Egg
-    pc = 0,                 -- Pickup Attempt Counter
-    ps = false,             -- Sprint / Speed Boost Enabled
-    es = false,             -- Auto Sell Enabled
-    sp = {},                -- Selected Pet UIDs to Sell
-    se = {},                -- Selected Egg UIDs to Sell
-    pf = nil,               -- Pen Placement Filter
-    fm = 1.15,              -- Speed Multiplier Factor
-    gh = 5,                 -- Ground Raycast Hover Height Offset
-    gc = 0,                 -- General Cleanup Counter
-    ct = nil,               -- Current Treadmill Model
-    sr = false,             -- Server Reset Wait Flag
-    fz = false,             -- Character Animations Frozen Flag
-    hq = false,             -- Halloween Queue Wait Flag
-    ta = {},                -- Trap Instances Original CanTouch States
-    tc = {},                -- Trap RBXScriptConnections
-    pi = false,             -- Prioritize Unowned (Index) Eggs
-    bt = nil,               -- Treadmill BasePart
-    tr = nil,               -- Treadmill Runtime Connection
-    uc = {},                -- Anti-Stun / Ragdoll Motor Connections
-    uh = {},                -- Anti-Stun Tracked Humanoids
-    uu = 0,                 -- Anti-Stun Velocity Clamp End Timestamp
-
-    -- Butterfly Event Automation
-    bf = false,             -- Auto Butterfly Running
-    bo = false,             -- Butterfly Movement Override Flag
-    bi = 0,                 -- Butterfly Generation Counter
-
-    -- Plot Management & Egg Hatching
-    ap = false,             -- Auto Place Eggs in Pen
-    mq = 0,                 -- Movement Queue Timer
-    ah = false,             -- Auto Hatch Eggs
-    hf = {},                -- Hatch Filter (Egg Types to Hatch)
-    ui = {},                -- UI Toggle & Component Element References
-    ef = 0,                 -- Egg Bag Full Retry Timestamp
-
-    -- Halloween Dimension & Ghost Train Automation
-    hd = false,             -- Auto Halloween Running
-    hm = false,             -- Halloween Monster Evasion Active
-    hl = false,             -- Halloween Loop Active
-    hg = 0,                 -- Halloween Generation Counter
-    hb = false,             -- Halloween Cauldron / Bag Deposit Active
-    hbl = {},               -- Blacklisted Pumpkin UIDs
-    hk = 150,               -- Halloween Pumpkin Max Pickup Distance
-    hr = 300,               -- Halloween Return Distance Threshold
-    hw = 0.4,               -- Halloween Wait Delay Duration
-    bsi = 0.6,              -- Butterfly Scan Interval
-    bsq = 0,                -- Butterfly Sequence Index
-    hpx = 0,                -- Halloween Pumpkin Position Offset
-    hbt = 0,                -- Halloween Boss Fight Timer
-    hx = false,             -- Server Hop Enabled
-    ts = nil,               -- Target Timestamp
-    gbd = 20,               -- Guard Boundary Distance Threshold
-    cs = nil,               -- Current Plot State Cache
-    rtn = 0,                -- Return Home Retry Counter
-    hs = 264,               -- Teleport Hop Step Distance
-
-    -- Auto Sell State (Ngao Gaming)
-    as = false,             -- Auto Sell Active Flag
-    ps = false,             -- Auto Sell Pet Active
-    es = false,             -- Auto Sell Egg Active
-    sp = {},                -- Sell Pet Rarities
-    se = {},                -- Sell Egg Rarities
-
-    -- Auto Upgrade Shop State (Ngao Gaming)
-    buyTreadmill = false,   -- Auto Upgrade Treadmill
-    buyTrail = false,       -- Auto Upgrade Trail
-    buyPen = false,         -- Auto Upgrade Pen
-
-    -- Minigames & Special Events (Ngao Gaming)
-    isHollowOn = false,     -- Auto Race The Hollow
-    isUfoOn = false,        -- Auto UFO Event
-    autoGhostBoss = false,  -- Auto Ghost Boss Suction
-    pumpkinMoon = false,    -- Auto Pumpkin Moon Event
-    sm = "Teleport",        -- Steal Mode (Teleport / Tween)
-    hsc = 3,                -- Hop Step Count
-    rok = false,            -- Rejoin on Kick
-    rokCn = nil             -- Rejoin Connection
-}
-globalEnv.__SaeAf = State
-
-
--- ============================================================================
--- [2] Character & Bypass Utilities (Humanoid Clone, Anti-Cheat Check, Anti-Trap/Stun)
--- ============================================================================
-local function updateStatusLog(s)
-    if s == State.ms then return end
-    State.ms = s
-    print("[Sae] " .. s)
-    writeLog(s)
-end
-
-local getDebugStateString
-local function handleFeatureError(n, k, m, e)
-    if e ~= nil then
-        writeLog(`[Error] {n} | {tostring(e)}`)
-        if getDebugStateString then pcall(function() writeLog(getDebugStateString()) end) end
-        m = m .. ": " .. ((tostring(e):match("^[^\n]*") or ""):gsub("^.-:(%d+): ", "Line %1: "))
-    end
-    updateStatusLog(m)
-    warn("[Sae] " .. n .. " Stopped: " .. m)
-    task.spawn(function()
-        task.wait()
-        if State.nt then pcall(State.nt, n, m) end
-        local t = State.ui[k]
-        if t and t.v then pcall(t.Set, t, false) end
-    end)
-end
-
-local function disconnectAndRemove(c)
-    c:Disconnect()
-    local i = table.find(State.cn, c)
-    if i then table.remove(State.cn, i) end
-end
-
-local function getRootAndHumanoid()
-    local c = LocalPlayer.Character
-    return c and c:FindFirstChild("HumanoidRootPart"), c and c:FindFirstChildOfClass("Humanoid")
-end
-
-local function isKeyValid() return true end
-
-local function getSeparationLine()
-    local w = workspace:FindFirstChild("World") or workspace:FindFirstChild("__OBJECTS")
-    local a = w and w:FindFirstChild("Areas")
-    local l = a and a:FindFirstChild("SeparationLine")
-    return l and l:IsA("BasePart") and l or nil
-end
-
-local function getCorridorZBounds()
-    local w = workspace:FindFirstChild("World") or workspace:FindFirstChild("__OBJECTS")
-    local a = w and w:FindFirstChild("Areas")
-    local b = a and a:FindFirstChild("EggCarryBounds")
-    local g = b and b:FindFirstChild("Gameplay1")
-    if not (g and g:IsA("BasePart")) then return nil end
-    return g.Position.Z - g.Size.Z / 2 + 15, g.Position.Z + g.Size.Z / 2 - 15
-end
-
-local function getTimeUntilNight()
-    if workspace:GetAttribute("Event_AdminAbuse") == true then return math.huge end
-    local t = workspace:GetServerTimeNow()
-    local o1, n = pcall(AreaEggCycle.IsNightPhase, t)
-    local o2, ns = pcall(AreaEggCycle.NightStartTime, t)
-    local o3, nr = pcall(AreaEggCycle.NextResetTime, t)
-    if not (o1 and o2 and o3) or type(ns) ~= "number" or type(nr) ~= "number" then return nil, "Cycle Read Failed" end
-    if n or t - (nr - AreaEggCycle.ResetPeriodSeconds) < 5 then return 0 end
-    return ns - t
-end
-
-local function isInFieldSide()
-    local l, h = getSeparationLine(), getRootAndHumanoid()
-    return l ~= nil and h ~= nil and l.CFrame.LookVector:Dot(h.Position - l.Position) > 0
-end
-
-local function isCarryingEgg()
-    local ok, s = pcall(EggStateModule.ReadCarryState)
-    return ok and type(s) == "table" and s.IsCarrying == true
-end
-
-getDebugStateString = function()
-    local h = getRootAndHumanoid()
-    return string.format("[State] Pos %s | Dimension %s | Carry %s/%s | Train %s | Farm %s | Halloween %s | Butterfly %s | Swap %s | Status %s", h and string.format("%d, %d, %d", math.floor(h.Position.X), math.floor(h.Position.Y), math.floor(h.Position.Z)) or "-", tostring(LocalPlayer:GetAttribute("InHalloweenDimension") == true), tostring(isCarryingEgg()), tostring(LocalPlayer:GetAttribute("HalloweenCarrying") == true), tostring(LocalPlayer:GetAttribute("TrainEventPhase")), tostring(State.on), tostring(State.hd), tostring(State.bf), tostring(State.sc ~= nil), tostring(State.ms))
-end
-
-local function isEggAvailable(u)
-    local ok, r = pcall(EggStateModule.ReadFieldEgg, u)
-    return ok and type(r) == "table" and (r.State == "Slot" or r.State == "Dropped")
-end
-
-local function getCandidateFieldEggs()
-    if os.clock() < State.ef then return {} end
-    local ok, s = pcall(EggStateModule.ReadFieldEggs)
-    if not ok or type(s) ~= "table" then return {} end
-    local o, t, ix, oc = {}, os.clock(), {}, {}
-    if State.pi then
-        local o3, v = pcall(SaveModule.Await)
-        ix = o3 and type(v) == "table" and type(v.Index) == "table" and v.Index or {}
-        local o4, w = pcall(EggStateModule.ReadOwnerEggs, LocalPlayer.UserId)
-        for _, x in o4 and type(w) == "table" and w or {} do
-            if type(x) == "table" and type(x.AssetCategory) == "string" then oc[x.AssetCategory] = true end
-        end
-    end
-    for _, r in s.Records or {} do
-        local a = AssetDirectory[r.AssetCategory]
-        local wt
-        if State.wf then
-            wt = State.wf.a and r.AreaId == State.wf.a or State.wf.r and a and a.Rarity and a.Rarity._id == State.wf.r or false
-        elseif State.pi then
-            wt = ix[r.AssetCategory] ~= true and not oc[r.AssetCategory]
+        elseif _pc == 3 then
+            v120 = 299722595
+            v121 = nil
+            if (v6 <= 6) then
+                _pc = 5
+            else
+                _pc = 214
+            end
+        elseif _pc == 5 then
+            _pc = 193
+        elseif _pc == 6 then
+            v6 = 12
+            _pc = 639
+        elseif _pc == 9 then
+            v7 = upval_7
+            v2 = nil
+            v2 = (v2 + 531008797)
+            v2 = (v2 == 449562742)
+            if v2 then
+                _pc = 417
+            else
+                _pc = 446
+            end
+        elseif _pc == 14 then
+            _pc = 392
+        elseif _pc == 16 then
+            v13 = 421953485
+            v14 = nil
+            if (v6 <= 6) then
+                _pc = 18
+            else
+                _pc = 214
+            end
+        elseif _pc == 18 then
+            _pc = 14
+        elseif _pc == 20 then
+            if v11 then
+                _pc = 1
+            else
+                _pc = 176
+            end
+        elseif _pc == 21 then
+            _pc = 44
+        elseif _pc == 23 then
+            _pc = 72
+        elseif _pc == 25 then
+            _pc = 185
+        elseif _pc == 27 then
+            v2 = upval_8
+            v2(nil, nil)
+            upval_9 = nil
+            v2 = upval_10
+            v2()
+            _pc = 32
+        elseif _pc == 32 then
+            v6 = 3
+            if (v6 <= 13) then
+                _pc = 34
+            else
+                _pc = 384
+            end
+        elseif _pc == 34 then
+            _pc = 394
+        elseif _pc == 35 then
+            _pc = 541
+        elseif _pc == 37 then
+            _pc = 642
+        elseif _pc == 39 then
+            if v6 then
+                _pc = 77
+            else
+                _pc = 706
+            end
+        elseif _pc == 40 then
+            v6 = 20
+            if v6 then
+                _pc = 77
+            else
+                _pc = 211
+            end
+        elseif _pc == 42 then
+            _pc = 132
+        elseif _pc == 44 then
+            if (v6 <= 6) then
+                _pc = 45
+            else
+                _pc = 214
+            end
+        elseif _pc == 45 then
+            _pc = 750
+        elseif _pc == 46 then
+            v7 = upval_7
+            v2 = v7
+            v3 = v9
+            v4 = v24
+            v2 = v2(v3, v4)
+            _pc = 50
+        elseif _pc == 50 then
+            v6 = v2
+            _pc = 699
+        elseif _pc == 53 then
+            _pc = 97
+        elseif _pc == 55 then
+            _pc = 388
+        elseif _pc == 57 then
+            v6 = 20
+            v69 = 298319658
+            v70 = nil
+            if (v6 <= 13) then
+                _pc = 60
+            else
+                _pc = 384
+            end
+        elseif _pc == 60 then
+            _pc = 23
+        elseif _pc == 61 then
+            v2 = upval_8
+            v2(1867039170, 1430681520)
+            v2 = nil
+            v2 = nil
+            v122 = 72
+            v123 = nil
+            v468 = 349896466
+            v469 = nil
+            _pc = 469
+        elseif _pc == 70 then
+            _pc = 75
+        elseif _pc == 72 then
+            v74 = 473353555
+            v75 = nil
+            if (v6 <= 6) then
+                _pc = 74
+            else
+                _pc = 214
+            end
+        elseif _pc == 74 then
+            _pc = 70
+        elseif _pc == 75 then
+            _pc = 392
+        elseif _pc == 77 then
+            if (v6 <= 13) then
+                _pc = 78
+            else
+                _pc = 384
+            end
+        elseif _pc == 78 then
+            _pc = 107
+        elseif _pc == 79 then
+            if (v6 <= 17) then
+                _pc = 80
+            else
+                _pc = 400
+            end
+        elseif _pc == 80 then
+            _pc = 113
+        elseif _pc == 81 then
+            _pc = 704
+        elseif _pc == 87 then
+            if v6 then
+                _pc = 77
+            else
+                _pc = 676
+            end
+        elseif _pc == 88 then
+            if (v6 <= 24) then
+                _pc = 89
+            else
+                _pc = 461
+            end
+        elseif _pc == 89 then
+            _pc = 710
+        elseif _pc == 90 then
+            _pc = 79
+        elseif _pc == 97 then
+            _pc = 146
+        elseif _pc == 98 then
+            v2 = upval_8
+            v2(1867039170, 1430681520)
+            v3 = nil
+            v3 = bit32.band(v3, v10)
+            upval_9 = -199364865
+            v2 = upval_10
+            _pc = 179
+        elseif _pc == 107 then
+            _pc = 465
+        elseif _pc == 109 then
+            if (v6 <= 15) then
+                _pc = 110
+            else
+                _pc = 669
+            end
+        elseif _pc == 110 then
+            _pc = 374
+        elseif _pc == 111 then
+            if (v6 <= 25) then
+                _pc = 112
+            else
+                _pc = 755
+            end
+        elseif _pc == 112 then
+            _pc = 649
+        elseif _pc == 113 then
+            _pc = 351
+        elseif _pc == 116 then
+            v6 = v2
+            v39 = 205740047
+            v40 = nil
+            v177 = 215067912
+            v178 = nil
+            v201 = 261394862
+            v202 = nil
+            if v6 then
+                _pc = 40
+            else
+                _pc = 178
+            end
+        elseif _pc == 121 then
+            _pc = 392
+        elseif _pc == 123 then
+            v6 = 4
+            if v6 then
+                _pc = 77
+            else
+                _pc = 496
+            end
+        elseif _pc == 125 then
+            v7 = upval_7
+            v3 = -2013199741
+            v2 = v7
+            v4 = v12
+            v2 = v2(v3, v4)
+            _pc = 130
+        elseif _pc == 130 then
+            _pc = 116
+        elseif _pc == 132 then
+            if (v6 <= 6) then
+                _pc = 133
+            else
+                _pc = 214
+            end
+        elseif _pc == 133 then
+            _pc = 225
+        elseif _pc == 134 then
+            if (v6 <= 18) then
+                _pc = 135
+            else
+                _pc = 457
+            end
+        elseif _pc == 135 then
+            _pc = 90
+        elseif _pc == 136 then
+            v13 = 419928611
+            v14 = nil
+            if (v6 <= 13) then
+                _pc = 138
+            else
+                _pc = 384
+            end
+        elseif _pc == 138 then
+            _pc = 702
+        elseif _pc == 139 then
+            if (v6 <= 5) then
+                _pc = 140
+            else
+                _pc = 680
+            end
+        elseif _pc == 140 then
+            _pc = 507
+        elseif _pc == 141 then
+            if (v6 <= 1) then
+                _pc = 142
+            else
+                _pc = 735
+            end
+        elseif _pc == 142 then
+            _pc = 742
+        elseif _pc == 143 then
+            v6 = 18
+            if (v6 <= 13) then
+                _pc = 145
+            else
+                _pc = 384
+            end
+        elseif _pc == 145 then
+            _pc = 21
+        elseif _pc == 146 then
+            return v27
+        elseif _pc == 147 then
+            _pc = 222
+        elseif _pc == 149 then
+            _pc = 98
+        elseif _pc == 151 then
+            _pc = 392
+        elseif _pc == 153 then
+            if (v6 <= 23) then
+                _pc = 154
+            else
+                _pc = 61
+            end
+        elseif _pc == 154 then
+            _pc = 149
+        elseif _pc == 155 then
+            _pc = 748
+        elseif _pc == 157 then
+            _pc = 714
+        elseif _pc == 159 then
+            if (v6 <= 6) then
+                _pc = 160
+            else
+                _pc = 214
+            end
+        elseif _pc == 160 then
+            _pc = 55
+        elseif _pc == 161 then
+            _pc = 392
+        elseif _pc == 163 then
+            _pc = 195
+        elseif _pc == 165 then
+            if v6 then
+                _pc = 77
+            else
+                _pc = 653
+            end
+        elseif _pc == 166 then
+            if (v6 <= 27) then
+                _pc = 167
+            else
+                _pc = 727
+            end
+        elseif _pc == 167 then
+            _pc = 712
+        elseif _pc == 168 then
+            v2 = upval_8
+            v2(nil, nil)
+            upval_9 = nil
+            v2 = upval_10
+            _pc = 172
+        elseif _pc == 172 then
+            v3 = nil
+            v517 = 155347370
+            v518 = nil
+            _pc = 518
+        elseif _pc == 176 then
+            v6 = v11
+            if v6 then
+                _pc = 77
+            else
+                _pc = 442
+            end
+        elseif _pc == 178 then
+            if v6 then
+                _pc = 77
+            else
+                _pc = 211
+            end
+        elseif _pc == 179 then
+            v2()
+            v2 = nil
+            v2 = bit32.bxor(v2, -1130015033)
+            _pc = 57
+        elseif _pc == 185 then
+            v188 = 102774304
+            v189 = nil
+            if (v6 <= 6) then
+                _pc = 187
+            else
+                _pc = 214
+            end
+        elseif _pc == 187 then
+            _pc = 189
+        elseif _pc == 189 then
+            _pc = 392
+        elseif _pc == 191 then
+            v6 = v2
+            if v6 then
+                _pc = 77
+            else
+                _pc = 653
+            end
+        elseif _pc == 193 then
+            _pc = 121
+        elseif _pc == 195 then
+            v454 = 367670917
+            v455 = nil
+            if (v6 <= 6) then
+                _pc = 197
+            else
+                _pc = 214
+            end
+        elseif _pc == 197 then
+            _pc = 488
+        elseif _pc == 198 then
+            v6 = 26
+            if (v6 <= 13) then
+                _pc = 201
+            else
+                _pc = 739
+            end
+        elseif _pc == 201 then
+            _pc = 398
+        elseif _pc == 202 then
+            _pc = 208
+        elseif _pc == 204 then
+            _pc = 392
+        elseif _pc == 206 then
+            _pc = 204
+        elseif _pc == 208 then
+            v203 = 176340053
+            v204 = nil
+            if (v6 <= 6) then
+                _pc = 210
+            else
+                _pc = 214
+            end
+        elseif _pc == 210 then
+            _pc = 206
+        elseif _pc == 211 then
+            v6 = 23
+            if (v6 <= 13) then
+                _pc = 213
+            else
+                _pc = 384
+            end
+        elseif _pc == 213 then
+            _pc = 202
+        elseif _pc == 214 then
+            v549 = 351674290
+            v550 = nil
+            v252 = 8147448
+            v253 = nil
+            if (v6 <= 9) then
+                _pc = 217
+            else
+                _pc = 256
+            end
+        elseif _pc == 217 then
+            _pc = 227
+        elseif _pc == 218 then
+            v6 = 16
+            v25 = -394556848
+            if (v6 <= 13) then
+                _pc = 221
+            else
+                _pc = 384
+            end
+        elseif _pc == 221 then
+            _pc = 771
+        elseif _pc == 222 then
+            v747 = 168543096
+            v748 = nil
+            if (v6 <= 6) then
+                _pc = 224
+            else
+                _pc = 214
+            end
+        elseif _pc == 224 then
+            _pc = 155
+        elseif _pc == 225 then
+            _pc = 151
+        elseif _pc == 227 then
+            _pc = 636
+        elseif _pc == 229 then
+            _pc = 246
+        elseif _pc == 231 then
+            v6 = 27
+            if (v6 <= 13) then
+                _pc = 233
+            else
+                _pc = 384
+            end
+        elseif _pc == 233 then
+            _pc = 229
+        elseif _pc == 234 then
+            v2 = v2(v3, v4)
+            v6 = v2
+            if v6 then
+                _pc = 248
+            else
+                _pc = 250
+            end
+        elseif _pc == 237 then
+            _pc = 251
+        elseif _pc == 239 then
+            v2 = type
+            v4 = v2(v9)
+            v7 = upval_7
+            v3 = 2086999687
+            v2 = v7
+            _pc = 234
+        elseif _pc == 246 then
+            if (v6 <= 6) then
+                _pc = 247
+            else
+                _pc = 214
+            end
+        elseif _pc == 247 then
+            _pc = 237
+        elseif _pc == 248 then
+            v6 = 7
+            if v6 then
+                _pc = 77
+            else
+                _pc = 231
+            end
+        elseif _pc == 250 then
+            if v6 then
+                _pc = 77
+            else
+                _pc = 231
+            end
+        elseif _pc == 251 then
+            _pc = 392
+        elseif _pc == 253 then
+            v309 = 445935509
+            v310 = nil
+            if (v6 <= 12) then
+                _pc = 255
+            else
+                _pc = 318
+            end
+        elseif _pc == 255 then
+            _pc = 261
+        elseif _pc == 256 then
+            if (v6 <= 11) then
+                _pc = 257
+            else
+                _pc = 253
+            end
+        elseif _pc == 257 then
+            _pc = 293
+        elseif _pc == 258 then
+            if v6 then
+                _pc = 77
+            else
+                _pc = 282
+            end
+        elseif _pc == 259 then
+            if (v6 <= 10) then
+                _pc = 260
+            else
+                _pc = 274
+            end
+        elseif _pc == 260 then
+            _pc = 272
+        elseif _pc == 261 then
+            _pc = 342
+        elseif _pc == 263 then
+            _pc = 288
+        elseif _pc == 265 then
+            if (v6 <= 13) then
+                _pc = 266
+            else
+                _pc = 384
+            end
+        elseif _pc == 266 then
+            _pc = 263
+        elseif _pc == 267 then
+            _pc = 392
+        elseif _pc == 269 then
+            v2 = v2(v3, v4)
+            v6 = v2
+            if v6 then
+                _pc = 291
+            else
+                _pc = 258
+            end
+        elseif _pc == 272 then
+            _pc = 303
+        elseif _pc == 274 then
+            v2 = upval_8
+            v2(nil, nil)
+            upval_9 = nil
+            v2 = upval_10
+            v2()
+            _pc = 279
+        elseif _pc == 279 then
+            v6 = 6
+            _pc = 265
+        elseif _pc == 282 then
+            v6 = 22
+            v294 = 299767301
+            v295 = nil
+            if (v6 <= 13) then
+                _pc = 285
+            else
+                _pc = 384
+            end
+        elseif _pc == 285 then
+            _pc = 301
+        elseif _pc == 286 then
+            _pc = 267
+        elseif _pc == 288 then
+            v266 = 402865275
+            v267 = nil
+            if (v6 <= 6) then
+                _pc = 290
+            else
+                _pc = 214
+            end
+        elseif _pc == 290 then
+            _pc = 286
+        elseif _pc == 291 then
+            v6 = 2
+            if v6 then
+                _pc = 77
+            else
+                _pc = 282
+            end
+        elseif _pc == 293 then
+            _pc = 259
+        elseif _pc == 295 then
+            _pc = 297
+        elseif _pc == 297 then
+            _pc = 392
+        elseif _pc == 299 then
+            if (v6 <= 6) then
+                _pc = 300
+            else
+                _pc = 214
+            end
+        elseif _pc == 300 then
+            _pc = 295
+        elseif _pc == 301 then
+            _pc = 299
+        elseif _pc == 303 then
+            v2 = upval_5
+            v4 = v2(v9)
+            v7 = upval_7
+            v3 = 643240073
+            v2 = v7
+            _pc = 269
+        elseif _pc == 310 then
+            _pc = 337
+        elseif _pc == 312 then
+            v6 = 21
+            v336 = 312679635
+            v337 = nil
+            if (v6 <= 13) then
+                _pc = 315
+            else
+                _pc = 384
+            end
+        elseif _pc == 315 then
+            _pc = 310
+        elseif _pc == 316 then
+            if v6 then
+                _pc = 325
+            else
+                _pc = 317
+            end
+        elseif _pc == 317 then
+            if v6 then
+                _pc = 77
+            else
+                _pc = 312
+            end
+        elseif _pc == 318 then
+            v2 = upval_7
+            v21 = 0
+            v20 = v2
+            v20 = v20(v21, v22)
+            _pc = 322
+        elseif _pc == 322 then
+            v6 = v20
+            _pc = 316
+        elseif _pc == 325 then
+            v6 = 5
+            if v6 then
+                _pc = 77
+            else
+                _pc = 312
+            end
+        elseif _pc == 327 then
+            _pc = 392
+        elseif _pc == 329 then
+            if (v6 <= 6) then
+                _pc = 330
+            else
+                _pc = 214
+            end
+        elseif _pc == 330 then
+            _pc = 327
+        elseif _pc == 332 then
+            _pc = 329
+        elseif _pc == 334 then
+            v326 = 387880585
+            v327 = nil
+            if (v6 <= 13) then
+                _pc = 336
+            else
+                _pc = 384
+            end
+        elseif _pc == 336 then
+            _pc = 332
+        elseif _pc == 337 then
+            if (v6 <= 6) then
+                _pc = 338
+            else
+                _pc = 214
+            end
+        elseif _pc == 338 then
+            _pc = 340
+        elseif _pc == 340 then
+            _pc = 392
+        elseif _pc == 342 then
+            v2 = upval_8
+            v2(nil, nil)
+            upval_9 = nil
+            v2 = upval_10
+            v2()
+            _pc = 347
+        elseif _pc == 347 then
+            v6 = 16
+            v326 = 264766781
+            v327 = nil
+            _pc = 334
+        elseif _pc == 351 then
+            v2 = upval_3
+            v6 = upval_3
+            if v2 then
+                _pc = 424
+            else
+                _pc = 39
+            end
+        elseif _pc == 354 then
+            v2 = nil
+            v2 = bit32.bxor(v2, nil)
+            v6 = 17
+            if (v6 <= 13) then
+                _pc = 359
+            else
+                _pc = 384
+            end
+        elseif _pc == 359 then
+            _pc = 366
+        elseif _pc == 360 then
+            _pc = 364
+        elseif _pc == 362 then
+            if (v6 <= 6) then
+                _pc = 363
+            else
+                _pc = 214
+            end
+        elseif _pc == 363 then
+            _pc = 360
+        elseif _pc == 364 then
+            _pc = 392
+        elseif _pc == 366 then
+            _pc = 362
+        elseif _pc == 368 then
+            _pc = 372
+        elseif _pc == 370 then
+            if (v6 <= 6) then
+                _pc = 371
+            else
+                _pc = 214
+            end
+        elseif _pc == 371 then
+            _pc = 368
+        elseif _pc == 372 then
+            _pc = 392
+        elseif _pc == 374 then
+            _pc = 687
+        elseif _pc == 376 then
+            v540 = 141366575
+            v541 = nil
+            if (v6 <= 6) then
+                _pc = 378
+            else
+                _pc = 214
+            end
+        elseif _pc == 378 then
+            _pc = 35
+        elseif _pc == 379 then
+            _pc = 392
+        elseif _pc == 381 then
+            if (v6 <= 6) then
+                _pc = 382
+            else
+                _pc = 214
+            end
+        elseif _pc == 382 then
+            _pc = 379
+        elseif _pc == 384 then
+            if (v6 <= 20) then
+                _pc = 385
+            else
+                _pc = 88
+            end
+        elseif _pc == 385 then
+            _pc = 651
+        elseif _pc == 386 then
+            if (v6 <= 14) then
+                _pc = 387
+            else
+                _pc = 109
+            end
+        elseif _pc == 387 then
+            _pc = 396
+        elseif _pc == 388 then
+            _pc = 392
+        elseif _pc == 390 then
+            _pc = 354
+        elseif _pc == 392 then
+            if (v6 <= 2) then
+                _pc = 393
+            else
+                _pc = 420
+            end
+        elseif _pc == 393 then
+            _pc = 658
+        elseif _pc == 394 then
+            _pc = 503
+        elseif _pc == 396 then
+            _pc = 9
+        elseif _pc == 398 then
+            _pc = 426
+        elseif _pc == 400 then
+            v2 = upval_8
+            v2(nil, nil)
+            upval_9 = nil
+            v2 = upval_10
+            v2()
+            _pc = 405
+        elseif _pc == 405 then
+            _pc = 752
+        elseif _pc == 407 then
+            v1475(277441227, -1542644113)
+            v118 = 38
+            v34()
+            v31 = 3
+            _pc = 411
+        elseif _pc == 411 then
+            _pc = 505
+        elseif _pc == 413 then
+            _pc = 386
+        elseif _pc == 415 then
+            _pc = 392
+        elseif _pc == 417 then
+            v406 = 506210886
+            v407 = nil
+            _pc = 407
+        elseif _pc == 420 then
+            if (v6 <= 4) then
+                _pc = 421
+            else
+                _pc = 139
+            end
+        elseif _pc == 421 then
+            _pc = 157
+        elseif _pc == 422 then
+            _pc = 392
+        elseif _pc == 424 then
+            v6 = 1
+            if v6 then
+                _pc = 77
+            else
+                _pc = 706
+            end
+        elseif _pc == 426 then
+            v6 = v0[v83]
+            v0 = 69
+            v1 = nil
+            _pc = 429
+        elseif _pc == 429 then
+            if (v6 <= 6) then
+                _pc = 430
+            else
+                _pc = 214
+            end
+        elseif _pc == 430 then
+            _pc = 432
+        elseif _pc == 432 then
+            _pc = 392
+        elseif _pc == 434 then
+            _pc = 429
+        elseif _pc == 436 then
+            v6 = 0
+            if v6 then
+                _pc = 77
+            else
+                _pc = 438
+            end
+        elseif _pc == 438 then
+            v6 = 28
+            v428 = 156904269
+            v429 = nil
+            if (v6 <= 13) then
+                _pc = 441
+            else
+                _pc = 384
+            end
+        elseif _pc == 441 then
+            _pc = 434
+        elseif _pc == 442 then
+            v6 = 17
+            v378 = 254612737
+            v379 = nil
+            if (v6 <= 13) then
+                _pc = 445
+            else
+                _pc = 384
+            end
+        elseif _pc == 445 then
+            _pc = 746
+        elseif _pc == 446 then
+            v406 = 506211015
+            v407 = nil
+            _pc = 407
+        elseif _pc == 451 then
+            _pc = 168
+        elseif _pc == 453 then
+            _pc = 161
+        elseif _pc == 455 then
+            _pc = 392
+        elseif _pc == 457 then
+            if (v6 <= 19) then
+                _pc = 458
+            else
+                _pc = 46
+            end
+        elseif _pc == 458 then
+            _pc = 53
+        elseif _pc == 459 then
+            _pc = 392
+        elseif _pc == 461 then
+            if (v6 <= 26) then
+                _pc = 462
+            else
+                _pc = 166
+            end
+        elseif _pc == 462 then
+            _pc = 684
+        elseif _pc == 463 then
+            if (v6 <= 0) then
+                _pc = 464
+            else
+                _pc = 141
+            end
+        elseif _pc == 464 then
+            _pc = 773
+        elseif _pc == 465 then
+            if (v6 <= 6) then
+                _pc = 466
+            else
+                _pc = 214
+            end
+        elseif _pc == 466 then
+            _pc = 422
+        elseif _pc == 467 then
+            _pc = 515
+        elseif _pc == 469 then
+            v109 = v84
+            v110 = v72
+            -- generic for setup (base v77)
+            _pc = 111
+        elseif _pc == 488 then
+            _pc = 455
+        elseif _pc == 490 then
+            if (v6 <= 6) then
+                _pc = 491
+            else
+                _pc = 214
+            end
+        elseif _pc == 491 then
+            _pc = 674
+        elseif _pc == 492 then
+            v6 = 13
+            if v6 then
+                _pc = 77
+            else
+                _pc = 143
+            end
+        elseif _pc == 494 then
+            _pc = 490
+        elseif _pc == 496 then
+            v6 = 2
+            v512 = 335072795
+            v513 = nil
+            if (v6 <= 13) then
+                _pc = 499
+            else
+                _pc = 384
+            end
+        elseif _pc == 499 then
+            _pc = 467
+        elseif _pc == 500 then
+            if v6 then
+                _pc = 77
+            else
+                _pc = 438
+            end
+        elseif _pc == 501 then
+            _pc = 376
+        elseif _pc == 503 then
+            if (v6 <= 6) then
+                _pc = 504
+            else
+                _pc = 214
+            end
+        elseif _pc == 504 then
+            _pc = 453
+        elseif _pc == 505 then
+            v6 = v2
+            if v6 then
+                _pc = 492
+            else
+                _pc = 662
+            end
+        elseif _pc == 507 then
+            _pc = 125
+        elseif _pc == 509 then
+            v6 = 6
+            if v6 then
+                _pc = 77
+            else
+                _pc = 666
+            end
+        elseif _pc == 511 then
+            if (v6 <= 16) then
+                _pc = 512
+            else
+                _pc = 134
+            end
+        elseif _pc == 512 then
+            _pc = 413
+        elseif _pc == 513 then
+            _pc = 392
+        elseif _pc == 515 then
+            if (v6 <= 6) then
+                _pc = 516
+            else
+                _pc = 214
+            end
+        elseif _pc == 516 then
+            _pc = 513
+        elseif _pc == 518 then
+            v3 = (v3 == 278189696)
+            if v3 then
+                _pc = 538
+            else
+                _pc = 527
+            end
+        elseif _pc == 520 then
+            v2()
+            v6 = 5
+            if (v6 <= 13) then
+                _pc = 523
+            else
+                _pc = 384
+            end
+        elseif _pc == 523 then
+            _pc = 530
+        elseif _pc == 524 then
+            v533 = 479150511
+            v534 = nil
+            if (v6 <= 6) then
+                _pc = 526
+            else
+                _pc = 214
+            end
+        elseif _pc == 526 then
+            _pc = 532
+        elseif _pc == 527 then
+            v0 = 0
+            v1 = nil
+            _pc = 520
+        elseif _pc == 530 then
+            _pc = 524
+        elseif _pc == 532 then
+            _pc = 534
+        elseif _pc == 534 then
+            _pc = 392
+        elseif _pc == 538 then
+            v0 = 0
+            v1 = nil
+            _pc = 6
+        elseif _pc == 541 then
+            _pc = 392
+        elseif _pc == 543 then
+            v2 = upval_8
+            v2(nil, nil)
+            upval_9 = nil
+            v2 = upval_10
+            v2()
+            _pc = 548
+        elseif _pc == 548 then
+            _pc = 663
+        elseif _pc == 550 then
+            _pc = 571
+        elseif _pc == 552 then
+            _pc = 582
+        elseif _pc == 554 then
+            v2 = upval_2
+            v3 = (v10 + 290898989)
+            v3 = (v3 ~= 65482704)
+            if v3 then
+                _pc = 568
+            else
+                _pc = 598
+            end
+        elseif _pc == 558 then
+            v6 = 25
+            if (v6 <= 13) then
+                _pc = 560
+            else
+                _pc = 384
+            end
+        elseif _pc == 560 then
+            _pc = 552
+        elseif _pc == 561 then
+            if v6 then
+                _pc = 77
+            else
+                _pc = 588
+            end
+        elseif _pc == 562 then
+            _pc = 392
+        elseif _pc == 564 then
+            _pc = 596
+        elseif _pc == 566 then
+            _pc = 584
+        elseif _pc == 568 then
+            v0 = 0
+            v1 = nil
+            _pc = 606
+        elseif _pc == 571 then
+            v3 = setfenv
+            v16 = upval_1
+            v2 = pcall
+            v13 = v2
+            v14 = v3
+            v15 = v9
+            _pc = 601
+        elseif _pc == 578 then
+            v15 = v2
+            v16 = v11
+            v15 = v15(v16, v17)
+            _pc = 580
+        elseif _pc == 580 then
+            v6 = v15
+            if v6 then
+                _pc = 586
+            else
+                _pc = 595
+            end
+        elseif _pc == 582 then
+            if (v6 <= 6) then
+                _pc = 583
+            else
+                _pc = 214
+            end
+        elseif _pc == 583 then
+            _pc = 593
+        elseif _pc == 584 then
+            if (v6 <= 6) then
+                _pc = 585
+            else
+                _pc = 214
+            end
+        elseif _pc == 585 then
+            _pc = 564
+        elseif _pc == 586 then
+            v6 = 3
+            if v6 then
+                _pc = 77
+            else
+                _pc = 558
+            end
+        elseif _pc == 588 then
+            v6 = 15
+            if (v6 <= 13) then
+                _pc = 590
+            else
+                _pc = 384
+            end
+        elseif _pc == 590 then
+            _pc = 566
+        elseif _pc == 591 then
+            _pc = 621
+        elseif _pc == 593 then
+            _pc = 562
+        elseif _pc == 595 then
+            if v6 then
+                _pc = 77
+            else
+                _pc = 558
+            end
+        elseif _pc == 596 then
+            _pc = 392
+        elseif _pc == 598 then
+            v0 = 0
+            v1 = nil
+            _pc = 505
+        elseif _pc == 601 then
+            v13, v14 = v13(v14, v15, v16)
+            v17 = v14
+            v3 = (not v13)
+            v6 = upval_6[v3]
+            if v6 then
+                _pc = 6
+            else
+                _pc = 639
+            end
+        elseif _pc == 606 then
+            v3 = -911602764
+            v19 = v2
+            v20 = v9
+            v21 = v3
+            _pc = 613
+        elseif _pc == 611 then
+            if (v6 <= 8) then
+                _pc = 612
+            else
+                _pc = 554
+            end
+        elseif _pc == 612 then
+            _pc = 591
+        elseif _pc == 613 then
+            v19, v20, v21, v22, v23, v24 = v19(v20, v21)
+            v25 = v20
+            v17 = v21
+            v12 = v23
+            v7 = upval_7
+            v3 = 1620654683
+            _pc = 627
+        elseif _pc == 621 then
+            v2 = upval_7
+            v3 = nil
+            v3 = nil
+            _pc = 578
+        elseif _pc == 627 then
+            v2 = v7
+            v4 = v19
+            v2 = v2(v3, v4)
+            _pc = 630
+        elseif _pc == 630 then
+            v6 = v2
+            if v6 then
+                _pc = 632
+            else
+                _pc = 561
+            end
+        elseif _pc == 632 then
+            v6 = 14
+            if v6 then
+                _pc = 77
+            else
+                _pc = 588
+            end
+        elseif _pc == 636 then
+            v551 = 130992798
+            v552 = nil
+            if (v6 <= 7) then
+                _pc = 638
+            else
+                _pc = 611
+            end
+        elseif _pc == 638 then
+            _pc = 550
+        elseif _pc == 639 then
+            v107 = 192
+            v108 = nil
+            v25 = -394556848
+            if v6 then
+                _pc = 77
+            else
+                _pc = 218
+            end
+        elseif _pc == 642 then
+            if (v6 <= 6) then
+                _pc = 643
+            else
+                _pc = 214
+            end
+        elseif _pc == 643 then
+            _pc = 759
+        elseif _pc == 649 then
+            _pc = 27
+        elseif _pc == 651 then
+            _pc = 511
+        elseif _pc == 653 then
+            v6 = 7
+            v184 = 218714475
+            v185 = nil
+            if (v6 <= 13) then
+                _pc = 656
+            else
+                _pc = 384
+            end
+        elseif _pc == 656 then
+            _pc = 25
+        elseif _pc == 658 then
+            _pc = 463
+        elseif _pc == 660 then
+            _pc = 392
+        elseif _pc == 662 then
+            if v6 then
+                _pc = 77
+            else
+                _pc = 143
+            end
+        elseif _pc == 663 then
+            v6 = 7
+            if (v6 <= 13) then
+                _pc = 665
+            else
+                _pc = 384
+            end
+        elseif _pc == 665 then
+            _pc = 501
+        elseif _pc == 666 then
+            v6 = 11
+            if (v6 <= 13) then
+                _pc = 668
+            else
+                _pc = 384
+            end
+        elseif _pc == 668 then
+            _pc = 42
+        elseif _pc == 669 then
+            v2 = upval_7
+            v15 = v2
+            v16 = v25
+            v15 = v15(v16, v17)
+            _pc = 672
+        elseif _pc == 672 then
+            v6 = v15
+            if v6 then
+                _pc = 761
+            else
+                _pc = 87
+            end
+        elseif _pc == 674 then
+            _pc = 415
+        elseif _pc == 676 then
+            v6 = 24
+            v367 = 310815062
+            v368 = nil
+            if (v6 <= 13) then
+                _pc = 679
+            else
+                _pc = 384
+            end
+        elseif _pc == 679 then
+            _pc = 697
+        elseif _pc == 680 then
+            v2 = nil
+            v2 = (v2 ~= 195184692)
+            v6 = 10
+            if v2 then
+                _pc = 165
+            else
+                _pc = 191
+            end
+        elseif _pc == 684 then
+            _pc = 111
+        elseif _pc == 686 then
+            if v6 then
+                _pc = 509
+            else
+                _pc = 709
+            end
+        elseif _pc == 687 then
+            v2 = upval_8
+            v2(nil, nil)
+            upval_9 = nil
+            v2 = upval_10
+            v2()
+            _pc = 692
+        elseif _pc == 692 then
+            v6 = 14
+            if (v6 <= 13) then
+                _pc = 694
+            else
+                _pc = 384
+            end
+        elseif _pc == 694 then
+            _pc = 163
+        elseif _pc == 697 then
+            _pc = 370
+        elseif _pc == 699 then
+            v428 = 112107461
+            v429 = nil
+            v499 = 171191668
+            v500 = nil
+            if v6 then
+                _pc = 436
+            else
+                _pc = 500
+            end
+        elseif _pc == 702 then
+            _pc = 16
+        elseif _pc == 704 then
+            if (v6 <= 21) then
+                _pc = 705
+            else
+                _pc = 763
+            end
+        elseif _pc == 705 then
+            _pc = 451
+        elseif _pc == 706 then
+            v6 = 2
+            if (v6 <= 13) then
+                _pc = 708
+            else
+                _pc = 384
+            end
+        elseif _pc == 708 then
+            _pc = 494
+        elseif _pc == 709 then
+            if v6 then
+                _pc = 77
+            else
+                _pc = 666
+            end
+        elseif _pc == 710 then
+            _pc = 744
+        elseif _pc == 712 then
+            _pc = 543
+        elseif _pc == 714 then
+            v228 = 251173783
+            v229 = nil
+            v353 = 13328499
+            v354 = nil
+            if (v6 <= 3) then
+                _pc = 717
+            else
+                _pc = 239
+            end
+        elseif _pc == 717 then
+            _pc = 390
+        elseif _pc == 718 then
+            v2 = upval_4
+            v4 = v2(v9)
+            v7 = upval_7
+            v3 = -2013199741
+            v2 = v7
+            v2 = v2(v3, v4)
+            _pc = 724
+        elseif _pc == 724 then
+            v6 = v2
+            _pc = 686
+        elseif _pc == 727 then
+            v2 = upval_8
+            v2(nil, nil)
+            upval_9 = nil
+            v2 = upval_10
+            v2()
+            _pc = 732
+        elseif _pc == 732 then
+            v6 = 0
+            _pc = 136
+        elseif _pc == 735 then
+            v27 = bit32.bxor(v10, 319350395)
+            v6 = 19
+            if (v6 <= 13) then
+                _pc = 738
+            else
+                _pc = 384
+            end
+        elseif _pc == 738 then
+            _pc = 740
+        elseif _pc == 739 then
+            _pc = 384
+        elseif _pc == 740 then
+            _pc = 159
+        elseif _pc == 742 then
+            _pc = 718
+        elseif _pc == 744 then
+            if (v6 <= 22) then
+                _pc = 745
+            else
+                _pc = 153
+            end
+        elseif _pc == 745 then
+            _pc = 81
+        elseif _pc == 746 then
+            _pc = 381
+        elseif _pc == 748 then
+            _pc = 392
+        elseif _pc == 750 then
+            _pc = 459
+        elseif _pc == 752 then
+            v6 = 13
+            if (v6 <= 13) then
+                _pc = 754
+            else
+                _pc = 384
+            end
+        elseif _pc == 754 then
+            _pc = 147
+        elseif _pc == 755 then
+            v3 = (not v9)
+            v6 = upval_6[v3]
+            if v6 then
+                _pc = 123
+            else
+                _pc = 758
+            end
+        elseif _pc == 758 then
+            if v6 then
+                _pc = 77
+            else
+                _pc = 496
+            end
+        elseif _pc == 759 then
+            _pc = 660
+        elseif _pc == 761 then
+            v6 = 9
+            if v6 then
+                _pc = 77
+            else
+                _pc = 676
+            end
+        elseif _pc == 763 then
+            v2 = upval_8
+            v2(nil, nil)
+            upval_9 = nil
+            v2 = upval_10
+            v2()
+            _pc = 768
+        elseif _pc == 768 then
+            v6 = 2
+            if (v6 <= 13) then
+                _pc = 770
+            else
+                _pc = 384
+            end
+        elseif _pc == 770 then
+            _pc = 37
+        elseif _pc == 771 then
+            _pc = 3
+        elseif _pc == 773 then
+            _pc = 20
         else
-            local matchArea = true
-            if next(State.az) then
-                matchArea = State.az[r.AreaId] == true
-            end
-            local matchRarity = true
-            if next(State.mr) then
-                matchRarity = a and a.Rarity and State.mr[a.Rarity._id] == true
-            end
-            wt = matchArea and matchRarity
-        end
-        if a and (r.State == "Slot" or r.State == "Dropped") and typeof(r.BoundsCFrame) == "CFrame" and (State.bl[r.Uid] or 0) < t and wt then
-            o[#o + 1] = {u = r.Uid, r = r, k = tonumber(a.Rarity and a.Rarity.Rank) or 0, e = tonumber(a.EarningRate) or 0, p = r.BoundsCFrame.Position}
-        end
-    end
-    table.sort(o, function(x, y)
-        if (x.u == State.pu) ~= (y.u == State.pu) then return x.u == State.pu end
-        if x.e ~= y.e then return x.e > y.e end
-        return x.k > y.k
-    end)
-    return o
-end
-
-local gd = {[Enum.HumanoidStateType.Running] = true, [Enum.HumanoidStateType.RunningNoPhysics] = true, [Enum.HumanoidStateType.Landed] = true}
-
-local function setControlHumanoid(hu)
-    pcall(function() require(LocalPlayer.PlayerScripts.PlayerModule):GetControls().humanoid = hu end)
-end
-
-local function resetAnimateScript(ch)
-    local a = ch and ch:FindFirstChild("Animate")
-    if not (a and a:IsA("LocalScript")) then return end
-    task.spawn(function()
-        a.Enabled = false
-        task.wait()
-        a.Enabled = true
-    end)
-end
-
-local function setFreezeAnimation(on)
-    if on ~= State.fz then
-        State.fz = on
-        local c = LocalPlayer.Character
-        local a = c and c:FindFirstChild("Animate")
-        if a and a:IsA("LocalScript") then a.Enabled = not on end
-    end
-    if not on then return end
-    local _, hu = getRootAndHumanoid()
-    local am = hu and hu:FindFirstChildOfClass("Animator")
-    for _, t in am and am:GetPlayingAnimationTracks() or {} do pcall(function() t:Stop(0) end) end
-end
-
-local function disconnectCloneConnections()
-    for _, c in State.sl do pcall(function() c:Disconnect() end) end
-    table.clear(State.sl)
-end
-
-local function toggleAntiTrap(on)
-    if on and #State.tc > 0 then return end
-    for _, c in State.tc do pcall(function() c:Disconnect() end) end
-    table.clear(State.tc)
-    if not on then
-        for p, v in State.ta do
-            if p.Parent then pcall(function() p.CanTouch = v end) end
-        end
-        table.clear(State.ta)
-        return
-    end
-    local function np(p)
-        if not p:IsA("BasePart") or State.ta[p] ~= nil then return end
-        State.ta[p] = p.CanTouch
-        pcall(function() p.CanTouch = false end)
-        State.tc[#State.tc + 1] = p:GetPropertyChangedSignal("CanTouch"):Connect(function() if p.CanTouch then p.CanTouch = false end end)
-    end
-    local function tr(t)
-        if not t.Parent or t:GetAttribute("Owner") == LocalPlayer.Name then return end
-        np(t)
-        for _, d in t:GetDescendants() do np(d) end
-        State.tc[#State.tc + 1] = t.DescendantAdded:Connect(np)
-    end
-    for _, t in CollectionService:GetTagged("PlacedTrap") do pcall(tr, t) end
-    State.tc[#State.tc + 1] = CollectionService:GetInstanceAddedSignal("PlacedTrap"):Connect(function(t) task.defer(pcall, tr, t) end)
-end
-
-local function toggleAntiStun(on)
-    for _, c in State.uc do pcall(function() c:Disconnect() end) end
-    table.clear(State.uc)
-    for h in State.uh do pcall(function() h:SetStateEnabled(Enum.HumanoidStateType.Physics, true) end) end
-    table.clear(State.uh)
-    if not on then return end
-    local ph = Enum.HumanoidStateType.Physics
-    local function nd(d)
-        if d:IsA("Motor6D") then
-            if not d.Enabled then d.Enabled = true end
-            State.uc[#State.uc + 1] = d:GetPropertyChangedSignal("Enabled"):Connect(function() if not d.Enabled then d.Enabled = true end end)
-        elseif (d:IsA("BallSocketConstraint") or d:IsA("HingeConstraint")) and d:GetAttribute("RagdollConstraint") then
-            d.Enabled = false
-        elseif d:IsA("Humanoid") and not State.uh[d] then
-            State.uh[d] = true
-            pcall(function() d:SetStateEnabled(ph, false) end)
-            State.uc[#State.uc + 1] = d.StateChanged:Connect(function(_, n) if n == ph then pcall(function() d:ChangeState(Enum.HumanoidStateType.GettingUp) end) end end)
-        end
-    end
-    local function bc(ch)
-        for _, d in ch:GetDescendants() do nd(d) end
-        State.uc[#State.uc + 1] = ch.DescendantAdded:Connect(nd)
-    end
-    if LocalPlayer.Character then bc(LocalPlayer.Character) end
-    State.uc[#State.uc + 1] = LocalPlayer.CharacterAdded:Connect(bc)
-    State.uc[#State.uc + 1] = LocalPlayer:GetAttributeChangedSignal("RagdollEndTime"):Connect(function() State.uu = os.clock() + 0.5 end)
-    State.uc[#State.uc + 1] = RunService.Heartbeat:Connect(function()
-        if os.clock() >= State.uu then return end
-        local h, hu = getRootAndHumanoid()
-        if not h or not hu then return end
-        local v = h.AssemblyLinearVelocity
-        local hv, ws = Vector3.new(v.X, 0, v.Z), hu.WalkSpeed
-        if hv.Magnitude <= ws and v.Y <= 0 then return end
-        if hv.Magnitude > ws then hv = hv.Unit * ws end
-        h.AssemblyLinearVelocity = Vector3.new(hv.X, math.min(v.Y, 0), hv.Z)
-    end)
-end
-
-local function restoreOriginalHumanoid()
-    disconnectCloneConnections()
-    setFreezeAnimation(false)
-    local ch, o, c = LocalPlayer.Character, State.so, State.sc
-    State.so, State.sc = nil, nil
-    if not (o and c and ch and o.Parent == nil and c.Parent == ch) then return end
-    o.Parent = ch
-    workspace.CurrentCamera.CameraSubject = o
-    setControlHumanoid(o)
-    pcall(function() c:Destroy() end)
-    resetAnimateScript(ch)
-end
-
-local function swapToClonedHumanoid()
-    local ch = LocalPlayer.Character
-    local hu = ch and ch:FindFirstChildOfClass("Humanoid")
-    if State.sc and hu == State.sc and State.sc.Parent == ch then return true end
-    if State.sc then restoreOriginalHumanoid() end
-    if not hu or hu.Health <= 0 or hu.FloorMaterial == Enum.Material.Air or not gd[hu:GetState()] then return false end
-    local c = hu:Clone()
-    hu.Parent = nil
-    c.Parent = ch
-    workspace.CurrentCamera.CameraSubject = c
-    setControlHumanoid(c)
-    resetAnimateScript(ch)
-    State.so, State.sc, State.at = hu, c, nil
-    local a, b = hu:FindFirstChildOfClass("Animator"), c:FindFirstChildOfClass("Animator")
-    if a and b then
-        State.sl[#State.sl + 1] = a.AnimationPlayed:Connect(function(k)
-            if not k.Animation or c.Parent == nil then return end
-            local ok, t = pcall(function() return b:LoadAnimation(k.Animation) end)
-            if not ok or not t then return end
-            pcall(function()
-                t.Priority, t.Looped = k.Priority, k.Looped
-                t:Play(0.05, math.max(k.WeightTarget, 0.01), k.Speed)
-            end)
-            local s
-            s = k.Stopped:Connect(function()
-                s:Disconnect()
-                pcall(function() t:Stop(0.1) end)
-            end)
-        end)
-    end
-    State.sl[#State.sl + 1] = c.Died:Connect(function()
-        disconnectCloneConnections()
-        State.so, State.sc = nil, nil
-        local cc = LocalPlayer.Character
-        if cc and hu.Parent == nil then
-            hu.Parent = cc
-            workspace.CurrentCamera.CameraSubject = hu
-            setControlHumanoid(hu)
-        end
-        pcall(function() c:Destroy() end)
-        hu.Health = 0
-    end)
-    return true
-end
-
-local function checkAntiCheatMonitor()
-    if typeof(filtergc) ~= "function" then return "Monitor Check Failed: No Filtergc" end
-    if not State.at or rawget(State.at, "InitializingUntil") == nil then
-        local ok, r = pcall(filtergc, "table", {Keys = {"InitializingUntil"}}, false)
-        State.at = ok and type(r) == "table" and r[1] or nil
-        State.h0 = State.at and tonumber(rawget(State.at, "HistoryCount")) or nil
-    end
-    local t = State.at
-    if not t then return "Monitor Check Failed: Monitor Not Found" end
-    local h, c = tonumber(rawget(t, "HistoryCount")) or 0, rawget(t, "CorrectionReason")
-    if c ~= nil then return "Monitor Active: Correction " .. tostring(c) end
-    if h > (State.h0 or 0) + 2 then return "Monitor Active: Sampling" end
-    return nil
-end
-
-local function getGroundY(p, v, up, inc)
-    local pm = RaycastParams.new()
-    if inc then
-        pm.FilterType, pm.FilterDescendantsInstances = Enum.RaycastFilterType.Include, inc
-    else
-        pm.FilterType, pm.FilterDescendantsInstances, pm.RespectCanCollide = Enum.RaycastFilterType.Exclude, {LocalPlayer.Character, workspace.CurrentCamera}, true
-    end
-    local y
-    for _, o in {Vector3.zero, v.Magnitude > 0.1 and v.Unit * 6 or Vector3.zero} do
-        local r = workspace:Raycast(p + o + Vector3.new(0, up, 0), Vector3.new(0, -up - 110, 0), pm)
-        if r then y = math.max(y or -math.huge, r.Position.Y) end
-    end
-    return y and y + State.gh or p.Y
-end
-
-
--- ============================================================================
--- [3] Movement & Teleport Engine
--- ============================================================================
-local function moveToTarget(tg, ck, to, cp, gf)
-    local c = LocalPlayer.Character
-    if not getRootAndHumanoid() then return false, "Move Failed: No Character" end
-    local t0, dn, wy = os.clock(), nil, nil
-    local kp, kt = getRootAndHumanoid().Position, os.clock()
-    local cn = RunService.PreSimulation:Connect(function(d)
-        if dn ~= nil then return end
-        local hr, hm = getRootAndHumanoid()
-        if globalEnv.__SaeAf ~= State or not (State.on or State.bo) then dn, wy = false, "Stopped" return end
-        if not hr or not hm or hm.Health <= 0 or LocalPlayer.Character ~= c then dn, wy = false, "Move Failed: Character Lost" return end
-        setFreezeAnimation(gf ~= nil or hm.FloorMaterial == Enum.Material.Air)
-        local r = ck and ck()
-        if r then dn, wy = false, r return end
-        if os.clock() - t0 > to then dn, wy = false, "Move Failed: Timeout" return end
-        local v, gy = tg - hr.Position, nil
-        if gf == true then v, gy = Vector3.new(v.X, 0, v.Z), getGroundY(hr.Position, Vector3.new(v.X, 0, v.Z), 10) end
-        local m = v.Magnitude
-        if m <= 1 then
-            hr.AssemblyLinearVelocity = Vector3.zero
-            dn = true
-            return
-        end
-        if os.clock() - kt >= 1 then
-            if (hr.Position - kp).Magnitude < 2 then dn, wy = false, "Move Failed: Blocked" return end
-            kp, kt = hr.Position, os.clock()
-        end
-        local dt, ws = math.max(d, 1 / 240), hm.WalkSpeed * (cp or 1)
-        local w2 = v.Unit * math.min(ws, m / dt)
-        if gy then w2 += Vector3.new(0, math.clamp((gy - hr.Position.Y) / dt * 0.2, -ws, ws), 0) end
-        local fd = Vector3.new(v.X, 0, v.Z)
-        if gf ~= nil and fd.Magnitude > 0.5 then hr.CFrame = CFrame.lookAt(hr.Position, hr.Position + fd) end
-        hr.AssemblyLinearVelocity = w2 + Vector3.new(0, workspace.Gravity * d * 0.5, 0)
-        hr.AssemblyAngularVelocity = Vector3.zero
-    end)
-    State.cn[#State.cn + 1] = cn
-    while dn == nil do RunService.Heartbeat:Wait() end
-    disconnectAndRemove(cn)
-    return dn, wy
-end
-
-local function hopToPosition(en, y, rq, ck, inc)
-    local isTweenMode = (State.sm == "Tween")
-    local stepCount = isTweenMode and math.max(1, State.hsc or 3) or 1
-    while true do
-        if globalEnv.__SaeAf ~= State or not (State.on or State.bo) then return false, "Stopped" end
-        local r = ck and ck()
-        if r then return false, r end
-        local hr = getRootAndHumanoid()
-        if not hr then return false, "Home Failed: Character Lost" end
-        if rq and not isCarryingEgg() then return false, "Home Failed: Egg Lost" end
-        setFreezeAnimation(true)
-        local d, k = Vector3.new(en.X - hr.Position.X, 0, en.Z - hr.Position.Z), rq and State.hs or 264
-        if isTweenMode and stepCount > 1 then
-            k = math.max(k / stepCount, 40)
-        end
-        if d.Magnitude <= k then
-            hr.CFrame = CFrame.new(en) * hr.CFrame.Rotation
-            hr.AssemblyLinearVelocity = Vector3.zero
-            return true
-        end
-        local nx, nz = hr.Position.X + d.Unit.X * k, hr.Position.Z + d.Unit.Z * k
-        local np = Vector3.new(nx, y or getGroundY(Vector3.new(nx, hr.Position.Y, nz), Vector3.zero, 60, inc), nz)
-        hr.CFrame = y and CFrame.new(np) * hr.CFrame.Rotation or CFrame.lookAt(np, np + d.Unit)
-        hr.AssemblyLinearVelocity = Vector3.zero
-        task.wait(isTweenMode and 0.05 or 0.1)
-    end
-end
-
-
-local function flyToEgg(e)
-    local z0, z1 = getCorridorZBounds()
-    if not z0 then return false, "Fly Failed: No Corridor" end
-    local h = getRootAndHumanoid()
-    if not h then return false, "Fly Failed: No Character" end
-    local hz = math.clamp(h.Position.Z, z0, z1)
-    if hz ~= h.Position.Z then
-        local ok, wy = moveToTarget(Vector3.new(h.Position.X, h.Position.Y, hz), nil, 10, nil, true)
-        if not ok then return false, wy end
-        h = getRootAndHumanoid()
-        if not h then return false, "Fly Failed: No Character" end
-    end
-    local b, nt = Vector3.new(e.p.X, h.Position.Y, math.clamp(e.p.Z, z0, z1)), 0
-    local u = Vector3.new(b.X - h.Position.X, 0, b.Z - h.Position.Z)
-    if u.Magnitude > 7 then b -= u.Unit * 7 end
-    local function ck()
-        if os.clock() < nt then return nil end
-        nt = os.clock() + 0.25
-        if not isEggAvailable(e.u) then return "Fly Failed: Egg Gone" end
-        local dd = getTimeUntilNight()
-        if not dd or dd < 2 then return "Fly Failed: Night Coming" end
-        return nil
-    end
-    local _, hu = getRootAndHumanoid()
-    local ok, wy = moveToTarget(b, ck, hu and (b - h.Position).Magnitude / math.max(hu.WalkSpeed * State.fm, 16) + 10 or 30, State.fm, true)
-    if not ok then return false, wy end
-    h = getRootAndHumanoid()
-    if not h then return false, "Fly Failed: No Character" end
-    local f = Vector3.new(e.p.X - h.Position.X, 0, e.p.Z - h.Position.Z)
-    return moveToTarget(e.p + Vector3.new(0, 3, 0) - (f.Magnitude > 7 and f.Unit * 7 or f), ck, 10, State.fm, false)
-end
-
-local function isPlayerKnockedDown()
-    local ok, r = pcall(RagdollModule.IsRagdolled, LocalPlayer.Character)
-    if ok and r == true then return true end
-    local n = tonumber(LocalPlayer:GetAttribute("RagdollEndTime"))
-    return n ~= nil and n > workspace:GetServerTimeNow()
-end
-
-local function takeFieldEgg(e)
-    local k = AreaEggSlotIdentity.LooksLikeFirstAreaUid(e.u) and AreaEggSlotIdentity.SlotKey(e.r.AreaId, e.r.NestId) or nil
-    local t0 = os.clock()
-    while isPlayerKnockedDown() and os.clock() - t0 < 5 do task.wait(0.1) end
-    local t1 = os.clock()
-    local ok, a, b = pcall(EggStateModule.CarryFieldEgg, e.u, k)
-    while ok and not a and ((tostring(b):find("knocked down", 1, true) and os.clock() - t0 < 6) or (tostring(b):find("Get closer", 1, true) and os.clock() - t1 < 1.5)) do
-        task.wait(0.25)
-        ok, a, b = pcall(EggStateModule.CarryFieldEgg, e.u, k)
-    end
-    if ok and not a and tostring(b):find("gameplay area", 1, true) then
-        local l = getSeparationLine()
-        local o2, r = pcall(EggStateModule.ReadFieldEgg, e.u)
-        local p = o2 and type(r) == "table" and typeof(r.BoundsCFrame) == "CFrame" and r.BoundsCFrame.Position
-        if l and p then
-            local lv = l.CFrame.LookVector
-            updateStatusLog(string.format("Retake Inside | Egg %d", math.floor(lv:Dot(p - l.Position))))
-            if moveToTarget(p - lv * (lv:Dot(p - l.Position) - 4) + Vector3.new(0, 3, 0), nil, 5) then ok, a, b = pcall(EggStateModule.CarryFieldEgg, e.u, k) end
-        end
-    end
-    if not ok then return false, "Take Failed: " .. tostring(a) end
-    if not a then return false, "Take Failed: " .. tostring(b or "Denied") end
-    local t = os.clock()
-    repeat task.wait() until isCarryingEgg() or os.clock() - t > 1
-    if not isCarryingEgg() then return false, "Take Failed: Not Carrying" end
-    State.pu = e.u
-    return true
-end
-
-local function relayDropAndRepickEgg()
-    local t0 = os.clock()
-    task.wait(State.dw)
-    local o1, cs = pcall(EggStateModule.ReadCarryState)
-    local u = o1 and type(cs) == "table" and cs.Uid
-    if type(u) ~= "string" then return false, "Drop Failed: No Carry Uid" end
-    local o2, a, b = pcall(EggStateModule.DropFieldEgg, "PlayerRequest")
-    if not o2 or not a then return false, "Drop Failed: " .. tostring(o2 and (b or "Denied") or a) end
-    local t1 = os.clock()
-    repeat task.wait() until not isCarryingEgg() or os.clock() - t1 > 1
-    if isCarryingEgg() then return false, "Drop Failed: Still Carrying" end
-    local o3, r = pcall(EggStateModule.ReadFieldEgg, u)
-    local ok, wy = takeFieldEgg({u = u, r = o3 and type(r) == "table" and r or {}})
-    if not ok then return false, "Repick " .. tostring(wy) end
-    updateStatusLog(string.format("Relay %dms (Drop %dms, Take %dms)", (os.clock() - t0) * 1000, (t1 - t0 - State.dw) * 1000, (os.clock() - t1) * 1000))
-    return true
-end
-
-local function getGuardAreaXBounds()
-    local w = workspace:FindFirstChild("World") or workspace:FindFirstChild("__OBJECTS")
-    local a = w and w:FindFirstChild("Areas")
-    local g = a and a:FindFirstChild("GuardAreas")
-    local o = {}
-    if not g then return o end
-    for _, z in g:GetChildren() do
-        local b = z:FindFirstChild("Bounds")
-        if b and b:IsA("BasePart") then o[#o + 1] = b.Position.X - b.Size.X / 2 end
-    end
-    table.sort(o, function(x1, x2) return x1 > x2 end)
-    return o
-end
-
-local function getDiagnosticInfo()
-    local l, h = getSeparationLine(), getRootAndHumanoid()
-    if not (l and h) then return "No Character" end
-    local nd = math.huge
-    for _, p in Players:GetPlayers() do
-        local r = p ~= LocalPlayer and p.Character and p.Character:FindFirstChild("HumanoidRootPart")
-        if r then nd = math.min(nd, (r.Position - h.Position).Magnitude) end
-    end
-    return string.format("Me %d Z %d Ragdoll %s Trapped %s Player %s", math.floor(l.CFrame.LookVector:Dot(h.Position - l.Position)), math.floor(h.Position.Z), tostring(isPlayerKnockedDown()), tostring(LocalPlayer.Character and LocalPlayer.Character:GetAttribute("IsTrapped") == true), nd == math.huge and "None" or tostring(math.floor(nd)))
-end
-
-local function findSafeTrapLaneZ(z, lq, lv)
-    local tf, hb = workspace:FindFirstChild("Transient"), {}
-    for _, d in tf and tf:GetDescendants() or {} do
-        if d.Name == "PlayerTrap" then
-            local x = d:FindFirstChild("Hitbox") or d
-            if x:IsA("BasePart") and d:GetAttribute("Owner") ~= LocalPlayer.Name then
-                local s = lv:Dot(x.Position - lq)
-                if s > -40 and s < 70 then hb[#hb + 1] = {x.Position.Z, math.max(x.Size.X, x.Size.Z) / 2 + 6} end
-            end
-        end
-    end
-    if #hb == 0 then return z end
-    local z0, z1 = getCorridorZBounds()
-    z0, z1 = z0 or z - 60, z1 or z + 60
-    for k = 0, 60 do
-        for _, c in {z + k * 3, z - k * 3} do
-            if c >= z0 and c <= z1 then
-                local ok = true
-                for _, t in hb do
-                    if math.abs(c - t[1]) < t[2] then
-                        ok = false
-                        break
-                    end
-                end
-                if ok then
-                    if c ~= z then updateStatusLog(string.format("Trap Lane %d -> %d", math.floor(z), math.floor(c))) end
-                    return c
-                end
-            end
-        end
-    end
-    return z
-end
-
-local function returnHomeWithEgg(rq)
-    local l, h = getSeparationLine(), getRootAndHumanoid()
-    if not l then return false, "Home Failed: No Separation Line" end
-    if not h then return false, "Home Failed: No Character" end
-    local lv, lq = l.CFrame.LookVector, l.Position
-    local q = h.Position - lv * (lv:Dot(h.Position - lq) - 48)
-    local en = Vector3.new(q.X, lq.Y + 3, findSafeTrapLaneZ(q.Z, lq, lv))
-    if rq then
-        local k = 0
-        for _, x in getGuardAreaXBounds() do
-            if x < h.Position.X then
-                k += 1
-                if k % State.rz == 0 and x + 10 > en.X + 150 then
-                    updateStatusLog("Relay At " .. math.floor(x + 10))
-                    local ok, wy = hopToPosition(Vector3.new(x + 10, en.Y, q.Z), nil, true)
-                    if not ok then return false, wy end
-                    ok, wy = relayDropAndRepickEgg()
-                    if not ok then return false, wy end
-                end
-            end
-        end
-    end
-    local ok, wy = hopToPosition(en, nil, rq)
-    if not ok then return false, wy end
-    if not rq then
-        task.wait(0.1)
-        return moveToTarget(en - lv * 70, nil, 5)
-    end
-    ok, wy = relayDropAndRepickEgg()
-    if not ok then return false, wy end
-    local o1, cs = pcall(EggStateModule.ReadCarryState)
-    local sm = o1 and type(cs) == "table" and tonumber(cs.SpeedMultiplier) or 0.9
-    local cu = o1 and type(cs) == "table" and cs.Uid
-    local n0, dw2 = State.n, nil
-    ok, wy = moveToTarget(en - lv * 70, function()
-        if not isCarryingEgg() then
-            dw2 = dw2 or getDiagnosticInfo()
-            return "Delivered"
-        end
-        return nil
-    end, 5, sm, false)
-    if wy ~= "Delivered" and not ok then return false, wy end
-    local t = os.clock()
-    repeat task.wait(0.05) until (not isCarryingEgg() and State.n > n0) or os.clock() - t > 3
-    if State.n <= n0 then
-        local o2, r = pcall(EggStateModule.ReadFieldEgg, cu)
-        local ep = o2 and type(r) == "table" and typeof(r.BoundsCFrame) == "CFrame" and r.BoundsCFrame.Position
-        return false, string.format("Home Failed: Not Claimed | %s | Egg %s %s", dw2 or getDiagnosticInfo(), o2 and type(r) == "table" and tostring(r.State) or "Gone", ep and tostring(math.floor(lv:Dot(ep - lq))) or "?")
-    end
-    return true
-end
-
-local function getOwnedEggsAndPlacements()
-    local ok, o = pcall(EggStateModule.ReadOwnerEggs, LocalPlayer.UserId)
-    local u, p = {}, {}
-    if not ok or type(o) ~= "table" then return u, p end
-    local o5, v5 = pcall(SaveModule.Await)
-    local ix = o5 and type(v5) == "table" and type(v5.Index) == "table" and v5.Index or {}
-    for k, v in pairs(o) do
-        if type(v) == "table" then
-            local c = type(v.Placement) == "table" and v.Placement.LocalCFrame
-            if typeof(c) == "CFrame" then
-                p[#p + 1] = Vector2.new(c.X, c.Z)
-            elseif v.Placement == nil and type(k) == "string" then
-                local a, w = AssetDirectory[v.AssetCategory], nil
-                if State.pi and not State.ap then
-                    w = ix[v.AssetCategory] ~= true
-                else
-                    w = not (State.es and a and a.Rarity and State.se[a.Rarity._id]) or (State.pi and ix[v.AssetCategory] ~= true)
-                end
-                if w then
-                    u[#u + 1] = {u = k, k = tonumber(a and a.Rarity and a.Rarity.Rank) or 0, e = tonumber(a and a.EarningRate) or 0}
-                end
-            end
-        end
-    end
-    table.sort(u, function(x, y)
-        if x.k ~= y.k then return x.k > y.k end
-        return x.e > y.e
-    end)
-    return u, p
-end
-
-local function getPlayerPlotModel()
-    local f = workspace:FindFirstChild("Plots")
-    for _, c in f and f:GetChildren() or {} do
-        local s = c:FindFirstChild("PlotSign")
-        s = s and s:FindFirstChild("PlayerPlotSign")
-        s = s and s:FindFirstChild("Frame")
-        s = s and s:FindFirstChild("PlayerName")
-        if s and s:IsA("TextLabel") and (s.Text:lower() == LocalPlayer.Name:lower() or s.Text:lower() == LocalPlayer.DisplayName:lower()) then return c end
-    end
-    return nil
-end
-
-local function getPlotPenPosition()
-    local c = getPlayerPlotModel()
-    local t = c and c:FindFirstChild("ToUpdate")
-    local a = t and t:FindFirstChild("StarterPen") or c and c:FindFirstChild("CenterPoint")
-    if not a then return nil end
-    local ok, r = pcall(function() return a:IsA("Model") and a:GetPivot() or a.CFrame end)
-    return ok and r.Position or nil
-end
-
-local function getTreadmillBasePart()
-    local p = getPlayerPlotModel()
-    local b = p and p:FindFirstChild("TreadmillBottom")
-    return b and b:IsA("BasePart") and b or nil
-end
-
-local function getActiveTreadmillModel()
-    local b = getTreadmillBasePart()
-    if not b then return nil end
-    for _, m in CollectionService:GetTagged("ActiveTreadmill") do
-        local ok, q = pcall(function() return m:IsA("Model") and m:GetPivot().Position or m.Position end)
-        if ok and (q - b.Position).Magnitude < 15 then return m end
-    end
-    return nil
-end
-
-local function leaveTreadmill()
-    local ok, a, b = pcall(RemotesModule.Treadmill.AskDoff.InvokeServer, RemotesModule.Treadmill.AskDoff)
-    if not ok then return false, "Doff Failed: " .. tostring(a) end
-    if not a then return false, "Doff Failed: " .. tostring(b or "Denied") end
-    return true
-end
-
-State.bt = getActiveTreadmillModel() and true or nil
-do
-    local ok, c = pcall(function() return RemotesModule.Treadmill.AssignedBeltShifted.OnClientEvent:Connect(function(a) State.bt = a end) end)
-    if ok and c then State.cn[#State.cn + 1] = c end
-    ok, c = pcall(function()
-        return game:GetService("LogService").MessageOut:Connect(function(m)
-            local r = m:match("Static treadmill entry rejected: (.-)%s*$")
-            if r then State.tr = r:gsub("%f[%a]%a", string.upper) end
-        end)
-    end)
-    if ok and c then State.cn[#State.cn + 1] = c end
-end
-
-local function mountTreadmill()
-    if State.bt then return true end
-    State.tr = nil
-    local b = getTreadmillBasePart()
-    if not b then return false, "Treadmill Failed: No Treadmill" end
-    local h, hu = getRootAndHumanoid()
-    if not h or not hu or hu.Health <= 0 then return false, "Treadmill Failed: No Character" end
-    if (b.Position - h.Position).Magnitude > 200 then return false, "Treadmill Failed: Too Far" end
-    for _ = 1, 2 do
-        h = getRootAndHumanoid()
-        if not h then return false, "Treadmill Failed: Character Lost" end
-        local ok, wy = moveToTarget(Vector3.new(b.Position.X, h.Position.Y, b.Position.Z), nil, 10)
-        if not ok then return false, tostring(wy) end
-        local t1 = os.clock()
-        repeat task.wait(0.2) until State.bt or os.clock() - t1 > 3
-        if State.bt then return true end
-    end
-    if State.tr == "Not Grounded" then return false, "Treadmill Failed: Not Grounded | Respawn" end
-    return false, "Treadmill Failed: " .. (State.tr or "Not Mounted")
-end
-
-local function placeEggsInPen()
-    local u, p = getOwnedEggsAndPlacements()
-    if #u == 0 then return 0, "Place Skipped: Bag Empty" end
-    if State.pf and #p >= State.pf then return 0, "Place Skipped: Pen Full" end
-    State.pf = nil
-    local a, h = getPlotPenPosition(), getRootAndHumanoid()
-    if not a then return 0, "Place Failed: No Pen" end
-    if not h then return 0, "Place Failed: No Character" end
-    if (h.Position - a).Magnitude > 20 then
-        for _, q in {Vector3.new(h.Position.X, a.Y + 20, h.Position.Z), Vector3.new(a.X, a.Y + 20, a.Z), a + Vector3.new(0, 3, 0)} do
-            local ok, wy = moveToTarget(q, nil, 15)
-            if not ok then return 0, wy end
-        end
-    end
-    local bd, n, wy = {}, 0, nil
-    for _, e in u do
-        if globalEnv.__SaeAf ~= State or not (State.on or State.hd) then break end
-        local o1, a1, b1 = pcall(EggStateModule.WearEggTool, e.u)
-        if not o1 or not a1 then
-            wy = "Wear Failed: " .. tostring(o1 and (b1 or "Denied") or a1)
-            continue
-        end
-        task.wait(0.15)
-        local dn = false
-        for x = -24, 8, 5 do
-            for z = 4, 69, 5 do
-                local v, fr = Vector2.new(x, z), true
-                if bd[x .. "," .. z] then fr = false end
-                for _, q in p do
-                    if fr and (q - v).Magnitude < 5 then fr = false end
-                end
-                if fr then
-                    local o2, a2, b2 = pcall(EggStateModule.PlantEgg, e.u, CFrame.new(x, -0.5, z))
-                    if o2 and a2 then
-                        p[#p + 1], n, dn = v, n + 1, true
-                        break
-                    end
-                    wy = "Place Failed: " .. tostring(o2 and (b2 or "Denied") or a2)
-                    if tostring(b2):find("too many", 1, true) then
-                        State.pf = #p
-                        pcall(EggStateModule.DoffEggTool, e.u)
-                        return n, wy
-                    end
-                    bd[x .. "," .. z] = true
-                end
-            end
-            if dn then break end
-        end
-        if not dn then
-            pcall(EggStateModule.DoffEggTool, e.u)
             break
         end
     end
-    return n, wy
 end
 
-local function rr(c)
-    local a = AssetDirectory[c]
-    return a and a.Rarity and a.Rarity._id or ""
-end
-
-local function scanItemsToSell()
-    local ok, s = pcall(SaveModule.Await)
-    if not ok or type(s) ~= "table" then return {}, {} end
-    local p, e = {}, {}
-    if State.ps and next(State.sp) then
-        local q = {}
-        for _, u in ipairs(s.EquippedAssets or {}) do q[u] = true end
-        for k, v in pairs(s.Inventory or {}) do
-            local o, i = pcall(AssetItemsUtil.Decode, v)
-            if o and type(i) == "table" and not i.IsFavorite and not i.InFuse and not q[k] and State.sp[rr(i.Category)] then p[#p + 1] = k end
-        end
-    end
-    if State.es and next(State.se) then
-        for k, v in pairs(s.EggInventory or {}) do
-            if type(v) == "table" and v.Placement == nil then
-                local o, r = pcall(EggRecordsUtil.Decode, v)
-                if o and type(r) == "table" and State.se[rr(r.AssetCategory)] and not (State.pi and type(s.Index) == "table" and s.Index[r.AssetCategory] ~= true) then e[#e + 1] = k end
+local _proto_2 = function()
+    local R = {}
+    local _pc = 817
+    while _pc do
+        if _pc == 1 then
+            R[11] = 6
+            if R[11] then
+                _pc = 831
+            else
+                _pc = 14
             end
-        end
-    end
-    return p, e
-end
-
-local function sellSelectedItems(petUids, eggUids)
-    for _, z in {{petUids, false}, {eggUids, true}} do
-        local l, g = z[1], z[2]
-        for i = 1, #l, 512 do
-            local b = table.move(l, i, math.min(i + 511, #l), 1, {})
-            pcall(function() RemotesModule.PetSatchel.SellSelection:FireServer({Assets = g and {} or b, Eggs = g and b or {}}) end)
-        end
-    end
-end
-
-local function getStartWallPart()
-    local w = workspace:FindFirstChild("World")
-    local a = w and w:FindFirstChild("Areas")
-    local p = a and a:FindFirstChild("WallStartCollision")
-    return p and p:IsA("BasePart") and p or nil
-end
-
-local function isStartWallCollidable()
-    local p = getStartWallPart()
-    return p ~= nil and p.CanCollide
-end
-
-local function waitForStartWallDown()
-    local p, h = getStartWallPart(), getRootAndHumanoid()
-    if not (p and h) then return false, "Wall Wait Failed: No Wall" end
-    local lv = p.CFrame.LookVector
-    local s = lv:Dot(h.Position - p.Position)
-    if s < -12 or s > -3 then
-        local z0, z1 = getCorridorZBounds()
-        local q = h.Position - lv * (s + 6)
-        if z0 then q = Vector3.new(q.X, q.Y, math.clamp(q.Z, z0, z1)) end
-        local ok, wy = moveToTarget(q, function() return not isStartWallCollidable() and "Wall Down" or nil end, 10, State.fm, true)
-        if not ok and wy ~= "Wall Down" then return false, wy end
-    end
-    while isStartWallCollidable() do
-        if globalEnv.__SaeAf ~= State or not State.on then return false, "Stopped" end
-        task.wait(0.05)
-    end
-    return true
-end
-
-local function wq()
-    local l = getCandidateFieldEggs()
-    if #l == 0 then return os.clock() < State.ef and "Egg Bag Full" or "No Eggs" end
-    local d, h, hu = getTimeUntilNight(), getRootAndHumanoid()
-    if d and h and hu and d < math.abs(l[1].p.X - h.Position.X) / math.max(hu.WalkSpeed, 16) + 9 then return "Waiting For Day" end
-    return nil
-end
-
-local function pg2(on)
-    local w = workspace:FindFirstChild("World")
-    local p = w and w:FindFirstChild("HalloweenDimensionPortal")
-    for _, d in p and p:GetDescendants() or {} do
-        if d:IsA("BasePart") and d.Name == "Hitbox" and d.CanTouch ~= on then d.CanTouch = on end
-    end
-end
-
-
--- ============================================================================
--- [4] Core Auto Steal & Plot Management
--- ============================================================================
-local function autoStealLoopBody(generationId)
-    while not State.gr and globalEnv.__SaeAf == State do task.wait(0.1) end
-    while globalEnv.__SaeAf == State and State.on and State.g == generationId do
-        if State.sr then break end
-        pg2(false)
-        if (State.bx or State.lx or State.tx) and not isCarryingEgg() then
-            if not State.fp then
-                State.fp = true
-                restoreOriginalHumanoid()
-                updateStatusLog(State.lx and "Paused For Red Light" or State.tx and "Paused For T-Rex" or "Paused For Butterflies")
+        elseif _pc == 3 then
+            if R[11] then
+                _pc = 1
+            else
+                _pc = 13
             end
-            task.wait(1)
-            continue
-        end
-        if State.fp then
-            if State.bo then
-                task.wait(0.5)
-                continue
+        elseif _pc == 4 then
+            _pc = 842
+        elseif _pc == 6 then
+            R[2] = upval_5
+            R[8] = R[2]
+            R[9] = R[12]
+            R[10] = R[24]
+            R[8] = R[8](R[9], R[10])
+            _pc = 10
+        elseif _pc == 10 then
+            R[11] = R[8]
+            _pc = 3
+        elseif _pc == 13 then
+            if R[11] then
+                _pc = 831
+            else
+                _pc = 14
             end
-            State.fp = false
-            updateStatusLog("Resuming Farm")
-        end
-        setFreezeAnimation(false)
-        if State.bt or getActiveTreadmillModel() then
-            local wy = not isCarryingEgg() and wq()
-            if wy and not (wy == "Waiting For Day" and isStartWallCollidable()) then
-                updateStatusLog(wy .. " | On Treadmill")
-                task.wait(1)
-                continue
+        elseif _pc == 14 then
+            R[11] = 21
+            if (R[11] <= 13) then
+                _pc = 16
+            else
+                _pc = 399
             end
-            updateStatusLog("Leaving Treadmill")
-            local ok, wy = leaveTreadmill()
-            if not ok then updateStatusLog(tostring(wy)) end
-            task.wait(1)
-            continue
-        end
-        if not swapToClonedHumanoid() then
-            updateStatusLog("Waiting To Swap")
-            task.wait(0.2)
-            continue
-        end
-        local r = checkAntiCheatMonitor()
-        if r then
-            State.on, State.sr = false, false
-            restoreOriginalHumanoid()
-            handleFeatureError("Auto Steal Egg", "ae", r)
+        elseif _pc == 16 then
+            _pc = 4
+        elseif _pc == 17 then
+            R[240] = 71
+            R[241] = nil
+            R[26] = 485162686
+            R[27] = nil
+            _pc = 19
+        elseif _pc == 19 then
+            if (R[11] <= 7) then
+                _pc = 20
+            else
+                _pc = 44
+            end
+        elseif _pc == 20 then
+            _pc = 132
+        elseif _pc == 21 then
+            if (R[11] <= 2) then
+                _pc = 22
+            else
+                _pc = 249
+            end
+        elseif _pc == 22 then
+            _pc = 629
+        elseif _pc == 23 then
+            _pc = 127
+        elseif _pc == 25 then
+            if (R[11] <= 6) then
+                _pc = 26
+            else
+                _pc = 545
+            end
+        elseif _pc == 26 then
+            _pc = 23
+        elseif _pc == 27 then
+            R[2] = (R[18] + 0)
+            R[4](R[2], 2078559582)
+            R[2] = string.gmatch
+            R[10] = 1984945175
+            R[8] = R[2]
+            R[9] = R[23]
+            _pc = 46
+        elseif _pc == 34 then
+            _pc = 111
+        elseif _pc == 36 then
+            R[11] = 17
+            if (R[11] <= 13) then
+                _pc = 38
+            else
+                _pc = 399
+            end
+        elseif _pc == 38 then
+            _pc = 80
+        elseif _pc == 39 then
+            if R[17] then
+                _pc = 89
+            else
+                _pc = 92
+            end
+        elseif _pc == 40 then
+            R[8] = R[2]
+            R[8] = R[8](R[9], R[10])
+            _pc = 42
+        elseif _pc == 42 then
+            R[11] = R[8]
+            if R[11] then
+                _pc = 118
+            else
+                _pc = 55
+            end
+        elseif _pc == 44 then
+            if (R[11] <= 8) then
+                _pc = 45
+            else
+                _pc = 27
+            end
+        elseif _pc == 45 then
+            _pc = 71
+        elseif _pc == 46 then
+            R[8] = R[8](R[9], R[10])
+            R[4] = R[8]()
+            R[9] = R[8]()
+            R[2] = upval_5
+            R[10] = R[35]
+            _pc = 40
+        elseif _pc == 53 then
+            if (R[11] <= 6) then
+                _pc = 54
+            else
+                _pc = 545
+            end
+        elseif _pc == 54 then
+            _pc = 67
+        elseif _pc == 55 then
+            if R[11] then
+                _pc = 831
+            else
+                _pc = 36
+            end
+        elseif _pc == 56 then
+            R[2] = string.find
+            R[3] = -903097091
+            R[8] = R[2]
+            R[9] = R[23]
+            R[10] = R[3]
+            R[8], R[9], R[10] = R[8](R[9], R[10])
+            _pc = 61
+        elseif _pc == 61 then
+            R[17] = R[8]
+            R[7] = R[9]
+            R[4] = R[10]
+            R[2] = (not R[17])
+            _pc = 39
+        elseif _pc == 67 then
+            _pc = 75
+        elseif _pc == 69 then
+            _pc = 73
+        elseif _pc == 71 then
+            _pc = 56
+        elseif _pc == 73 then
+            _pc = 21
+        elseif _pc == 75 then
+            _pc = 21
+        elseif _pc == 77 then
+            R[72] = 98561739
+            R[73] = nil
+            if (R[11] <= 6) then
+                _pc = 79
+            else
+                _pc = 545
+            end
+        elseif _pc == 79 then
+            _pc = 69
+        elseif _pc == 80 then
+            _pc = 53
+        elseif _pc == 82 then
+            _pc = 77
+        elseif _pc == 84 then
+            _pc = 86
+        elseif _pc == 86 then
+            R[110] = 196384432
+            R[111] = nil
+            if (R[11] <= 6) then
+                _pc = 88
+            else
+                _pc = 545
+            end
+        elseif _pc == 88 then
+            _pc = 34
+        elseif _pc == 89 then
+            R[11] = 18
+            if (R[11] <= 13) then
+                _pc = 91
+            else
+                _pc = 399
+            end
+        elseif _pc == 91 then
+            _pc = 84
+        elseif _pc == 92 then
+            R[11] = 23
+            R[5] = R[2]
+            _pc = 94
+        elseif _pc == 94 then
+            if (R[11] <= 13) then
+                _pc = 95
+            else
+                _pc = 399
+            end
+        elseif _pc == 95 then
+            _pc = 82
+        elseif _pc == 96 then
+            _pc = 21
+        elseif _pc == 98 then
+            _pc = 107
+        elseif _pc == 100 then
+            _pc = 96
+        elseif _pc == 102 then
+            R[11] = 27
+            if (R[11] <= 13) then
+                _pc = 104
+            else
+                _pc = 399
+            end
+        elseif _pc == 104 then
+            _pc = 98
+        elseif _pc == 105 then
+            R[11] = R[18]
+            if R[11] then
+                _pc = 831
+            else
+                _pc = 102
+            end
+        elseif _pc == 107 then
+            if (R[11] <= 6) then
+                _pc = 108
+            else
+                _pc = 545
+            end
+        elseif _pc == 108 then
+            _pc = 100
+        elseif _pc == 109 then
+            R[11] = 9
+            if R[11] then
+                _pc = 831
+            else
+                _pc = 102
+            end
+        elseif _pc == 111 then
+            _pc = 21
+        elseif _pc == 113 then
+            R[2] = (R[4] + 0)
+            R[5](R[2], 2078559582)
+            R[4] = upval_1
+            R[95] = 391412611
+            R[96] = nil
+            if R[18] then
+                _pc = 109
+            else
+                _pc = 105
+            end
+        elseif _pc == 118 then
+            R[11] = 1
+            if R[11] then
+                _pc = 831
+            else
+                _pc = 36
+            end
+        elseif _pc == 120 then
+            _pc = 347
+        elseif _pc == 122 then
+            _pc = 21
+        elseif _pc == 124 then
+            R[359] = 145629784
+            R[360] = nil
+            if (R[11] <= 5) then
+                _pc = 126
+            else
+                _pc = 385
+            end
+        elseif _pc == 126 then
+            _pc = 262
+        elseif _pc == 127 then
+            _pc = 21
+        elseif _pc == 129 then
+            _pc = 399
+        elseif _pc == 130 then
+            if (R[11] <= 6) then
+                _pc = 131
+            else
+                _pc = 396
+            end
+        elseif _pc == 131 then
+            _pc = 397
+        elseif _pc == 132 then
+            _pc = 113
+        elseif _pc == 134 then
+            _pc = 534
+        elseif _pc == 139 then
+            _pc = 184
+        elseif _pc == 141 then
+            _pc = 21
+        elseif _pc == 143 then
+            _pc = 152
+        elseif _pc == 145 then
+            _pc = 154
+        elseif _pc == 147 then
+            R[11] = 9
+            R[18] = 0
+            R[153] = 429223736
+            R[154] = nil
+            if (R[11] <= 13) then
+                _pc = 151
+            else
+                _pc = 399
+            end
+        elseif _pc == 151 then
+            _pc = 145
+        elseif _pc == 152 then
+            if (R[11] <= 6) then
+                _pc = 153
+            else
+                _pc = 545
+            end
+        elseif _pc == 153 then
+            _pc = 171
+        elseif _pc == 154 then
+            if (R[11] <= 6) then
+                _pc = 155
+            else
+                _pc = 545
+            end
+        elseif _pc == 155 then
+            _pc = 157
+        elseif _pc == 157 then
+            _pc = 21
+        elseif _pc == 159 then
+            if (R[11] <= 13) then
+                _pc = 160
+            else
+                _pc = 399
+            end
+        elseif _pc == 160 then
+            _pc = 143
+        elseif _pc == 161 then
+            R[2] = upval_1
+            R[2](nil, nil)
+            upval_3 = nil
+            R[2] = upval_4
+            R[2]()
+            _pc = 166
+        elseif _pc == 166 then
+            R[11] = 22
+            _pc = 159
+        elseif _pc == 169 then
+            _pc = 161
+        elseif _pc == 171 then
+            _pc = 141
+        elseif _pc == 173 then
+            if (R[11] <= 26) then
+                _pc = 174
+            else
+                _pc = 147
+            end
+        elseif _pc == 174 then
+            _pc = 169
+        elseif _pc == 184 then
+            if (R[11] <= 24) then
+                _pc = 185
+            else
+                _pc = 194
+            end
+        elseif _pc == 185 then
+            _pc = 208
+        elseif _pc == 194 then
+            R[2] = R[27][1]
+            R[3] = R[27][5]
+            R[6] = R[27][3]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 208 then
+            _pc = 211
+        elseif _pc == 210 then
+            return
+        elseif _pc == 211 then
+            _pc = 210
+        elseif _pc == 226 then
+            R[140] = 190627681
+            R[141] = nil
+            R[174] = 461672672
+            R[175] = nil
+            if (R[11] <= 25) then
+                _pc = 229
+            else
+                _pc = 173
+            end
+        elseif _pc == 229 then
+            _pc = 139
+        elseif _pc == 230 then
+            _pc = 617
+        elseif _pc == 232 then
+            R[2] = (R[4] + 0)
+            R[5](R[2], 2078559582)
+            R[2] = string.sub
+            R[3] = nil
+            R[3] = (R[3] + R[22])
+            R[14] = (R[17] + 1)
+            R[15] = (R[7] - 1)
+            R[12] = R[2]
+            R[13] = R[23]
+            R[12] = R[12](R[13], R[14], R[15])
+            _pc = 242
+        elseif _pc == 242 then
+            R[4] = R[12]
+            R[59][1] = 99
+            R[2] = string.byte
+            R[14] = (R[17] + 1)
+            R[15] = (R[7] - 1)
+            _pc = 536
+        elseif _pc == 249 then
+            if (R[11] <= 4) then
+                _pc = 250
+            else
+                _pc = 124
+            end
+        elseif _pc == 250 then
+            _pc = 840
+        elseif _pc == 251 then
+            _pc = 757
+        elseif _pc == 253 then
+            R[630] = 350141115
+            R[631] = nil
+            if (R[11] <= 18) then
+                _pc = 255
+            else
+                _pc = 644
+            end
+        elseif _pc == 255 then
+            _pc = 548
+        elseif _pc == 256 then
+            R[758] = 451801858
+            R[759] = nil
+            if (R[11] <= 3) then
+                _pc = 258
+            else
+                _pc = 768
+            end
+        elseif _pc == 258 then
+            _pc = 737
+        elseif _pc == 259 then
+            break
+        elseif _pc == 260 then
+            if (R[11] <= 14) then
+                _pc = 261
+            else
+                _pc = 272
+            end
+        elseif _pc == 261 then
+            _pc = 836
+        elseif _pc == 262 then
+            _pc = 366
+        elseif _pc == 264 then
+            _pc = 21
+        elseif _pc == 266 then
+            R[11] = 14
+            R[7] = 0
+            if (R[11] <= 13) then
+                _pc = 269
+            else
+                _pc = 399
+            end
+        elseif _pc == 269 then
+            _pc = 754
+        elseif _pc == 270 then
+            if (not (nil == 51)) then
+                R[1] = (R[755] == 482474575)
+            end
+            _pc = 756
+        elseif _pc == 272 then
+            if (R[11] <= 15) then
+                _pc = 273
+            else
+                _pc = 266
+            end
+        elseif _pc == 273 then
+            _pc = 741
+        elseif _pc == 274 then
+            R[138] = 293579388
+            R[139] = nil
+            R[549] = 168458275
+            R[550] = nil
+            if (R[11] <= 23) then
+                _pc = 277
+            else
+                _pc = 226
+            end
+        elseif _pc == 277 then
+            _pc = 230
+        elseif _pc == 278 then
+            _pc = 334
+        elseif _pc == 280 then
+            _pc = 338
+        elseif _pc == 282 then
+            if (R[11] <= 6) then
+                _pc = 283
+            else
+                _pc = 545
+            end
+        elseif _pc == 283 then
+            _pc = 285
+        elseif _pc == 285 then
+            _pc = 21
+        elseif _pc == 287 then
+            R[2] = upval_1
+            R[2](nil, nil)
+            upval_3 = nil
+            R[2] = upval_4
+            R[2]()
+            _pc = 292
+        elseif _pc == 292 then
+            _pc = 298
+        elseif _pc == 294 then
+            if (R[11] <= 12) then
+                _pc = 295
+            else
+                _pc = 304
+            end
+        elseif _pc == 295 then
+            _pc = 302
+        elseif _pc == 296 then
+            _pc = 282
+        elseif _pc == 298 then
+            R[2] = (not R[17])
+            R[2] = (not R[2])
+            R[11] = 13
+            if R[17] then
+                _pc = 355
+            else
+                _pc = 356
+            end
+        elseif _pc == 302 then
+            _pc = 314
+        elseif _pc == 304 then
+            R[2] = upval_5
+            R[8] = 1
+            R[6] = R[2]
+            R[6] = R[6](R[7], R[8])
+            _pc = 308
+        elseif _pc == 308 then
+            R[11] = R[6]
+            R[332] = 414365046
+            R[333] = nil
+            R[319] = 165172881
+            R[320] = nil
+            if R[11] then
+                _pc = 331
+            else
+                _pc = 333
+            end
+        elseif _pc == 312 then
+            _pc = 345
+        elseif _pc == 314 then
+            R[11] = 7
+            R[2] = 0
+            R[18] = R[4]
+            _pc = 317
+        elseif _pc == 317 then
+            R[4] = R[2]
+            if (R[11] <= 13) then
+                _pc = 319
+            else
+                _pc = 399
+            end
+        elseif _pc == 319 then
+            _pc = 312
+        elseif _pc == 320 then
+            _pc = 21
+        elseif _pc == 322 then
+            R[11] = 26
+            if (R[11] <= 13) then
+                _pc = 324
+            else
+                _pc = 399
+            end
+        elseif _pc == 324 then
+            _pc = 327
+        elseif _pc == 325 then
+            if (R[11] <= 6) then
+                _pc = 326
+            else
+                _pc = 545
+            end
+        elseif _pc == 326 then
+            _pc = 329
+        elseif _pc == 327 then
+            _pc = 325
+        elseif _pc == 329 then
+            _pc = 320
+        elseif _pc == 331 then
+            R[11] = 22
+            if R[11] then
+                _pc = 831
+            else
+                _pc = 322
+            end
+        elseif _pc == 333 then
+            if R[11] then
+                _pc = 831
+            else
+                _pc = 322
+            end
+        elseif _pc == 334 then
+            R[27] = R[27][2]
+            R[11] = 0
+            if (R[11] <= 13) then
+                _pc = 337
+            else
+                _pc = 399
+            end
+        elseif _pc == 337 then
+            _pc = 280
+        elseif _pc == 338 then
+            R[352] = 88389863
+            R[353] = nil
+            if (R[11] <= 6) then
+                _pc = 340
+            else
+                _pc = 545
+            end
+        elseif _pc == 340 then
+            _pc = 349
+        elseif _pc == 341 then
+            R[11] = 0
+            R[281] = 58983192
+            R[282] = nil
+            if (R[11] <= 13) then
+                _pc = 344
+            else
+                _pc = 399
+            end
+        elseif _pc == 344 then
+            _pc = 296
+        elseif _pc == 345 then
+            if (R[11] <= 6) then
+                _pc = 346
+            else
+                _pc = 545
+            end
+        elseif _pc == 346 then
+            _pc = 358
+        elseif _pc == 347 then
+            if (R[11] <= 10) then
+                _pc = 348
+            else
+                _pc = 287
+            end
+        elseif _pc == 348 then
+            _pc = 278
+        elseif _pc == 349 then
+            _pc = 353
+        elseif _pc == 351 then
+            _pc = 21
+        elseif _pc == 353 then
+            _pc = 21
+        elseif _pc == 355 then
+            if R[11] then
+                _pc = 831
+            else
+                _pc = 341
+            end
+        elseif _pc == 356 then
+            R[11] = R[2]
+            if R[11] then
+                _pc = 831
+            else
+                _pc = 341
+            end
+        elseif _pc == 358 then
+            _pc = 351
+        elseif _pc == 360 then
+            if (R[11] <= 6) then
+                _pc = 361
+            else
+                _pc = 545
+            end
+        elseif _pc == 361 then
+            _pc = 378
+        elseif _pc == 362 then
+            _pc = 380
+        elseif _pc == 364 then
+            _pc = 360
+        elseif _pc == 366 then
+            R[2] = upval_1
+            R[2](nil, nil)
+            upval_3 = nil
+            R[2] = upval_4
+            R[2]()
+            _pc = 371
+        elseif _pc == 371 then
+            R[11] = 3
+            if (R[11] <= 13) then
+                _pc = 373
+            else
+                _pc = 399
+            end
+        elseif _pc == 373 then
+            _pc = 362
+        elseif _pc == 374 then
+            _pc = 383
+        elseif _pc == 376 then
+            _pc = 21
+        elseif _pc == 378 then
+            _pc = 376
+        elseif _pc == 380 then
+            R[382] = 298723875
+            R[383] = nil
+            if (R[11] <= 6) then
+                _pc = 382
+            else
+                _pc = 545
+            end
+        elseif _pc == 382 then
+            _pc = 374
+        elseif _pc == 383 then
+            _pc = 21
+        elseif _pc == 385 then
+            R[3] = upval_2
+            R[2] = string.byte
+            R[14] = 2
+            R[15] = 2
+            R[12] = R[2]
+            R[13] = R[23]
+            R[12] = R[12](R[13], R[14], R[15])
+            _pc = 390
+        elseif _pc == 390 then
+            _pc = 392
+        elseif _pc == 392 then
+            R[3](R[12], -1551059674)
+            R[11] = 24
+            if (R[11] <= 13) then
+                _pc = 395
+            else
+                _pc = 399
+            end
+        elseif _pc == 395 then
+            _pc = 364
+        elseif _pc == 396 then
+            _pc = 545
+        elseif _pc == 397 then
+            _pc = 270
+        elseif _pc == 399 then
+            if (R[11] <= 20) then
+                _pc = 400
+            else
+                _pc = 274
+            end
+        elseif _pc == 400 then
+            _pc = 735
+        elseif _pc == 401 then
+            _pc = 21
+        elseif _pc == 403 then
+            R[400] = 264593664
+            R[401] = nil
+            if (R[11] <= 6) then
+                _pc = 405
+            else
+                _pc = 545
+            end
+        elseif _pc == 405 then
+            _pc = 401
+        elseif _pc == 407 then
+            if (R[11] <= 1) then
+                _pc = 408
+            else
+                _pc = 417
+            end
+        elseif _pc == 408 then
+            _pc = 518
+        elseif _pc == 409 then
+            R[510] = 108149242
+            R[511] = nil
+            _pc = 511
+        elseif _pc == 417 then
+            R[19] = R[34]
+            R[2] = nil
+            R[2] = math.floor(R[2] / R[22])
+            R[6] = 1
+            R[2] = R[7]
+            R[3] = R[23]
+            R[2], R[3] = R[2](R[3], R[4], R[5], R[6])
+            _pc = 424
+        elseif _pc == 424 then
+            R[9] = R[32]
+            R[2] = upval_5
+            R[6] = nil
+            R[6] = (R[6] + 512713469)
+            R[6] = (R[6] == 428781322)
+            _pc = 533
+        elseif _pc == 431 then
+            R[3] = nil
+            R[3] = (R[3] + 2809476706)
+            R[3] = nil
+            R[19] = R[3]
+            R[240] = 71
+            R[241] = nil
+            R[5] = function() end
+            R[3] = nil
+            R[3] = bit32.bxor(R[3], 1907520284)
+            R[34] = bit32.bxor(R[19], R[3])
+            R[11] = 2
+            R[4] = 643240073
+            R[17] = R[2]
+            R[400] = 517511442
+            R[401] = nil
+            if (R[11] <= 13) then
+                _pc = 445
+            else
+                _pc = 399
+            end
+        elseif _pc == 445 then
+            _pc = 520
+        elseif _pc == 446 then
+            R[510] = 108149115
+            R[511] = nil
+            _pc = 511
+        elseif _pc == 451 then
+            R[2] = upval_1
+            R[3] = nil
+            R[3] = (R[3] + 82203161)
+            R[3] = (R[3] ~= 524450475)
+            if R[3] then
+                _pc = 409
+            else
+                _pc = 446
+            end
+        elseif _pc == 456 then
+            R[119] = 71
+            R[120] = nil
+            _pc = 496
+        elseif _pc == 459 then
+            if (R[11] <= 6) then
+                _pc = 460
+            else
+                _pc = 545
+            end
+        elseif _pc == 460 then
+            _pc = 492
+        elseif _pc == 482 then
+            R[415] = R[105](nil)
+            R[121] = bit32.bor(-473107098, R[127])
+            R[331] = bit32.band(R[21], 85)
+            R[405] = upval_88[1482184792]
+            R[49] = (R[91] == 735378894)
+            R[418] = nil
+            _pc = 459
+        elseif _pc == 492 then
+            _pc = 494
+        elseif _pc == 494 then
+            _pc = 21
+        elseif _pc == 496 then
+            R[10] = 1
+            R[8] = R[2]
+            R[8] = R[8](R[9], R[10])
+            _pc = 499
+        elseif _pc == 499 then
+            R[11] = R[8]
+            R[460] = 131805666
+            R[461] = nil
+            _pc = 482
+        elseif _pc == 511 then
+            R[417], R[418], R[419], R[420], R[421], R[422], R[423], R[424], R[425], R[426], R[427], R[428], R[429], R[430], R[431], R[432], R[433], R[434], R[435], R[436], R[437], R[438], R[439], R[440], R[441], R[442], R[443], R[444], R[445], R[446] = R[417]()
+            R[105] = (R[49] % nil)
+            R[382] = function() end
+            R[468] = bit32.bxor(R[104], -1114759240)
+            return 1796488462
+        elseif _pc == 518 then
+            _pc = 451
+        elseif _pc == 520 then
+            _pc = 403
+        elseif _pc == 522 then
+            R[0] = 0
+            R[1] = nil
+            R[16] = 841
+            R[119] = (321 * R[71])
+            _pc = 525
+        elseif _pc == 525 then
+            R[2] = upval_1
+            R[3] = upval_1
+            R[3](R[17], 2078559582)
+            R[21] = R[35]
+            R[32] = 0
+            R[7] = string.gsub
+            _pc = 431
+        elseif _pc == 533 then
+            if R[6] then
+                _pc = 522
+            else
+                _pc = 456
+            end
+        elseif _pc == 534 then
+            if (R[11] <= 6) then
+                _pc = 535
+            else
+                _pc = 545
+            end
+        elseif _pc == 535 then
+            _pc = 264
+        elseif _pc == 536 then
+            R[12] = R[2]
+            R[13] = R[23]
+            R[12] = { R[12](R[13], R[14], R[15]) }
+            R[5] = R[3](table.unpack(R[12]))
+            R[2] = string.byte
+            R[12] = (R[5] <= R[98])
+            _pc = 824
+        elseif _pc == 543 then
+            if (R[11] <= 16) then
+                _pc = 544
+            else
+                _pc = 253
+            end
+        elseif _pc == 544 then
+            _pc = 752
+        elseif _pc == 545 then
+            if (R[11] <= 9) then
+                _pc = 546
+            else
+                _pc = 812
+            end
+        elseif _pc == 546 then
+            _pc = 815
+        elseif _pc == 548 then
+            _pc = 665
+        elseif _pc == 550 then
+            _pc = 609
+        elseif _pc == 552 then
+            if (R[11] <= 6) then
+                _pc = 553
+            else
+                _pc = 545
+            end
+        elseif _pc == 553 then
+            _pc = 579
+        elseif _pc == 554 then
+            R[11] = 5
+            if R[11] then
+                _pc = 831
+            else
+                _pc = 568
+            end
+        elseif _pc == 556 then
+            R[11] = R[5]
+            if R[11] then
+                _pc = 831
+            else
+                _pc = 568
+            end
+        elseif _pc == 558 then
+            _pc = 21
+        elseif _pc == 560 then
+            _pc = 564
+        elseif _pc == 562 then
+            if (R[11] <= 6) then
+                _pc = 563
+            else
+                _pc = 545
+            end
+        elseif _pc == 563 then
+            _pc = 560
+        elseif _pc == 564 then
+            _pc = 21
+        elseif _pc == 566 then
+            _pc = 562
+        elseif _pc == 568 then
+            R[11] = 3
+            R[559] = 109071823
+            R[560] = nil
+            if (R[11] <= 13) then
+                _pc = 571
+            else
+                _pc = 399
+            end
+        elseif _pc == 571 then
+            _pc = 566
+        elseif _pc == 572 then
+            _pc = 606
+        elseif _pc == 574 then
+            R[553] = 131361368
+            R[554] = nil
+            R[559] = 391403960
+            R[560] = nil
+            if R[5] then
+                _pc = 554
+            else
+                _pc = 556
+            end
+        elseif _pc == 577 then
+            if (R[11] <= 22) then
+                _pc = 578
+            else
+                _pc = 574
+            end
+        elseif _pc == 578 then
+            _pc = 572
+        elseif _pc == 579 then
+            _pc = 558
+        elseif _pc == 581 then
+            _pc = 552
+        elseif _pc == 583 then
+            _pc = 585
+        elseif _pc == 585 then
+            if (R[11] <= 6) then
+                _pc = 586
+            else
+                _pc = 545
+            end
+        elseif _pc == 586 then
+            _pc = 600
+        elseif _pc == 587 then
+            R[11] = 16
+            if (R[11] <= 13) then
+                _pc = 589
+            else
+                _pc = 399
+            end
+        elseif _pc == 589 then
+            _pc = 583
+        elseif _pc == 590 then
+            _pc = 604
+        elseif _pc == 592 then
+            _pc = 602
+        elseif _pc == 594 then
+            R[11] = 14
+            R[7] = R[21]
+            _pc = 596
+        elseif _pc == 596 then
+            if (R[11] <= 13) then
+                _pc = 597
+            else
+                _pc = 399
+            end
+        elseif _pc == 597 then
+            _pc = 590
+        elseif _pc == 598 then
+            _pc = 21
+        elseif _pc == 600 then
+            _pc = 598
+        elseif _pc == 602 then
+            _pc = 21
+        elseif _pc == 604 then
+            if (R[11] <= 6) then
+                _pc = 605
+            else
+                _pc = 545
+            end
+        elseif _pc == 605 then
+            _pc = 592
+        elseif _pc == 606 then
+            R[17] = upval_1
+            R[582] = 17761173
+            R[583] = nil
+            if R[21] then
+                _pc = 594
+            else
+                _pc = 587
+            end
+        elseif _pc == 609 then
+            R[2] = upval_1
+            R[2](nil, nil)
+            upval_3 = nil
+            R[2] = upval_4
+            R[2]()
+            _pc = 614
+        elseif _pc == 614 then
+            R[11] = 6
+            if (R[11] <= 13) then
+                _pc = 616
+            else
+                _pc = 399
+            end
+        elseif _pc == 616 then
+            _pc = 581
+        elseif _pc == 617 then
+            R[551] = 106348238
+            R[552] = nil
+            if (R[11] <= 21) then
+                _pc = 619
+            else
+                _pc = 577
+            end
+        elseif _pc == 619 then
+            _pc = 550
+        elseif _pc == 620 then
+            R[2] = (R[7] + 0)
+            R[17](R[2], 2078559582)
+            R[2] = string.sub
+            R[14] = 2
+            R[15] = 2
+            R[12] = R[2]
+            R[13] = R[23]
+            R[12] = R[12](R[13], R[14], R[15])
+            _pc = 626
+        elseif _pc == 626 then
+            R[0] = 231435071
+            R[1] = nil
+            _pc = 6
+        elseif _pc == 629 then
+            _pc = 747
+        elseif _pc == 631 then
+            R[2](R[3], 2078559582)
+            R[2] = upval_2
+            R[2](R[18], -1551059674)
+            R[2] = (R[17] + 1)
+            R[3] = (R[7] - 1)
+            R[6] = nil
+            R[6] = (R[6] + 450086891)
+            _pc = 640
+        elseif _pc == 640 then
+            R[6] = (R[6] ~= 276879601)
+            if R[6] then
+                _pc = 692
+            else
+                _pc = 680
+            end
+        elseif _pc == 642 then
+            _pc = 652
+        elseif _pc == 644 then
+            if (R[11] <= 19) then
+                _pc = 645
+            else
+                _pc = 656
+            end
+        elseif _pc == 645 then
+            _pc = 695
+        elseif _pc == 648 then
+            R[5] = (not R[7])
+            R[11] = 23
+            if (R[11] <= 13) then
+                _pc = 651
+            else
+                _pc = 399
+            end
+        elseif _pc == 651 then
+            _pc = 699
+        elseif _pc == 652 then
+            if (R[11] <= 6) then
+                _pc = 653
+            else
+                _pc = 545
+            end
+        elseif _pc == 653 then
+            _pc = 697
+        elseif _pc == 656 then
+            R[11] = 15
+            R[2] = 0
+            R[5] = R[4]
+            _pc = 659
+        elseif _pc == 659 then
+            R[4] = R[2]
+            R[684] = 253403469
+            R[685] = nil
+            if (R[11] <= 13) then
+                _pc = 662
+            else
+                _pc = 399
+            end
+        elseif _pc == 662 then
+            _pc = 667
+        elseif _pc == 663 then
+            _pc = 21
+        elseif _pc == 665 then
+            if (R[11] <= 17) then
+                _pc = 666
+            else
+                _pc = 648
+            end
+        elseif _pc == 666 then
+            _pc = 675
+        elseif _pc == 667 then
+            _pc = 689
+        elseif _pc == 675 then
+            _pc = 715
+        elseif _pc == 677 then
+            R[11] = 1
+            if (R[11] <= 13) then
+                _pc = 679
+            else
+                _pc = 399
+            end
+        elseif _pc == 679 then
+            _pc = 642
+        elseif _pc == 680 then
+            R[709] = 50682978
+            R[710] = nil
+            _pc = 710
+        elseif _pc == 683 then
+            _pc = 21
+        elseif _pc == 685 then
+            _pc = 687
+        elseif _pc == 687 then
+            _pc = 21
+        elseif _pc == 689 then
+            R[686] = 493748775
+            R[687] = nil
+            if (R[11] <= 6) then
+                _pc = 691
+            else
+                _pc = 545
+            end
+        elseif _pc == 691 then
+            _pc = 685
+        elseif _pc == 692 then
+            R[709] = 50682979
+            R[710] = nil
+            _pc = 710
+        elseif _pc == 695 then
+            _pc = 703
+        elseif _pc == 697 then
+            _pc = 663
+        elseif _pc == 699 then
+            _pc = 722
+        elseif _pc == 701 then
+            _pc = 683
+        elseif _pc == 703 then
+            R[2] = upval_1
+            R[3] = (R[4] + 0)
+            R[2](R[3], 2078559582)
+            R[2] = upval_1
+            R[3] = (R[5] + 0)
+            _pc = 631
+        elseif _pc == 710 then
+            R[96] = (R[124] + R[31])
+            if (31 < R[125]) then
+                _pc = 712
+            else
+                _pc = 19
+            end
+        elseif _pc == 712 then
+            R[32] = R[76]
+            R[16]()
+            _pc = 714
+        elseif _pc == 714 then
+            _pc = 259
+        elseif _pc == 715 then
+            R[2] = upval_1
+            R[2](nil, nil)
+            upval_3 = nil
+            R[2] = upval_4
+            R[2]()
+            _pc = 720
+        elseif _pc == 720 then
+            _pc = 677
+        elseif _pc == 722 then
+            if (R[11] <= 6) then
+                _pc = 723
+            else
+                _pc = 545
+            end
+        elseif _pc == 723 then
+            _pc = 701
+        elseif _pc == 735 then
+            _pc = 543
+        elseif _pc == 737 then
+            _pc = 799
+        elseif _pc == 739 then
+            _pc = 745
+        elseif _pc == 741 then
+            _pc = 232
+        elseif _pc == 743 then
+            _pc = 130
+        elseif _pc == 745 then
+            _pc = 21
+        elseif _pc == 747 then
+            R[400] = 120225395
+            R[401] = nil
+            if (R[11] <= 0) then
+                _pc = 749
+            else
+                _pc = 407
+            end
+        elseif _pc == 749 then
+            _pc = 838
+        elseif _pc == 750 then
+            _pc = 122
+        elseif _pc == 752 then
+            _pc = 260
+        elseif _pc == 754 then
+            _pc = 25
+        elseif _pc == 756 then
+            _pc = 21
+        elseif _pc == 757 then
+            if (R[11] <= 6) then
+                _pc = 758
+            else
+                _pc = 545
+            end
+        elseif _pc == 758 then
+            _pc = 739
+        elseif _pc == 759 then
+            _pc = 791
+        elseif _pc == 761 then
+            if (R[11] <= 6) then
+                _pc = 762
+            else
+                _pc = 545
+            end
+        elseif _pc == 762 then
+            _pc = 807
+        elseif _pc == 763 then
+            R[11] = 12
+            R[4] = R[8]
+            _pc = 765
+        elseif _pc == 765 then
+            if (R[11] <= 13) then
+                _pc = 766
+            else
+                _pc = 399
+            end
+        elseif _pc == 766 then
+            _pc = 809
+        elseif _pc == 768 then
+            R[3] = (R[17] * 10)
+            R[2] = string.byte
+            R[12] = R[2]
+            R[13] = R[23]
+            R[14] = R[7]
+            R[15] = R[7]
+            R[12] = R[12](R[13], R[14], R[15])
+            _pc = 773
+        elseif _pc == 773 then
+            R[2] = (R[3] + R[12])
+            R[17] = (R[2] - 48)
+            R[11] = 25
+            if (R[11] <= 13) then
+                _pc = 777
+            else
+                _pc = 399
+            end
+        elseif _pc == 777 then
+            _pc = 780
+        elseif _pc == 778 then
+            _pc = 21
+        elseif _pc == 780 then
+            _pc = 761
+        elseif _pc == 782 then
+            R[11] = 7
+            R[18] = R[8]
+            _pc = 784
+        elseif _pc == 784 then
+            if (R[11] <= 13) then
+                _pc = 785
+            else
+                _pc = 399
+            end
+        elseif _pc == 785 then
+            _pc = 797
+        elseif _pc == 786 then
+            if (R[11] <= 6) then
+                _pc = 787
+            else
+                _pc = 545
+            end
+        elseif _pc == 787 then
+            _pc = 778
+        elseif _pc == 789 then
+            _pc = 21
+        elseif _pc == 791 then
+            _pc = 21
+        elseif _pc == 793 then
+            R[8] = R[2]
+            R[9] = R[23]
+            R[8] = R[8](R[9], R[10])
+            _pc = 795
+        elseif _pc == 795 then
+            R[5] = upval_1
+            if R[4] then
+                _pc = 782
+            else
+                _pc = 763
+            end
+        elseif _pc == 797 then
+            _pc = 786
+        elseif _pc == 799 then
+            R[2] = upval_1
+            R[2](R[17], 2078559582)
+            R[2] = upval_1
+            R[2](R[7], 2078559582)
+            R[2] = string.match
+            R[10] = -1395276041
+            _pc = 793
+        elseif _pc == 807 then
+            _pc = 789
+        elseif _pc == 809 then
+            R[790] = 435889659
+            R[791] = nil
+            if (R[11] <= 6) then
+                _pc = 811
+            else
+                _pc = 545
+            end
+        elseif _pc == 811 then
+            _pc = 759
+        elseif _pc == 812 then
+            R[277] = 367495011
+            R[278] = nil
+            if (R[11] <= 11) then
+                _pc = 814
+            else
+                _pc = 294
+            end
+        elseif _pc == 814 then
+            _pc = 120
+        elseif _pc == 815 then
+            _pc = 17
+        elseif _pc == 817 then
+            R[11] = 8
+            R[4] = R[9]
+            R[5] = R[9]
+            R[18] = R[35]
+            R[34] = R[25]
+            if (R[11] <= 13) then
+                _pc = 823
+            else
+                _pc = 129
+            end
+        elseif _pc == 823 then
+            _pc = 743
+        elseif _pc == 824 then
+            R[15] = (R[17] + 1)
+            R[12] = R[2]
+            R[13] = R[23]
+            R[12] = R[12](R[13], R[14], R[15])
+            _pc = 827
+        elseif _pc == 827 then
+            R[18] = R[12]
+            R[11] = 19
+            if (R[11] <= 13) then
+                _pc = 830
+            else
+                _pc = 399
+            end
+        elseif _pc == 830 then
+            _pc = 251
+        elseif _pc == 831 then
+            if (R[11] <= 13) then
+                _pc = 832
+            else
+                _pc = 399
+            end
+        elseif _pc == 832 then
+            _pc = 134
+        elseif _pc == 836 then
+            _pc = 620
+        elseif _pc == 838 then
+            _pc = 525
+        elseif _pc == 840 then
+            _pc = 256
+        elseif _pc == 842 then
+            if (R[11] <= 6) then
+                _pc = 843
+            else
+                _pc = 545
+            end
+        elseif _pc == 843 then
+            _pc = 750
+        else
             break
         end
-        local h, hu = getRootAndHumanoid()
-        if not h or not hu or hu.Health <= 0 then
-            updateStatusLog("Waiting For Character")
-            task.wait(0.5)
-            continue
-        end
-        if not isCarryingEgg() then
-            local l = getCandidateFieldEggs()
-            if #l == 0 then
-                local nm = os.clock() < State.ef and "Egg Bag Full" or "No Eggs"
-                if isInFieldSide() then
-                    updateStatusLog(nm .. " | Going Home")
-                    returnHomeWithEgg(false)
-                    continue
-                end
-                if (State.pi or State.ap) and os.clock() >= State.pc then
-                    State.pc = os.clock() + 15
-                    updateStatusLog("Placing Eggs")
-                    local n, wy = placeEggsInPen()
-                    updateStatusLog(string.format("Placed %d%s", n, wy and (" | " .. wy) or ""))
-                end
-                if os.clock() >= State.mq then
-                    State.mq = os.clock() + 3
-                    updateStatusLog(nm .. " | Mounting Treadmill")
-                    restoreOriginalHumanoid()
-                    local ok, wy = mountTreadmill()
-                    updateStatusLog(ok and "Treadmill Mounted" or tostring(wy))
-                    continue
-                end
-                updateStatusLog(nm)
-                task.wait(1)
-                continue
-            end
-            local e = l[1]
-            local d, de = getTimeUntilNight()
-            if not d then
-                updateStatusLog(tostring(de))
-                task.wait(1)
-                continue
-            end
-            if d < math.abs(e.p.X - h.Position.X) / math.max(hu.WalkSpeed, 16) + 9 then
-                if isInFieldSide() then
-                    updateStatusLog("Night Coming, Going Home")
-                    returnHomeWithEgg(false)
-                elseif isStartWallCollidable() then
-                    updateStatusLog("Waiting For Wall")
-                    local ok, wy = waitForStartWallDown()
-                    updateStatusLog(ok and "Wall Down" or tostring(wy))
-                else
-                    if (State.pi or State.ap) and os.clock() >= State.pc then
-                        updateStatusLog("Placing Eggs")
-                        local n, wy = placeEggsInPen()
-                        State.pc = os.clock() + 15
-                        updateStatusLog(string.format("Placed %d%s", n, wy and (" | " .. wy) or ""))
-                    end
-                    if os.clock() >= State.mq then
-                        State.mq = os.clock() + 3
-                        updateStatusLog("Waiting For Day | Mounting Treadmill")
-                        restoreOriginalHumanoid()
-                        local ok, wy = mountTreadmill()
-                        updateStatusLog(ok and "Treadmill Mounted" or tostring(wy))
-                        continue
-                    end
-                    updateStatusLog("Waiting For Day")
-                    task.wait(0.5)
-                end
-                continue
-            end
-            updateStatusLog("Flying To " .. tostring(e.r.AssetCategory) .. " (" .. tostring(e.r.AreaId) .. ")")
-            State.ct = os.clock()
-            local ok, wy = flyToEgg(e)
-            if ok then
-                updateStatusLog("Taking " .. tostring(e.r.AssetCategory))
-                ok, wy = takeFieldEgg(e)
-            end
-            if not ok then
-                if tostring(wy):find("egg inventory is full", 1, true) then
-                    State.ef, State.pc = os.clock() + 30, 0
-                    updateStatusLog("Egg Bag Full")
-                    continue
-                end
-                if tostring(wy):find("inventory full", 1, true) then
-                    updateStatusLog(tostring(wy))
-                    task.wait(1)
-                    continue
-                end
-                if tostring(wy):find("Get closer", 1, true) then
-                    State.gc += 1
-                    updateStatusLog(tostring(wy))
-                    if State.gc >= 2 then
-                        State.gc = 0
-                        updateStatusLog("Waiting For Position Sync")
-                        task.wait(4)
-                    end
-                    continue
-                end
-                if wy == "Move Failed: Blocked" then
-                    State.bk[e.u] = (State.bk[e.u] or 0) + 1
-                    if State.bk[e.u] >= 3 then
-                        State.bl[e.u], State.bk[e.u] = os.clock() + 30, nil
-                    else
-                        task.wait(1)
-                    end
-                elseif wy ~= "Stopped" and wy ~= "Move Failed: Character Lost" and wy ~= "Fly Failed: Night Coming" and not tostring(wy):find("knocked down", 1, true) then
-                    State.bl[e.u] = os.clock() + 30
-                end
-                updateStatusLog(tostring(wy))
-                task.wait(0.2)
-                continue
-            end
-        end
-        updateStatusLog("Flying Home")
-        local ok, wy = returnHomeWithEgg(true)
-        if ok then
-            State.pu, State.gc = nil, 0
-            updateStatusLog(string.format("Delivered %.1fs", State.ct and os.clock() - State.ct or 0))
-            State.ct = nil
-        else
-            updateStatusLog(tostring(wy))
-            if tostring(wy):find("Get closer", 1, true) then
-                State.gc += 1
-                if State.gc >= 2 then
-                    State.gc = 0
-                    updateStatusLog("Waiting For Position Sync")
-                    task.wait(4)
-                end
-            end
-            task.wait(0.2)
-        end
     end
-    if not State.sr or globalEnv.__SaeAf ~= State or State.g ~= generationId then return end
-    State.on, State.sr = false, false
-    if State.fp then
-        State.fp = false
-        updateStatusLog("Idle")
-        return
-    end
-    if State.bt or getActiveTreadmillModel() then
-        updateStatusLog("Leaving Treadmill")
-        local ok, wy = leaveTreadmill()
-        if not ok then updateStatusLog(tostring(wy)) end
-    end
-    restoreOriginalHumanoid()
-    pg2(true)
-    updateStatusLog("Idle")
 end
 
-local function startAutoStealThread(generationId)
-    local ok, e = xpcall(autoStealLoopBody, debug.traceback, generationId)
-    if ok or globalEnv.__SaeAf ~= State or State.g ~= generationId then return end
-    pcall(pg2, true)
-    local p = State.fp
-    State.on, State.sr, State.fp = false, false, false
-    if not p then
-        local _, hu = getRootAndHumanoid()
-        local t = os.clock()
-        while hu and hu.Parent and hu.FloorMaterial == Enum.Material.Air and os.clock() - t < 3 do task.wait(0.1) end
-        pcall(restoreOriginalHumanoid)
-    end
-    handleFeatureError("Auto Steal Egg", "ae", "Farm Crashed", e)
-end
-
-local ok, c = pcall(function()
-    return EggStateModule.FieldClaimed:Connect(function(a)
-        State.n += 1
-        print("[Sae] Claimed #" .. State.n .. " " .. tostring(type(a) == "table" and a.DisplayName or a))
-    end)
-end)
-if ok and c then State.cn[#State.cn + 1] = c end
-
-function State.Start()
-    if not isKeyValid() then updateStatusLog("Key Check Failed: No Valid Key") return end
-    State.sr = false
-    if State.on then return end
-    State.on, State.g, State.at = true, State.g + 1, nil
-    task.spawn(startAutoStealThread, State.g)
-end
-
-function State.Stop(f)
-    if State.on and not f then
-        State.sr = true
-        updateStatusLog("Stopping After Trip")
-        return
-    end
-    local w = State.on
-    State.on, State.sr = false, false
-    pg2(true)
-    if not (w or f) and State.bo then return end
-    local _, hu = getRootAndHumanoid()
-    local t = os.clock()
-    while hu and hu.Parent and hu.FloorMaterial == Enum.Material.Air and os.clock() - t < 3 do task.wait(0.1) end
-    restoreOriginalHumanoid()
-    updateStatusLog("Idle")
-end
-
-local bb, bw, bq = (function()
-    local ok, a, b, c = pcall(function()
-        local e = ReplicatedStorage.Controllers.Game.AdminAbuseClientController.Events.ButterflyBloom
-        return require(e), require(e.Swarm), require(ReplicatedStorage.Shared.Modules.ButterflyCatalog)
-    end)
-    if ok then return a, b, c end
-    return nil, nil, nil
-end)()
-
-pcall(function()
-    State.cn[#State.cn + 1] = RemotesModule.LiveEvents.Began.OnClientEvent:Connect(function(n, d) if n == "ButterflyBloom" and type(d) == "number" then State.be = workspace:GetServerTimeNow() + d end end)
-    State.cn[#State.cn + 1] = RemotesModule.LiveEvents.Ended.OnClientEvent:Connect(function(n) if n == "ButterflyBloom" then State.be = nil end end)
-end)
-
-local function ba()
-    if State.be and State.be > workspace:GetServerTimeNow() then return true end
-    if not bb then return false end
-    local ok, a, e = pcall(function() return debug.getupvalue(bb.StartEvent, 1), debug.getupvalue(bb.StartEvent, 2) end)
-    return ok and a == true and type(e) == "number" and e > workspace:GetServerTimeNow()
-end
-
-local bfl = (function()
-    local ok, r = pcall(function() return require(ReplicatedStorage.Shared.Flags.ButterflyFlags) end)
-    return ok and type(r) == "table" and r or nil
-end)()
-
-local function bc()
-    local t = workspace:GetServerTimeNow()
-    local function tf(x)
-        x = math.max(0, math.floor(x))
-        return string.format("%02d:%02d", x // 60, x % 60)
-    end
-    if State.be and State.be > t then return "Butterfly Bloom Active: " .. tf(State.be - t) .. " Left" end
-    if bb then
-        local ok, a, e = pcall(function() return debug.getupvalue(bb.StartEvent, 1), debug.getupvalue(bb.StartEvent, 2) end)
-        if ok and a == true and type(e) == "number" and e > t then return "Butterfly Bloom Active: " .. tf(e - t) .. " Left" end
-    end
-    local function fv2(k)
-        if not bfl then return nil end
-        local f = bfl[k]
-        if type(f) == "table" and f.Value ~= nil then return f.Value end
-        if typeof(f) == "Instance" and f:IsA("ValueBase") then return f.Value end
-        if f ~= nil then return f end
-        if type(bfl.Get) == "function" then
-            local ok, v = pcall(bfl.Get, bfl, k)
-            if ok and v ~= nil then return v end
-        end
-        return nil
-    end
-    if fv2("Enabled") == false then return "Butterfly Bloom: Event Inactive" end
-    local i, o = tonumber(fv2("IntervalSeconds")), tonumber(fv2("OffsetSeconds"))
-    if not (i and o and i > 0) then
-        local attrTime = workspace:GetAttribute("NextButterflyBloom") or workspace:GetAttribute("ButterflyBloomTime")
-        if type(attrTime) == "number" and attrTime > t then
-            return "Next Butterfly Bloom: " .. tf(attrTime - t)
-        end
-        return "Butterfly Bloom: Waiting For Event (Hourly)"
-    end
-    return "Next Butterfly Bloom: " .. tf(o + math.ceil((t - o) / i) * i - t)
-end
-
-local function bn()
-    local ok, s = pcall(SaveModule.Await)
-    local b = ok and type(s) == "table" and s.Butterflies
-    if type(b) ~= "table" then return false, 0 end
-    return b.NetClaimed == true, tonumber(b.TotalCaught) or 0
-end
-
-local function bv()
-    for _, c in {LocalPlayer.Character, LocalPlayer:FindFirstChildOfClass("Backpack")} do
-        for _, t in c and c:GetChildren() or {} do
-            if t:IsA("Tool") and t:GetAttribute("ButterflyNet") == true then return t end
-        end
-    end
-    return nil
-end
-
-local function bz()
-    local w = workspace:FindFirstChild("World")
-    local a = w and w:FindFirstChild("Areas")
-    local b = a and a:FindFirstChild("ButterflyBloom")
-    b = b and b:FindFirstChild("Bounds")
-    return b and b:IsA("BasePart") and b or nil
-end
-
-local bs = (function()
-    local ok, f = pcall(function()
-        local n = require(ReplicatedStorage.Controllers.Game.AdminAbuseClientController.Events.ButterflyBloom.Net)
-        for i = 1, 40 do
-            local o1, v = pcall(debug.getupvalue, n.Step, i)
-            if not o1 then break end
-            if type(v) == "function" and debug.info(v, "n") == "autoSwing" then
-                for j = 1, 10 do
-                    local o2, x = pcall(debug.getupvalue, v, j)
-                    if not o2 then break end
-                    if type(x) == "number" then return function() pcall(debug.setupvalue, v, j, os.clock()) end end
-                end
-            end
-        end
-        return nil
-    end)
-    return ok and f or nil
-end)()
-
-local function bd2()
-    local o1, r = pcall(bq.EssenceRecipe)
-    local o2, s = pcall(SaveModule.Await)
-    local c = o2 and type(s) == "table" and type(s.Butterflies) == "table" and s.Butterflies.Counts
-    if not o1 or type(r) ~= "table" or type(c) ~= "table" then return nil, true end
-    local n, an = {}, false
-    for k, v in r do
-        local d = (tonumber(v) or 0) - (tonumber(c[k]) or 0)
-        if d > 0 then n[k], an = d, true end
-    end
-    return n, an
-end
-
-local function bh(p)
-    if not (p and p:IsA("ProximityPrompt")) then return end
-    p:InputHoldBegin()
-    task.wait(p.HoldDuration + 0.15)
-    p:InputHoldEnd()
-end
-
-local function bn2()
-    local wd = workspace:FindFirstChild("World")
-    local mk = wd and wd:FindFirstChild("Build")
-    mk = mk and mk:FindFirstChild("EnchantedTreeInterior")
-    mk = mk and mk:FindFirstChild("Markers")
-    local en = mk and mk:FindFirstChild("EnterTrigger")
-    en = en and en:FindFirstChild("EnchantedTreeEntrance")
-    local ep, ex = en and en:FindFirstChildWhichIsA("ProximityPrompt"), mk and mk:FindFirstChild("ExitTrigger")
-    local ns = wd and wd:FindFirstChild("Machines")
-    ns = ns and ns:FindFirstChild("ButterflyStation")
-    ns = ns and ns:FindFirstChild("NetStand")
-    local an, np = ns and ns:FindFirstChild("Anchor"), ns and ns:FindFirstChildWhichIsA("ProximityPrompt", true)
-    if not (en and en:IsA("Attachment") and ep and ex and an and np) then return nil end
-    return {en = en, ep = ep, ex = ex, an = an, np = np}
-end
-
-local function fp(a, r)
-    r = tostring(r)
-    return r:find(":", 1, true) and r or (a .. ": " .. r)
-end
-
-local function bd(p, ck)
-    local h, hu = getRootAndHumanoid()
-    if not h or not hu then return false, "No Character" end
-    local a = p.en.WorldPosition
-    if (h.Position - a).Magnitude > 9 then
-        if getTimeUntilNight() == 0 or isStartWallCollidable() then return false, "Waiting For Day" end
-        if State.bt or getActiveTreadmillModel() then
-            leaveTreadmill()
-            task.wait(1)
-        end
-        if not swapToClonedHumanoid() then return false, "Swap" end
-        local o2, wy = true, nil
-        local z0, z1 = getCorridorZBounds()
-        if z0 and (h.Position.Z < z0 or h.Position.Z > z1) then
-            o2, wy = moveToTarget(Vector3.new(h.Position.X, h.Position.Y, math.clamp(h.Position.Z, z0, z1)), ck, 10)
-            h, hu = getRootAndHumanoid()
-            if o2 and not (h and hu) then o2, wy = false, "No Character" end
-        end
-        if o2 then
-            local y = math.max(h.Position.Y, a.Y) + 50
-            o2, wy = hopToPosition(Vector3.new(a.X, y, a.Z - 7), y, false, ck)
-            if o2 then o2, wy = hopToPosition(Vector3.new(a.X, a.Y + 1, a.Z - 7), y, false, ck) end
-        end
-        setFreezeAnimation(false)
-        local _, h2 = getRootAndHumanoid()
-        local t = os.clock()
-        while h2 and h2.Parent and h2.FloorMaterial == Enum.Material.Air and os.clock() - t < 3 do task.wait(0.1) end
-        t = os.clock()
-        while o2 and os.clock() - t < 8 do
-            local r = ck and ck()
-            if r then o2, wy = false, r end
-            task.wait(0.2)
-        end
-        restoreOriginalHumanoid()
-        if not o2 then return false, wy end
-    end
-    return true
-end
-
-local function bj(p, ck)
-    local ok, s = pcall(SaveModule.Await)
-    local w = ok and type(s) == "table" and s.WispCompanion
-    if type(w) ~= "table" or w.Unlocked ~= true then return false, "Wisp Locked" end
-    if LocalPlayer:GetAttribute("InEnchantedTree") == true then return true end
-    local o2, wy = bd(p, ck)
-    if not o2 then return false, wy end
-    bh(p.ep)
-    local t = os.clock()
-    repeat task.wait(0.2) until LocalPlayer:GetAttribute("InEnchantedTree") == true or os.clock() - t > 6
-    if LocalPlayer:GetAttribute("InEnchantedTree") ~= true then return false, "Not Entered" end
-    task.wait(0.5)
-    return true
-end
-
-local function be(p, ck)
-    local h = getRootAndHumanoid()
-    if h then moveToTarget(Vector3.new(p.ex.Position.X, h.Position.Y, p.ex.Position.Z), function() if LocalPlayer:GetAttribute("InEnchantedTree") ~= true then return "Left" end return ck and ck() end, 10) end
-    local t = os.clock()
-    repeat task.wait(0.2) until LocalPlayer:GetAttribute("InEnchantedTree") ~= true or os.clock() - t > 5
-    setFreezeAnimation(false)
-    return LocalPlayer:GetAttribute("InEnchantedTree") ~= true
-end
-
-local function bk()
-    local p = bn2()
-    if not p then return false, "Net Failed: No Tree" end
-    local function ck() if State.on or not State.bf then return "Stopped" end return nil end
-    State.bo = true
-    local ok, r = bj(p, ck)
-    if not ok then State.bo = false return false, fp("Net Failed", r) end
-    local h = getRootAndHumanoid()
-    if not h then State.bo = false return false, "Net Failed: No Character" end
-    local o2, wy = moveToTarget(Vector3.new(p.an.Position.X - 5, h.Position.Y, p.an.Position.Z), ck, 10)
-    if not o2 then State.bo = false return false, fp("Net Failed", wy) end
-    task.wait(0.3)
-    bh(p.np)
-    local t = os.clock()
-    repeat task.wait(0.2) until bn() or os.clock() - t > 5
-    local got = bn()
-    be(p, ck)
-    State.bo = false
-    return got, not got and "Net Failed: Not Claimed" or nil
-end
-
-local function bu()
-    if State.on then return false, "Teleport Failed: Farm Running" end
-    if State.hd or State.hm or State.hx then return false, "Teleport Failed: Halloween Running" end
-    if State.bo then return false, "Teleport Failed: Busy" end
-    local p = bn2()
-    local b = bz()
-    local function ck() if State.on then return "Stopped" end return nil end
-    State.bo = true
-
-    -- 1. Try Tree interior if Wisp Companion is unlocked
-    local okSave, sData = pcall(SaveModule.Await)
-    local wispComp = okSave and type(sData) == "table" and sData.WispCompanion
-    local isWispUnlocked = (type(wispComp) == "table" and wispComp.Unlocked == true)
-
-    if p and isWispUnlocked then
-        local okEnter, rEnter = bj(p, ck)
-        if okEnter then
-            local h = getRootAndHumanoid()
-            if h then moveToTarget(Vector3.new(p.an.Position.X - 5, h.Position.Y, p.an.Position.Z), ck, 10) end
-            setFreezeAnimation(false)
-            State.bo = false
-            return true, "At Wisp Net Stand"
-        end
-    end
-
-    -- 2. Fallback: Direct hop to Butterfly Bloom meadow
-    if b then
-        local okHop, wyHop = hopToPosition(b.Position + Vector3.new(0, 3, 0), nil, false, ck)
-        setFreezeAnimation(false)
-        State.bo = false
-        if okHop then
-            return true, isWispUnlocked and "At Butterfly Meadow" or "At Meadow (Wisp Locked in game)"
-        end
-    end
-
-    -- 3. Fallback: Hop to outside tree entrance
-    if p and p.en then
-        local q = p.en.WorldPosition
-        local okHop, wyHop = hopToPosition(Vector3.new(q.X, getGroundY(q, Vector3.zero, 60) - State.gh + 3, q.Z), nil, false, ck)
-        setFreezeAnimation(false)
-        State.bo = false
-        if okHop then
-            return true, "At Tree Entrance (Wisp Locked)"
-        end
-    end
-
-    State.bo = false
-    return false, "Teleport Failed: No Station or Meadow found"
-end
-
-local wqd = (function()
-    local ok, r = pcall(function() return require(ReplicatedStorage.Data.WispQuests) end)
-    return ok and type(r) == "table" and r or nil
-end)()
-
-local function ws()
-    local o, s = pcall(SaveModule.Await)
-    local w = o and type(s) == "table" and s.WispCompanion
-    return type(w) == "table" and w or nil
-end
-
-local function wu()
-    local w = ws()
-    return w ~= nil and w.Unlocked == true
-end
-
-local function fi(r, ...)
-    local a = table.pack(pcall(r.InvokeServer, r, ...))
-    if a[1] and a[2] then return true end
-    return false, tostring(a[1] and (a[3] or "Denied") or a[2])
-end
-
-local function wr(a, b)
-    return fi(RemotesModule.WispCompanion.Request, a, b)
-end
-
-local function wa(id)
-    local ok, r = pcall(function() return require(ReplicatedStorage.Data.Areas) end)
-    local d = ok and type(r) == "table" and (r.Directory or r)[id]
-    local o = {}
-    for _, x in type(d) == "table" and d.DropTable or {} do
-        if type(x) == "table" and type(x[1]) == "string" then o[x[1]] = true end
-    end
-    return o
-end
-
-local function wp(id)
-    local o, s = pcall(SaveModule.Await)
-    if not o or type(s) ~= "table" then return nil end
-    local c, q, g = wa(id), {}, {}
-    for _, u in ipairs(s.EquippedAssets or {}) do q[u] = true end
-    for k, v in pairs(s.Inventory or {}) do
-        local o2, i = pcall(AssetItemsUtil.Decode, v)
-        if o2 and type(i) == "table" and c[i.Category] and not i.IsFavorite and not i.InFuse and not i.CreatorTemporary and not q[k] then
-            g[i.Category] = g[i.Category] or {}
-            table.insert(g[i.Category], k)
-            if #g[i.Category] >= 3 then return g[i.Category] end
-        end
-    end
-    return nil
-end
-
-local function wz(l)
-    local m = workspace:FindFirstChild("World")
-    m = m and m:FindFirstChild("Machines")
-    m = m and m:FindFirstChild("FuseMachine")
-    m = m and m:FindFirstChild("Machine")
-    if not (m and m:IsA("BasePart")) then return false, "Fuse Failed: No Machine" end
-    local h = getRootAndHumanoid()
-    if not h then return false, "Fuse Failed: No Character" end
-    if State.bt or getActiveTreadmillModel() then
-        leaveTreadmill()
-        task.wait(1)
-        h = getRootAndHumanoid()
-        if not h then return false, "Fuse Failed: No Character" end
-    end
-    local d = Vector3.new(h.Position.X - m.Position.X, 0, h.Position.Z - m.Position.Z)
-    if d.Magnitude > 6 then
-        State.bo = true
-        local ok, wy = moveToTarget(Vector3.new(m.Position.X, h.Position.Y, m.Position.Z) + d.Unit * 5, nil, 15)
-        State.bo = false
-        setFreezeAnimation(false)
-        if not ok then return false, fp("Fuse Failed", wy) end
-    end
-    local o, s = pcall(SaveModule.Await)
-    if not o or type(s) ~= "table" then return false, "Fuse Failed: No Save" end
-    if s.FusionInfoAcknowledged == false then fi(RemotesModule.Fusery.ConfirmBriefing) end
-    if s.FusionEggReward then fi(RemotesModule.Fusery.FinishReveal) end
-    for _, u in table.clone(type(s.FusionSlots) == "table" and s.FusionSlots or {}) do fi(RemotesModule.Fusery.EjectPet, u) end
-    for _, u in l do
-        local ok, wy = fi(RemotesModule.Fusery.LoadPet, u, false)
-        if not ok then return false, "Fuse Failed: " .. wy end
-        task.wait(0.3)
-    end
-    local ok, wy = fi(RemotesModule.Fusery.BeginFuse)
-    if not ok then return false, "Fuse Failed: " .. wy end
-    task.wait(0.6)
-    ok, wy = fi(RemotesModule.Fusery.FinishReveal)
-    if not ok then return false, "Fuse Reveal Failed: " .. wy end
-    return true
-end
-
-local function we()
-    State.wf = nil
-    if not State.wo then return end
-    State.wo = false
-    if State.on then State.Stop() end
-end
-
-local function wt()
-    local p, z = bn2(), workspace:FindFirstChild("World")
-    z = z and z:FindFirstChild("Build")
-    z = z and z:FindFirstChild("EnchantedForestZone")
-    local a = z and z:FindFirstChild("Zone13Props")
-    a = a and a:FindFirstChild("EnchantedTree")
-    a = a and a:FindFirstChild("WispAnchor")
-    local pr = a and a:FindFirstChild("WispTreePrompt")
-    if not (p and pr) then return "Wisp Return Failed: No Tree" end
-    local function ck() if State.on or not State.bf then return "Stopped" end return nil end
-    State.bo = true
-    local ok, wy = bd(p, ck)
-    if ok then
-        bh(pr)
-        local t = os.clock()
-        repeat task.wait(0.2) until wu() or os.clock() - t > 8
-        ok, wy = wu(), "Not Unlocked"
-    end
-    State.bo = false
-    return ok and "Wisp Unlocked" or fp("Wisp Return Failed", wy)
-end
-
-local function wd()
-    local w = ws()
-    if not w or not wqd then return "Wisp Failed: No State" end
-    if not w.Accepted then
-        local ok, m = wr("Accept")
-        return ok and "Wisp Accepted" or "Wisp Accept Failed: " .. tostring(m)
-    end
-    local q = wqd.List[w.Stage]
-    if q and not w.Claimed[q.Id] and (w.Progress[q.Id] or 0) >= q.Target then
-        local ok, m = wr("Claim", q.Id)
-        return ok and "Wisp Claimed | " .. q.Title or "Wisp Claim Failed: " .. tostring(m)
-    end
-    if q and q.Event == "EggSecured" then
-        State.wf = q.Match.AreaId and {a = q.Match.AreaId} or {r = q.Match.Rarity}
-        if not State.on then
-            State.wo = true
-            State.Start()
-        end
-        return string.format("Wisp Quest | %s %d/%d", q.Title, w.Progress[q.Id] or 0, q.Target)
-    end
-    if q and q.Event == "PetFused" then
-        local l = wp(q.Match.AreaId)
-        if not l then
-            State.wf = {a = q.Match.AreaId}
-            if not State.on then
-                State.wo = true
-                State.Start()
-            end
-            return "Wisp Quest | " .. q.Title .. " | Waiting For 3 Same Pets"
-        end
-        we()
-        if State.on then return "Wisp | Waiting For Farm" end
-        local ok, m = wz(l)
-        return ok and "Wisp Fused" or tostring(m)
-    end
-    we()
-    if State.on then return "Wisp | Waiting For Farm" end
-    if q then return "Wisp Quest | " .. q.Title .. " | Not Automated" end
-    if not w.Returning then
-        local ok, m = wr("BeginReturn")
-        return ok and "Wisp Returning" or "Wisp Return Failed: " .. tostring(m)
-    end
-    return wt()
-end
-
-local function gl()
-    local v = workspace:GetAttribute("RLGL_Light")
-    return type(v) == "string" and v or "Rise"
-end
-
-local function ge2()
-    return workspace:GetAttribute("Event_RedLightGreenLight") == true and typeof(workspace:GetAttribute("RLGL_EggPosition")) == "Vector3"
-end
-
-local function gr2(ep)
-    local p = workspace:GetAttribute(ep)
-    if typeof(p) ~= "Vector3" then return nil end
-    local ok, s = pcall(EggStateModule.ReadFieldEggs)
-    local b, bd = nil, 25
-    for _, r in ok and type(s) == "table" and s.Records or {} do
-        if typeof(r.BoundsCFrame) == "CFrame" then
-            local d = (r.BoundsCFrame.Position - p).Magnitude
-            if d < bd then b, bd = r, d end
-        end
-    end
-    return b
-end
-
-local function gm(tg, sp, ck, to, gt, aj)
-    local t0, dn, wy = os.clock(), nil, nil
-    local cn = RunService.PreSimulation:Connect(function(d)
-        if dn ~= nil then return end
-        local hr, hm = getRootAndHumanoid()
-        if globalEnv.__SaeAf ~= State then dn, wy = false, "Stopped" return end
-        if not hr or not hm or hm.Health <= 0 then dn, wy = false, "Character Lost" return end
-        setFreezeAnimation(hm.FloorMaterial == Enum.Material.Air)
-        local r = ck and ck()
-        if r then dn, wy = false, r return end
-        if os.clock() - t0 > to then dn, wy = false, "Timeout" return end
-        local g = Vector3.new(0, workspace.Gravity * d * 0.5, 0)
-        hr.AssemblyAngularVelocity = Vector3.zero
-        if gt and not gt() then
-            hr.AssemblyLinearVelocity = g
-            return
-        end
-        local a2 = aj and aj(hr.Position, tg)
-        local v = (a2 or tg) - hr.Position
-        local m = v.Magnitude
-        if m <= 1 and not a2 then
-            hr.AssemblyLinearVelocity = g
-            dn = true
-            return
-        end
-        hr.AssemblyLinearVelocity = v.Unit * math.min(sp(), m / math.max(d, 1 / 240)) + g
-    end)
-    State.cn[#State.cn + 1] = cn
-    while dn == nil do RunService.Heartbeat:Wait() end
-    disconnectAndRemove(cn)
-    return dn, wy
-end
-
-local function gb()
-    local ok, g = pcall(function() return require(ReplicatedStorage.Data.Gears).Directory end)
-    for _, c in {LocalPlayer.Character, LocalPlayer:FindFirstChildOfClass("Backpack")} do
-        for _, t in c and c:GetChildren() or {} do
-            local n = t:IsA("Tool") and t.Name:gsub("%s*%b[]$", "")
-            if n and ok and type(g) == "table" and type(g[n]) == "table" and g[n].BatControllerData then return t end
-        end
-    end
-    return nil
-end
-
-local function gh(p, gt)
-    local hr, hu = getRootAndHumanoid()
-    local tr = p.Character and p.Character:FindFirstChild("HumanoidRootPart")
-    if not (hr and tr) then return false, "No Target" end
-    if (tr.Position - hr.Position).Magnitude > 14 or (gt and not gt()) then return false, "Not Ready" end
-    local t = gb()
-    if not t then return false, "No Bat" end
-    if t.Parent ~= LocalPlayer.Character and hu then
-        pcall(function() hu:EquipTool(t) end)
-        task.wait(0.1)
-    end
-    pcall(function() t:Activate() end)
-    return true
-end
-
-local function autoMinigameLoopBody(generationId, eventConfig)
-    local lm, nb = nil, 0
-    local function l2(m)
-        if m == lm then return end
-        lm = m
-        updateStatusLog(m)
-    end
-    local function ck()
-        if not eventConfig.on(generationId) or globalEnv.__SaeAf ~= State or not eventConfig.ev() then return "Stopped" end
-        return nil
-    end
-    local function gm2(a, sp2, ck3, to2)
-        return gm(a, sp2, ck3, to2, eventConfig.gt, eventConfig.aj)
-    end
-    local function own(on)
-        if on then
-            State.bo, State[eventConfig.fb] = true, true
-            return swapToClonedHumanoid()
-        end
-        local _, hu = getRootAndHumanoid()
-        if hu then pcall(function() hu:UnequipTools() end) end
-        setFreezeAnimation(false)
-        local t = os.clock()
-        while hu and hu.Parent and hu.FloorMaterial == Enum.Material.Air and os.clock() - t < 3 do task.wait(0.1) end
-        restoreOriginalHumanoid()
-        State.bo, State[eventConfig.fb] = false, false
-        return true
-    end
-    while globalEnv.__SaeAf == State and eventConfig.on(generationId) do
-        State[eventConfig.fx] = eventConfig.ev()
-        if State[eventConfig.fx] and eventConfig.pre then eventConfig.pre() end
-        if not State[eventConfig.fx] then
-            if State[eventConfig.fb] then own(false) end
-            l2(eventConfig.n .. " | Waiting For Event")
-            task.wait(1)
-            continue
-        end
-        local lv0 = eventConfig.lv and LocalPlayer:GetAttribute(eventConfig.lv)
-        if type(lv0) == "number" and lv0 <= 0 then
-            if State[eventConfig.fb] then own(false) end
-            l2(eventConfig.n .. " | No Lives")
-            task.wait(1)
-            continue
-        end
-        local r = gr2(eventConfig.ep)
-        local o1, cs0 = pcall(EggStateModule.ReadCarryState)
-        local mine = o1 and type(cs0) == "table" and cs0.IsCarrying == true and workspace:GetAttribute(eventConfig.cu) == LocalPlayer.UserId
-        if not State[eventConfig.fb] then
-            if (isCarryingEgg() and not mine) or (State.on and not State.fp) or (State.bo and not State[eventConfig.fb]) then
-                l2(eventConfig.n .. " | Waiting For Control")
-                task.wait(0.5)
-                continue
-            end
-            if State.bt or getActiveTreadmillModel() then
-                leaveTreadmill()
-                task.wait(1)
-            end
-            if not own(true) then
-                State.bo, State[eventConfig.fb] = false, false
-                l2(eventConfig.n .. " | Waiting To Swap")
-                task.wait(0.5)
-                continue
-            end
-        end
-        local _, hu = getRootAndHumanoid()
-        local ws = hu and hu.WalkSpeed or 16
-        if mine then
-            local sm = tonumber(cs0.SpeedMultiplier) or 0.5
-            local function vs() return ws * sm end
-            local l, h = getSeparationLine(), getRootAndHumanoid()
-            if l and h then
-                local lv, lq = l.CFrame.LookVector, l.Position
-                local q = h.Position - lv * (lv:Dot(h.Position - lq) - 48)
-                local z0, z1 = getCorridorZBounds()
-                local en = Vector3.new(q.X, lq.Y + 3, z0 and math.clamp(q.Z, z0, z1) or q.Z)
-                local y = math.max(h.Position.Y, lq.Y + 45)
-                local function ck2()
-                    local checkErr = ck()
-                    if checkErr then return checkErr end
-                    if not isCarryingEgg() then return "Dropped" end
-                    return nil
-                end
-                l2(eventConfig.n .. " | Carrying Home")
-                local ok, wy = gm2(Vector3.new(h.Position.X, y, h.Position.Z), vs, ck2, 30)
-                if ok then ok, wy = gm2(Vector3.new(en.X, y, en.Z), vs, ck2, (en - h.Position).Magnitude / math.max(vs(), 8) * 3 + 30) end
-                if ok then ok, wy = gm2(en, vs, ck2, 30) end
-                if ok then ok, wy = gm2(en - lv * 70, vs, ck2, 40) end
-                l2(ok and eventConfig.n .. " | Walked In" or eventConfig.n .. " | " .. tostring(wy))
-                if not isCarryingEgg() then
-                    task.wait(2)
-                    if not eventConfig.ev() or not gr2(eventConfig.ep) then l2(eventConfig.n .. " Delivered") end
-                end
-            end
-        elseif r then
-            local cu = workspace:GetAttribute(eventConfig.cu)
-            local cp = type(cu) == "number" and cu ~= LocalPlayer.UserId and Players:GetPlayerByUserId(cu) or nil
-            local function vs() return ws * State.fm end
-            if cp then
-                local tr = cp.Character and cp.Character:FindFirstChild("HumanoidRootPart")
-                if tr then
-                    l2(eventConfig.n .. " | Chasing " .. cp.Name)
-                    gm2(tr.Position + Vector3.new(0, 2, 0), vs, function()
-                        local checkErr = ck()
-                        if checkErr then return checkErr end
-                        local h = getRootAndHumanoid()
-                        if h and (tr.Position - h.Position).Magnitude <= 8 then return "Near" end
-                        return nil
-                    end, 3)
-                    if os.clock() >= nb and gh(cp, eventConfig.gt) then
-                        nb = os.clock() + 0.7
-                        l2(eventConfig.n .. " | Hit " .. cp.Name)
-                    end
-                else
-                    task.wait(0.2)
-                end
+local _proto_3 = function()
+    local v0, v2, v3, v5, v7, v66, v67, v69, v71, v72, v82, v83
+    local _pc = 19
+    while _pc do
+        if _pc == 1 then
+            _pc = 13
+        elseif _pc == 3 then
+            _pc = 4
+        elseif _pc == 4 then
+            _pc = 85
+        elseif _pc == 5 then
+            _pc = 30
+        elseif _pc == 6 then
+            if (v3 <= 0) then
+                _pc = 7
             else
-                local p = r.BoundsCFrame.Position
-                l2(eventConfig.n .. " | Flying To Egg")
-                local h = getRootAndHumanoid()
-                local ok = true
-                if h and (p - h.Position).Magnitude > 60 then
-                    local y = math.max(h.Position.Y, p.Y) + 50
-                    ok = gm2(Vector3.new(h.Position.X, y, h.Position.Z), vs, ck, 20)
-                    if ok then ok = gm2(Vector3.new(p.X, y, p.Z), vs, ck, (p - h.Position).Magnitude / math.max(vs(), 16) * 3 + 30) end
-                end
-                if ok then ok = gm2(p + Vector3.new(0, 3, 0), vs, ck, 20) end
-                if ok then
-                    while eventConfig.gt and not eventConfig.gt() and ck() == nil do task.wait(0.05) end
-                    l2(eventConfig.n .. " | Taking Egg")
-                    local o2, wy = takeFieldEgg({u = r.Uid, r = r})
-                    l2(o2 and eventConfig.n .. " | Egg Taken" or eventConfig.n .. " | " .. tostring(wy))
-                    local t2 = os.clock()
-                    while o2 and workspace:GetAttribute(eventConfig.cu) ~= LocalPlayer.UserId and os.clock() - t2 < 1.5 do task.wait(0.05) end
-                end
+                _pc = 5
             end
-        else
-            l2(eventConfig.n .. " | No Egg")
-            task.wait(0.5)
-        end
-        task.wait(0.05)
-    end
-    State[eventConfig.fx] = false
-    if State[eventConfig.fb] then own(false) end
-end
-
-local function startAutoMinigameThread(generationId, eventConfig)
-    local ok, e = xpcall(autoMinigameLoopBody, debug.traceback, generationId, eventConfig)
-    if ok or globalEnv.__SaeAf ~= State or not eventConfig.on(generationId) then return end
-    State[eventConfig.fx] = false
-    if State[eventConfig.fb] then
-        local _, hu = getRootAndHumanoid()
-        if hu then pcall(function() hu:UnequipTools() end) end
-        pcall(setFreezeAnimation, false)
-        local t = os.clock()
-        while hu and hu.Parent and hu.FloorMaterial == Enum.Material.Air and os.clock() - t < 3 do task.wait(0.1) end
-        pcall(restoreOriginalHumanoid)
-        State.bo, State[eventConfig.fb] = false, false
-    end
-    handleFeatureError(eventConfig.t, eventConfig.k, eventConfig.n .. " Crashed", e)
-end
-
-
--- ============================================================================
--- [6] Minigame Events (Red Light Green Light & T-Rex Run)
--- ============================================================================
-local lc = {t = "Auto Red Light Green Light", k = "arl", n = "Red Light", fx = "lx", fb = "lb", ep = "RLGL_EggPosition", cu = "RLGL_CarrierUserId", lv = "RLGL_Lives", ev = ge2, gt = function() return gl() == "Green" end, on = function(g) return State.gx and State.gg == g end}
-
-local trh = (function()
-    local ok, r = pcall(function() return require(ReplicatedStorage.Shared.Modules.TrexRunHerd) end)
-    return ok and type(r) == "table" and r or nil
-end)()
-
-local tw = {}
-
-local function tw2(l)
-    table.clear(tw)
-    for _, w in type(l) == "table" and l or {} do
-        if type(w) == "table" and type(w.Id) == "number" then tw[w.Id] = w end
-    end
-end
-
-pcall(function()
-    State.cn[#State.cn + 1] = RemotesModule.TrexRun.Wave.OnClientEvent:Connect(function(w)
-        if type(w) == "table" and type(w.Id) == "number" then tw[w.Id] = w end
-    end)
-    State.cn[#State.cn + 1] = RemotesModule.TrexRun.Herd.OnClientEvent:Connect(tw2)
-end)
-
-local function te2()
-    return workspace:GetAttribute("Event_TrexRun") == true and typeof(workspace:GetAttribute("TrexRun_EggPosition")) == "Vector3"
-end
-
-local function ta2(pos)
-    if not trh then return nil end
-    local co = trh.ReadCourse(workspace)
-    if not co then return nil end
-    local now = workspace:GetServerTimeNow()
-    local dp, lt = trh.Locate(co, pos)
-    local bad, thr, hw = {}, false, co.LaneWidth * 0.5 + 4
-    for id, w in tw do
-        if trh.IsExpired(w, co, now) then
-            tw[id] = nil
-        elseif trh.IsMoving(w, now) and type(w.Lanes) == "table" then
-            local ah = (dp - trh.DepthAt(w, now)) * w.Direction
-            if ah > -10 and ah < (tonumber(w.Speed) or 150) * 1.2 + 30 then
-                for k in w.Lanes do
-                    local la = trh.TrexLateral(co, w, k)
-                    bad[#bad + 1] = la
-                    if math.abs(la - lt) < hw then thr = true end
-                end
-            end
-        end
-    end
-    if not thr then return nil end
-    local best, bd
-    for ln = 1, co.Lanes do
-        local c0 = trh.LaneOffset(co, ln)
-        local ok = true
-        for _, la in bad do
-            if math.abs(la - c0) < hw then
-                ok = false
-                break
-            end
-        end
-        if ok and (not bd or math.abs(c0 - lt) < bd) then best, bd = c0, math.abs(c0 - lt) end
-    end
-    if not best then return nil end
-    local q = trh.Point(co, dp, best)
-    return Vector3.new(q.X, pos.Y, q.Z)
-end
-
-local nf = 0
-
-local function tp2()
-    if next(tw) ~= nil or os.clock() < nf then return end
-    nf = os.clock() + 3
-    local ok, l = pcall(function() return RemotesModule.TrexRun.FetchHerd:InvokeServer() end)
-    if ok then tw2(l) end
-end
-
-local tc2 = {t = "Auto T-Rex Run", k = "atx", n = "T-Rex", fx = "tx", fb = "tb", ep = "TrexRun_EggPosition", cu = "TrexRun_CarrierUserId", lv = nil, ev = te2, gt = nil, aj = ta2, pre = tp2, on = function(g) return State.tq and State.th == g end}
-
-
--- ============================================================================
--- [5] Butterfly & Wisp Quest Automation
--- ============================================================================
-local function autoButterflyLoopBody(generationId)
-    if not (bb and bw and bq) then handleFeatureError("Auto Butterfly", "abf", "Butterfly Failed: No Module") return end
-    if not isKeyValid() then updateStatusLog("Key Check Failed: No Valid Key") return end
-    if not bs then updateStatusLog("Butterfly | Auto Swing Not Found") end
-    local by, c0, nx, lw = false, 0, 0, nil
-    local function ed()
-        if not by then return end
-        by = false
-        if State.on and not State.fp then
-            State.bo = false
-            return
-        end
-        local _, hu = getRootAndHumanoid()
-        local t = os.clock()
-        while hu and hu.Parent and hu.FloorMaterial == Enum.Material.Air and os.clock() - t < 3 do task.wait(0.1) end
-        if hu then pcall(function() hu:UnequipTools() end) end
-        restoreOriginalHumanoid()
-        State.bo = false
-    end
-    local function ck()
-        if (State.on and not State.fp) or not State.bf or State.bi ~= generationId or not ba() then return "Stopped" end
-        return nil
-    end
-    while globalEnv.__SaeAf == State and State.bf and State.bi == generationId do
-        local nc, tc = bn()
-        if State.lx or State.tx then
-            State.bx = false
-            ed()
-            task.wait(1)
-            continue
-        end
-        State.bx = nc and ba() and true or false
-        if not nc and not wu() then
-            ed()
-            local m = wd()
-            if m ~= lw then
-                lw = m
-                updateStatusLog(m)
-            end
-            task.wait(1)
-            continue
-        end
-        if State.wf or State.wo then we() end
-        if State.on and not State.fp then
-            by, State.bo = false, false
-            task.wait(1)
-            continue
-        end
-        if not nc then
-            ed()
-            updateStatusLog("Claiming Net")
-            local ok, wy = bk()
-            updateStatusLog(ok and "Net Claimed" or tostring(wy))
-            task.wait(ok and 1 or 30)
-            continue
-        end
-        if not ba() then
-            ed()
-            updateStatusLog("Butterfly Waiting For Event")
-            task.wait(1)
-            continue
-        end
-        local nd, na = bd2()
-        if not na then nd = nil end
-        local b = bz()
-        if not b then
-            updateStatusLog("Butterfly Failed: No Area")
-            task.wait(5)
-            continue
-        end
-        if not by then
-            State.bo = true
-            if not swapToClonedHumanoid() then
-                State.bo = false
-                updateStatusLog("Butterfly Waiting To Swap")
-                task.wait(0.5)
-                continue
-            end
-            by, c0 = true, tc
-        end
-        local h, hu = getRootAndHumanoid()
-        if not h or not hu or hu.Health <= 0 then
-            task.wait(0.5)
-            continue
-        end
-        local o = b.CFrame:PointToObjectSpace(h.Position)
-        local fr = math.max(math.abs(o.X) - b.Size.X / 2, math.abs(o.Z) - b.Size.Z / 2)
-        if fr > 20 then
-            if LocalPlayer:GetAttribute("InEnchantedTree") == true then
-                local p2 = bn2()
-                updateStatusLog("Leaving Tree")
-                if p2 then be(p2, ck) end
-                task.wait(0.5)
-                continue
-            end
-            local dn = getTimeUntilNight()
-            if dn == 0 or isStartWallCollidable() or (dn and dn < (b.Position - h.Position).Magnitude / math.max(hu.WalkSpeed, 16) + 5) then
-                updateStatusLog("Butterfly Waiting For Day")
-                task.wait(0.5)
-                continue
-            end
-            if fr < 150 then
-                hu:MoveTo(Vector3.new(b.Position.X, h.Position.Y, b.Position.Z))
-                task.wait(0.2)
-                continue
-            end
-            if State.bt or getActiveTreadmillModel() then
-                updateStatusLog("Leaving Treadmill")
-                local o3, w3 = leaveTreadmill()
-                if not o3 then updateStatusLog(tostring(w3)) end
-                task.wait(1)
-                continue
-            end
-            updateStatusLog("Flying To Butterflies")
-            local z0, z1 = getCorridorZBounds()
-            if z0 and (h.Position.Z < z0 or h.Position.Z > z1) then
-                local ok, wy = moveToTarget(Vector3.new(h.Position.X, h.Position.Y, math.clamp(h.Position.Z, z0, z1)), ck, 10)
-                h, hu = getRootAndHumanoid()
-                if not ok or not h or not hu then
-                    updateStatusLog(tostring(wy or "Move Failed: Character Lost"))
-                    task.wait(0.5)
-                    continue
-                end
-            end
-            local y = math.max(h.Position.Y, b.Position.Y) + 50
-            local ok, wy = hopToPosition(Vector3.new(b.Position.X, y, b.Position.Z), y, false, ck)
-            if ok then ok, wy = hopToPosition(b.Position + Vector3.new(0, 3, 0), y, false, ck) end
-            setFreezeAnimation(false)
-            if not ok then
-                updateStatusLog(tostring(wy))
-                task.wait(0.5)
-            end
-            continue
-        end
-        setFreezeAnimation(false)
-        local t = bv()
-        if t and t.Parent ~= LocalPlayer.Character then pcall(function() hu:EquipTool(t) end) end
-        if bs then bs() end
-        local p, pk, pd, s, sk, sd = nil, -1, math.huge, nil, -1, math.huge
-        local x1, xk, xd, y1, yk, yd = nil, -1, math.huge, nil, -1, math.huge
-        for _, e in bw.Each() do
-            local eo = typeof(e.Position) == "Vector3" and b.CFrame:PointToObjectSpace(e.Position)
-            if (e.Alpha or 0) >= 0.5 and eo and math.abs(eo.X) <= b.Size.X / 2 + 10 and math.abs(eo.Z) <= b.Size.Z / 2 + 10 and type(e.Flight) == "table" then
-                local m, k = (e.Position - h.Position).Magnitude, tonumber(type(e.Tier) == "table" and e.Tier.Order) or 0
-                if not nd or (type(e.Tier) == "table" and nd[e.Tier.Id] ~= nil) then
-                    if k > pk or (k == pk and m < pd) then p, pk, pd = e, k, m end
-                    if m <= 13 and (k > sk or (k == sk and m < sd)) then s, sk, sd = e, k, m end
-                end
-                if k > xk or (k == xk and m < xd) then x1, xk, xd = e, k, m end
-                if m <= 13 and (k > yk or (k == yk and m < yd)) then y1, yk, yd = e, k, m end
-            end
-        end
-        p, s = p or x1, s or y1
-        if s and os.clock() >= nx then
-            nx = os.clock() + 0.5
-            local id = s.Flight.Id
-            task.spawn(function()
-                local ok, r = pcall(function() return RemotesModule.Butterflies.AskSwing:InvokeServer(id) end)
-                if ok and (r == "Caught" or r == "Gone") then pcall(bw.Remove, id) end
-            end)
-        end
-        if p then
-            local q = p.Position
-            pcall(function() q = bq.PositionAt(p.Flight, workspace:GetServerTimeNow() + 0.3) end)
-            local v = Vector3.new(h.Position.X - q.X, 0, h.Position.Z - q.Z)
-            q = v.Magnitude > 0.1 and q + v.Unit * 11 or q
-            hu:MoveTo(Vector3.new(q.X, h.Position.Y, q.Z))
-        else
-            hu:MoveTo(Vector3.new(b.Position.X, h.Position.Y, b.Position.Z))
-        end
-        updateStatusLog(string.format("%s | Caught %d", nd and "Catching For Essence" or "Catching Rarest", tc - c0))
-        task.wait(0.1)
-    end
-    State.bx = false
-    ed()
-    we()
-end
-
-local function startAutoButterflyThread(generationId)
-    local ok, e = xpcall(autoButterflyLoopBody, debug.traceback, generationId)
-    if ok or globalEnv.__SaeAf ~= State or State.bi ~= generationId then return end
-    State.bx = false
-    if State.on and not State.fp then
-        State.bo = false
-    elseif State.bo and not (State.lb or State.tb or State.hb) then
-        local _, hu = getRootAndHumanoid()
-        if hu then pcall(function() hu:UnequipTools() end) end
-        pcall(restoreOriginalHumanoid)
-        State.bo = false
-    end
-    pcall(we)
-    handleFeatureError("Auto Butterfly", "abf", "Butterfly Crashed", e)
-end
-
-
--- ============================================================================
--- [7] Halloween Dimension & Ghost Train Automation
--- ============================================================================
-local function autoHalloweenLoopBody(generationId)
-    local lm
-    local function l2(m)
-        if m == lm then return end
-        lm = m
-        updateStatusLog("Halloween | " .. m)
-    end
-    local function hz2(n)
-        local m = workspace:FindFirstChild("HalloweenDimension")
-        local z = m and m:FindFirstChild("Zones")
-        local p = z and z:FindFirstChild(n)
-        return p and p:IsA("BasePart") and p or nil
-    end
-    local function hin() return LocalPlayer:GetAttribute("InHalloweenDimension") == true end
-    local function gg()
-        local m = workspace:FindFirstChild("HalloweenDimension")
-        local g2 = m and m:FindFirstChild("Ground")
-        return g2 and {g2, workspace.Terrain} or {workspace.Terrain}
-    end
-    local function zq(q)
-        for i = 1, 3 do
-            local b = hz2("Zone" .. i)
-            if b and math.abs(q.X - b.Position.X) <= b.Size.X / 2 and math.abs(q.Z - b.Position.Z) <= b.Size.Z / 2 then return i end
-        end
-        return nil
-    end
-    local function hca() return LocalPlayer:GetAttribute("HalloweenCarrying") == true end
-    local function on() return globalEnv.__SaeAf == State and (State.hd or State.hm or State.hx) and State.hg == generationId end
-    local function own(o)
-        if o then
-            State.bo, State.hb = true, true
-            if swapToClonedHumanoid() then return true end
-            State.bo, State.hb = false, false
-            return false
-        end
-        local _, hu = getRootAndHumanoid()
-        setFreezeAnimation(false)
-        local t = os.clock()
-        while hu and hu.Parent and hu.FloorMaterial == Enum.Material.Air and os.clock() - t < 3 do task.wait(0.1) end
-        restoreOriginalHumanoid()
-        State.bo, State.hb = false, false
-        return true
-    end
-    local function el()
-        local m = workspace:FindFirstChild("HalloweenDimension")
-        local w = m and m:FindFirstChild("WorldEggs")
-        local o, t, h = {}, os.clock(), getRootAndHumanoid()
-        for _, e in w and w:GetChildren() or {} do
-            local u, pn = e:GetAttribute("HalloweenEggUid"), e:GetAttribute("PreparedSourceName")
-            local p = e:FindFirstChild("StealPrompt", true)
-            local ok, q = pcall(e.GetPivot, e)
-            local z = ok and zq(q.Position)
-            if type(u) == "string" and type(pn) == "string" and p and p:IsA("ProximityPrompt") and p.Enabled and (State.hbl[u] or 0) < t and z then
-                local a = AssetDirectory[pn]
-                o[#o + 1] = {u = u, p = q.Position, pr = p, z = z, n = pn, e = tonumber(a and a.EarningRate) or 0, k = tonumber(a and a.Rarity and a.Rarity.Rank) or 0}
-            end
-        end
-        table.sort(o, function(x, y)
-            if x.k ~= y.k then return x.k > y.k end
-            if x.e ~= y.e then return x.e > y.e end
-            return h ~= nil and (x.p - h.Position).Magnitude < (y.p - h.Position).Magnitude
-        end)
-        return o
-    end
-    local function en()
-        local w = workspace:FindFirstChild("World")
-        local p = w and w:FindFirstChild("HalloweenDimensionPortal")
-        local b = p and p:FindFirstChild("Hitbox", true)
-        pg2(true)
-        if not (b and b:IsA("BasePart")) then return false, "Enter Failed: No Portal" end
-        if State.bt or getActiveTreadmillModel() then
-            leaveTreadmill()
-            task.wait(1)
-        end
-        local t0 = os.clock()
-        while not hin() and os.clock() - t0 < 40 do
-            if not on() then return false, "Stopped" end
-            local _, hu = getRootAndHumanoid()
-            if hu then hu:MoveTo(b.Position) end
-            task.wait(0.25)
-        end
-        if not hin() then return false, "Enter Failed: Timeout" end
-        local t = os.clock()
-        repeat task.wait(0.2) until not tostring(LocalPlayer:GetAttribute("HalloweenTransition") or ""):find(":cover:") or os.clock() - t > 10
-        return true
-    end
-    local function nk()
-        local m = workspace:FindFirstChild("HalloweenDimension")
-        local f = m and m:FindFirstChild("Spawns")
-        local s = hz2("SafeZone")
-        local lo, hi, l = math.huge, -math.huge, {}
-        for _, p in f and f:GetDescendants() or {} do
-            if p:IsA("BasePart") and p.Name == "Spawn" then
-                lo, hi = math.min(lo, p.Position.X), math.max(hi, p.Position.X)
-                l[#l + 1] = p.Position
-            end
-        end
-        if not s or #l == 0 then return nil end
-        return lo - 100, hi + 100, s.Position.Z + s.Size.Z / 2 + 40, l
-    end
-    local function gt(e)
-        local h, hu = getRootAndHumanoid()
-        if not h or not hu then return false, "Fly Failed: No Character" end
-        local u = Vector3.new(e.p.X - h.Position.X, 0, e.p.Z - h.Position.Z)
-        local b = u.Magnitude > 7 and e.p - u.Unit * 7 or e.p
-        local function ck()
-            if not on() then return "Stopped" end
-            if not e.pr.Parent or not e.pr.Enabled then return "Fly Failed: Egg Gone" end
-            return nil
-        end
-        local lo, hi, zn = nk()
-        if lo and h.Position.Z < zn then
-            local x = math.clamp(h.Position.X, lo, hi)
-            local ok, wy = hopToPosition(Vector3.new(x, getGroundY(Vector3.new(x, h.Position.Y, zn), Vector3.zero, 60, gg()) - State.gh + 3, zn), nil, false, ck, gg())
-            if not ok then return false, wy end
-        end
-        local ok, wy = hopToPosition(Vector3.new(b.X, getGroundY(Vector3.new(b.X, e.p.Y, b.Z), Vector3.zero, 60, gg()) - State.gh + 3, b.Z), nil, false, ck, gg())
-        if not ok then return false, wy end
-        task.wait(0.15)
-        pcall(fireproximityprompt, e.pr)
-        local t = os.clock()
-        repeat task.wait() until hca() or os.clock() - t > 1.5
-        if not hca() then return false, "Steal Failed: Not Carrying" end
-        return true
-    end
-    local function rl2()
-        local h = getRootAndHumanoid()
-        if not h then return false, "Relay Failed: No Character" end
-        local ok, a, b = pcall(RemotesModule.HalloweenDimension.AskDropEgg.InvokeServer, RemotesModule.HalloweenDimension.AskDropEgg)
-        if not ok or not a then return false, "Relay Failed: Drop " .. tostring(ok and (b or "Denied") or a) end
-        local t = os.clock()
-        repeat task.wait() until not hca() or os.clock() - t > 1
-        if hca() then return false, "Relay Failed: Still Carrying" end
-        local m = workspace:FindFirstChild("HalloweenDimension")
-        local w = m and m:FindFirstChild("WorldEggs")
-        local pr, bd = nil, 25
-        t = os.clock()
-        while not pr and os.clock() - t < 1 do
-            for _, x in w and w:GetChildren() or {} do
-                local p = x:FindFirstChild("StealPrompt", true)
-                local o2, q = pcall(x.GetPivot, x)
-                if p and p:IsA("ProximityPrompt") and p.Enabled and o2 and (q.Position - h.Position).Magnitude < bd then pr, bd = p, (q.Position - h.Position).Magnitude end
-            end
-            if not pr then task.wait() end
-        end
-        if not pr then return false, "Relay Failed: No Dropped Egg" end
-        t = os.clock()
-        local nf = 0
-        repeat
-            if os.clock() >= nf then
-                nf = os.clock() + 0.25
-                pcall(fireproximityprompt, pr)
-            end
-            task.wait()
-        until hca() or os.clock() - t > 2
-        if not hca() then return false, "Relay Failed: Retake" end
-        return true
-    end
-    local function sh3(en)
-        local h0 = getRootAndHumanoid()
-        local lq = h0 and h0.Position
-        while true do
-            if not on() then return false, "Stopped" end
-            if not hca() then return false, "Carry Ended" end
-            local hr, hu = getRootAndHumanoid()
-            if not hr or not hu then return false, "Home Failed: Character Lost" end
-            setFreezeAnimation(true)
-            local d, k = Vector3.new(en.X - hr.Position.X, 0, en.Z - hr.Position.Z), State.hk
-            if d.Magnitude <= k then
-                hr.CFrame = d.Magnitude > 0.1 and CFrame.lookAt(en, en + d.Unit) or CFrame.new(en) * hr.CFrame.Rotation
-                hr.AssemblyLinearVelocity = Vector3.zero
-                return true
-            end
-            local np = hr.Position + d.Unit * k
-            np = Vector3.new(np.X, getGroundY(np, Vector3.zero, 60, gg()), np.Z)
-            hr.CFrame = CFrame.lookAt(np, np + d.Unit)
-            hr.AssemblyLinearVelocity = Vector3.zero
-            if lq and (np - lq).Magnitude >= State.hr then
-                task.wait(State.hw)
-                local ok, wy = rl2()
-                if not ok then return false, wy end
-                lq = np
-            end
-            task.wait(0.1)
-        end
-    end
-    local function hm2()
-        local h = getRootAndHumanoid()
-        local lo, hi, zn = nk()
-        if not (h and lo) then return false, "Home Failed: No Safe Zone" end
-        local d0 = LocalPlayer:GetAttribute("HalloweenDelivered")
-        local ok, wy = true, nil
-        if h.Position.Z > zn then
-            local x = math.clamp(h.Position.X, lo, hi)
-            ok, wy = sh3(Vector3.new(x, getGroundY(Vector3.new(x, h.Position.Y, zn), Vector3.zero, 60, gg()) - State.gh + 3, zn))
-        end
-        h = getRootAndHumanoid()
-        if ok and h then
-            local x, zi = math.clamp(h.Position.X, lo, hi), zn - 55
-            ok, wy = sh3(Vector3.new(x, getGroundY(Vector3.new(x, h.Position.Y, zi), Vector3.zero, 60, gg()) - State.gh + 3, zi))
-        end
-        local t = os.clock()
-        repeat task.wait(0.1) until LocalPlayer:GetAttribute("HalloweenDelivered") ~= d0 or os.clock() - t > 3
-        if LocalPlayer:GetAttribute("HalloweenDelivered") ~= d0 then return true end
-        return false, ok and "Not Delivered" or "Egg Lost | " .. tostring(wy)
-    end
-    local function ml()
-        local m = workspace:FindFirstChild("HalloweenDimension")
-        local o, h, t = {}, getRootAndHumanoid(), os.clock()
-        for _, b in CollectionService:GetTagged("BatDamagable") do
-            local x = b.Parent
-            while x and x ~= m and not CollectionService:HasTag(x, "HalloweenMonster") do x = x.Parent end
-            local v = b:IsA("BasePart") and b:GetAttribute("Health")
-            if m and h and x and x ~= m and type(v) == "number" and v > 0 and zq(b.Position) and (State.hbl[x] or 0) < t then
-                o[#o + 1] = {m = x, b = b, n = x.Name, k = ({Small = 1, Medium = 2, Large = 3})[x:GetAttribute("MonsterSize")] or 0, d = (b.Position - h.Position).Magnitude}
-            end
-        end
-        table.sort(o, function(x, y)
-            if x.k ~= y.k then return x.k > y.k end
-            return x.d < y.d
-        end)
-        return o
-    end
-    local function kl(x)
-        local h = getRootAndHumanoid()
-        if not h then return false, "Kill Failed: No Character" end
-        local p = x.b.Position
-        local u = Vector3.new(p.X - h.Position.X, 0, p.Z - h.Position.Z)
-        local q = u.Magnitude > 15 and p - u.Unit * 15 or p
-        if not own(true) then return false, "Waiting To Swap" end
-        local ok, wy = hopToPosition(Vector3.new(q.X, getGroundY(Vector3.new(q.X, p.Y, q.Z), Vector3.zero, 60, gg()) - State.gh + 3, q.Z), nil, false, function()
-            if not on() then return "Stopped" end
-            if not x.b.Parent or (tonumber(x.b:GetAttribute("Health")) or 0) <= 0 then return "Monster Gone" end
-            return nil
-        end, gg())
-        if not ok then return wy == "Monster Gone", wy end
-        local b = gb()
-        if not b then return false, "Kill Failed: No Bat" end
-        local t0, a0, nx, ns = os.clock(), math.random() * math.pi * 2, 0, 0
-        while on() and os.clock() - t0 < 25 do
-            if not x.b.Parent or (tonumber(x.b:GetAttribute("Health")) or 0) <= 0 then return true end
-            if State.hd and #el() > 0 then return false, "Eggs Back" end
-            local h2, hu = getRootAndHumanoid()
-            if not h2 or not hu or hu.Health <= 0 or not (State.sc and State.sc.Parent == LocalPlayer.Character) then return false, "Kill Failed: Character Lost" end
-            if b.Parent ~= LocalPlayer.Character then pcall(hu.EquipTool, hu, b) end
-            if os.clock() >= ns then
-                ns, State.bsq = os.clock() + State.bsi, State.bsq + 1
-                pcall(function() RemotesModule.BatSwing.Trigger:FireServer(nil, string.format("%d:%d:%d", LocalPlayer.UserId, State.bsq, math.floor(workspace:GetServerTimeNow() * 1000))) end)
-            end
-            if os.clock() >= nx then
-                nx, a0 = os.clock() + 0.3, a0 + math.pi / 3
-                local c0 = x.b.Position
-                local q2 = c0 + Vector3.new(math.cos(a0) * 12, 0, math.sin(a0) * 12)
-                q2 = Vector3.new(q2.X, getGroundY(q2, Vector3.zero, 60, gg()) - State.gh + 3, q2.Z)
-                setFreezeAnimation(true)
-                h2.CFrame = CFrame.lookAt(q2, Vector3.new(c0.X, q2.Y, c0.Z))
-                h2.AssemblyLinearVelocity = Vector3.zero
-            end
-            task.wait(0.05)
-        end
-        return false, "Kill Timeout"
-    end
-    local function px()
-        local m = workspace:FindFirstChild("HalloweenDimension")
-        local pp = m and m:FindFirstChild("PortalHome", true)
-        pp = pp and pp:FindFirstChild("Portal", true)
-        if not (pp and pp:IsA("BasePart")) then return false, "Exit Failed: No Portal" end
-        local h = getRootAndHumanoid()
-        local q = Vector3.new(pp.Position.X, 0, pp.Position.Z + 30)
-        if h and (Vector3.new(h.Position.X, 0, h.Position.Z) - q).Magnitude > 60 then
-            if not own(true) then return false, "Waiting To Swap" end
-            local ok, wy = hopToPosition(Vector3.new(q.X, getGroundY(Vector3.new(q.X, pp.Position.Y, q.Z), Vector3.zero, 60, gg()) - State.gh + 3, q.Z), nil, false, function() return not on() and "Stopped" or nil end, gg())
-            if not ok then return false, wy end
-        end
-        if State.hb then own(false) end
-        local t0 = os.clock()
-        while hin() and os.clock() - t0 < 30 do
-            if not on() then return false, "Stopped" end
-            local _, hu = getRootAndHumanoid()
-            if hu then hu:MoveTo(pp.Position) end
-            task.wait(0.25)
-        end
-        if hin() then return false, "Exit Failed: Timeout" end
-        local t = os.clock()
-        repeat task.wait(0.2) until not tostring(LocalPlayer:GetAttribute("HalloweenTransition") or ""):find(":cover:") or os.clock() - t > 10
-        t = os.clock()
-        repeat
-            task.wait(0.1)
-            local h2, hu = getRootAndHumanoid()
-        until not on() or os.clock() - t > 8 or (h2 and hu and hu.FloorMaterial ~= Enum.Material.Air and Vector3.new(h2.AssemblyLinearVelocity.X, 0, h2.AssemblyLinearVelocity.Z).Magnitude < 2)
-        if not on() then return false, "Stopped" end
-        task.wait(0.3)
-        if not own(true) then
-            State.bo, State.hb = false, false
-            return false, "Place Failed: Swap"
-        end
-        local n, wy = placeEggsInPen()
-        own(false)
-        return true, string.format("Placed %d%s", n, wy and (" | " .. wy) or "")
-    end
-    local o4, hdg = pcall(function() return require(ReplicatedStorage.Data.HalloweenDimensionEgg) end)
-    local hpr = o4 and type(hdg) == "table" and tonumber(hdg.Price) or 2250
-    local function tkn()
-        local o, s2 = pcall(SaveModule.Await)
-        if not o or type(s2) ~= "table" then return 0 end
-        local c = type(s2.Currency) == "table" and s2.Currency.HalloweenTokens
-        return tonumber(c or s2.HalloweenTokens) or 0
-    end
-    local function by()
-        local m = workspace:FindFirstChild("HalloweenDimension")
-        local sh = m and m:FindFirstChild("EggShop")
-        local o0, sp = pcall(function() return sh:GetPivot().Position end)
-        if not o0 then return false, "Buy Failed: No Shop" end
-        local h = getRootAndHumanoid()
-        if h and (Vector3.new(h.Position.X, sp.Y, h.Position.Z) - sp).Magnitude > 9 then
-            if not own(true) then return false, "Waiting To Swap" end
-            local q = sp + Vector3.new(0, 0, 6)
-            local ok, wy = hopToPosition(Vector3.new(q.X, getGroundY(q, Vector3.zero, 60, gg()) - State.gh + 3, q.Z), nil, false, function() return not on() and "Stopped" or nil end, gg())
-            if not ok then return false, wy end
-        end
-        local n, wy = 0, nil
-        while on() and tkn() >= hpr do
-            local o, a, b = pcall(RemotesModule.HalloweenDimension.AskBuyEgg.InvokeServer, RemotesModule.HalloweenDimension.AskBuyEgg)
-            if not o or not a then
-                wy = "Buy Failed: " .. tostring(o and (b or "Denied") or a)
-                break
-            end
-            n += 1
-            task.wait(0.3)
-        end
-        return n > 0, string.format("Bought %d%s", n, wy and " | " .. wy or "")
-    end
-    local nd, nk2 = 0, 0
-    local su = false
-    local function sx(v)
-        if su == v then return end
-        su = v
-        pcall(function() RemotesModule.TrainEvent.Suction:FireServer(v) end)
-    end
-    local function tsg()
-        if type(State.ts) ~= "table" then
-            local ok, l = pcall(filtergc, "table", {Keys = {"ArrivalOpen", "DepartureAt", "StationAvailable"}}, false)
-            local b
-            for _, t in ok and type(l) == "table" and l or {} do
-                if not b or (tonumber(rawget(t, "ReturnAt")) or 0) > (tonumber(rawget(b, "ReturnAt")) or 0) then b = t end
-            end
-            State.ts = b
-        end
-        return State.ts
-    end
-    local function aro()
-        local t = tsg()
-        return t ~= nil and rawget(t, "ArrivalOpen") == true and workspace:GetServerTimeNow() < (tonumber(rawget(t, "DepartureAt")) or 0) and rawget(t, "Phase") == "Home"
-    end
-    local pk = {}
-    local function pfn(a, en2)
-        local d = pk[a]
-        if not (d and d.Parent) then
-            d = nil
-            for _, x in workspace:GetDescendants() do
-                if x:IsA("ProximityPrompt") and not x:GetAttribute("TrainLocalBoarding") and (x:GetAttribute("TrainEventAction") == a or x.ActionText == a) then
-                    d = x
-                    if not en2 or x.Enabled then break end
-                end
-            end
-            pk[a] = d
-        end
-        if d and (not en2 or d.Enabled) then return d end
-        return nil
-    end
-    local function ppos(d)
-        local pp = d.Parent
-        return pp:IsA("Attachment") and pp.WorldPosition or pp:IsA("BasePart") and pp.Position or pp:GetPivot().Position
-    end
-    local function brd()
-        local tb = pk.TrainBoard
-        if not (tb and tb.Parent) then
-            tb = nil
-            for _, d in workspace:GetDescendants() do
-                if d:IsA("ProximityPrompt") and d.Name == "TrainBoard" and not d:GetAttribute("TrainLocalBoarding") then tb = d break end
-            end
-            pk.TrainBoard = tb
-        end
-        if not tb then return false, "Board Failed: No Station" end
-        local a, b = tb:GetAttribute("BoardRailStart"), tb:GetAttribute("BoardRailEnd")
-        local q = typeof(a) == "Vector3" and typeof(b) == "Vector3" and (a + b) / 2 or ppos(tb)
-        local h = getRootAndHumanoid()
-        if h and (Vector3.new(q.X - h.Position.X, 0, q.Z - h.Position.Z)).Magnitude > 20 then
-            if not own(true) then return false, "Waiting To Swap" end
-            local ok, wy = hopToPosition(Vector3.new(q.X, getGroundY(q, Vector3.zero, 60, gg()) - State.gh + 3, q.Z), nil, false, function() return not on() and "Stopped" or nil end, gg())
-            if not ok then return false, wy end
-        end
-        if State.hb then own(false) end
-        local ok, r1, r2 = pcall(RemotesModule.TrainEvent.Action.InvokeServer, RemotesModule.TrainEvent.Action, "Board")
-        if not ok or not r1 then return false, "Board Failed: " .. tostring(ok and (r2 or "Denied") or r1) end
-        return true
-    end
-    local function hj(q, lk)
-        if not own(true) then return false end
-        local h = getRootAndHumanoid()
-        if not h then return false end
-        local y = getGroundY(q, Vector3.zero, 30) - State.gh + 3
-        local p = Vector3.new(q.X, y, q.Z)
-        setFreezeAnimation(true)
-        h.CFrame = CFrame.lookAt(p, Vector3.new(lk.X, y, lk.Z))
-        h.AssemblyLinearVelocity = Vector3.zero
-        return true
-    end
-    local bsu, bnx, gan, gnx, csx = false, 0, math.random() * math.pi * 2, 0, 0
-    local function bsx(v, lk)
-        if not v then
-            if bsu then
-                bsu = false
-                pcall(function() RemotesModule.GhostBoss.Suction:FireServer(false) end)
-            end
-            return
-        end
-        if os.clock() < bnx and bsu then return end
-        bsu, bnx = true, os.clock() + 0.25
-        pcall(function() RemotesModule.GhostBoss.Suction:FireServer(true, lk) end)
-    end
-    local function gbp()
-        local g2 = ReplicatedStorage:FindFirstChild("GhostBossState")
-        if not g2 or g2:GetAttribute("Realm") ~= "Town" or g2:GetAttribute("Phase") ~= "Alive" then return nil end
-        local gp, vl, mt2 = g2:GetAttribute("Ground"), g2:GetAttribute("Velocity"), tonumber(g2:GetAttribute("MovedAt"))
-        if typeof(gp) ~= "Vector3" then return nil end
-        if typeof(vl) == "Vector3" and mt2 then gp += vl * math.clamp(workspace:GetServerTimeNow() - mt2, 0, 2) end
-        return gp, g2:GetAttribute("AttackTarget") == LocalPlayer.UserId and (g2:GetAttribute("AttackPhase") == "Windup" or g2:GetAttribute("AttackPhase") == "Charge")
-    end
-    local function rdn(f)
-        local cs2, nw = State.cs, workspace:GetServerTimeNow()
-        if f and (type(cs2) ~= "table" or (tonumber(rawget(cs2, "StartsAt")) or 0) < nw - 900) and os.clock() >= csx then
-            csx = os.clock() + 2
-            local o6, l6 = pcall(filtergc, "table", {Keys = {"VacuumOwned", "Holding", "Captured"}}, false)
-            cs2 = o6 and type(l6) == "table" and l6[1] or cs2
-            State.cs = cs2
-        end
-        return type(cs2) == "table" and (tonumber(rawget(cs2, "StartsAt")) or 0) >= nw - 900 and (rawget(cs2, "Phase") == "Completed" or (tonumber(rawget(cs2, "EndsAt")) or math.huge) < nw or (tonumber(rawget(cs2, "Captured")) or 0) >= (tonumber(rawget(cs2, "Goal")) or math.huge))
-    end
-    local function twn()
-        local c = LocalPlayer.Character
-        local h, hu = getRootAndHumanoid()
-        if not h or not hu or hu.Health <= 0 then
-            sx(false)
-            return "No Character"
-        end
-        local o2, s2 = pcall(SaveModule.Await)
-        local te = o2 and type(s2) == "table" and s2.TrainEvent
-        local o3, tf = pcall(function() return require(ReplicatedStorage.Shared.Flags.TrainEventFlags) end)
-        local o5, cst = pcall(function() return tf.SpectralSoulCost:Get() end)
-        cst = o3 and o5 and tonumber(cst) or 1000
-        if type(te) == "table" and (tonumber(te.Souls) or 0) >= cst and os.clock() >= State.hbt then
-            local sp4 = pfn("OpenSoulShop", true)
-            if sp4 then
-                sx(false)
-                local q = ppos(sp4)
-                if (q - h.Position).Magnitude > 12 then
-                    local u2 = Vector3.new(h.Position.X - q.X, 0, h.Position.Z - q.Z)
-                    hj(q + (u2.Magnitude > 0.1 and u2.Unit or Vector3.new(1, 0, 0)) * 6, q)
-                    return "Going To Soul Keeper"
-                end
-                State.hbt = os.clock() + 3
-                local ok, r1, r2 = pcall(RemotesModule.TrainEvent.Action.InvokeServer, RemotesModule.TrainEvent.Action, "TradeSouls", cst)
-                return ok and r1 and "Traded Souls" or "Trade Failed: " .. tostring(ok and (r2 or "Denied") or r1)
-            end
-        end
-        local vc
-        for _, t in c and c:GetChildren() or {} do if t:IsA("Tool") and t.Name:find("Vacuum") then vc = t end end
-        if not vc then
-            local bp = LocalPlayer:FindFirstChildOfClass("Backpack")
-            for _, t in bp and bp:GetChildren() or {} do
-                if t:IsA("Tool") and t.Name:find("Vacuum") then
-                    pcall(hu.EquipTool, hu, t)
-                    return "Equipping Vacuum"
-                end
-            end
-            local pr = pfn("PickupVacuum", true)
-            if pr then
-                sx(false)
-                local q = ppos(pr)
-                if (q - h.Position).Magnitude > 8 then
-                    local u2 = Vector3.new(h.Position.X - q.X, 0, h.Position.Z - q.Z)
-                    hj(q + (u2.Magnitude > 0.1 and u2.Unit or Vector3.new(1, 0, 0)) * 4, q)
-                else
-                    pcall(fireproximityprompt, pr)
-                end
-                return "Getting Vacuum"
-            end
-        end
-        if rdn(true) and not gbp() then
-            sx(false)
-            local rp2 = pk.Ret
-            if not (rp2 and rp2.Parent) then
-                rp2 = nil
-                for _, d in workspace:GetDescendants() do
-                    if d:IsA("ProximityPrompt") and d.Name == "TrainReturn" and d:GetAttribute("TrainEventRequiredPhase") == "Town" then
-                        rp2 = d
-                        if d:GetAttribute("TrainLocalReturn") then break end
-                    end
-                end
-                pk.Ret = rp2
-            end
-            if not rp2 then return "Return Failed: No Platform" end
-            local q = ppos(rp2)
-            if (Vector3.new(q.X - h.Position.X, 0, q.Z - h.Position.Z)).Magnitude > 10 then
-                hj(q, q + Vector3.new(0, 0, 1))
-                return "Going To Platform"
-            end
-            if os.clock() < State.rtn then return "Returning" end
-            State.rtn = os.clock() + 2
-            if State.hb then own(false) end
-            local ok, r1, r2 = pcall(RemotesModule.TrainEvent.Action.InvokeServer, RemotesModule.TrainEvent.Action, "Return")
-            return ok and r1 and "Returning" or "Return Failed: " .. tostring(ok and (r2 or "Denied") or r1)
-        end
-        local gp, ak = gbp()
-        if gp and vc then
-            sx(false)
-            local fl = Vector3.new(h.Position.X - gp.X, 0, h.Position.Z - gp.Z)
-            local dd = fl.Magnitude
-            if math.abs(dd - State.gbd) > 3 then
-                hj(gp + (dd > 0.1 and fl.Unit or Vector3.new(1, 0, 0)) * State.gbd, gp)
-            elseif dd > 0.1 then
-                h.CFrame = CFrame.lookAt(h.Position, Vector3.new(gp.X, h.Position.Y, gp.Z))
-            end
-            local h2 = getRootAndHumanoid()
-            local bc2 = gp + Vector3.new(0, 5, 0)
-            bsx(h2 ~= nil, h2 and (bc2 - h2.Position).Unit)
-            return ak and "Boss | Dodging" or "Boss | Sucking"
-        end
-        bsx(false)
-        local f = workspace:FindFirstChild("TrainGhostVisuals")
-        local bq2, bdd
-        for _, x in f and f:GetChildren() or {} do
-            local ok, q = pcall(function() return x:IsA("Model") and x:GetPivot().Position or x.Position end)
-            if ok and (not bdd or (q - h.Position).Magnitude < bdd) then bq2, bdd = q, (q - h.Position).Magnitude end
-        end
-        if not bq2 then
-            sx(false)
-            return "No Ghosts"
-        end
-        local fl = Vector3.new(bq2.X - h.Position.X, 0, bq2.Z - h.Position.Z)
-        if fl.Magnitude > 18 or os.clock() >= gnx then
-            gnx, gan = os.clock() + 0.3, gan + math.pi / 3
-            hj(bq2 + Vector3.new(math.cos(gan) * 12, 0, math.sin(gan) * 12), bq2)
-        elseif fl.Magnitude > 0.5 then
-            h.CFrame = CFrame.lookAt(h.Position, h.Position + fl)
-        end
-        local h2 = getRootAndHumanoid()
-        sx(h2 ~= nil and (bq2 - h2.Position).Magnitude < 22)
-        return "Hunting Ghosts"
-    end
-    State.hl = true
-    while on() do
-        if State.on or (State.bo and not State.hb) then
-            if State.hb then own(false) end
-            l2("Waiting For Control")
-            task.wait(0.5)
-            continue
-        end
-        local ph = LocalPlayer:GetAttribute("TrainEventPhase")
-        if State.hx and ph ~= nil and ph ~= "Home" then
-            if ph ~= "Town" and State.hb then own(false) end
-            if ph ~= "Town" then bsx(false) end
-            l2("Train | " .. (ph == "Town" and twn() or tostring(ph)))
-            task.wait(0.1)
-            continue
-        end
-        sx(false)
-        local ar = State.hx and aro() and not hca() and not rdn(false)
-        if not hin() and not (State.hd or State.hm or ar) then
-            if State.hb then own(false) end
-            l2("Waiting For Train")
-            task.wait(1)
-            continue
-        end
-        if ar and hin() and not tostring(LocalPlayer:GetAttribute("HalloweenTransition") or ""):find(":cover:") then
-            l2("Train | Boarding")
-            local ok, wy = brd()
-            l2(ok and "Train | Boarded" or "Train | " .. tostring(wy))
-            task.wait(ok and 2 or 1)
-            continue
-        end
-        if not hin() then
-            if State.hb then own(false) end
-            l2("Entering Dimension")
-            local ok, wy = en()
-            if not ok then
-                l2(tostring(wy))
-                task.wait(2)
-            end
-            continue
-        end
-        if tostring(LocalPlayer:GetAttribute("HalloweenTransition") or ""):find(":cover:") then
-            task.wait(0.3)
-            continue
-        end
-        if hca() then
-            if not own(true) then
-                State.bo, State.hb = false, false
-                l2("Waiting To Swap")
-                task.wait(0.3)
-                continue
-            end
-            l2("Going Home")
-            local ok, wy = hm2()
-            if ok then nd += 1 end
-            l2(ok and string.format("Delivered #%d", nd) or tostring(wy))
-            continue
-        end
-        if os.clock() >= State.hbt and tkn() >= hpr then
-            State.hbt = os.clock() + 15
-            l2("Buying Halloween Egg")
-            local _, wy = by()
-            l2(tostring(wy))
-            continue
-        end
-        local d = getTimeUntilNight()
-        local l = State.hd and el() or {}
-        local h, hu = getRootAndHumanoid()
-        if not h or not hu then
-            task.wait(0.5)
-            continue
-        end
-        if #l == 0 and State.hm and d and d > 0 then
-            local mo = ml()
-            if #mo == 0 then
-                if State.hb then own(false) end
-                l2("No Monsters")
-                task.wait(1)
-                continue
-            end
-            local x = mo[1]
-            l2(string.format("Fighting %s", x.n))
-            local ok, wy = kl(x)
-            if ok then
-                nk2 += 1
-                l2(string.format("Killed #%d | %s", nk2, x.n))
+        elseif _pc == 7 then
+            _pc = 3
+        elseif _pc == 9 then
+            v5 = upval_1
+            v7 = upval_4
+            v3 = (v7 == 189365799)
+            if v3 then
+                _pc = 42
             else
-                if wy ~= "Eggs Back" then State.hbl[x.m] = os.clock() + 15 end
-                l2(tostring(wy))
+                _pc = 58
             end
-            continue
-        end
-        if State.hd then
-            local _, hu3 = getRootAndHumanoid()
-            local c3 = LocalPlayer.Character
-            if hu3 and c3 and c3:FindFirstChildOfClass("Tool") then pcall(hu3.UnequipTools, hu3) end
-        end
-        if #l == 0 or not d or d < (l[1].p - h.Position).Magnitude / math.max(hu.WalkSpeed, 16) * 2 + 9 then
-            local ub, pb = getOwnedEggsAndPlacements()
-            if State.ap and d == 0 and os.clock() >= State.hpx and #ub > 0 and not (State.pf and #pb >= State.pf) then
-                State.hpx = os.clock() + 120
-                l2("Night | Leaving To Place Eggs")
-                local ok, wy = px()
-                l2(ok and "Night | " .. tostring(wy) or tostring(wy))
-                continue
-            end
-            if State.hb then own(false) end
-            l2(#l == 0 and "No Eggs" or "Waiting For Day")
-            task.wait(1)
-            continue
-        end
-        local e = l[1]
-        if not own(true) then
-            State.bo, State.hb = false, false
-            l2("Waiting To Swap")
-            task.wait(0.3)
-            continue
-        end
-        l2(string.format("Flying To %s (Zone %s)", e.n, tostring(e.z)))
-        local ok, wy = gt(e)
-        if not ok then
-            State.hbl[e.u] = os.clock() + 30
-            l2(tostring(wy))
-            task.wait(0.2)
-            continue
-        end
-        l2(string.format("Stole %s | Going Home", e.n))
-        ok, wy = hm2()
-        if ok then nd += 1 end
-        l2(ok and string.format("Delivered #%d | %s | Zone %s", nd, e.n, tostring(e.z)) or tostring(wy))
-    end
-    sx(false)
-    bsx(false)
-    if State.hb then own(false) end
-    updateStatusLog("Idle")
-end
-
-local function startAutoHalloweenThread(generationId)
-    local ok, e = xpcall(autoHalloweenLoopBody, debug.traceback, generationId)
-    if State.hg == generationId then State.hl = false end
-    if ok then
-        if globalEnv.__SaeAf == State and (State.hd or State.hm or State.hx) and State.hg == generationId then
-            State.hg += 1
-            task.spawn(startAutoHalloweenThread, State.hg)
-        end
-        return
-    end
-    if globalEnv.__SaeAf ~= State or State.hg ~= generationId then return end
-    pcall(function() RemotesModule.TrainEvent.Suction:FireServer(false) end)
-    pcall(function() RemotesModule.GhostBoss.Suction:FireServer(false) end)
-    if State.hb then
-        pcall(setFreezeAnimation, false)
-        local _, hu = getRootAndHumanoid()
-        local t = os.clock()
-        while hu and hu.Parent and hu.FloorMaterial == Enum.Material.Air and os.clock() - t < 3 do task.wait(0.1) end
-        pcall(restoreOriginalHumanoid)
-        State.bo, State.hb = false, false
-    end
-    handleFeatureError("Auto Halloween", "ahd", "Halloween Crashed", e)
-end
-
-pcall(function() State.cn[#State.cn + 1] = RemotesModule.TrainEvent.State.OnClientEvent:Connect(function(a) if type(a) == "table" then State.ts = a end end) end)
-pcall(function() State.cn[#State.cn + 1] = RemotesModule.TrainEvent.CaptureState.OnClientEvent:Connect(function(a) if type(a) == "table" then State.cs = a end end) end)
-
-local function hatchReadyEggs()
-    local ok, o = pcall(EggStateModule.ReadOwnerEggs, LocalPlayer.UserId)
-    if not ok or type(o) ~= "table" then return 0 end
-    local n, t = 0, os.clock()
-    for k, v in pairs(o) do
-        if globalEnv.__SaeAf ~= State or not State.ah or n >= 5 then break end
-        if type(k) == "string" and type(v) == "table" and v.Placement and (State.hf[k] or 0) < t then
-            local o2, r = pcall(EggStateModule.IsReadyToHatch, k)
-            if o2 and r == true then
-                local o3, a = pcall(EggStateModule.BeginHatch, k)
-                local o4, b = false, false
-                if o3 and a then o4, b = pcall(EggStateModule.FinishHatch, k) end
-                if o4 and b then
-                    n += 1
-                else
-                    State.hf[k] = t + 60
-                end
-                task.wait(0.3)
-            end
-        end
-    end
-    return n
-end
-
-task.spawn(function()
-    while globalEnv.__SaeAf == State do
-        task.wait(10)
-        if globalEnv.__SaeAf ~= State then break end
-        if not isKeyValid() then continue end
-        if State.ah then
-            local n = hatchReadyEggs()
-            if n > 0 then writeLog(`[Hatch] Hatched {n}`) end
-        end
-        if State.ps or State.es then
-            local p, e = scanItemsToSell()
-            if #p + #e > 0 then
-                sellSelectedItems(p, e)
-                writeLog(`[Sell] Sold {#p} Pets, {#e} Eggs`)
-            end
-        end
-    end
-end)
-
--- ============================================================================
--- [9] FPS Booster, Server Hop & Hub UI Initialization
--- ============================================================================
-local function enableFpsBooster()
-    if globalEnv.__SaeP then return nil, "Already On" end
-    globalEnv.__SaeP = true
-    local li, tr = game:GetService("Lighting"), workspace.Terrain
-    local function ko(d, k)
-        k = k or "Enabled"
-        d[k] = false
-        d:GetPropertyChangedSignal(k):Connect(function() if d[k] then d[k] = false end end)
-    end
-    local function lf() if li.GlobalShadows then li.GlobalShadows = false end end
-    lf()
-    li:GetPropertyChangedSignal("GlobalShadows"):Connect(lf)
-    local function kx(d) if d:IsA("PostEffect") then ko(d) end end
-    for _, d in li:GetDescendants() do pcall(kx, d) end
-    li.DescendantAdded:Connect(function(d) pcall(kx, d) end)
-    local cu = tr:FindFirstChildOfClass("Clouds")
-    if cu then pcall(ko, cu) end
-    pcall(function() tr.WaterWaveSize, tr.WaterWaveSpeed, tr.WaterReflectance = 0, 0, 0 end)
-    local function px(d)
-        if d:IsA("ParticleEmitter") then
-            d.Lifetime = NumberRange.new(0)
-            ko(d)
-        elseif d:IsA("Beam") or d:IsA("Trail") or d:IsA("Smoke") or d:IsA("Fire") or d:IsA("Sparkles") or d:IsA("Light") or d:IsA("Highlight") then
-            ko(d)
-        elseif d:IsA("Decal") then
-            d.Transparency = 1
-        elseif d:IsA("SurfaceAppearance") then
-            task.defer(pcall, d.Destroy, d)
-        elseif d:IsA("VideoFrame") then
-            ko(d, "Playing")
-            ko(d, "Visible")
-        elseif d:IsA("BasePart") and d.Material ~= Enum.Material.Water then
-            d.Material, d.Reflectance, d.CastShadow = Enum.Material.SmoothPlastic, 0, false
-        end
-    end
-    workspace.DescendantAdded:Connect(function(d) pcall(px, d) end)
-    task.spawn(function()
-        for i, d in workspace:GetDescendants() do
-            pcall(px, d)
-            if i % 2000 == 0 then task.wait() end
-        end
-    end)
-    local pg2 = LocalPlayer:FindFirstChildOfClass("PlayerGui")
-    if pg2 then
-        for _, d in pg2:GetDescendants() do if d:IsA("VideoFrame") then pcall(px, d) end end
-        pg2.DescendantAdded:Connect(function(d) if d:IsA("VideoFrame") then pcall(px, d) end end)
-    end
-    local ok, aa = pcall(function() return require(ReplicatedStorage.Controllers.Game.Plots.ActiveAssetsController) end)
-    if ok and type(aa) == "table" and type(aa.SetAllPetsHidden) == "function" then
-        task.spawn(function()
-            while globalEnv.__SaeP do
-                pcall(aa.SetAllPetsHidden, true)
-                task.wait(5)
-            end
-        end)
-    end
-    local ui = game:GetService("UserInputService")
-    ui.WindowFocusReleased:Connect(function() pcall(RunService.Set3dRenderingEnabled, RunService, false) end)
-    ui.WindowFocused:Connect(function() pcall(RunService.Set3dRenderingEnabled, RunService, true) end)
-    local function ax(d)
-        if d:IsA("Accoutrement") or d:IsA("Clothing") or d:IsA("ShirtGraphic") or d:IsA("CharacterMesh") then task.defer(pcall, d.Destroy, d) end
-    end
-    local function cx(c)
-        for _, d in c:GetDescendants() do pcall(ax, d) end
-        c.DescendantAdded:Connect(function(d) pcall(ax, d) end)
-    end
-    local function pa(p)
-        if p == LocalPlayer then return end
-        if p.Character then cx(p.Character) end
-        p.CharacterAdded:Connect(cx)
-    end
-    for _, p in Players:GetPlayers() do pa(p) end
-    Players.PlayerAdded:Connect(pa)
-    if not ok then return nil, "Hide Pets Failed: No Controller" end
-    return true
-end
-
-local function hopServer(preferLowPlayer)
-    local HttpService, ts = game:GetService("HttpService"), game:GetService("TeleportService")
-    local function go2(f)
-        local fe
-        local cn = ts.TeleportInitFailed:Connect(function(p, _, m) if p == LocalPlayer then fe = tostring(m) end end)
-        local o3, e3 = pcall(f)
-        if not o3 then fe = tostring(e3) end
-        local t = os.clock()
-        while not fe and os.clock() - t < 10 do task.wait(0.25) end
-        cn:Disconnect()
-        return fe == nil
-    end
-    while globalEnv.__SaeAf == State do
-        local ok, r = pcall(function() return game:HttpGet(("https://games.roblox.com/v1/games/%d/servers/Public?sortOrder=Asc&limit=100"):format(game.PlaceId), true) end)
-        local o2, d = false, nil
-        if ok then o2, d = pcall(HttpService.JSONDecode, HttpService, r) end
-        local l = {}
-        for _, v in o2 and type(d) == "table" and type(d.data) == "table" and d.data or {} do
-            if v.id ~= game.JobId and type(v.playing) == "number" and type(v.maxPlayers) == "number" and v.playing < v.maxPlayers then l[#l + 1] = v end
-        end
-        if preferLowPlayer then
-            table.sort(l, function(x, y) return x.playing < y.playing end)
-        else
-            for i = #l, 2, -1 do
-                local j = math.random(1, i)
-                l[i], l[j] = l[j], l[i]
-            end
-        end
-        for _, v in l do
-            if globalEnv.__SaeAf ~= State then return false, "Hop Failed: Stopped" end
-            if go2(function() ts:TeleportToPlaceInstance(game.PlaceId, v.id, LocalPlayer) end) then return true end
-            task.wait(1)
-        end
-        if not preferLowPlayer and globalEnv.__SaeAf == State and go2(function() ts:Teleport(game.PlaceId, LocalPlayer) end) then return true end
-        task.wait(3)
-    end
-    return false, "Hop Failed: Stopped"
-end
-
-
--- ============================================================================
--- [Remote Resolver Helper]
--- ============================================================================
-local function getGameRemote(path)
-    if type(RemotesModule) == "table" and not path:find("/") then
-        local cur = RemotesModule
-        for part in path:gmatch("[^%.]+") do
-            cur = type(cur) == "table" and cur[part] or nil
-        end
-        if cur then return cur end
-    end
-    local packages = ReplicatedStorage:FindFirstChild("Packages")
-    local networking = packages and packages:FindFirstChild("Networking")
-    if networking then
-        local target = networking:FindFirstChild(path)
-        if target then return target end
-    end
-    return ReplicatedStorage:FindFirstChild(path, true)
-end
-
--- ============================================================================
--- [Auto Sell Engine (Imported from Ngao Gaming)]
--- ============================================================================
-local function autoSellPets(save, selectedRarities)
-    local uids = {}
-    if not (AssetItemsUtil and next(selectedRarities)) then return uids end
-    local equipped = {}
-    for _, uid in save.EquippedAssets or {} do equipped[uid] = true end
-    for uid, value in save.Inventory or {} do
-        if not equipped[uid] then
-            local decoded, item = pcall(AssetItemsUtil.Decode, value)
-            local category = decoded and type(item) == "table" and item.Category
-            local asset = category and AssetDirectory[category]
-            local rarity = asset and asset.Rarity and asset.Rarity._id
-            local isSellable = decoded and type(item) == "table"
-                and item.IsFavorite ~= true
-                and item.InFuse ~= true
-                and rarity ~= nil
-                and selectedRarities[rarity] == true
-            if isSellable then
-                table.insert(uids, uid)
-            end
-        end
-    end
-    return uids
-end
-
-local function autoSellEggs(save, selectedRarities, keepIndex)
-    local uids = {}
-    if not (EggRecordsUtil and next(selectedRarities)) then return uids end
-    local discovered = type(save.Index) == "table" and save.Index or {}
-    for uid, value in save.EggInventory or {} do
-        if type(value) == "table" and value.Placement == nil then
-            local decoded, record = pcall(EggRecordsUtil.Decode, value)
-            local category = decoded and type(record) == "table" and record.AssetCategory
-            local asset = category and AssetDirectory[category]
-            local rarity = asset and asset.Rarity and asset.Rarity._id
-            local isWanted = decoded and type(record) == "table"
-                and rarity ~= nil
-                and selectedRarities[rarity] == true
-            local isKeptForIndex = isWanted and keepIndex and discovered[category] ~= true
-            if isWanted and not isKeptForIndex then
-                table.insert(uids, uid)
-            end
-        end
-    end
-    return uids
-end
-
-local function fireSellBatches(sellRemote, uids, isEggs)
-    local batchSize = 512
-    for index = 1, #uids, batchSize do
-        local batch = table.move(uids, index, math.min(index + batchSize - 1, #uids), 1, {})
-        local selection = isEggs and {Assets = {}, Eggs = batch} or {Assets = batch, Eggs = {}}
-        pcall(sellRemote.FireServer, sellRemote, selection)
-    end
-end
-
-local isAutoSellThreadRunning = false
-local function startAutoSellThread()
-    if isAutoSellThreadRunning then return end
-    isAutoSellThreadRunning = true
-    task.spawn(function()
-        local sellRemote = getGameRemote("PetSatchel.SellSelection")
-        if not sellRemote then
-            warn("[Sae] Auto Sell: Sell Remote Not Found")
-            isAutoSellThreadRunning = false
-            return
-        end
-        while (State.ps or State.es) and globalEnv.__SaeAf == State do
-            local loaded, save = pcall(SaveModule.Await)
-            if loaded and type(save) == "table" then
-                if State.ps and next(State.sp) then
-                    local pets = autoSellPets(save, State.sp)
-                    if #pets > 0 then
-                        fireSellBatches(sellRemote, pets, false)
-                        writeLog(string.format("[Sell] Sold %d Pets", #pets))
-                    end
-                end
-                if State.es and next(State.se) then
-                    local eggs = autoSellEggs(save, State.se, State.pi)
-                    if #eggs > 0 then
-                        fireSellBatches(sellRemote, eggs, true)
-                        writeLog(string.format("[Sell] Sold %d Eggs", #eggs))
-                    end
-                end
-            end
-            task.wait(1.5)
-        end
-        isAutoSellThreadRunning = false
-    end)
-end
-
--- ============================================================================
--- [Auto Shop & Upgrades (Imported from Ngao Gaming)]
--- ============================================================================
-local shopTreadmillsData = (function()
-    local ok, m = pcall(function() return require(ReplicatedStorage.Data.Treadmills) end)
-    return ok and m or nil
-end)()
-
-local shopTrailsData = (function()
-    local ok, m = pcall(function() return require(ReplicatedStorage.Data.Trails) end)
-    return ok and m or nil
-end)()
-
-local shopBasesData = (function()
-    local ok, m = pcall(function() return require(ReplicatedStorage.Data.Bases) end)
-    return ok and m or nil
-end)()
-
-local function wearFastestTrail(save)
-    local wearRemote = getGameRemote("Trailwear.AskChoose")
-    local owned = save and save.TrailInventory
-    if not (wearRemote and shopTrailsData and type(owned) == "table") then return end
-    local fastestId, fastestSpeed = nil, -1
-    for id, trail in shopTrailsData.Directory or {} do
-        if type(trail) == "table" and type(trail.SpeedMultiplier) == "number" and trail.SpeedMultiplier > fastestSpeed and owned[id] == true then
-            fastestId, fastestSpeed = id, trail.SpeedMultiplier
-        end
-    end
-    if fastestId and save.EquippedTrail ~= fastestId then
-        pcall(wearRemote.InvokeServer, wearRemote, fastestId)
-        writeLog(string.format("[Shop] Equipped Fastest Trail: %s", tostring(fastestId)))
-    end
-end
-
-local isAutoShopRunning = false
-local function startAutoShopThread()
-    if isAutoShopRunning then return end
-    isAutoShopRunning = true
-    task.spawn(function()
-        local tierRaiseRemote = getGameRemote("Treadmill.AskTierRaise")
-        local trailBuyRemote = getGameRemote("Trailwear.AskPurchase")
-        local baseRaiseRemote = getGameRemote("Homestead.AskBaseTierRaise")
-
-        while (State.buyTreadmill or State.buyTrail or State.buyPen) and globalEnv.__SaeAf == State do
-            local loaded, save = pcall(SaveModule.Await)
-            if loaded and type(save) == "table" and type(save.Money) == "number" then
-                -- 1. Treadmill Upgrade
-                if State.buyTreadmill and tierRaiseRemote and shopTreadmillsData then
-                    local level = save.TreadmillUpgradeLevel
-                    if type(level) == "number" and type(shopTreadmillsData.GetByUpgradeLevel) == "function" then
-                        local config = shopTreadmillsData.GetByUpgradeLevel(level + 1)
-                        if type(config) == "table" and type(config.Price) == "number" and save.Money >= config.Price then
-                            local ok = pcall(tierRaiseRemote.InvokeServer, tierRaiseRemote, config._id)
-                            if ok then
-                                writeLog(string.format("[Shop] Upgraded Treadmill to Level %d ($%s)", level + 1, tostring(config.Price)))
-                            end
-                        end
-                    end
-                end
-
-                -- 2. Trail Buy & Wear
-                if State.buyTrail and trailBuyRemote and shopTrailsData then
-                    local owned = save.TrailInventory or {}
-                    local cheapestId, cheapestPrice = nil, math.huge
-                    for id, trail in shopTrailsData.Directory or {} do
-                        if type(trail) == "table" and trail.DisplayInShop == true and type(trail.Price) == "number" and owned[id] ~= true and trail.Price < cheapestPrice then
-                            cheapestId, cheapestPrice = id, trail.Price
-                        end
-                    end
-                    if cheapestId and save.Money >= cheapestPrice then
-                        local ok = pcall(trailBuyRemote.InvokeServer, trailBuyRemote, cheapestId)
-                        if ok then
-                            writeLog(string.format("[Shop] Bought Trail: %s ($%s)", tostring(cheapestId), tostring(cheapestPrice)))
-                        end
-                    end
-                    wearFastestTrail(save)
-                end
-
-                -- 3. Pen Base Upgrade
-                if State.buyPen and baseRaiseRemote and shopBasesData then
-                    local level = save.BaseUpgradeLevel
-                    if type(level) == "number" and type(shopBasesData.BASES) == "table" then
-                        local tier = shopBasesData.BASES[level + 1]
-                        if type(tier) == "table" and type(tier.Cost) == "number" and save.Money >= tier.Cost then
-                            pcall(baseRaiseRemote.FireServer, baseRaiseRemote)
-                            writeLog(string.format("[Shop] Upgraded Pen to Level %d ($%s)", level + 1, tostring(tier.Cost)))
-                        end
-                    end
-                end
-            end
-            task.wait(3)
-        end
-        isAutoShopRunning = false
-    end)
-end
-
--- ============================================================================
--- [Ghost Boss Combat & Suction (Imported from Ngao Gaming)]
--- ============================================================================
-local isGhostBossThreadRunning = false
-local function startGhostBossThread()
-    if isGhostBossThreadRunning then return end
-    isGhostBossThreadRunning = true
-    task.spawn(function()
-        local suctionRemote = getGameRemote("RE/GhostBoss/Suction")
-        if not suctionRemote then
-            warn("[Sae] Ghost Boss Suction Remote Not Found")
-            isGhostBossThreadRunning = false
-            return
-        end
-
-        while State.autoGhostBoss and globalEnv.__SaeAf == State do
-            local bossState = ReplicatedStorage:FindFirstChild("GhostBossState")
-            local hrp, hum = getRootAndHumanoid()
-            if bossState and hrp and hum and bossState:GetAttribute("Realm") == "Town" and (bossState:GetAttribute("BossId") or "") ~= "" then
-                local phase = bossState:GetAttribute("Phase")
-                local ground = bossState:GetAttribute("Ground")
-                if (phase == "Alive" or phase == "Spawning") and typeof(ground) == "Vector3" then
-                    local aim = (ground + Vector3.new(0, 8, 0)) - hrp.Position
-                    if aim.Magnitude > 0 then
-                        pcall(suctionRemote.FireServer, suctionRemote, true, aim.Unit)
-                    end
-                else
-                    pcall(suctionRemote.FireServer, suctionRemote, false)
-                end
+        elseif _pc == 13 then
+            if (v83 ~= 0) then
+                _pc = 4
             else
-                pcall(suctionRemote.FireServer, suctionRemote, false)
+                _pc = 14
             end
-            task.wait(0.25)
-        end
-        pcall(suctionRemote.FireServer, suctionRemote, false)
-        isGhostBossThreadRunning = false
-    end)
-end
-
--- ============================================================================
--- [Auto Race The Hollow Engine (Imported from Ngao Gaming)]
--- ============================================================================
-local RaceTrackPath = (function()
-    local ok, m = pcall(function() return require(ReplicatedStorage.Shared.Modules.RaceTrackPath) end)
-    return ok and m or nil
-end)()
-
-local isHollowRaceRunning = false
-local function startHollowRaceThread()
-    if isHollowRaceRunning then return end
-    isHollowRaceRunning = true
-    task.spawn(function()
-        local hollowTrackName = "TheHollowTrack"
-        local enterRemote = getGameRemote("RF/TheHollow/AskEnter")
-        local leaveRemote = getGameRemote("RE/MountRace/AskLeave")
-        local powerUpRemote = getGameRemote("RE/MountRace/PowerUp")
-
-        updateStatusLog("Hollow Race Started")
-        while State.isHollowOn and globalEnv.__SaeAf == State do
-            local hrp, hum = getRootAndHumanoid()
-            if not (hrp and hum) then
-                task.wait(1)
-                continue
-            end
-
-            local inRace = (LocalPlayer:GetAttribute("RaceId") == hollowTrackName)
-            local isFinished = (LocalPlayer:GetAttribute("RaceFinishPlace") ~= nil)
-
-            if inRace then
-                if isFinished then
-                    task.wait(1.5)
-                    if leaveRemote then pcall(leaveRemote.FireServer, leaveRemote) end
-                    task.wait(1)
-                else
-                    local track = workspace:FindFirstChild(hollowTrackName)
-                    local heats = track and track:FindFirstChild("RaceHeats")
-                    local heatName = LocalPlayer:GetAttribute("RaceHeat")
-                    local heat = heats and type(heatName) == "string" and heats:FindFirstChild(heatName)
-                    local phase = heat and heat:GetAttribute("RacePhase")
-
-                    if phase == "Racing" and RaceTrackPath and track then
-                        local attachments = track:FindFirstChild("AttachmentTrack")
-                        local okPath, path = pcall(RaceTrackPath.new, attachments)
-                        if okPath and path and type(path.Length) == "number" then
-                            local half = path.Length / 2
-                            local distance = path:Project(hrp.Position, half, half, half)
-                            local frame = path:FrameAt(distance)
-                            local height = 2
-                            local speed = 360
-                            local nextPowerUpAt = 0
-
-                            while State.isHollowOn and globalEnv.__SaeAf == State and LocalPlayer:GetAttribute("RaceId") == hollowTrackName and LocalPlayer:GetAttribute("RaceFinishPlace") == nil do
-                                local delta = RunService.Heartbeat:Wait()
-                                local chRoot = LocalPlayer.Character and LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
-                                if not chRoot then break end
-
-                                distance += speed * delta
-                                frame = path:FrameAt(distance)
-                                chRoot.CFrame = frame + frame.UpVector * height
-                                chRoot.AssemblyLinearVelocity = frame.LookVector * speed
-                                chRoot.AssemblyAngularVelocity = Vector3.zero
-
-                                local now = os.clock()
-                                if now >= nextPowerUpAt and powerUpRemote then
-                                    nextPowerUpAt = now + 0.25
-                                    local pUp = LocalPlayer:GetAttribute("RacePowerUp")
-                                    if type(pUp) == "string" and pUp ~= "" then
-                                        pcall(powerUpRemote.FireServer, powerUpRemote, "Use", chRoot.Position, frame.LookVector)
-                                    else
-                                        for _, box in CollectionService:GetTagged("RacePowerUpSpawn") do
-                                            local pad = box:IsDescendantOf(track) and (box:FindFirstChild("Pad") or box:FindFirstChildWhichIsA("BasePart"))
-                                            if pad and (pad.Position - chRoot.Position).Magnitude <= 30 then
-                                                pcall(powerUpRemote.FireServer, powerUpRemote, "Pickup", box)
-                                                break
-                                            end
-                                        end
-                                    end
-                                end
-                            end
-                        else
-                            task.wait(1)
-                        end
-                    else
-                        task.wait(0.25)
-                    end
-                end
+        elseif _pc == 14 then
+            v0(v69, table.unpack(v0))
+            _pc = 15
+        elseif _pc == 15 then
+            if (v3 <= 0) then
+                _pc = 16
             else
-                local loaded, save = pcall(SaveModule.Await)
-                local wins = loaded and type(save) == "table" and type(save.TheHollow) == "table" and tonumber(save.TheHollow.Wins) or 0
-                if wins >= 3 then
-                    updateStatusLog("Hollow Race: All 3 Wins & Prizes Claimed!")
-                    W:Notify({Title = "The Hollow", Text = "All Prizes Claimed! Wins: 3/3"})
-                    local t = rawget(State.ui, "arh")
-                    if t and t.Set then t:Set(false) end
-                    break
-                end
-
-                if enterRemote then
-                    pcall(enterRemote.InvokeServer, enterRemote)
-                end
-                task.wait(3)
+                _pc = 41
             end
-            task.wait(0.5)
-        end
-        updateStatusLog("Hollow Race Stopped")
-        isHollowRaceRunning = false
-    end)
-end
-
--- ============================================================================
--- [Auto UFO Event Engine (Imported from Ngao Gaming)]
--- ============================================================================
-local UfoPipePuzzle = (function()
-    local ok, m = pcall(function() return require(ReplicatedStorage.Shared.Modules.UFOSightingsPipePuzzle) end)
-    return ok and m or nil
-end)()
-
-local function solveUfoPipes(grid, size, startRow, exitRow)
-    local pipeMasks = {Line = 5, Corner = 3, Cross = 15, Tee = 7}
-    local pipeSteps = {
-        {bit = 1, row = -1, column = 0, opposite = 4},
-        {bit = 2, row = 0, column = 1, opposite = 8},
-        {bit = 4, row = 1, column = 0, opposite = 1},
-        {bit = 8, row = 0, column = -1, opposite = 2},
-    }
-    local rotations = {}
-    for r = 1, size do
-        rotations[r] = {}
-        for c = 1, size do rotations[r][c] = (grid[r][c].Rotation or 0) % 4 end
-    end
-    local visited = {}
-    local visits = 0
-
-    local function rotateMask(mask, turns)
-        for _ = 1, turns % 4 do
-            mask = bit32.band(bit32.bor(bit32.lshift(mask, 1), bit32.rshift(mask, 3)), 15)
-        end
-        return mask
-    end
-
-    local function search(row, column, enterBit)
-        if row < 1 or row > size or column < 1 or column > size then return false end
-        local idx = (row - 1) * size + column
-        local base = pipeMasks[grid[row][column].Piece]
-        visits += 1
-        if visited[idx] or not base or visits > 2000 then return false end
-        visited[idx] = true
-
-        for turns = 0, 3 do
-            local mask = rotateMask(base, turns)
-            if bit32.band(mask, enterBit) ~= 0 then
-                rotations[row][column] = turns
-                if row == exitRow and column == size and bit32.band(mask, 2) ~= 0 then
-                    return true
-                end
-                for _, step in pipeSteps do
-                    if step.bit ~= enterBit and bit32.band(mask, step.bit) ~= 0 then
-                        if search(row + step.row, column + step.column, step.opposite) then
-                            return true
-                        end
-                    end
-                end
-            end
-        end
-        visited[idx] = nil
-        rotations[row][column] = (grid[row][column].Rotation or 0) % 4
-        return false
-    end
-
-    if not search(startRow, 1, 8) then return nil end
-    local flat = {}
-    for r = 1, size do
-        for c = 1, size do table.insert(flat, rotations[r][c]) end
-    end
-    return flat
-end
-
-local isUfoEventRunning = false
-local function startUfoEventThread()
-    if isUfoEventRunning then return end
-    isUfoEventRunning = true
-    task.spawn(function()
-        local fetchRemote = getGameRemote("RF/UFOSightings/Fetch")
-        local repairRemote = getGameRemote("RF/UFOSightings/Repair")
-        local rewardRemote = getGameRemote("RF/UFOSightings/ClaimAbductionReward")
-        local collectRockRemote = getGameRemote("RE/UFOSightings/CollectRock")
-        local batTriggerRemote = getGameRemote("RE/BatSwing/Trigger")
-
-        updateStatusLog("UFO Event Started")
-        while State.isUfoOn and globalEnv.__SaeAf == State do
-            local hrp, hum = getRootAndHumanoid()
-            if not (hrp and hum) then
-                task.wait(1)
-                continue
-            end
-
-            local status = nil
-            if fetchRemote then
-                local ok, s = pcall(fetchRemote.InvokeServer, fetchRemote)
-                if ok and type(s) == "table" then status = s end
-            end
-
-            local interior = workspace:FindFirstChild("RareUFOInterior")
-            if interior then
-                updateStatusLog("UFO: Inside Interior - Smashing Capsules")
-                local bat = LocalPlayer.Character and LocalPlayer.Character:FindFirstChild("Bat")
-                    or LocalPlayer.Backpack and LocalPlayer.Backpack:FindFirstChild("Bat")
-                if bat and hum and bat.Parent ~= LocalPlayer.Character then
-                    hum:EquipTool(bat)
-                end
-
-                local capsules = interior:FindFirstChild("Capsules")
-                for _, cap in capsules and capsules:GetChildren() or {} do
-                    if not State.isUfoOn then break end
-                    local hit = cap:FindFirstChild("Hitbox") or cap:FindFirstChildWhichIsA("BasePart")
-                    if hit and cap.Parent ~= nil then
-                        hrp.CFrame = CFrame.new(hit.Position + Vector3.new(0, 2, 4), hit.Position)
-                        if batTriggerRemote then pcall(batTriggerRemote.FireServer, batTriggerRemote) end
-                        task.wait(0.35)
-                    end
-                end
-
-                for _, rock in interior:GetDescendants() do
-                    if not State.isUfoOn then break end
-                    if rock:IsA("BasePart") and rock.Name:find("Rock") and collectRockRemote then
-                        hrp.CFrame = CFrame.new(rock.Position + Vector3.new(0, 2, 0))
-                        pcall(collectRockRemote.FireServer, collectRockRemote, rock)
-                        task.wait(0.2)
-                    end
-                end
-                task.wait(1)
-            elseif status and status.Reward ~= nil and rewardRemote then
-                pcall(rewardRemote.InvokeServer, rewardRemote)
-                updateStatusLog("UFO: Reward Claimed!")
-                task.wait(2)
-            elseif status and status.Unlocked ~= true and repairRemote and UfoPipePuzzle then
-                updateStatusLog("UFO: Solving Pipe Puzzle")
-                local okBegin, session = pcall(repairRemote.InvokeServer, repairRemote, "Begin")
-                if okBegin and type(session) == "table" and session.Seed then
-                    local okGen, grid = pcall(UfoPipePuzzle.Generate, session.Seed)
-                    if okGen and type(grid) == "table" then
-                        local size = tonumber(UfoPipePuzzle.Size) or 5
-                        local pRow = tonumber(UfoPipePuzzle.PowerRow) or 2
-                        local tRow = tonumber(UfoPipePuzzle.TrackerRow) or 4
-                        local rotations = solveUfoPipes(grid, size, pRow, tRow)
-                        if rotations then
-                            task.wait(1.5)
-                            pcall(repairRemote.InvokeServer, repairRemote, "Finish", {Id = session.Id, Rotations = rotations})
-                            updateStatusLog("UFO: Puzzle Solved & Repaired!")
-                        end
-                    end
-                end
-                task.wait(2)
+        elseif _pc == 16 then
+            _pc = 38
+        elseif _pc == 17 then
+            _pc = 85
+        elseif _pc == 19 then
+            v3 = 2
+            if (v3 <= 1) then
+                _pc = 21
             else
-                task.wait(2)
+                _pc = 29
             end
-        end
-        updateStatusLog("UFO Event Stopped")
-        isUfoEventRunning = false
-    end)
-end
-
--- ============================================================================
--- [Auto Pumpkin Moon Event (Imported from Ngao Gaming)]
--- ============================================================================
-local isPumpkinMoonRunning = false
-local function startPumpkinMoonThread()
-    if isPumpkinMoonRunning then return end
-    isPumpkinMoonRunning = true
-    task.spawn(function()
-        updateStatusLog("Pumpkin Moon Started")
-        while State.pumpkinMoon and globalEnv.__SaeAf == State do
-            local hrp, hum = getRootAndHumanoid()
-            if not (hrp and hum) then
-                task.wait(1)
-                continue
-            end
-
-            local isEventActive = (workspace:GetAttribute("HalloweenWorldEvent") == "PumpkinMoon")
-            if not isEventActive then
-                updateStatusLog("Pumpkin Moon: Waiting for Event")
-                task.wait(2)
-                continue
-            end
-
-            local inDim = (LocalPlayer:GetAttribute("InHalloweenDimension") == true)
-            if not inDim then
-                local w = workspace:FindFirstChild("World")
-                local p = w and w:FindFirstChild("HalloweenDimensionPortal")
-                local b = p and p:FindFirstChild("Hitbox", true)
-                if b and b:IsA("BasePart") then
-                    hopToPosition(b.Position + Vector3.new(0, 2, 0), nil, false, function() return nil end)
-                    setFreezeAnimation(false)
-                end
-                task.wait(2)
-                continue
-            end
-
-            local isCarryingPumpkin = (LocalPlayer:GetAttribute("HalloweenPumpkinCarrying") == true)
-            local dim = workspace:FindFirstChild("HalloweenDimension")
-            if isCarryingPumpkin then
-                local altar = dim and dim:FindFirstChild("Altar")
-                local deposit = altar and altar:FindFirstChild("PumpkinDeposit")
-                if deposit and deposit:IsA("BasePart") then
-                    local target = deposit:FindFirstChild("Target")
-                    local center = (target and target:IsA("Attachment")) and target.WorldPosition or deposit.Position
-                    hrp.CFrame = CFrame.new(center + Vector3.new(0, 3, 0))
-                    hrp.AssemblyLinearVelocity = Vector3.zero
-                    task.wait(0.3)
-                else
-                    task.wait(1)
-                end
-            else
-                local folder = dim and dim:FindFirstChild("RunawayPumpkins", true)
-                local bestItem, bestPrompt, bestDist = nil, nil, math.huge
-                for _, item in folder and folder:GetChildren() or {} do
-                    local prompt = item:FindFirstChild("CatchPrompt", true)
-                    local part = item:IsA("BasePart") and item or item:FindFirstChildWhichIsA("BasePart")
-                    if prompt and prompt.Enabled and part then
-                        local dist = (part.Position - hrp.Position).Magnitude
-                        if dist < bestDist then
-                            bestItem, bestPrompt, bestDist = part, prompt, dist
-                        end
-                    end
-                end
-
-                if bestItem and bestPrompt then
-                    hrp.CFrame = CFrame.new(bestItem.Position + Vector3.new(0, 3, 0))
-                    hrp.AssemblyLinearVelocity = Vector3.zero
-                    pcall(fireproximityprompt, bestPrompt)
-                    task.wait(0.2)
-                else
-                    task.wait(0.5)
-                end
-            end
-            task.wait(0.1)
-        end
-        updateStatusLog("Pumpkin Moon Stopped")
-        isPumpkinMoonRunning = false
-    end)
-end
-
-if globalEnv.__SaeD then pcall(function() globalEnv.__SaeD:Destroy() end) end
-globalEnv.__SaeD = nil
-if globalEnv.__AvW then pcall(globalEnv.__AvW.Destroy, globalEnv.__AvW) end
-
-local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/TLabHub/FruitWarrior/refs/heads/main/Siesta"))()
-task.wait(0.1)
-table.clear(Library._tabs)
-
-local Icons = {
-    Logo = "rbxassetid://10734951847",
-    Home = "rbxassetid://10723407389",
-    Settings = "rbxassetid://10734950309",
-    Search = "rbxassetid://10734943674",
-    Bell = "rbxassetid://10709775704",
-    Menu = "rbxassetid://10734887784",
-    Sliders = "rbxassetid://10734963400",
-    Filter = "rbxassetid://10723375128",
-    Info = "rbxassetid://10723415903",
-    Help = "rbxassetid://10723406988",
-    ExternalLink = "rbxassetid://10723346684",
-    Sword = "rbxassetid://10734975486",
-    Swords = "rbxassetid://10734975692",
-    Axe = "rbxassetid://10709769508",
-    Crosshair = "rbxassetid://10709818534",
-    Target = "rbxassetid://10734977012",
-    Shield = "rbxassetid://10734951847",
-    ShieldAlert = "rbxassetid://10734951173",
-    ShieldCheck = "rbxassetid://10734951367",
-    Skull = "rbxassetid://10734962068",
-    Flame = "rbxassetid://10723376114",
-    Zap = "rbxassetid://10709805727",
-    Gamepad = "rbxassetid://10723395457",
-    Trophy = "rbxassetid://10747363809",
-    Crown = "rbxassetid://10709818626",
-    Award = "rbxassetid://10709769406",
-    Star = "rbxassetid://10734966248",
-    Heart = "rbxassetid://10723406885",
-    Sparkles = "rbxassetid://10734966248",
-    User = "rbxassetid://10747373176",
-    Player = "rbxassetid://10747373176",
-    Users = "rbxassetid://10747373426",
-    Backpack = "rbxassetid://10709769841",
-    Coins = "rbxassetid://10709811110",
-    DollarSign = "rbxassetid://10723343958",
-    Gift = "rbxassetid://10723396402",
-    Package = "rbxassetid://10734909540",
-    Box = "rbxassetid://10709782497",
-    Server = "rbxassetid://10734949856",
-    Activity = "rbxassetid://10709752035",
-    Clock = "rbxassetid://10709805144",
-    Gauge = "rbxassetid://10723395708",
-    Compass = "rbxassetid://10709811445",
-    MapPin = "rbxassetid://10734886004",
-    Play = "rbxassetid://10734923549",
-    Pause = "rbxassetid://10734919336",
-    Refresh = "rbxassetid://10734933222",
-    RefreshCw = "rbxassetid://10734933222",
-    RotateCcw = "rbxassetid://10734940376",
-    Power = "rbxassetid://10734930466",
-    Trash = "rbxassetid://10747362393",
-    Check = "rbxassetid://10709790644",
-    X = "rbxassetid://10747384394",
-    Close = "rbxassetid://10747384394",
-    Lock = "rbxassetid://10723434711",
-    Unlock = "rbxassetid://10747366027",
-    Folder = "rbxassetid://10723387563",
-    File = "rbxassetid://10723374641",
-    Code = "rbxassetid://10709810463",
-    Terminal = "rbxassetid://10734982144",
-    Sun = "rbxassetid://10734974297",
-    Moon = "rbxassetid://10734897102",
-    ShoppingBag = "rbxassetid://10709811110",
-    ListOrdered = "rbxassetid://10734887784",
-    Footprints = "rbxassetid://10723395708",
-    CheckCircle2 = "rbxassetid://10709790644",
-    MoonStar = "rbxassetid://10734897102",
-    CornerUpRight = "rbxassetid://10723346684",
-    Globe = "rbxassetid://10723407389",
-}
-Library.Icons = Icons
-
-local Window = Library:CreateWindow({
-    Title = "TLab Hub | Steal An Egg",
-    SubTitle = "PRO v1.0",
-    Size = UDim2.new(0, 560, 0, 360),
-    ToggleKey = Enum.KeyCode.RightControl,
-    ShowToggleButton = true,
-    SkipIntro = false
-})
-
-local HomeTab = Window:CreateHomeTab({
-    Title = "Home",
-    DiscordInvite = "https://discord.gg/tlab"
-})
-
-do
-    local originalNotify = Window.Notify
-    Window.Notify = function(self, opts)
-        opts = opts or {}
-        local title = tostring(opts.Title or "TLab Hub")
-        local text = tostring(opts.Content or opts.Text or "")
-        pcall(writeLog, `[{title}] {text}`)
-        return originalNotify(self, {
-            Title = title,
-            Content = text,
-            Duration = opts.Duration or opts.Time or 3.5,
-            Type = opts.Error and "Error" or (opts.Type or "Info")
-        })
-    end
-    local ex = identifyexecutor and select(2, pcall(identifyexecutor)) or "?"
-    local ui = game:GetService("UserInputService")
-    writeLog(`[Hub] Loaded | Place {game.PlaceVersion} | Server {game.JobId:sub(1, 8)} | {#Players:GetPlayers()} Players | {tostring(ex)} | {ui.TouchEnabled and not ui.KeyboardEnabled and "Mobile" or "PC"}`, true)
-end
-State.nt = function(n, m) Window:Notify({Title = n, Content = m, Error = true}) end
-
-local translatableElements = {}
-local function registerTranslation(enName, labelObj, isSection)
-    if enName and labelObj then
-        table.insert(translatableElements, { en = enName, label = labelObj, isSection = isSection })
-    end
-end
-
-local function bindToggle(tab, opts)
-    opts = opts or {}
-    local wrapper = { v = opts.Default == true }
-    local internalUpdating = false
-    local name = opts.Name or opts.Title or "Toggle"
-    local rawToggle = tab:CreateToggle({
-        Title = name,
-        Description = opts.Description,
-        Icon = opts.Icon,
-        Default = wrapper.v,
-        Callback = function(val)
-            wrapper.v = (val == true)
-            if not internalUpdating and opts.Callback then
-                opts.Callback(wrapper.v)
-            end
-        end
-    })
-    function wrapper:Set(val)
-        val = (val == true)
-        if wrapper.v == val then return end
-        wrapper.v = val
-        rawToggle:Set(val)
-    end
-    function wrapper:GetValue()
-        return wrapper.v
-    end
-    local frame = tab.Page and tab.Page:GetChildren()[#tab.Page:GetChildren()]
-    if frame then
-        local lbl = frame:FindFirstChild("Title")
-        if lbl then registerTranslation(name, lbl, false) end
-    end
-    return wrapper
-end
-
-local function wrapTab(tab)
-    local wrapped = {
-        _raw = tab,
-        Page = tab.Page,
-        Instance = tab.Instance,
-    }
-
-    function wrapped:Section(opts)
-        local title = type(opts) == "table" and (opts.Name or opts.Title or opts[1] or "") or tostring(opts or "")
-        local sec = tab:CreateSection(title)
-        local frame = tab.Page:GetChildren()[#tab.Page:GetChildren()]
-        if frame then
-            for _, c in ipairs(frame:GetChildren()) do
-                if c:IsA("TextLabel") and c.Text ~= "◈" then
-                    registerTranslation(title, c, true)
-                    break
-                end
-            end
-        end
-        return sec
-    end
-    wrapped.CreateSection = wrapped.Section
-    wrapped.AddSection = wrapped.Section
-
-    function wrapped:Button(opts)
-        opts = opts or {}
-        local name = opts.Name or opts.Title or opts.Text or "Button"
-        opts.Title = name
-        local btn = tab:CreateButton(opts)
-        local frame = tab.Page:GetChildren()[#tab.Page:GetChildren()]
-        if frame then
-            local lbl = frame:FindFirstChild("Title")
-            if lbl then registerTranslation(name, lbl, false) end
-        end
-        return btn
-    end
-    wrapped.CreateButton = wrapped.Button
-    wrapped.AddButton = wrapped.Button
-
-    function wrapped:Toggle(opts)
-        return bindToggle(self._raw or tab, opts)
-    end
-    wrapped.CreateToggle = wrapped.Toggle
-    wrapped.AddToggle = wrapped.Toggle
-
-    function wrapped:Slider(opts)
-        opts = opts or {}
-        local name = opts.Name or opts.Title or opts.Text or "Slider"
-        opts.Title = name
-        opts.Min = opts.Min or opts.Minimum or 0
-        opts.Max = opts.Max or opts.Maximum or 100
-        opts.Increment = opts.Step or opts.Increment or 1
-        local defaultVal = opts.Default or opts.Min
-        local userCallback = opts.Callback
-        local sObj
-        opts.Callback = function(val)
-            if sObj then sObj.v = val end
-            if userCallback then userCallback(val) end
-        end
-        sObj = tab:CreateSlider(opts)
-        sObj.v = defaultVal
-        local rawSet = sObj.Set
-        sObj.Set = function(self, val)
-            sObj.v = val
-            if rawSet then rawSet(self, val) end
-        end
-        local frame = tab.Page:GetChildren()[#tab.Page:GetChildren()]
-        if frame then
-            local lbl = frame:FindFirstChild("Title")
-            if lbl then registerTranslation(name, lbl, false) end
-        end
-        return sObj
-    end
-    wrapped.CreateSlider = wrapped.Slider
-    wrapped.AddSlider = wrapped.Slider
-
-    function wrapped:Dropdown(opts)
-        opts = opts or {}
-        local name = opts.Name or opts.Title or opts.Text or "Dropdown"
-        opts.Title = name
-        opts.Values = opts.Options or opts.Values or {}
-        local dObj
-        if opts.Multi or opts.MultiSelect then
-            dObj = tab:CreateMultiDropdown(opts)
-        else
-            dObj = tab:CreateDropdown(opts)
-        end
-        local frame = tab.Page:GetChildren()[#tab.Page:GetChildren()]
-        if frame then
-            local lbl = frame:FindFirstChild("Title")
-            if lbl then registerTranslation(name, lbl, false) end
-        end
-        return dObj
-    end
-    wrapped.CreateDropdown = wrapped.Dropdown
-    wrapped.AddDropdown = wrapped.Dropdown
-
-    function wrapped:Label(opts)
-        opts = opts or {}
-        local titleText = opts.Title or opts.Text or ""
-        local contentText = opts.Content or (opts.Title and opts.Text) or ""
-        local iconKey = opts.Icon
-        local p = tab:CreateParagraph({
-            Title = titleText,
-            Content = contentText
-        })
-        local frame = tab.Page and tab.Page:GetChildren()[#tab.Page:GetChildren()]
-        if frame and iconKey and Library.Icons then
-            local clean = tostring(iconKey):gsub("[-_ %s]", ""):lower()
-            local asset = Library.Icons[iconKey]
-            if not asset then
-                for k, v in pairs(Library.Icons) do
-                    if k:lower() == clean then asset = v break end
-                end
-            end
-            if asset then
-                local PPad = frame:FindFirstChildOfClass("UIPadding")
-                if PPad then PPad.PaddingLeft = UDim.new(0, 36) end
-                local badge = Instance.new("Frame")
-                badge.Name = "IconBadge"
-                badge.Size = UDim2.new(0, 20, 0, 20)
-                badge.Position = UDim2.new(0, 8, 0, 8)
-                badge.BackgroundColor3 = Color3.fromRGB(15, 20, 30)
-                badge.BorderSizePixel = 0
-                badge.Parent = frame
-                local cr = Instance.new("UICorner")
-                cr.CornerRadius = UDim.new(0, 4)
-                cr.Parent = badge
-                local st = Instance.new("UIStroke")
-                st.Color = Color3.fromRGB(30, 45, 65)
-                st.Thickness = 0.8
-                st.Parent = badge
-                local img = Instance.new("ImageLabel")
-                img.Size = UDim2.new(0, 12, 0, 12)
-                img.AnchorPoint = Vector2.new(0.5, 0.5)
-                img.Position = UDim2.new(0.5, 0, 0.5, 0)
-                img.BackgroundTransparency = 1
-                img.Image = asset
-                img.ImageColor3 = Color3.fromRGB(0, 230, 255)
-                img.Parent = badge
-            end
-        end
-        local lObj = {
-            _p = p,
-            Set = function(_, t)
-                p:SetTitle(tostring(t))
-            end,
-            SetText = function(_, t)
-                p:SetTitle(tostring(t))
-            end,
-            SetContent = function(_, c)
-                p:SetContent(tostring(c))
-            end
-        }
-        return lObj
-    end
-    wrapped.CreateLabel = wrapped.Label
-
-    return wrapped
-end
-
-local W = Window
-W.Tab = function(self, opts)
-    local name = type(opts) == "table" and (opts.Name or opts.Title or opts[1]) or tostring(opts)
-    local icon = type(opts) == "table" and (opts.Icon or opts[2]) or "Gamepad"
-    local iconMap = {
-        ["egg"] = "Gamepad",
-        ["calendar-star"] = "Flame",
-        ["four-squares-grid"] = "Sliders",
-        ["person-teleport"] = "Compass",
-        ["gear"] = "Settings",
-    }
-    icon = iconMap[icon] or icon
-    local rawTab = Window:CreateTab({ Title = name, Icon = icon })
-    return wrapTab(rawTab)
-end
-
-local pg = W:Tab({Name = "General", Icon = "egg"})
-local function getSortedRarityList()
-    local m, o = {}, {}
-    for _, a in pairs(AssetDirectory) do
-        local r = type(a) == "table" and a.Rarity
-        if type(r) == "table" and type(r._id) == "string" and not m[r._id] then
-            m[r._id] = true
-            o[#o + 1] = r
-        end
-    end
-    table.sort(o, function(x, y) return (tonumber(x.Rank) or 0) < (tonumber(y.Rank) or 0) end)
-    local n = {}
-    for _, r in o do n[#n + 1] = r._id end
-    return n
-end
-
-local function rs2(v)
-    local t = {}
-    for _, x in v or {} do t[x] = true end
-    return t
-end
-
-local function an()
-    local w = workspace:FindFirstChild("World") or workspace:FindFirstChild("__OBJECTS")
-    local a = w and w:FindFirstChild("Areas")
-    local g = a and a:FindFirstChild("GuardAreas")
-    local o = {}
-    for _, z in g and g:GetChildren() or {} do
-        local b = z:FindFirstChild("Bounds")
-        if b and b:IsA("BasePart") then o[#o + 1] = {z.Name, b.Position.X - b.Size.X / 2} end
-    end
-    table.sort(o, function(x, y) return x[2] < y[2] end)
-    local n = {}
-    for _, v in o do n[#n + 1] = v[1] end
-    return n
-end
-
-local ra = getSortedRarityList()
-pg:Section({Name = "Farm"})
-local xe, xa
-xa = pg:Dropdown({
-    Name = "Select Area",
-    Icon = "MapPin",
-    Options = an(),
-    Multi = true,
-    Default = {},
-    Flag = "ar",
-    Callback = function(v)
-        State.az = rs2(v)
-    end
-})
-xe = pg:Dropdown({
-    Name = "Select Egg",
-    Icon = "Sparkles",
-    Options = ra,
-    Multi = true,
-    Default = {},
-    Flag = "mr",
-    Callback = function(v)
-        State.mr = rs2(v)
-    end
-})
-State.ui.ae = pg:Toggle({
-    Name = "Auto Steal Egg",
-    Icon = "Target",
-    Description = "Auto fly & steal highest rarity eggs from field",
-    Default = false,
-    Flag = "ae",
-    Callback = function(v)
-        local x = rawget(State.ui, "ahd")
-        if v and x and x.v then x:Set(false) end
-        if v then State.Start() else State.Stop() end
-    end
-})
-local xp = pg:Toggle({
-    Name = "Auto Place Egg",
-    Icon = "Package",
-    Description = "Auto deposit eggs from inventory into open nests",
-    Default = true,
-    Flag = "ape",
-    Callback = function(v) State.ap = v == true end
-})
-State.ap = xp.v == true
-local xh = pg:Toggle({
-    Name = "Auto Hatch Egg",
-    Icon = "Sparkles",
-    Description = "Auto hatch ready incubated eggs in base nests",
-    Default = true,
-    Flag = "ahe",
-    Callback = function(v) State.ah = v == true end
-})
-State.ah = xh.v == true
-pg:Toggle({
-    Name = "Pet Index",
-    Icon = "Star",
-    Description = "Prioritize uncollected eggs for index unlock",
-    Default = false,
-    Flag = "pix",
-    Callback = function(v) State.pi = v == true end
-})
-pg:Button({
-    Name = "Leave Treadmill",
-    Icon = "Power",
-    Description = "Instantly exit treadmill machine",
-    Callback = function()
-        local ok, wy = false, "Treadmill Failed: Not Mounted"
-        if State.bt or getActiveTreadmillModel() then ok, wy = leaveTreadmill() end
-        updateStatusLog(ok and "Treadmill Left" or tostring(wy))
-        W:Notify({Title = "Leave Treadmill", Text = ok and "Treadmill Left" or tostring(wy), Error = not ok})
-    end
-})
-
-pg:Section({Name = "Pet"})
-pg:Dropdown({
-    Name = "Sell Pet Rarity",
-    Icon = "Coins",
-    Options = ra,
-    Multi = true,
-    Default = {},
-    Flag = "spr",
-    Callback = function(v) State.sp = rs2(v) end
-})
-pg:Toggle({
-    Name = "Auto Sell Pet",
-    Icon = "Flame",
-    Description = "Auto sell hatched pets matching selected rarities",
-    Default = false,
-    Flag = "asp",
-    Callback = function(v) State.ps = (v == true) if State.ps then startAutoSellThread() end end
-})
-
-pg:Section({Name = "Egg"})
-pg:Dropdown({
-    Name = "Sell Egg Rarity",
-    Icon = "Coins",
-    Options = ra,
-    Multi = true,
-    Default = {},
-    Flag = "ser",
-    Callback = function(v) State.se = rs2(v) end
-})
-pg:Toggle({
-    Name = "Auto Sell Egg",
-    Icon = "Flame",
-    Description = "Auto sell unhatched inventory eggs matching rarities",
-    Default = false,
-    Flag = "ase",
-    Callback = function(v) State.es = (v == true) if State.es then startAutoSellThread() end end
-})
-
-local et = W:Tab({Name = "Event", Icon = "Sparkles"})
-
--- ==================== Butterfly Event ====================
-et:Section({Name = "Butterfly Event"})
-local xb = et:Label({
-    Title = bc(),
-    Text = "Auto catches highest tier butterflies & completes Wisp quests",
-    Icon = "Clock"
-})
-task.spawn(function()
-    while globalEnv.__SaeAf == State do
-        pcall(function() xb:Set(bc()) end)
-        task.wait(1)
-    end
-end)
-
-State.ui.abf = et:Toggle({
-    Name = "Auto Butterfly Bloom",
-    Icon = "Sparkles",
-    Description = "Auto catch butterflies when Bloom event begins",
-    Default = false,
-    Flag = "abf",
-    Callback = function(v)
-        local x = rawget(State.ui, "ahd")
-        if v and x and x.v then x:Set(false) end
-        State.bf = (v == true)
-        State.bi += 1
-        if State.bf then task.spawn(startAutoButterflyThread, State.bi) end
-    end
-})
-
-et:Button({
-    Name = "Teleport To Station",
-    Icon = "Compass",
-    Description = "Teleport character to Butterfly Event zone or tree",
-    Callback = function()
-        local ok, wy = bu()
-        updateStatusLog(ok and "At Station" or tostring(wy))
-        W:Notify({
-            Title = "Teleport To Station",
-            Text = ok and tostring(wy or "At Station") or tostring(wy),
-            Duration = 4,
-            Error = not ok
-        })
-    end
-})
-
-et:Button({
-    Name = "Claim Net",
-    Icon = "Package",
-    Description = "Interact with Net Stand inside tree to claim net",
-    Callback = function()
-        local ok, wy = bk()
-        W:Notify({Title = "Claim Net", Text = ok and "Net Claimed Successfully!" or tostring(wy), Error = not ok})
-    end
-})
-
--- ==================== Halloween Dimension ====================
-et:Section({Name = "Halloween Dimension"})
-
-local function checkHalloweenThread()
-    if not (State.hd or State.hm or State.hx) then return end
-    if not isKeyValid() then
-        updateStatusLog("Key Check Failed: No Valid Key")
-        return
-    end
-    for _, k in {"ae", "abf", "arl", "atx"} do
-        local x = rawget(State.ui, k)
-        if x and x.v then x:Set(false) end
-    end
-    if State.hl then return end
-    State.hg += 1
-    task.spawn(startAutoHalloweenThread, State.hg)
-end
-
-State.ui.ahd_steal = et:Toggle({
-    Name = "Auto Steal Halloween Eggs",
-    Icon = "Target",
-    Description = "Auto steal & deliver eggs from Halloween Dimension",
-    Default = false,
-    Flag = "ahd_steal",
-    Callback = function(v)
-        State.hd = (v == true)
-        checkHalloweenThread()
-    end
-})
-
-State.ui.ahd_farm = et:Toggle({
-    Name = "Auto Farm Monsters",
-    Icon = "Sword",
-    Description = "Auto attack Halloween monsters (Candy Corn, Bat, Scarecrow, Golem, Phantom)",
-    Default = false,
-    Flag = "ahd_farm",
-    Callback = function(v)
-        State.hm = (v == true)
-        checkHalloweenThread()
-    end
-})
-
-et:Button({
-    Name = "Enter Halloween Portal",
-    Icon = "Sparkles",
-    Description = "Teleport through portal into Halloween Dimension",
-    Callback = function()
-        local w = workspace:FindFirstChild("World")
-        local p = w and w:FindFirstChild("HalloweenDimensionPortal")
-        local b = p and p:FindFirstChild("Hitbox", true)
-        if not (b and b:IsA("BasePart")) then
-            W:Notify({Title = "Halloween Portal", Text = "Portal not found in Workspace", Error = true})
+        elseif _pc == 21 then
+            _pc = 1
+        elseif _pc == 29 then
+            _pc = 48
+        elseif _pc == 30 then
             return
-        end
-        local ok, wy = hopToPosition(b.Position + Vector3.new(0, 2, 0), nil, false, function() return nil end)
-        setFreezeAnimation(false)
-        W:Notify({Title = "Halloween Portal", Text = ok and "Teleported to Portal!" or tostring(wy), Error = not ok})
-    end
-})
-
-et:Button({
-    Name = "Exit To Home Base",
-    Icon = "Home",
-    Description = "Return from Halloween Dimension to main lobby",
-    Callback = function()
-        local m = workspace:FindFirstChild("HalloweenDimension")
-        local pp = m and m:FindFirstChild("PortalHome", true)
-        pp = pp and pp:FindFirstChild("Portal", true)
-        if not (pp and pp:IsA("BasePart")) then
-            W:Notify({Title = "Exit Portal", Text = "Exit Portal not found (Must be inside dimension)", Error = true})
-            return
-        end
-        local ok, wy = hopToPosition(pp.Position + Vector3.new(0, 2, 0), nil, false, function() return nil end)
-        setFreezeAnimation(false)
-        W:Notify({Title = "Exit Portal", Text = ok and "Teleported to Exit!" or tostring(wy), Error = not ok})
-    end
-})
-
-et:Button({
-    Name = "Buy Halloween Egg",
-    Icon = "Coins",
-    Description = "Purchase an egg at Halloween Shop (2,250 Tokens)",
-    Callback = function()
-        local ok, a, b = pcall(RemotesModule.HalloweenDimension.AskBuyEgg.InvokeServer, RemotesModule.HalloweenDimension.AskBuyEgg)
-        local msg = ok and (a and "Bought Halloween Egg!" or tostring(b or "Purchase Denied")) or tostring(a)
-        W:Notify({Title = "Buy Halloween Egg", Text = msg, Error = not (ok and a)})
-    end
-})
-
-State.ui.apm = et:Toggle({
-    Name = "Auto Pumpkin Moon",
-    Icon = "MoonStar",
-    Description = "Auto collect runaway pumpkins & deposit at Altar during Pumpkin Moon event",
-    Default = false,
-    Flag = "apm",
-    Callback = function(v)
-        State.pumpkinMoon = (v == true)
-        if State.pumpkinMoon then startPumpkinMoonThread() end
-    end
-})
-
--- ==================== Ghost Train ====================
-et:Section({Name = "Ghost Train"})
-
-State.ui.ahd_train = et:Toggle({
-    Name = "Auto Phantom Express",
-    Icon = "Award",
-    Description = "Auto board ghost train when arriving at the station",
-    Default = false,
-    Flag = "ahd_train",
-    Callback = function(v)
-        State.hx = (v == true)
-        checkHalloweenThread()
-    end
-})
-
-et:Button({
-    Name = "Board Ghost Train",
-    Icon = "CornerUpRight",
-    Description = "Board the ghost train immediately if at station",
-    Callback = function()
-        local ok, r1, r2 = pcall(RemotesModule.TrainEvent.Action.InvokeServer, RemotesModule.TrainEvent.Action, "Board")
-        local msg = ok and (r1 and "Boarded Ghost Train!" or tostring(r2 or "Board Denied")) or tostring(r1)
-        W:Notify({Title = "Ghost Train", Text = msg, Error = not (ok and r1)})
-    end
-})
-
-et:Toggle({
-    Name = "Train Candy Suction",
-    Icon = "RefreshCw",
-    Description = "Activate vacuum suction for floating event candies",
-    Default = false,
-    Flag = "tcs",
-    Callback = function(v)
-        pcall(function() RemotesModule.TrainEvent.Suction:FireServer(v == true) end)
-    end
-})
-
-et:Toggle({
-    Name = "Auto Ghost Boss Suction",
-    Icon = "Crosshair",
-    Description = "Auto aim vacuum suction at Ghost Boss when it spawns in Town",
-    Default = false,
-    Flag = "agb",
-    Callback = function(v)
-        State.autoGhostBoss = (v == true)
-        if State.autoGhostBoss then startGhostBossThread() end
-    end
-})
-
-et:Button({
-    Name = "Trade Souls",
-    Icon = "Coins",
-    Description = "Exchange collected souls for rewards at Soul Shop",
-    Callback = function()
-        local r = getGameRemote("RF/TrainEvent/Action") or (RemotesModule.TrainEvent and RemotesModule.TrainEvent.Action)
-        if r then
-            local ok, res1, res2 = pcall(r.InvokeServer, r, "Trade")
-            local msg = ok and (res1 and "Souls Traded Successfully!" or tostring(res2 or "Trade Denied")) or tostring(res1)
-            W:Notify({Title = "Trade Souls", Text = msg, Error = not (ok and res1)})
-        else
-            W:Notify({Title = "Trade Souls", Text = "Trade Remote Not Found", Error = true})
-        end
-    end
-})
-
--- ==================== Minigames ====================
-et:Section({Name = "Minigames"})
-
-local function hz3(v)
-    local x = rawget(State.ui, "ahd_steal") or rawget(State.ui, "ahd_farm") or rawget(State.ui, "ahd_train")
-    if v and x and x.v then x:Set(false) end
-end
-
-State.ui.arl = et:Toggle({
-    Name = "Auto Red Light Green Light",
-    Icon = "Activity",
-    Description = "Auto complete Squid Game style minigame safely",
-    Default = false,
-    Flag = "arl",
-    Callback = function(v)
-        hz3(v)
-        State.gx = (v == true)
-        State.gg += 1
-        if State.gx then task.spawn(startAutoMinigameThread, State.gg, lc) end
-    end
-})
-
-State.ui.atx = et:Toggle({
-    Name = "Auto T-Rex Run",
-    Icon = "Gamepad",
-    Description = "Auto run & dodge obstacles in T-Rex temple run",
-    Default = false,
-    Flag = "atx",
-    Callback = function(v)
-        hz3(v)
-        State.tq = (v == true)
-        State.th += 1
-        if State.tq then task.spawn(startAutoMinigameThread, State.th, tc2) end
-    end
-})
-
--- ==================== The Hollow Boss Race ====================
-et:Section({Name = "The Hollow"})
-
-State.ui.arh = et:Toggle({
-    Name = "Auto Race The Hollow",
-    Icon = "Flame",
-    Description = "Auto enter race, follow track spline, grab powerups, auto finish & claim badge prizes",
-    Default = false,
-    Flag = "arh",
-    Callback = function(v)
-        hz3(v)
-        State.isHollowOn = (v == true)
-        if State.isHollowOn then startHollowRaceThread() end
-    end
-})
-
--- ==================== UFO Sighting ====================
-et:Section({Name = "UFO Sighting"})
-
-State.ui.aufo = et:Toggle({
-    Name = "Auto UFO Event",
-    Icon = "Activity",
-    Description = "Auto solve alien pipe puzzle, deliver requested eggs, board UFO, smash capsules & collect space rocks",
-    Default = false,
-    Flag = "aufo",
-    Callback = function(v)
-        hz3(v)
-        State.isUfoOn = (v == true)
-        if State.isUfoOn then startUfoEventThread() end
-    end
-})
-
-local sh = W:Tab({Name = "Shop", Icon = "ShoppingBag"})
-sh:Section({Name = "Auto Upgrade"})
-
-sh:Toggle({
-    Name = "Auto Upgrade Treadmill",
-    Icon = "Gauge",
-    Description = "Automatically upgrades your treadmill tier when affordable",
-    Default = false,
-    Flag = "aut",
-    Callback = function(v)
-        State.buyTreadmill = (v == true)
-        if State.buyTreadmill or State.buyTrail or State.buyPen then startAutoShopThread() end
-    end
-})
-
-sh:Toggle({
-    Name = "Auto Upgrade Trail",
-    Icon = "Zap",
-    Description = "Automatically purchases trails and equips the fastest one",
-    Default = false,
-    Flag = "aur",
-    Callback = function(v)
-        State.buyTrail = (v == true)
-        if State.buyTreadmill or State.buyTrail or State.buyPen then startAutoShopThread() end
-    end
-})
-
-sh:Toggle({
-    Name = "Auto Upgrade Pen",
-    Icon = "Home",
-    Description = "Automatically expands base pen level to hold more eggs",
-    Default = false,
-    Flag = "aup",
-    Callback = function(v)
-        State.buyPen = (v == true)
-        if State.buyTreadmill or State.buyTrail or State.buyPen then startAutoShopThread() end
-    end
-})
-
-local mi = W:Tab({Name = "Misc", Icon = "four-squares-grid"})
-mi:Section({Name = "Player"})
-mi:Toggle({
-    Name = "Anti Stun",
-    Icon = "ShieldCheck",
-    Description = "Prevent ragdoll & stun status from heavy hits",
-    Default = false,
-    Flag = "ast",
-    Callback = function(v) toggleAntiStun(v == true) end
-})
-local antiTrapToggle = mi:Toggle({
-    Name = "Anti Trap",
-    Icon = "Shield",
-    Description = "Disable touch traps and bear traps in enemy bases",
-    Default = false,
-    Flag = "atr",
-    Callback = function(v) toggleAntiTrap(v == true) end
-})
-
-local tp2 = W:Tab({Name = "Teleport", Icon = "person-teleport"})
-tp2:Section({Name = "Server"})
-for _, z in {{"Hop Server", false}, {"Hop Low Server", true}} do
-    tp2:Button({Name = z[1], Callback = function()
-        if State.hq then
-            W:Notify({Title = z[1], Text = "Already Hopping"})
-            return
-        end
-        State.hq = true
-        W:Notify({Title = z[1], Text = "Hopping"})
-        task.spawn(function()
-            local ok, wy = hopServer(z[2])
-            State.hq = false
-            if not ok then W:Notify({Title = z[1], Text = tostring(wy), Error = true}) end
-        end)
-    end})
-end
-
-tp2:Section({Name = "Server Utilities"})
-
-tp2:Button({
-    Name = "Copy Job ID",
-    Icon = "File",
-    Description = "Copy current Roblox server Job ID to clipboard",
-    Callback = function()
-        if setclipboard then
-            setclipboard(tostring(game.JobId))
-            W:Notify({Title = "Copy Job ID", Text = "Job ID Copied to Clipboard!"})
-        else
-            W:Notify({Title = "Copy Job ID", Text = tostring(game.JobId)})
-        end
-    end
-})
-
-tp2:Button({
-    Name = "Hop Low Server",
-    Icon = "Globe",
-    Description = "Hop to public server with the lowest player count",
-    Callback = function()
-        W:Notify({Title = "Hop Low Server", Text = "Finding smallest server..."})
-        task.spawn(function()
-            local ok, wy = hopServer(true)
-            if not ok then W:Notify({Title = "Hop Low Server", Text = tostring(wy), Error = true}) end
-        end)
-    end
-})
-
-tp2:Button({
-    Name = "Join Server From Clipboard",
-    Icon = "CornerUpRight",
-    Description = "Teleport into Roblox server using Job ID copied in clipboard",
-    Callback = function()
-        local clip = getclipboard and getclipboard() or ""
-        local jobId = clip:match("[%w%-]+")
-        if jobId and #jobId > 15 then
-            W:Notify({Title = "Join Server", Text = "Teleporting to: " .. jobId})
-            local ts = game:GetService("TeleportService")
-            ts:TeleportToPlaceInstance(game.PlaceId, jobId, LocalPlayer)
-        else
-            W:Notify({Title = "Join Server", Text = "Clipboard does not contain a valid Job ID", Error = true})
-        end
-    end
-})
-
-tp2:Button({
-    Name = "Rejoin Current Server",
-    Icon = "RefreshCw",
-    Description = "Rejoin the current server instance immediately",
-    Callback = function()
-        local ts = game:GetService("TeleportService")
-        ts:TeleportToPlaceInstance(game.PlaceId, game.JobId, LocalPlayer)
-    end
-})
-
-local tz = W:Tab({Name = "Setting", Icon = "gear"})
-tz:Section({Name = "Game"})
-tz:Button({Name = "FPS Booster", Callback = function()
-    local ok, e = enableFpsBooster()
-    W:Notify({Title = "FPS Booster", Text = ok and "On Until Rejoin" or e, Error = not ok and e ~= "Already On"})
-end})
-
-tz:Dropdown({
-    Name = "Select Mode",
-    Icon = "Sliders",
-    Options = {"Teleport", "Tween"},
-    Default = "Teleport",
-    Flag = "sm",
-    Callback = function(v) State.sm = v end
-})
-
-tz:Slider({
-    Name = "Hop Step Count",
-    Icon = "Sliders",
-    Min = 1,
-    Max = 6,
-    Step = 1,
-    Default = 3,
-    Flag = "hsc",
-    Callback = function(v) State.hsc = v end
-})
-
-tz:Toggle({
-    Name = "Rejoin on Kick",
-    Icon = "RotateCcw",
-    Description = "Automatically reconnect to server if kicked or disconnected",
-    Default = false,
-    Flag = "rok",
-    Callback = function(v)
-        State.rok = (v == true)
-        if State.rokCn then
-            State.rokCn:Disconnect()
-            State.rokCn = nil
-        end
-        if State.rok then
-            local gs = game:GetService("GuiService")
-            local ts = game:GetService("TeleportService")
-            State.rokCn = gs.ErrorMessageChanged:Connect(function()
-                task.wait(5)
-                ts:TeleportToPlaceInstance(game.PlaceId, game.JobId, LocalPlayer)
-            end)
-        end
-    end
-})
-
-tz:Section({Name = "Support"})
-
-tz:Button({
-    Name = "Export Debug Log",
-    Icon = "File",
-    Description = "Copy runtime state & recent error logs to clipboard",
-    Callback = function()
-        local info = getDebugStateString and getDebugStateString() or "No State Info"
-        if setclipboard then
-            setclipboard(info)
-            W:Notify({Title = "Debug Log", Text = "Copied State to Clipboard!"})
-        else
-            W:Notify({Title = "Debug Log", Text = info})
-        end
-    end
-})
-local lgv, lgd = false, {
-    ["Select Area"] = "Chọn Khu Vực",
-    ["Select Egg"] = "Chọn Trứng",
-    ["Auto Steal Egg"] = "Tự Động Trộm Trứng",
-    ["Auto Place Egg"] = "Tự Động Đặt Trứng",
-    ["Auto Hatch Egg"] = "Tự Động Ấp Trứng",
-    ["Pet Index"] = "Sưu Tầm Pet",
-    ["Leave Treadmill"] = "Rời Máy Chạy Bộ",
-    ["Sell Pet Rarity"] = "Độ Hiếm Pet Cần Bán",
-    ["Auto Sell Pet"] = "Tự Động Bán Pet",
-    ["Sell Egg Rarity"] = "Độ Hiếm Trứng Cần Bán",
-    ["Auto Sell Egg"] = "Tự Động Bán Trứng",
-    ["Butterfly Event"] = "Sự Kiện Bướm",
-    ["Auto Butterfly Bloom"] = "Tự Động Bắt Bướm",
-    ["Teleport To Station"] = "Dịch Chuyển Tới Trạm / Cây",
-    ["Claim Net"] = "Nhận Vợt Bắt Bướm",
-    ["Halloween Dimension"] = "Thế Giới Halloween",
-    ["Auto Steal Halloween Eggs"] = "Tự Động Cướp Trứng Halloween",
-    ["Auto Farm Monsters"] = "Tự Động Đánh Quái Halloween",
-    ["Enter Halloween Portal"] = "Vào Cổng Halloween",
-    ["Exit To Home Base"] = "Về Căn Cứ Sảnh Chính",
-    ["Buy Halloween Egg"] = "Mua Trứng Halloween",
-    ["Ghost Train"] = "Tàu Ma Ghost Train",
-    ["Auto Phantom Express"] = "Tự Động Lên Tàu Ma",
-    ["Board Ghost Train"] = "Lên Tàu Ma Ghost Train",
-    ["Train Candy Suction"] = "Hút Kẹo & Hồn Tàu Ma",
-    ["Minigames"] = "Trò Chơi Sự Kiện",
-    ["Auto Red Light Green Light"] = "Tự Động Đèn Xanh Đèn Đỏ",
-    ["Auto T-Rex Run"] = "Tự Động Chạy T-Rex",
-    ["Anti Stun"] = "Chống Choáng",
-    ["Anti Trap"] = "Chống Bẫy",
-    ["Hop Server"] = "Đổi Server",
-    ["Hop Low Server"] = "Đổi Server Ít Người",
-    ["FPS Booster"] = "Tăng FPS",
-    ["Select Language"] = "Chọn Ngôn Ngữ",
-    ["Steal Hop Distance"] = "Steal: Khoảng Nhảy",
-    ["Steal Drop Wait"] = "Steal: Chờ Drop",
-    ["Steal Drop Every (Zones)"] = "Steal: Drop Mỗi (Khu)",
-    ["Halloween Hop Distance"] = "Halloween: Khoảng Nhảy",
-    ["Halloween Drop Wait"] = "Halloween: Chờ Drop",
-    ["Halloween Drop Every (Studs)"] = "Halloween: Drop Mỗi (Stud)",
-    ["Default Setting"] = "Cài Đặt Mặc Định",
-    ["Farm"] = "Nông Trại",
-    ["Pet"] = "Thú Cưng",
-    ["Egg"] = "Trứng",
-    ["Player"] = "Người Chơi",
-    ["Server"] = "Máy Chủ",
-    ["Game"] = "Trò Chơi",
-    ["Setting"] = "Cài Đặt",
-    ["Language"] = "Ngôn Ngữ",
-    ["Auto fly & steal highest rarity eggs from field"] = "Tự động bay trộm trứng hiếm nhất trên sân",
-    ["Auto deposit eggs from inventory into open nests"] = "Tự động gửi trứng từ túi đồ vào tổ ấp",
-    ["Auto hatch ready incubated eggs in base nests"] = "Tự động ấp các quả trứng đã chín trong tổ",
-    ["Prioritize uncollected eggs for index unlock"] = "Ưu tiên nhặt trứng chưa có để mở khóa bộ sưu tập",
-    ["Instantly exit treadmill machine"] = "Thoát máy chạy bộ ngay lập tức",
-    ["Auto sell hatched pets matching selected rarities"] = "Tự động bán pet đã nở theo độ hiếm đã chọn",
-    ["Auto sell unhatched inventory eggs matching rarities"] = "Tự động bán trứng chưa nở trong túi theo độ hiếm",
-    ["Auto catch butterflies & complete Wisp quests"] = "Tự động bắt bướm và hoàn thành nhiệm vụ Wisp",
-    ["Auto catch butterflies when Bloom event begins"] = "Tự động bắt bướm khi sự kiện bắt đầu",
-    ["Teleport character to Butterfly Event zone or tree"] = "Dịch chuyển nhân vật đến khu sự kiện bướm hoặc cây thần",
-    ["Interact with Net Stand inside tree to claim net"] = "Tương tác với giá để nhận vợt bắt bướm bên trong cây",
-    ["Auto steal & deliver eggs from Halloween Dimension"] = "Tự động cướp và nộp trứng từ thế giới Halloween",
-    ["Auto attack Halloween monsters (Candy Corn, Bat, Scarecrow, Golem, Phantom)"] = "Tự động đánh quái vật Halloween",
-    ["Teleport through portal into Halloween Dimension"] = "Dịch chuyển qua cổng vào thế giới ma Halloween",
-    ["Return from Halloween Dimension to main lobby"] = "Rời thế giới ma quay trở về sảnh chính",
-    ["Purchase an egg at Halloween Shop (2,250 Tokens)"] = "Mua ngay 1 quả trứng ma tại quầy (2.250 Tokens)",
-    ["Auto board ghost train when arriving at the station"] = "Tự động lên tàu ma khi tàu cập bến tại ga",
-    ["Board the ghost train immediately if at station"] = "Nhảy lên tàu ma ngay lập tức nếu đang ở ga",
-    ["Activate vacuum suction for floating event candies"] = "Bật lực hút tự động gom kẹo và linh hồn bay quanh tàu",
-    ["Auto complete Squid Game style minigame safely"] = "Tự động vượt qua minigame đèn xanh đèn đỏ an toàn",
-    ["Auto run & dodge obstacles in T-Rex temple run"] = "Tự động chạy và né chướng ngại vật trong đền T-Rex",
-    ["Prevent ragdoll & stun status from heavy hits"] = "Ngăn chặn trạng thái choáng và ngã ngửa khi bị đánh",
-    ["Disable touch traps and bear traps in enemy bases"] = "Vô hiệu hóa bẫy chạm và bẫy gấu trong căn cứ địch",
-    ["Teleport to another random public server"] = "Chuyển sang một máy chủ công khai ngẫu nhiên khác",
-    ["Teleport to a low-player server for safer farming"] = "Chuyển sang server ít người để farm an toàn hơn",
-    ["Optimize 3D rendering, remove particles & boost FPS"] = "Tối ưu hóa hình ảnh 3D, xóa hạt hiệu ứng để tăng FPS",
-    ["Auto Ghost Boss Suction"] = "Tự Động Hút Trùm Ma Ghost Boss",
-    ["Auto aim vacuum suction at Ghost Boss when it spawns in Town"] = "Tự động hướng lực hút chân không vào Trùm Ma khi xuất hiện ở Thị Trấn",
-    ["Trade Souls"] = "Đổi Linh Hồn Soul Shop",
-    ["Exchange collected souls for rewards at Soul Shop"] = "Đổi linh hồn đã tích lũy lấy phần thưởng tại cửa hàng Soul Shop",
-    ["The Hollow"] = "Đua Trùm The Hollow",
-    ["Auto Race The Hollow"] = "Tự Động Đua The Hollow",
-    ["Auto enter race, follow track spline, grab powerups, auto finish & claim badge prizes"] = "Tự động vào đua, lướt theo đường ray spline, nhặt tăng tốc và nhận thưởng huy hiệu",
-    ["UFO Sighting"] = "Sự Kiện UFO Ngoài Hành Tinh",
-    ["Auto UFO Event"] = "Tự Động Sự Kiện UFO",
-    ["Auto solve alien pipe puzzle, deliver requested eggs, board UFO, smash capsules & collect space rocks"] = "Tự động giải câu đố ống nước, giao trứng, lên UFO, đập vỡ khoang kén và nhặt đá vũ trụ",
-    ["Shop"] = "Cửa Hàng",
-    ["Auto Upgrade"] = "Tự Động Nâng Cấp",
-    ["Auto Upgrade Treadmill"] = "Tự Nâng Cấp Máy Chạy",
-    ["Automatically upgrades your treadmill tier when affordable"] = "Tự động nâng cấp cấp độ máy chạy bộ khi đủ tiền",
-    ["Auto Upgrade Trail"] = "Tự Nâng Cấp Vệt Sáng",
-    ["Automatically purchases trails and equips the fastest one"] = "Tự động mua vệt sáng rẻ nhất và tự trang bị vệt sáng chạy nhanh nhất",
-    ["Auto Upgrade Pen"] = "Tự Nâng Cấp Chuồng Trứng",
-    ["Automatically expands base pen level to hold more eggs"] = "Tự động nâng cấp chuồng trứng để chứa thêm nhiều trứng hơn",
-    ["Server Utilities"] = "Tiện Ích Máy Chủ",
-    ["Copy Job ID"] = "Sao Chép Job ID",
-    ["Copy current Roblox server Job ID to clipboard"] = "Sao chép mã định danh Job ID máy chủ hiện tại vào bộ nhớ tạm",
-    ["Hop Low Server"] = "Đổi Sang Server Vắng",
-    ["Hop to public server with the lowest player count"] = "Chuyển sang máy chủ công khai có ít người chơi nhất",
-    ["Rejoin Current Server"] = "Vào Lại Server Này",
-    ["Rejoin the current server instance immediately"] = "Kết nối lại ngay lập tức vào máy chủ hiện tại",
-    ["Auto Pumpkin Moon"] = "Tự Động Trăng Bí Ngô (Pumpkin Moon)",
-    ["Auto collect runaway pumpkins & deposit at Altar during Pumpkin Moon event"] = "Tự động nhặt bí ngô bỏ chạy và nộp vào Tế Đàn khi diễn ra sự kiện Pumpkin Moon",
-    ["Join Server From Clipboard"] = "Vào Server Từ Clipboard",
-    ["Teleport into Roblox server using Job ID copied in clipboard"] = "Chuyển vào server Roblox bằng mã Job ID đã sao chép",
-    ["Select Mode"] = "Chế Độ Di Chuyển",
-    ["Hop Step Count"] = "Số Điểm Dừng Trung Gian (Tween)",
-    ["Rejoin on Kick"] = "Tự Vào Lại Khi Bị Mất Kết Nối",
-    ["Automatically reconnect to server if kicked or disconnected"] = "Tự động kết nối lại vào máy chủ sau 5 giây nếu bị văng hoặc mất kết nối",
-    ["Support"] = "Hỗ Trợ & Báo Lỗi",
-    ["Export Debug Log"] = "Xuất Nhật Ký Debug Ra Clipboard",
-    ["Copy runtime state & recent error logs to clipboard"] = "Sao chép toàn bộ trạng thái hoạt động và lịch sử lỗi vào bộ nhớ tạm"
-}
-local function applyLanguageTranslations()
-    for _, item in ipairs(translatableElements) do
-        if item.label and item.label.Parent then
-            local text = lgv and (lgd[item.en] or item.en) or item.en
-            if item.isSection then
-                pcall(function() item.label.Text = string.upper(text) end)
+        elseif _pc == 32 then
+            _pc = 72
+        elseif _pc == 36 then
+            _pc = 15
+        elseif _pc == 38 then
+            _pc = 17
+        elseif _pc == 41 then
+            _pc = 30
+        elseif _pc == 42 then
+            v3 = 3
+            if v3 then
+                _pc = 55
             else
-                pcall(function() item.label.Text = text end)
+                _pc = 74
             end
+        elseif _pc == 44 then
+            _pc = 70
+        elseif _pc == 46 then
+            _pc = 9
+        elseif _pc == 48 then
+            if (v3 <= 2) then
+                _pc = 49
+            else
+                _pc = 59
+            end
+        elseif _pc == 49 then
+            _pc = 46
+        elseif _pc == 50 then
+            v71 = 2
+            v72 = nil
+            v82 = 1
+            v83 = nil
+            if (v3 <= 0) then
+                _pc = 53
+            else
+                _pc = 83
+            end
+        elseif _pc == 53 then
+            _pc = 32
+        elseif _pc == 55 then
+            v66 = 5
+            v67 = nil
+            if (v3 <= 1) then
+                _pc = 57
+            else
+                _pc = 48
+            end
+        elseif _pc == 57 then
+            _pc = 44
+        elseif _pc == 58 then
+            if v3 then
+                _pc = 55
+            else
+                _pc = 74
+            end
+        elseif _pc == 59 then
+            v7 = upval_4
+            v7 = bit32.bxor(v7, 117455322)
+            upval_4 = v7
+            v3 = 0
+            v2 = 6
+            v3 = nil
+            if (v3 <= 1) then
+                _pc = 65
+            else
+                _pc = 48
+            end
+        elseif _pc == 65 then
+            _pc = 6
+        elseif _pc == 67 then
+            _pc = 85
+        elseif _pc == 69 then
+            _pc = 30
+        elseif _pc == 70 then
+            if (v3 <= 0) then
+                _pc = 71
+            else
+                _pc = 69
+            end
+        elseif _pc == 71 then
+            _pc = 67
+        elseif _pc == 72 then
+            _pc = 85
+        elseif _pc == 74 then
+            v3 = 0
+            if (v3 <= 1) then
+                _pc = 76
+            else
+                _pc = 48
+            end
+        elseif _pc == 76 then
+            _pc = 81
+        elseif _pc == 81 then
+            _pc = 50
+        elseif _pc == 83 then
+            _pc = 30
+        elseif _pc == 85 then
+            v5(1867039170, 1430681520)
+            upval_2 = nil
+            v7 = upval_3
+            v7()
+            _pc = 89
+        elseif _pc == 89 then
+            v3 = 1
+            if (v3 <= 1) then
+                _pc = 91
+            else
+                _pc = 48
+            end
+        elseif _pc == 91 then
+            _pc = 36
+        else
+            break
         end
     end
 end
-tz:Dropdown({Name = "Select Language", Options = {"Vietnamese", "English"}, Default = "English", Flag = "lg", Callback = function(v)
-    lgv = v == "Vietnamese"
-    applyLanguageTranslations()
-end})
-local sdf = {}
-for _, r in {
-    {"Steal Hop Distance", "shd", 50, 400, 1, "hs"},
-    {"Steal Drop Wait", "sdw", 0, 2, 0.05, "dw"},
-    {"Steal Drop Every (Zones)", "srz", 1, 6, 1, "rz"},
-    {"Halloween Hop Distance", "hhd", 50, 400, 1, "hk"},
-    {"Halloween Drop Wait", "hdw", 0, 2, 0.05, "hw"},
-    {"Halloween Drop Every (Studs)", "hdr", 100, 1500, 1, "hr"},
-} do
-    local k, d0 = r[6], State[r[6]]
-    local e = tz:Slider({Name = r[1], Flag = r[2], Min = r[3], Max = r[4], Step = r[5], Default = d0, Callback = function(v) State[k] = v end})
-    State[k], sdf[#sdf + 1] = e.v, {e, d0}
-end
-tz:Button({Name = "Default Setting", Callback = function()
-    for _, x in sdf do x[1]:Set(x[2]) end
-    W:Notify({Title = "Default Setting", Text = "Back To Default"})
-end})
-applyLanguageTranslations()
-State.gr = true
 
-task.spawn(function()
-    local o1, qa = pcall(require, ReplicatedStorage.Shared.Util.AssetEarnings)
-    local o2, qf = pcall(require, ReplicatedStorage.Packages.FormatNumber.Simple)
-    if not (o1 and o2) then
-        writeLog("[Egg Value] Load Failed: Missing Module")
-        return
-    end
-    local qv = {}
-    while globalEnv.__SaeAf == State do
-        local ok, wy = pcall(function()
-            local g = LocalPlayer:FindFirstChildOfClass("PlayerGui") and LocalPlayer:FindFirstChildOfClass("PlayerGui"):FindFirstChild("GrowingEggs")
-            local sf = g and g.Enabled and g:FindFirstChild("Frame") and g.Frame:FindFirstChild("ScrollingFrame")
-            if not sf then return end
-            local o3, rc = pcall(EggStateModule.ReadOwnerEggs, LocalPlayer.UserId)
-            if not o3 or type(rc) ~= "table" then return end
-            for _, r in sf:GetChildren() do
-                local e, sp = rc[r.Name], r:FindFirstChild("Spacer")
-                if type(e) ~= "table" or not sp then continue end
-                local k = `{e.AssetCategory}|{e.AssetScale}|{table.concat(e.Mutations or {}, ",")}`
-                if not qv[r.Name] or qv[r.Name].k ~= k then
-                    local o4, v = pcall(qa.MutationOnlyRatePerSecond, {Category = e.AssetCategory, Scale = e.AssetScale, Mutations = e.Mutations or {}})
-                    qv[r.Name] = {k = k, t = o4 and type(v) == "number" and v > 0 and `${qf.FormatCompact(v)}/s` or ""}
-                end
-                local l = sp:FindFirstChild("SaeV")
-                if not l then
-                    local t0 = sp:FindFirstChild("Progress") and sp.Progress:FindFirstChild("TextLabel")
-                    l = Instance.new("TextLabel")
-                    l.Name, l.BackgroundTransparency, l.Position, l.Size = "SaeV", 1, UDim2.fromScale(0.247, 0.02), UDim2.fromScale(0.587, 0.27)
-                    l.TextScaled, l.TextXAlignment, l.TextColor3 = true, Enum.TextXAlignment.Left, Color3.fromRGB(166, 255, 111)
-                    if t0 then l.FontFace = t0.FontFace end
-                    local s0 = t0 and t0:FindFirstChildOfClass("UIStroke")
-                    if s0 then s0:Clone().Parent = l end
-                    l.Parent = sp
-                end
-                l.Text = qv[r.Name].t
+local _proto_4 = function()
+    local v1, v3, v9, v10
+    local _pc = 12
+    while _pc do
+        if _pc == 1 then
+            v9 = upval_2
+            upval_1.Parent = v9
+            v3 = 1
+            if (v3 <= 0) then
+                _pc = 5
+            else
+                _pc = 10
             end
-        end)
-        if not ok then writeLog(`[Egg Value] Failed: {wy}`) end
-        task.wait(0.5)
+        elseif _pc == 5 then
+            _pc = 7
+        elseif _pc == 7 then
+            _pc = 1
+        elseif _pc == 9 then
+            _pc = 1
+        elseif _pc == 10 then
+            _pc = 27
+        elseif _pc == 11 then
+            _pc = 27
+        elseif _pc == 12 then
+            v3 = 0
+            if (not (nil == 51)) then
+                v155419947 = (v10 == 0)
+            end
+            if (not (nil == 51)) then
+                v138504453 = (v1 == 10)
+            end
+            if (not (nil == 51)) then
+                v433842979 = (v1 == 26)
+            end
+            if (v3 <= 0) then
+                _pc = 17
+            else
+                _pc = 11
+            end
+        elseif _pc == 17 then
+            _pc = 28
+        elseif _pc == 27 then
+            return
+        elseif _pc == 28 then
+            _pc = 9
+        else
+            break
+        end
     end
-end)
+end
+
+local _proto_5 = function()
+    local v1, v2, v4, v6, v9, v10, v39, v40, v48, v49, v60, v61
+    local _pc = 20
+    while _pc do
+        if _pc == 1 then
+            _pc = 76
+        elseif _pc == 2 then
+            _pc = 4
+        elseif _pc == 4 then
+            upval_2 = v4
+            v6 = upval_3
+            v6()
+            v2 = 3
+            if (v2 <= 1) then
+                _pc = 9
+            else
+                _pc = 96
+            end
+        elseif _pc == 9 then
+            _pc = 23
+        elseif _pc == 10 then
+            _pc = 77
+        elseif _pc == 12 then
+            _pc = 10
+        elseif _pc == 14 then
+            if (v2 <= 0) then
+                _pc = 15
+            else
+                _pc = 19
+            end
+        elseif _pc == 15 then
+            _pc = 25
+        elseif _pc == 16 then
+            if (v2 <= 0) then
+                _pc = 17
+            else
+                _pc = 69
+            end
+        elseif _pc == 17 then
+            _pc = 36
+        elseif _pc == 18 then
+            _pc = 96
+        elseif _pc == 19 then
+            _pc = 69
+        elseif _pc == 20 then
+            v2 = 0
+            if (v2 <= 1) then
+                _pc = 22
+            else
+                _pc = 18
+            end
+        elseif _pc == 22 then
+            _pc = 38
+        elseif _pc == 23 then
+            _pc = 16
+        elseif _pc == 25 then
+            _pc = 86
+        elseif _pc == 36 then
+            _pc = 92
+        elseif _pc == 38 then
+            _pc = 14
+        elseif _pc == 40 then
+            v4 = 339587350
+            v60 = 8
+            v61 = nil
+            v48 = 12
+            v49 = nil
+            if v2 then
+                _pc = 65
+            else
+                _pc = 51
+            end
+        elseif _pc == 44 then
+            v2 = (v6 == 317955568)
+            if v2 then
+                _pc = 46
+            else
+                _pc = 40
+            end
+        elseif _pc == 46 then
+            v2 = 1
+            _pc = 40
+        elseif _pc == 49 then
+            _pc = 77
+        elseif _pc == 51 then
+            v2 = 2
+            v4 = 339587350
+            if (v2 <= 1) then
+                _pc = 54
+            else
+                _pc = 96
+            end
+        elseif _pc == 54 then
+            _pc = 59
+        elseif _pc == 55 then
+            _pc = 49
+        elseif _pc == 57 then
+            if (v2 <= 0) then
+                _pc = 58
+            else
+                _pc = 69
+            end
+        elseif _pc == 58 then
+            _pc = 55
+        elseif _pc == 59 then
+            _pc = 57
+        elseif _pc == 61 then
+            _pc = 77
+        elseif _pc == 63 then
+            _pc = 67
+        elseif _pc == 65 then
+            if (v2 <= 1) then
+                _pc = 66
+            else
+                _pc = 96
+            end
+        elseif _pc == 66 then
+            _pc = 63
+        elseif _pc == 67 then
+            if (v2 <= 0) then
+                _pc = 68
+            else
+                _pc = 69
+            end
+        elseif _pc == 68 then
+            _pc = 61
+        elseif _pc == 69 then
+            v6 = upval_4
+            v6 = bit32.bxor(v6, -1331066133)
+            upval_4 = v6
+            v2 = 2
+            if (v2 <= 1) then
+                _pc = 74
+            else
+                _pc = 96
+            end
+        elseif _pc == 74 then
+            _pc = 94
+        elseif _pc == 76 then
+            return
+        elseif _pc == 77 then
+            v6 = a
+            v6()
+            v6 = upval_1
+            v6(1867039170, 1430681520)
+            v6 = upval_4
+            v6 = bit32.bxor(v6, 351123233)
+            v39 = 29
+            v40 = nil
+            _pc = 44
+        elseif _pc == 86 then
+            if (not (nil == 51)) then
+                v357629367 = (v1 == 90)
+            end
+            _pc = 91
+        elseif _pc == 88 then
+            v9 = 2
+            v10 = nil
+            if (v2 <= 0) then
+                _pc = 90
+            else
+                _pc = 69
+            end
+        elseif _pc == 90 then
+            _pc = 12
+        elseif _pc == 91 then
+            _pc = 77
+        elseif _pc == 92 then
+            _pc = 77
+        elseif _pc == 94 then
+            _pc = 88
+        elseif _pc == 96 then
+            if (v2 <= 2) then
+                _pc = 97
+            else
+                _pc = 1
+            end
+        elseif _pc == 97 then
+            _pc = 2
+        else
+            break
+        end
+    end
+end
+
+local _proto_6 = function()
+    local v0, v2, v4, v5, v47, v48, v88, v89
+    local _pc = 55
+    while _pc do
+        if _pc == 1 then
+            if v2 then
+                _pc = 87
+            else
+                _pc = 31
+            end
+        elseif _pc == 2 then
+            if (v0 ~= 46) then
+                _pc = 1
+            else
+                _pc = 3
+            end
+        elseif _pc == 3 then
+            if (v2 <= 1) then
+                _pc = 4
+            else
+                _pc = 43
+            end
+        elseif _pc == 4 then
+            _pc = 58
+        elseif _pc == 5 then
+            v2 = 3
+            v47 = 7
+            v48 = nil
+            if (v2 <= 1) then
+                _pc = 8
+            else
+                _pc = 43
+            end
+        elseif _pc == 8 then
+            _pc = 64
+        elseif _pc == 9 then
+            v5 = upval_4
+            v5(1867039170, 1430681520)
+            v5 = upval_7
+            v5 = bit32.bxor(v5, 442843218)
+            v2 = (v5 == 60588061)
+            _pc = 1
+        elseif _pc == 16 then
+            _pc = 70
+        elseif _pc == 19 then
+            if (v2 <= 0) then
+                _pc = 20
+            else
+                _pc = 42
+            end
+        elseif _pc == 20 then
+            _pc = 16
+        elseif _pc == 21 then
+            v5 = upval_7
+            v5 = bit32.bxor(v5, 440116237)
+            upval_7 = v5
+            v2 = 3
+            if (v2 <= 1) then
+                _pc = 26
+            else
+                _pc = 43
+            end
+        elseif _pc == 26 then
+            _pc = 98
+        elseif _pc == 31 then
+            if v2 then
+                _pc = 3
+            else
+                _pc = 5
+            end
+        elseif _pc == 32 then
+            if (v4 ~= 73) then
+                _pc = 1
+            else
+                _pc = 33
+            end
+        elseif _pc == 33 then
+            upval_5 = -199364865
+            v5 = upval_6
+            v5()
+            v2 = 1
+            v88 = 7
+            v89 = nil
+            if (v2 <= 1) then
+                _pc = 39
+            else
+                _pc = 43
+            end
+        elseif _pc == 39 then
+            _pc = 85
+        elseif _pc == 40 then
+            _pc = 21
+        elseif _pc == 42 then
+            _pc = 2
+        elseif _pc == 43 then
+            if (v2 <= 2) then
+                _pc = 44
+            else
+                _pc = 33
+            end
+        elseif _pc == 44 then
+            _pc = 66
+        elseif _pc == 48 then
+            if (v2 <= 0) then
+                _pc = 49
+            else
+                _pc = 50
+            end
+        elseif _pc == 49 then
+            _pc = 53
+        elseif _pc == 50 then
+            _pc = 2
+        elseif _pc == 51 then
+            _pc = 21
+        elseif _pc == 53 then
+            _pc = 51
+        elseif _pc == 55 then
+            v2 = 2
+            if (v2 <= 1) then
+                _pc = 57
+            else
+                _pc = 84
+            end
+        elseif _pc == 57 then
+            _pc = 68
+        elseif _pc == 58 then
+            _pc = 96
+        elseif _pc == 63 then
+            _pc = 2
+        elseif _pc == 64 then
+            _pc = 48
+        elseif _pc == 66 then
+            _pc = 76
+        elseif _pc == 68 then
+            v4 = 26
+            _pc = 32
+        elseif _pc == 70 then
+            _pc = 21
+        elseif _pc == 76 then
+            v5 = coroutine.running
+            v5 = v5()
+            upval_1 = v5
+            v5 = upval_2
+            v5(-334166473)
+            upval_3 = -2013199741
+            _pc = 9
+        elseif _pc == 84 then
+            _pc = 43
+        elseif _pc == 85 then
+            _pc = 89
+        elseif _pc == 87 then
+            v2 = 0
+            if v2 then
+                _pc = 3
+            else
+                _pc = 5
+            end
+        elseif _pc == 89 then
+            if (v2 <= 0) then
+                _pc = 90
+            else
+                _pc = 95
+            end
+        elseif _pc == 90 then
+            _pc = 93
+        elseif _pc == 91 then
+            _pc = 21
+        elseif _pc == 93 then
+            _pc = 91
+        elseif _pc == 95 then
+            _pc = 2
+        elseif _pc == 96 then
+            if (v2 <= 0) then
+                _pc = 97
+            else
+                _pc = 63
+            end
+        elseif _pc == 97 then
+            _pc = 40
+        elseif _pc == 98 then
+            _pc = 19
+        else
+            break
+        end
+    end
+end
+
+local _proto_7 = function()
+    local v21, v25, v104, v123, v293
+    local _pc = 118
+    while _pc do
+        if _pc == 118 then
+            v25 = nil
+            if not ((v123 ~= v104)) then _pc = 121 else break end
+        elseif _pc == 121 then
+            v293 = function() end
+            break
+        else
+            break
+        end
+    end
+end
+
+local _proto_8 = function()
+    local v0, v1, v2, v3, v5, v6, v8, v10, v14, v23, v24, v90, v91
+    local _pc = 49
+    while _pc do
+        if _pc == 1 then
+            _pc = 57
+        elseif _pc == 3 then
+            v23 = 4
+            v24 = nil
+            if (v5 <= 1) then
+                _pc = 5
+            else
+                _pc = 40
+            end
+        elseif _pc == 5 then
+            _pc = 15
+        elseif _pc == 6 then
+            v5 = 0
+            if (v5 <= 1) then
+                _pc = 8
+            else
+                _pc = 40
+            end
+        elseif _pc == 8 then
+            _pc = 21
+        elseif _pc == 9 then
+            if (v5 <= 0) then
+                _pc = 10
+            else
+                _pc = 11
+            end
+        elseif _pc == 10 then
+            _pc = 19
+        elseif _pc == 11 then
+            _pc = 56
+        elseif _pc == 12 then
+            v10 = bit32.bxor(v3, 484999293)
+            v5 = (v10 ~= 503125620)
+            if v5 then
+                _pc = 17
+            else
+                _pc = 23
+            end
+        elseif _pc == 15 then
+            _pc = 24
+        elseif _pc == 17 then
+            v5 = 2
+            if v5 then
+                _pc = 3
+            else
+                _pc = 6
+            end
+        elseif _pc == 19 then
+            _pc = 1
+        elseif _pc == 21 then
+            _pc = 9
+        elseif _pc == 23 then
+            if v5 then
+                _pc = 3
+            else
+                _pc = 6
+            end
+        elseif _pc == 24 then
+            if (v5 <= 0) then
+                _pc = 25
+            else
+                _pc = 27
+            end
+        elseif _pc == 25 then
+            _pc = 57
+        elseif _pc == 27 then
+            _pc = 56
+        elseif _pc == 28 then
+            v10 = upval_1
+            v10 = (v10 + 1)
+            upval_1 = v10
+            v6 = upval_2
+            v8 = upval_1
+            v0 = 27
+            v1 = nil
+            _pc = 12
+        elseif _pc == 36 then
+            _pc = 66
+        elseif _pc == 38 then
+            _pc = 92
+        elseif _pc == 40 then
+            if (v5 <= 2) then
+                _pc = 41
+            else
+                _pc = 28
+            end
+        elseif _pc == 41 then
+            _pc = 36
+        elseif _pc == 42 then
+            v90 = 3
+            v91 = nil
+            if (v5 <= 0) then
+                _pc = 44
+            else
+                _pc = 91
+            end
+        elseif _pc == 44 then
+            _pc = 38
+        elseif _pc == 45 then
+            _pc = 81
+        elseif _pc == 47 then
+            _pc = 54
+        elseif _pc == 49 then
+            v5 = 3
+            v6 = v14
+            if (v5 <= 1) then
+                _pc = 52
+            else
+                _pc = 63
+            end
+        elseif _pc == 52 then
+            _pc = 64
+        elseif _pc == 53 then
+            _pc = 57
+        elseif _pc == 54 then
+            _pc = 53
+        elseif _pc == 55 then
+            _pc = 56
+        elseif _pc == 56 then
+            return
+        elseif _pc == 57 then
+            v10 = (v2 % 256)
+            v6[v8] = v10
+            v5 = 1
+            if (v5 <= 1) then
+                _pc = 61
+            else
+                _pc = 40
+            end
+        elseif _pc == 61 then
+            _pc = 94
+        elseif _pc == 63 then
+            _pc = 40
+        elseif _pc == 64 then
+            _pc = 85
+        elseif _pc == 66 then
+            v3 = bit32.bxor(v3, -1856859332)
+            v5 = 0
+            if (v5 <= 1) then
+                _pc = 69
+            else
+                _pc = 40
+            end
+        elseif _pc == 69 then
+            _pc = 89
+        elseif _pc == 80 then
+            _pc = 56
+        elseif _pc == 81 then
+            _pc = 57
+        elseif _pc == 83 then
+            if (v5 <= 0) then
+                _pc = 84
+            else
+                _pc = 80
+            end
+        elseif _pc == 84 then
+            _pc = 45
+        elseif _pc == 85 then
+            if (not (nil == 51)) then
+                v57248896 = (v2 == 52)
+            end
+            if (not (nil == 51)) then
+                v215136649 = (v1 == 54)
+            end
+            if (v5 <= 0) then
+                _pc = 88
+            else
+                _pc = 55
+            end
+        elseif _pc == 88 then
+            _pc = 47
+        elseif _pc == 89 then
+            _pc = 83
+        elseif _pc == 91 then
+            _pc = 56
+        elseif _pc == 92 then
+            _pc = 57
+        elseif _pc == 94 then
+            _pc = 42
+        else
+            break
+        end
+    end
+end
+
+local _proto_9 = function()
+    local v2, v4, v6, v8, v10, v11, v12, v13, v14, v15, v16, v17, v18, v37, v38, v64
+    local v65
+    local _pc = 113
+    while _pc do
+        if _pc == 1 then
+            if (v2 <= 0) then
+                _pc = 2
+            else
+                _pc = 120
+            end
+        elseif _pc == 2 then
+            _pc = 103
+        elseif _pc == 9 then
+            if (v2 <= 0) then
+                _pc = 10
+            else
+                _pc = 14
+            end
+        elseif _pc == 10 then
+            _pc = 12
+        elseif _pc == 11 then
+            _pc = 15
+        elseif _pc == 12 then
+            _pc = 11
+        elseif _pc == 14 then
+            _pc = 120
+        elseif _pc == 15 then
+            v4 = (v10 % 256)
+            v6 = (v10 - v4)
+            v10 = (v6 / 256)
+            v6 = upval_1
+            v6 = (v6 + 1)
+            upval_1 = v6
+            v8 = upval_1
+            upval_2[v8] = v4
+            v2 = 4
+            if (v2 <= 1) then
+                _pc = 25
+            else
+                _pc = 33
+            end
+        elseif _pc == 25 then
+            _pc = 132
+        elseif _pc == 31 then
+            _pc = 1
+        elseif _pc == 33 then
+            v37 = 65
+            v38 = nil
+            if (v2 <= 2) then
+                _pc = 35
+            else
+                _pc = 80
+            end
+        elseif _pc == 35 then
+            _pc = 118
+        elseif _pc == 36 then
+            if (not (nil == 51)) then
+                v307822060 = (v6 == 8)
+            end
+            _pc = 9
+        elseif _pc == 42 then
+            _pc = 92
+        elseif _pc == 44 then
+            return
+        elseif _pc == 56 then
+            _pc = 65
+        elseif _pc == 65 then
+            if (v2 <= 0) then
+                _pc = 66
+            else
+                _pc = 120
+            end
+        elseif _pc == 66 then
+            _pc = 68
+        elseif _pc == 68 then
+            _pc = 15
+        elseif _pc == 70 then
+            _pc = 44
+        elseif _pc == 71 then
+            v4 = v16[2]
+            v6 = v16[3]
+            v8 = v16[5]
+            v4 = (v4 + v6)
+            v6 = (v6 <= 0)
+            break
+        elseif _pc == 80 then
+            if (v2 <= 3) then
+                _pc = 81
+            else
+                _pc = 71
+            end
+        elseif _pc == 81 then
+            _pc = 42
+        elseif _pc == 92 then
+            v16 = v16[4]
+            v2 = 2
+            v64 = 5
+            v65 = nil
+            if (v2 <= 1) then
+                _pc = 96
+            else
+                _pc = 33
+            end
+        elseif _pc == 96 then
+            _pc = 56
+        elseif _pc == 103 then
+            _pc = 129
+        elseif _pc == 105 then
+            _pc = 110
+        elseif _pc == 107 then
+            v16 = v12
+            if (v2 <= 1) then
+                _pc = 109
+            else
+                _pc = 33
+            end
+        elseif _pc == 109 then
+            _pc = 31
+        elseif _pc == 110 then
+            _pc = 15
+        elseif _pc == 113 then
+            v2 = 1
+            if (v2 <= 1) then
+                _pc = 116
+            else
+                _pc = 117
+            end
+        elseif _pc == 116 then
+            _pc = 137
+        elseif _pc == 117 then
+            _pc = 33
+        elseif _pc == 118 then
+            _pc = 70
+        elseif _pc == 120 then
+            v15 = 739072201
+            v14 = (1 - v15)
+            v17 = (v11 + 0)
+            v12 = {}
+            v13 = v18
+            v2 = 4
+            _pc = 107
+        elseif _pc == 129 then
+            _pc = 15
+        elseif _pc == 132 then
+            _pc = 139
+        elseif _pc == 137 then
+            _pc = 36
+        elseif _pc == 139 then
+            if (v2 <= 0) then
+                _pc = 140
+            else
+                _pc = 120
+            end
+        elseif _pc == 140 then
+            _pc = 105
+        else
+            break
+        end
+    end
+end
+
+local _proto_10 = function()
+    local v1, v2, v3, v5, v14, v46
+    local _pc = 17
+    while _pc do
+        if _pc == 1 then
+            return v1
+        elseif _pc == 6 then
+            _pc = 8
+        elseif _pc == 8 then
+            v2 = upval_10
+            v2 = bit32.bxor(v2, -956878807)
+            upval_10 = v2
+            if (not (nil == 51)) then
+                v416957649 = (v2 == 12)
+            end
+            if v1 then
+                _pc = 13
+            else
+                _pc = 14
+            end
+        elseif _pc == 13 then
+            _pc = 1
+        elseif _pc == 14 then
+            _pc = 35
+        elseif _pc == 15 then
+            return v1
+        elseif _pc == 17 then
+            v1 = v14[7]
+            v2 = upval_10
+            v2 = (v2 + 251933305)
+            if (not (nil == 51)) then
+                v137 = (v46 == 45)
+            end
+            if (v2 ~= 218096147) then
+                _pc = 24
+            else
+                _pc = 23
+            end
+        elseif _pc == 23 then
+            _pc = 6
+        elseif _pc == 24 then
+            if (not (nil == 51)) then
+                v467969843 = (v3 == 30)
+            end
+            _pc = 32
+        elseif _pc == 31 then
+            _pc = 35
+        elseif _pc == 32 then
+            if v1 then
+                _pc = 33
+            else
+                _pc = 31
+            end
+        elseif _pc == 33 then
+            _pc = 1
+        elseif _pc == 35 then
+            v2 = v14[6]
+            v1 = {}
+            v5 = function() end
+            v1[1791718557] = v5
+            v14[7] = v1
+            _pc = 15
+        else
+            break
+        end
+    end
+end
+
+local _proto_11 = function()
+    local v4, v6, v8, v121677646
+    local _pc = 17
+    while _pc do
+        if _pc == 1 then
+            _pc = 10
+        elseif _pc == 3 then
+            v6 = (v6 + 252678501)
+            v6 = (v6 % 268435456)
+            upval_2 = v6
+            v4 = 1
+            if (v4 <= 0) then
+                _pc = 8
+            else
+                _pc = 9
+            end
+        elseif _pc == 8 then
+            _pc = 1
+        elseif _pc == 9 then
+            _pc = 20
+        elseif _pc == 10 then
+            _pc = 27
+        elseif _pc == 17 then
+            v4 = 0
+            if (v4 <= 0) then
+                _pc = 19
+            else
+                _pc = 22
+            end
+        elseif _pc == 19 then
+            _pc = 23
+        elseif _pc == 20 then
+            return
+        elseif _pc == 22 then
+            _pc = 20
+        elseif _pc == 23 then
+            _pc = 26
+        elseif _pc == 26 then
+            _pc = 27
+        elseif _pc == 27 then
+            v8 = upval_1
+            v6 = (1 * v8)
+            v6 = (v6 + 189556788)
+            v6 = (v6 % 268435456)
+            upval_1 = v6
+            v8 = upval_2
+            v6 = (214193 * v8)
+            if (not (nil ~= 45)) then
+                return v121677646
+            end
+            _pc = 3
+        else
+            break
+        end
+    end
+end
+
+local _proto_12 = function()
+    local v0, v2, v3, v5, v7, v9, v11, v12, v13, v17, v18, v134, v184983163, v282302814, v434390931, v440015325
+    local v525514513
+    local _pc = 11
+    while _pc do
+        if _pc == 4 then
+            _pc = 37
+        elseif _pc == 11 then
+            v5 = 6
+            if (not (nil == 51)) then
+                v226557289 = (v134 == 17)
+            end
+            if (v5 <= 3) then
+                _pc = 15
+            else
+                _pc = 86
+            end
+        elseif _pc == 15 then
+            _pc = 4
+        elseif _pc == 20 then
+            return 643240073
+        elseif _pc == 21 then
+            _pc = 20
+        elseif _pc == 22 then
+            _pc = 151
+        elseif _pc == 24 then
+            if (v5 <= 3) then
+                _pc = 25
+            else
+                _pc = 87
+            end
+        elseif _pc == 25 then
+            _pc = 39
+        elseif _pc == 26 then
+            _pc = 81
+        elseif _pc == 27 then
+            v9 = (not v2)
+            v5 = upval_2[v9]
+            if v5 then
+                _pc = 32
+            else
+                _pc = 47
+            end
+        elseif _pc == 30 then
+            if v5 then
+                _pc = 24
+            else
+                _pc = 103
+            end
+        elseif _pc == 31 then
+            _pc = 146
+        elseif _pc == 32 then
+            v5 = 1
+            if v5 then
+                _pc = 24
+            else
+                _pc = 136
+            end
+        elseif _pc == 34 then
+            if (not (nil ~= 45)) then
+                return v282302814
+            end
+            if (v5 <= 2) then
+                _pc = 36
+            else
+                _pc = 61
+            end
+        elseif _pc == 36 then
+            _pc = 134
+        elseif _pc == 37 then
+            if (v5 <= 1) then
+                _pc = 38
+            else
+                _pc = 140
+            end
+        elseif _pc == 38 then
+            _pc = 22
+        elseif _pc == 39 then
+            _pc = 90
+        elseif _pc == 41 then
+            _pc = 101
+        elseif _pc == 43 then
+            _pc = 82
+        elseif _pc == 45 then
+            if (v5 <= 0) then
+                _pc = 46
+            else
+                _pc = 113
+            end
+        elseif _pc == 46 then
+            _pc = 121
+        elseif _pc == 47 then
+            if v5 then
+                _pc = 24
+            else
+                _pc = 136
+            end
+        elseif _pc == 48 then
+            if v5 then
+                _pc = 24
+            else
+                _pc = 54
+            end
+        elseif _pc == 49 then
+            _pc = 63
+        elseif _pc == 51 then
+            v5 = (v2 == v13)
+            if (not (nil ~= 45)) then
+                return v184983163
+            end
+            if v5 then
+                _pc = 67
+            else
+                _pc = 78
+            end
+        elseif _pc == 54 then
+            v5 = 8
+            if (v5 <= 3) then
+                _pc = 56
+            else
+                _pc = 87
+            end
+        elseif _pc == 56 then
+            _pc = 49
+        elseif _pc == 57 then
+            _pc = 45
+        elseif _pc == 59 then
+            _pc = 57
+        elseif _pc == 61 then
+            v5 = (v3 == v11)
+            if v5 then
+                _pc = 79
+            else
+                _pc = 48
+            end
+        elseif _pc == 63 then
+            if (v5 <= 1) then
+                _pc = 64
+            else
+                _pc = 34
+            end
+        elseif _pc == 64 then
+            _pc = 59
+        elseif _pc == 65 then
+            _pc = 76
+        elseif _pc == 67 then
+            v5 = 0
+            if v5 then
+                _pc = 24
+            else
+                _pc = 73
+            end
+        elseif _pc == 69 then
+            _pc = 71
+        elseif _pc == 71 then
+            if (v5 <= 1) then
+                _pc = 72
+            else
+                _pc = 34
+            end
+        elseif _pc == 72 then
+            _pc = 65
+        elseif _pc == 73 then
+            v5 = 1
+            if (v5 <= 3) then
+                _pc = 75
+            else
+                _pc = 87
+            end
+        elseif _pc == 75 then
+            _pc = 69
+        elseif _pc == 76 then
+            _pc = 45
+        elseif _pc == 78 then
+            if v5 then
+                _pc = 24
+            else
+                _pc = 73
+            end
+        elseif _pc == 79 then
+            v5 = 4
+            if v5 then
+                _pc = 24
+            else
+                _pc = 54
+            end
+        elseif _pc == 81 then
+            upval_33 = v0
+            _pc = 82
+        elseif _pc == 82 then
+            _pc = 45
+        elseif _pc == 84 then
+            if (v5 <= 6) then
+                _pc = 85
+            else
+                _pc = 31
+            end
+        elseif _pc == 85 then
+            _pc = 95
+        elseif _pc == 86 then
+            _pc = 87
+        elseif _pc == 87 then
+            if (v5 <= 5) then
+                _pc = 88
+            else
+                _pc = 84
+            end
+        elseif _pc == 88 then
+            _pc = 41
+        elseif _pc == 89 then
+            _pc = 120
+        elseif _pc == 90 then
+            if (v5 <= 1) then
+                _pc = 91
+            else
+                _pc = 34
+            end
+        elseif _pc == 91 then
+            _pc = 45
+        elseif _pc == 93 then
+            _pc = 99
+        elseif _pc == 95 then
+            _pc = 27
+        elseif _pc == 97 then
+            _pc = 132
+        elseif _pc == 99 then
+            _pc = 45
+        elseif _pc == 101 then
+            if (v5 <= 4) then
+                _pc = 102
+            else
+                _pc = 89
+            end
+        elseif _pc == 102 then
+            _pc = 141
+        elseif _pc == 103 then
+            v5 = 3
+            if (v5 <= 3) then
+                _pc = 105
+            else
+                _pc = 87
+            end
+        elseif _pc == 105 then
+            _pc = 97
+        elseif _pc == 106 then
+            if (not (nil ~= 45)) then
+                return v440015325
+            end
+            if (v5 <= 1) then
+                _pc = 108
+            else
+                _pc = 34
+            end
+        elseif _pc == 108 then
+            _pc = 111
+        elseif _pc == 109 then
+            _pc = 45
+        elseif _pc == 111 then
+            _pc = 109
+        elseif _pc == 113 then
+            upval_1[v2] = -2013199741
+            v7 = upval_1[v3]
+            upval_1[v2] = v12
+            v5 = 7
+            v2 = v7
+            if (v5 <= 3) then
+                _pc = 119
+            else
+                _pc = 87
+            end
+        elseif _pc == 119 then
+            _pc = 149
+        elseif _pc == 120 then
+            return 643240073
+        elseif _pc == 121 then
+            _pc = 123
+        elseif _pc == 123 then
+            v9 = (not v3)
+            v5 = upval_2[v9]
+            if v5 then
+                _pc = 128
+            else
+                _pc = 30
+            end
+        elseif _pc == 126 then
+            return
+        elseif _pc == 128 then
+            v5 = 5
+            if v5 then
+                _pc = 24
+            else
+                _pc = 103
+            end
+        elseif _pc == 130 then
+            _pc = 106
+        elseif _pc == 132 then
+            if (v5 <= 1) then
+                _pc = 133
+            else
+                _pc = 34
+            end
+        elseif _pc == 133 then
+            _pc = 43
+        elseif _pc == 134 then
+            _pc = 51
+        elseif _pc == 136 then
+            v5 = 2
+            if (not (nil ~= 45)) then
+                return v525514513
+            end
+            if (v5 <= 3) then
+                _pc = 139
+            else
+                _pc = 87
+            end
+        elseif _pc == 139 then
+            _pc = 130
+        elseif _pc == 140 then
+            _pc = 34
+        elseif _pc == 141 then
+            _pc = 26
+        elseif _pc == 143 then
+            if (not (nil ~= 45)) then
+                return v434390931
+            end
+            if (v5 <= 1) then
+                _pc = 145
+            else
+                _pc = 34
+            end
+        elseif _pc == 145 then
+            _pc = 93
+        elseif _pc == 146 then
+            v17 = 4
+            v18 = nil
+            if (v5 <= 7) then
+                _pc = 148
+            else
+                _pc = 21
+            end
+        elseif _pc == 148 then
+            _pc = 126
+        elseif _pc == 149 then
+            _pc = 143
+        elseif _pc == 151 then
+            _pc = 45
+        else
+            break
+        end
+    end
+end
+
+local _proto_13 = function()
+    local R = {}
+    local _pc = 180
+    while _pc do
+        if _pc == 1 then
+            R[9] = R[35]
+            _pc = 2
+        elseif _pc == 2 then
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 500
+            end
+        elseif _pc == 3 then
+            break
+        elseif _pc == 4 then
+            if (R[9] <= 33) then
+                _pc = 5
+            else
+                _pc = 524
+            end
+        elseif _pc == 5 then
+            _pc = 757
+        elseif _pc == 6 then
+            if R[17] then
+                _pc = 947
+            else
+                _pc = 897
+            end
+        elseif _pc == 7 then
+            _pc = 527
+        elseif _pc == 9 then
+            R[9] = 19
+            if (R[9] <= 17) then
+                _pc = 11
+            else
+                _pc = 641
+            end
+        elseif _pc == 11 then
+            _pc = 571
+        elseif _pc == 12 then
+            if (R[9] <= 8) then
+                _pc = 13
+            else
+                _pc = 763
+            end
+        elseif _pc == 13 then
+            _pc = 320
+        elseif _pc == 14 then
+            _pc = 18
+        elseif _pc == 16 then
+            if (R[9] <= 8) then
+                _pc = 17
+            else
+                _pc = 763
+            end
+        elseif _pc == 17 then
+            _pc = 14
+        elseif _pc == 18 then
+            _pc = 169
+        elseif _pc == 20 then
+            R[69] = 527717471
+            R[70] = nil
+            _pc = 70
+        elseif _pc == 23 then
+            R[3] = upval_7
+            R[3] = (R[3] == 350857908)
+            if R[3] then
+                _pc = 64
+            else
+                _pc = 20
+            end
+        elseif _pc == 26 then
+            R[6] = upval_3
+            R[2] = R[6]
+            R[3] = R[35]
+            R[4] = R[10]
+            R[2] = R[2](R[3], R[4])
+            _pc = 30
+        elseif _pc == 30 then
+            R[9] = R[2]
+            _pc = 67
+        elseif _pc == 51 then
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 60
+            end
+        elseif _pc == 52 then
+            R[2] = upval_4
+            R[2](nil, nil)
+            upval_5 = nil
+            R[2] = upval_6
+            R[2]()
+            _pc = 57
+        elseif _pc == 57 then
+            R[2] = upval_7
+            _pc = 23
+        elseif _pc == 60 then
+            R[9] = 31
+            R[13] = 137226558
+            R[14] = nil
+            if (R[9] <= 17) then
+                _pc = 63
+            else
+                _pc = 641
+            end
+        elseif _pc == 63 then
+            _pc = 76
+        elseif _pc == 64 then
+            R[69] = 527717598
+            R[70] = nil
+            _pc = 70
+        elseif _pc == 67 then
+            if R[9] then
+                _pc = 74
+            else
+                _pc = 51
+            end
+        elseif _pc == 70 then
+            R[88] = nil
+            R[53] = _G[nil]
+            if (R[111] < 31) then
+                _pc = 73
+            else
+                _pc = 2
+            end
+        elseif _pc == 73 then
+            _pc = 3
+        elseif _pc == 74 then
+            R[9] = 30
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 60
+            end
+        elseif _pc == 76 then
+            _pc = 16
+        elseif _pc == 78 then
+            R[9] = 23
+            if R[9] then
+                _pc = 262
+            else
+                _pc = 816
+            end
+        elseif _pc == 80 then
+            R[772] = 10041640
+            R[773] = nil
+            R[199] = 451162315
+            R[200] = nil
+            if (R[9] <= 13) then
+                _pc = 83
+            else
+                _pc = 781
+            end
+        elseif _pc == 83 then
+            _pc = 795
+        elseif _pc == 84 then
+            _pc = 280
+        elseif _pc == 86 then
+            if (R[9] <= 8) then
+                _pc = 87
+            else
+                _pc = 763
+            end
+        elseif _pc == 87 then
+            _pc = 755
+        elseif _pc == 88 then
+            R[9] = 35
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 577
+            end
+        elseif _pc == 90 then
+            _pc = 122
+        elseif _pc == 92 then
+            R[2] = upval_4
+            R[2](nil, nil)
+            upval_5 = nil
+            R[2] = upval_6
+            R[2]()
+            _pc = 97
+        elseif _pc == 97 then
+            _pc = 9
+        elseif _pc == 99 then
+            R[102] = 523447271
+            R[103] = nil
+            R[104] = 446088327
+            R[105] = nil
+            R[106] = 533608942
+            R[107] = nil
+            if R[35] then
+                _pc = 105
+            else
+                _pc = 103
+            end
+        elseif _pc == 103 then
+            R[9] = R[35]
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 109
+            end
+        elseif _pc == 105 then
+            R[9] = 3
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 109
+            end
+        elseif _pc == 107 then
+            _pc = 113
+        elseif _pc == 109 then
+            R[9] = 24
+            R[112] = 282161430
+            R[113] = nil
+            if (R[9] <= 17) then
+                _pc = 112
+            else
+                _pc = 641
+            end
+        elseif _pc == 112 then
+            _pc = 107
+        elseif _pc == 113 then
+            R[115] = 335210977
+            R[116] = nil
+            if (R[9] <= 8) then
+                _pc = 115
+            else
+                _pc = 763
+            end
+        elseif _pc == 115 then
+            _pc = 118
+        elseif _pc == 116 then
+            _pc = 169
+        elseif _pc == 118 then
+            _pc = 116
+        elseif _pc == 120 then
+            _pc = 972
+        elseif _pc == 122 then
+            if (R[9] <= 8) then
+                _pc = 123
+            else
+                _pc = 763
+            end
+        elseif _pc == 123 then
+            _pc = 820
+        elseif _pc == 124 then
+            R[9] = 32
+            if (R[9] <= 17) then
+                _pc = 126
+            else
+                _pc = 641
+            end
+        elseif _pc == 126 then
+            _pc = 869
+        elseif _pc == 127 then
+            _pc = 169
+        elseif _pc == 129 then
+            R[9] = 9
+            if (R[9] <= 17) then
+                _pc = 131
+            else
+                _pc = 641
+            end
+        elseif _pc == 131 then
+            _pc = 401
+        elseif _pc == 132 then
+            _pc = 169
+        elseif _pc == 134 then
+            R[16] = R[3](table.unpack(R[19]))
+            R[23] = R[38]
+            R[25] = 0
+            _pc = 158
+        elseif _pc == 140 then
+            R[2] = string.byte
+            R[21] = (R[15] + 1)
+            R[22] = (R[16] - 1)
+            R[19] = R[2]
+            R[20] = R[35]
+            R[19] = { R[19](R[20], R[21], R[22]) }
+            R[2] = upval_7
+            R[4] = nil
+            R[2] = bit32.bor(R[4], R[2])
+            _pc = 134
+        elseif _pc == 150 then
+            _pc = 156
+        elseif _pc == 152 then
+            if (R[9] <= 8) then
+                _pc = 153
+            else
+                _pc = 763
+            end
+        elseif _pc == 153 then
+            _pc = 150
+        elseif _pc == 154 then
+            _pc = 152
+        elseif _pc == 156 then
+            _pc = 169
+        elseif _pc == 158 then
+            R[26] = nil
+            R[9] = 1
+            R[27] = 1173808992
+            R[15] = R[34]
+            if (R[9] <= 17) then
+                _pc = 163
+            else
+                _pc = 641
+            end
+        elseif _pc == 163 then
+            _pc = 154
+        elseif _pc == 164 then
+            if (R[9] <= 17) then
+                _pc = 165
+            else
+                _pc = 641
+            end
+        elseif _pc == 165 then
+            _pc = 895
+        elseif _pc == 167 then
+            _pc = 169
+        elseif _pc == 169 then
+            if (R[9] <= 3) then
+                _pc = 170
+            else
+                _pc = 191
+            end
+        elseif _pc == 170 then
+            _pc = 293
+        elseif _pc == 171 then
+            _pc = 649
+        elseif _pc == 172 then
+            R[9] = 22
+            if (R[9] <= 17) then
+                _pc = 174
+            else
+                _pc = 641
+            end
+        elseif _pc == 174 then
+            _pc = 272
+        elseif _pc == 175 then
+            if (R[9] <= 8) then
+                _pc = 176
+            else
+                _pc = 763
+            end
+        elseif _pc == 176 then
+            _pc = 338
+        elseif _pc == 177 then
+            R[365] = 165268224
+            R[366] = nil
+            if (R[9] <= 8) then
+                _pc = 179
+            else
+                _pc = 763
+            end
+        elseif _pc == 179 then
+            _pc = 632
+        elseif _pc == 180 then
+            R[9] = 25
+            R[2] = R[36]
+            R[3] = R[36]
+            R[10] = R[31]
+            R[14] = R[20]
+            R[15] = R[37]
+            _pc = 634
+        elseif _pc == 187 then
+            if (R[9] <= 27) then
+                _pc = 188
+            else
+                _pc = 624
+            end
+        elseif _pc == 188 then
+            _pc = 643
+        elseif _pc == 189 then
+            R[9] = 10
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 655
+            end
+        elseif _pc == 191 then
+            if (R[9] <= 5) then
+                _pc = 192
+            else
+                _pc = 333
+            end
+        elseif _pc == 192 then
+            _pc = 789
+        elseif _pc == 193 then
+            R[13] = 418123835
+            R[14] = nil
+            if (R[9] <= 4) then
+                _pc = 195
+            else
+                _pc = 52
+            end
+        elseif _pc == 195 then
+            _pc = 663
+        elseif _pc == 196 then
+            if (R[9] <= 23) then
+                _pc = 197
+            else
+                _pc = 329
+            end
+        elseif _pc == 197 then
+            _pc = 265
+        elseif _pc == 198 then
+            _pc = 169
+        elseif _pc == 200 then
+            R[2] = upval_4
+            R[2](nil, nil)
+            upval_5 = nil
+            R[2] = upval_6
+            R[2]()
+            _pc = 205
+        elseif _pc == 205 then
+            _pc = 213
+        elseif _pc == 207 then
+            if (R[9] <= 8) then
+                _pc = 208
+            else
+                _pc = 763
+            end
+        elseif _pc == 208 then
+            _pc = 211
+        elseif _pc == 209 then
+            _pc = 169
+        elseif _pc == 211 then
+            _pc = 209
+        elseif _pc == 213 then
+            R[9] = 4
+            if (R[9] <= 17) then
+                _pc = 215
+            else
+                _pc = 641
+            end
+        elseif _pc == 215 then
+            _pc = 207
+        elseif _pc == 217 then
+            R[220] = 393913611
+            R[221] = nil
+            R[234] = 155951761
+            R[235] = nil
+            if (R[9] <= 16) then
+                _pc = 220
+            else
+                _pc = 229
+            end
+        elseif _pc == 220 then
+            _pc = 233
+        elseif _pc == 221 then
+            _pc = 227
+        elseif _pc == 223 then
+            _pc = 225
+        elseif _pc == 225 then
+            if (R[9] <= 8) then
+                _pc = 226
+            else
+                _pc = 763
+            end
+        elseif _pc == 226 then
+            _pc = 221
+        elseif _pc == 227 then
+            _pc = 169
+        elseif _pc == 229 then
+            R[17] = (not R[16])
+            R[9] = 18
+            if (R[9] <= 17) then
+                _pc = 232
+            else
+                _pc = 641
+            end
+        elseif _pc == 232 then
+            _pc = 223
+        elseif _pc == 233 then
+            _pc = 249
+        elseif _pc == 235 then
+            R[9] = 11
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 237
+            end
+        elseif _pc == 237 then
+            R[9] = 14
+            if (R[9] <= 17) then
+                _pc = 239
+            else
+                _pc = 641
+            end
+        elseif _pc == 239 then
+            _pc = 246
+        elseif _pc == 240 then
+            _pc = 242
+        elseif _pc == 242 then
+            _pc = 169
+        elseif _pc == 244 then
+            if (R[9] <= 8) then
+                _pc = 245
+            else
+                _pc = 763
+            end
+        elseif _pc == 245 then
+            _pc = 240
+        elseif _pc == 246 then
+            _pc = 244
+        elseif _pc == 248 then
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 237
+            end
+        elseif _pc == 249 then
+            R[6] = upval_3
+            R[4] = 1
+            R[2] = R[6]
+            R[3] = R[35]
+            R[2] = R[2](R[3], R[4])
+            _pc = 253
+        elseif _pc == 253 then
+            R[9] = R[2]
+            R[236] = 228934326
+            R[237] = nil
+            R[234] = 511282327
+            R[235] = nil
+            R[247] = 424437147
+            R[248] = nil
+            if R[9] then
+                _pc = 235
+            else
+                _pc = 248
+            end
+        elseif _pc == 258 then
+            R[98] = 11530015
+            R[99] = nil
+            R[854] = 128063498
+            R[855] = nil
+            if (R[9] <= 9) then
+                _pc = 261
+            else
+                _pc = 99
+            end
+        elseif _pc == 261 then
+            _pc = 288
+        elseif _pc == 262 then
+            R[10] = R[7]
+            if (R[9] <= 17) then
+                _pc = 264
+            else
+                _pc = 641
+            end
+        elseif _pc == 264 then
+            _pc = 375
+        elseif _pc == 265 then
+            _pc = 797
+        elseif _pc == 267 then
+            _pc = 510
+        elseif _pc == 269 then
+            R[9] = 33
+            if (R[9] <= 17) then
+                _pc = 271
+            else
+                _pc = 641
+            end
+        elseif _pc == 271 then
+            _pc = 90
+        elseif _pc == 272 then
+            _pc = 667
+        elseif _pc == 274 then
+            _pc = 749
+        elseif _pc == 276 then
+            if (R[9] <= 28) then
+                _pc = 277
+            else
+                _pc = 385
+            end
+        elseif _pc == 277 then
+            _pc = 340
+        elseif _pc == 278 then
+            _pc = 522
+        elseif _pc == 280 then
+            R[2] = upval_4
+            R[2](nil, nil)
+            upval_5 = nil
+            R[2] = upval_6
+            R[2]()
+            _pc = 285
+        elseif _pc == 285 then
+            _pc = 901
+        elseif _pc == 287 then
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 129
+            end
+        elseif _pc == 288 then
+            _pc = 855
+        elseif _pc == 290 then
+            _pc = 651
+        elseif _pc == 292 then
+            return R[35]
+        elseif _pc == 293 then
+            _pc = 324
+        elseif _pc == 295 then
+            if (R[9] <= 8) then
+                _pc = 296
+            else
+                _pc = 368
+            end
+        elseif _pc == 296 then
+            _pc = 599
+        elseif _pc == 297 then
+            _pc = 956
+        elseif _pc == 299 then
+            R[6] = upval_3
+            R[2] = R[6]
+            R[3] = R[10]
+            R[4] = R[14]
+            R[2] = R[2](R[3], R[4])
+            _pc = 303
+        elseif _pc == 303 then
+            R[9] = R[2]
+            if R[9] then
+                _pc = 78
+            else
+                _pc = 507
+            end
+        elseif _pc == 305 then
+            R[9] = 5
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 500
+            end
+        elseif _pc == 307 then
+            if (R[9] <= 0) then
+                _pc = 308
+            else
+                _pc = 804
+            end
+        elseif _pc == 308 then
+            _pc = 844
+        elseif _pc == 309 then
+            _pc = 318
+        elseif _pc == 311 then
+            _pc = 316
+        elseif _pc == 313 then
+            R[9] = 17
+            if (R[9] <= 17) then
+                _pc = 315
+            else
+                _pc = 641
+            end
+        elseif _pc == 315 then
+            _pc = 309
+        elseif _pc == 316 then
+            _pc = 169
+        elseif _pc == 318 then
+            if (R[9] <= 8) then
+                _pc = 319
+            else
+                _pc = 763
+            end
+        elseif _pc == 319 then
+            _pc = 311
+        elseif _pc == 320 then
+            _pc = 167
+        elseif _pc == 322 then
+            _pc = 486
+        elseif _pc == 324 then
+            R[107] = 192
+            R[108] = nil
+            if (R[9] <= 1) then
+                _pc = 326
+            else
+                _pc = 582
+            end
+        elseif _pc == 326 then
+            _pc = 769
+        elseif _pc == 327 then
+            _pc = 169
+        elseif _pc == 329 then
+            if (R[9] <= 24) then
+                _pc = 330
+            else
+                _pc = 759
+            end
+        elseif _pc == 330 then
+            _pc = 992
+        elseif _pc == 331 then
+            _pc = 517
+        elseif _pc == 333 then
+            R[687] = 334352072
+            R[688] = nil
+            if (R[9] <= 6) then
+                _pc = 335
+            else
+                _pc = 739
+            end
+        elseif _pc == 335 then
+            _pc = 346
+        elseif _pc == 336 then
+            _pc = 761
+        elseif _pc == 338 then
+            _pc = 198
+        elseif _pc == 340 then
+            _pc = 187
+        elseif _pc == 342 then
+            R[35] = (not R[16])
+            R[9] = 3
+            if (R[9] <= 17) then
+                _pc = 345
+            else
+                _pc = 641
+            end
+        elseif _pc == 345 then
+            _pc = 484
+        elseif _pc == 346 then
+            _pc = 742
+        elseif _pc == 348 then
+            R[4] = R[23]
+            R[6] = upval_3
+            R[2] = R[6]
+            R[3] = R[16]
+            R[2] = R[2](R[3], R[4])
+            _pc = 352
+        elseif _pc == 352 then
+            R[9] = R[2]
+            _pc = 682
+        elseif _pc == 355 then
+            _pc = 357
+        elseif _pc == 357 then
+            if (R[9] <= 8) then
+                _pc = 358
+            else
+                _pc = 763
+            end
+        elseif _pc == 358 then
+            _pc = 360
+        elseif _pc == 360 then
+            _pc = 169
+        elseif _pc == 362 then
+            R[9] = 34
+            R[356] = 459691301
+            R[357] = nil
+            if (R[9] <= 17) then
+                _pc = 365
+            else
+                _pc = 641
+            end
+        elseif _pc == 365 then
+            _pc = 355
+        elseif _pc == 366 then
+            _pc = 169
+        elseif _pc == 368 then
+            _pc = 763
+        elseif _pc == 369 then
+            if (R[9] <= 32) then
+                _pc = 370
+            else
+                _pc = 4
+            end
+        elseif _pc == 370 then
+            _pc = 680
+        elseif _pc == 371 then
+            R[9] = 21
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 129
+            end
+        elseif _pc == 373 then
+            if (R[9] <= 8) then
+                _pc = 374
+            else
+                _pc = 763
+            end
+        elseif _pc == 374 then
+            _pc = 336
+        elseif _pc == 375 then
+            _pc = 829
+        elseif _pc == 377 then
+            R[9] = R[35]
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 172
+            end
+        elseif _pc == 379 then
+            _pc = 381
+        elseif _pc == 381 then
+            _pc = 169
+        elseif _pc == 383 then
+            if (R[9] <= 8) then
+                _pc = 384
+            else
+                _pc = 763
+            end
+        elseif _pc == 384 then
+            _pc = 379
+        elseif _pc == 385 then
+            if (R[9] <= 29) then
+                _pc = 386
+            else
+                _pc = 592
+            end
+        elseif _pc == 386 then
+            _pc = 669
+        elseif _pc == 387 then
+            _pc = 6
+        elseif _pc == 389 then
+            R[6] = upval_3
+            R[2] = R[6]
+            R[3] = R[12]
+            R[4] = R[13]
+            R[2] = R[2](R[3], R[4])
+            _pc = 393
+        elseif _pc == 393 then
+            R[9] = R[2]
+            _pc = 671
+        elseif _pc == 396 then
+            R[126] = 386647593
+            R[127] = nil
+            if (R[9] <= 8) then
+                _pc = 398
+            else
+                _pc = 763
+            end
+        elseif _pc == 398 then
+            _pc = 520
+        elseif _pc == 399 then
+            _pc = 676
+        elseif _pc == 401 then
+            _pc = 12
+        elseif _pc == 403 then
+            _pc = 416
+        elseif _pc == 405 then
+            R[424] = 196642596
+            R[425] = nil
+            if (R[9] <= 8) then
+                _pc = 407
+            else
+                _pc = 763
+            end
+        elseif _pc == 407 then
+            _pc = 412
+        elseif _pc == 408 then
+            R[35] = (not R[23])
+            R[9] = 26
+            if (R[9] <= 17) then
+                _pc = 411
+            else
+                _pc = 641
+            end
+        elseif _pc == 411 then
+            _pc = 418
+        elseif _pc == 412 then
+            _pc = 425
+        elseif _pc == 414 then
+            R[9] = 34
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 428
+            end
+        elseif _pc == 416 then
+            _pc = 169
+        elseif _pc == 418 then
+            _pc = 422
+        elseif _pc == 420 then
+            _pc = 405
+        elseif _pc == 422 then
+            R[415] = 84723587
+            R[416] = nil
+            if (R[9] <= 8) then
+                _pc = 424
+            else
+                _pc = 763
+            end
+        elseif _pc == 424 then
+            _pc = 403
+        elseif _pc == 425 then
+            _pc = 169
+        elseif _pc == 427 then
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 428
+            end
+        elseif _pc == 428 then
+            R[9] = 28
+            if (R[9] <= 17) then
+                _pc = 430
+            else
+                _pc = 641
+            end
+        elseif _pc == 430 then
+            _pc = 420
+        elseif _pc == 431 then
+            R[6] = upval_3
+            R[2] = R[6]
+            R[3] = R[14]
+            R[4] = R[15]
+            R[2] = R[2](R[3], R[4])
+            _pc = 435
+        elseif _pc == 435 then
+            R[9] = R[2]
+            if R[9] then
+                _pc = 414
+            else
+                _pc = 427
+            end
+        elseif _pc == 437 then
+            _pc = 169
+        elseif _pc == 441 then
+            _pc = 169
+        elseif _pc == 443 then
+            _pc = 453
+        elseif _pc == 445 then
+            R[9] = 16
+            if R[9] then
+                _pc = 481
+            else
+                _pc = 447
+            end
+        elseif _pc == 447 then
+            R[9] = 15
+            _pc = 481
+        elseif _pc == 450 then
+            R[0] = 0
+            R[1] = nil
+            _pc = 175
+        elseif _pc == 453 then
+            if (R[9] <= 8) then
+                _pc = 454
+            else
+                _pc = 763
+            end
+        elseif _pc == 454 then
+            _pc = 441
+        elseif _pc == 456 then
+            if R[9] then
+                _pc = 481
+            else
+                _pc = 447
+            end
+        elseif _pc == 457 then
+            R[0] = 0
+            R[1] = nil
+            _pc = 460
+        elseif _pc == 460 then
+            R[7] = string.gsub
+            R[2] = nil
+            R[2] = bit32.bxor(R[2], 2102321016)
+            R[2] = bit32.bxor(R[28], R[2])
+            R[28] = R[2]
+            R[4] = 1845255153
+            R[6] = 1
+            R[2] = R[7]
+            R[3] = R[35]
+            _pc = 472
+        elseif _pc == 470 then
+            R[107] = 192
+            R[108] = nil
+            if R[2] then
+                _pc = 450
+            else
+                _pc = 457
+            end
+        elseif _pc == 472 then
+            R[2], R[3] = R[2](R[3], R[4], R[5], R[6])
+            R[35] = R[3]
+            R[3] = R[25]
+            R[6] = upval_3
+            R[4] = 1
+            R[2] = R[6]
+            R[2] = R[2](R[3], R[4])
+            _pc = 479
+        elseif _pc == 479 then
+            R[9] = R[2]
+            if R[9] then
+                _pc = 445
+            else
+                _pc = 456
+            end
+        elseif _pc == 481 then
+            if (R[9] <= 17) then
+                _pc = 483
+            else
+                _pc = 641
+            end
+        elseif _pc == 483 then
+            _pc = 443
+        elseif _pc == 484 then
+            _pc = 586
+        elseif _pc == 486 then
+            R[489] = 318145225
+            R[490] = nil
+            if (R[9] <= 8) then
+                _pc = 488
+            else
+                _pc = 763
+            end
+        elseif _pc == 488 then
+            _pc = 490
+        elseif _pc == 490 then
+            _pc = 169
+        elseif _pc == 492 then
+            R[2] = upval_4
+            R[2](nil, nil)
+            upval_5 = nil
+            R[2] = upval_6
+            R[2]()
+            _pc = 497
+        elseif _pc == 497 then
+            R[2] = upval_7
+            _pc = 765
+        elseif _pc == 500 then
+            R[9] = 32
+            if (R[9] <= 17) then
+                _pc = 502
+            else
+                _pc = 641
+            end
+        elseif _pc == 502 then
+            _pc = 932
+        elseif _pc == 503 then
+            _pc = 169
+        elseif _pc == 505 then
+            _pc = 437
+        elseif _pc == 507 then
+            if R[9] then
+                _pc = 262
+            else
+                _pc = 816
+            end
+        elseif _pc == 508 then
+            _pc = 92
+        elseif _pc == 510 then
+            R[6] = string.match
+            R[4] = 65803526
+            R[2] = R[6]
+            R[3] = R[35]
+            R[2] = R[2](R[3], R[4])
+            _pc = 514
+        elseif _pc == 514 then
+            R[10] = R[2]
+            _pc = 925
+        elseif _pc == 517 then
+            R[971] = 208617428
+            R[972] = nil
+            if (R[9] <= 8) then
+                _pc = 519
+            else
+                _pc = 763
+            end
+        elseif _pc == 519 then
+            _pc = 120
+        elseif _pc == 520 then
+            _pc = 127
+        elseif _pc == 522 then
+            _pc = 295
+        elseif _pc == 523 then
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 577
+            end
+        elseif _pc == 524 then
+            R[526] = 425790410
+            R[527] = nil
+            if (R[9] <= 34) then
+                _pc = 526
+            else
+                _pc = 543
+            end
+        elseif _pc == 526 then
+            _pc = 7
+        elseif _pc == 527 then
+            R[6] = upval_3
+            R[2] = R[6]
+            R[3] = R[15]
+            R[4] = R[16]
+            R[2] = R[2](R[3], R[4])
+            _pc = 531
+        elseif _pc == 531 then
+            R[9] = R[2]
+            if R[9] then
+                _pc = 536
+            else
+                _pc = 535
+            end
+        elseif _pc == 533 then
+            R[9] = 19
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 564
+            end
+        elseif _pc == 535 then
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 539
+            end
+        elseif _pc == 536 then
+            R[9] = 27
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 539
+            end
+        elseif _pc == 538 then
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 564
+            end
+        elseif _pc == 539 then
+            R[9] = 12
+            R[551] = 506306580
+            R[552] = nil
+            if (R[9] <= 17) then
+                _pc = 542
+            else
+                _pc = 641
+            end
+        elseif _pc == 542 then
+            _pc = 569
+        elseif _pc == 543 then
+            R[6] = upval_3
+            R[2] = R[6]
+            R[3] = R[17]
+            R[4] = R[12]
+            R[2] = R[2](R[3], R[4])
+            _pc = 547
+        elseif _pc == 547 then
+            R[9] = R[2]
+            R[557] = 246933769
+            R[558] = nil
+            R[537] = 33588457
+            R[538] = nil
+            R[532] = 226527796
+            R[533] = nil
+            if R[9] then
+                _pc = 533
+            else
+                _pc = 538
+            end
+        elseif _pc == 552 then
+            if (R[9] <= 8) then
+                _pc = 553
+            else
+                _pc = 763
+            end
+        elseif _pc == 553 then
+            _pc = 556
+        elseif _pc == 554 then
+            _pc = 169
+        elseif _pc == 556 then
+            _pc = 554
+        elseif _pc == 558 then
+            _pc = 562
+        elseif _pc == 560 then
+            _pc = 567
+        elseif _pc == 562 then
+            _pc = 169
+        elseif _pc == 564 then
+            R[9] = 20
+            if (R[9] <= 17) then
+                _pc = 566
+            else
+                _pc = 641
+            end
+        elseif _pc == 566 then
+            _pc = 560
+        elseif _pc == 567 then
+            if (R[9] <= 8) then
+                _pc = 568
+            else
+                _pc = 763
+            end
+        elseif _pc == 568 then
+            _pc = 558
+        elseif _pc == 569 then
+            _pc = 552
+        elseif _pc == 571 then
+            _pc = 86
+        elseif _pc == 573 then
+            if (R[9] <= 8) then
+                _pc = 574
+            else
+                _pc = 763
+            end
+        elseif _pc == 574 then
+            _pc = 327
+        elseif _pc == 575 then
+            R[9] = 26
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 172
+            end
+        elseif _pc == 577 then
+            R[9] = 0
+            if (R[9] <= 17) then
+                _pc = 579
+            else
+                _pc = 641
+            end
+        elseif _pc == 579 then
+            _pc = 800
+        elseif _pc == 580 then
+            if (R[9] <= 30) then
+                _pc = 581
+            else
+                _pc = 369
+            end
+        elseif _pc == 581 then
+            _pc = 942
+        elseif _pc == 582 then
+            if (R[9] <= 2) then
+                _pc = 583
+            else
+                _pc = 748
+            end
+        elseif _pc == 583 then
+            _pc = 84
+        elseif _pc == 584 then
+            if (R[9] <= 17) then
+                _pc = 585
+            else
+                _pc = 641
+            end
+        elseif _pc == 585 then
+            _pc = 331
+        elseif _pc == 586 then
+            if (R[9] <= 8) then
+                _pc = 587
+            else
+                _pc = 763
+            end
+        elseif _pc == 587 then
+            _pc = 505
+        elseif _pc == 592 then
+            R[6] = upval_3
+            R[2] = R[6]
+            R[3] = R[10]
+            R[4] = R[17]
+            R[2] = R[2](R[3], R[4])
+            _pc = 596
+        elseif _pc == 596 then
+            R[9] = R[2]
+            _pc = 665
+        elseif _pc == 599 then
+            _pc = 171
+        elseif _pc == 601 then
+            if R[35] then
+                _pc = 189
+            else
+                _pc = 684
+            end
+        elseif _pc == 604 then
+            R[9] = 18
+            R[17] = R[2]
+            _pc = 606
+        elseif _pc == 606 then
+            if (R[9] <= 17) then
+                _pc = 607
+            else
+                _pc = 641
+            end
+        elseif _pc == 607 then
+            _pc = 610
+        elseif _pc == 610 then
+            _pc = 612
+        elseif _pc == 612 then
+            R[607] = 138932000
+            R[608] = nil
+            if (R[9] <= 8) then
+                _pc = 614
+            else
+                _pc = 763
+            end
+        elseif _pc == 614 then
+            R[119] = upval_629[R[12]]
+            _pc = 615
+        elseif _pc == 615 then
+            R[2] = string.sub
+            R[36] = (R[15] + 1)
+            R[37] = (R[16] - 1)
+            R[34] = R[2]
+            R[34] = R[34](R[35], R[36], R[37])
+            _pc = 620
+        elseif _pc == 620 then
+            R[3] = string.char
+            R[133] = 449463722
+            R[134] = nil
+            _pc = 140
+        elseif _pc == 624 then
+            R[2] = upval_4
+            R[2](nil, nil)
+            upval_5 = nil
+            R[2] = upval_6
+            R[2]()
+            _pc = 629
+        elseif _pc == 629 then
+            R[354] = 417516995
+            R[355] = nil
+            _pc = 362
+        elseif _pc == 632 then
+            _pc = 366
+        elseif _pc == 634 then
+            R[16] = R[27]
+            R[17] = R[37]
+            R[12] = R[7]
+            R[13] = R[22]
+            R[26] = R[5]
+            R[27] = R[31]
+            R[28] = R[2]
+            R[5] = R[3]
+            if (R[9] <= 17) then
+                _pc = 640
+            else
+                _pc = 974
+            end
+        elseif _pc == 640 then
+            _pc = 278
+        elseif _pc == 641 then
+            if (R[9] <= 26) then
+                _pc = 642
+            else
+                _pc = 580
+            end
+        elseif _pc == 642 then
+            _pc = 274
+        elseif _pc == 643 then
+            _pc = 348
+        elseif _pc == 645 then
+            _pc = 80
+        elseif _pc == 647 then
+            if (R[9] <= 8) then
+                _pc = 648
+            else
+                _pc = 763
+            end
+        elseif _pc == 648 then
+            _pc = 899
+        elseif _pc == 649 then
+            _pc = 169
+        elseif _pc == 651 then
+            R[2] = (not R[10])
+            R[879] = 423244161
+            R[880] = nil
+            R[974] = 88554730
+            R[975] = nil
+            if R[10] then
+                _pc = 981
+            else
+                _pc = 889
+            end
+        elseif _pc == 655 then
+            R[9] = 6
+            if (R[9] <= 17) then
+                _pc = 657
+            else
+                _pc = 641
+            end
+        elseif _pc == 657 then
+            _pc = 921
+        elseif _pc == 663 then
+            _pc = 26
+        elseif _pc == 665 then
+            if R[9] then
+                _pc = 88
+            else
+                _pc = 523
+            end
+        elseif _pc == 666 then
+            if R[35] then
+                _pc = 305
+            else
+                _pc = 1
+            end
+        elseif _pc == 667 then
+            if (R[9] <= 8) then
+                _pc = 668
+            else
+                _pc = 763
+            end
+        elseif _pc == 668 then
+            _pc = 919
+        elseif _pc == 669 then
+            _pc = 601
+        elseif _pc == 671 then
+            if R[9] then
+                _pc = 371
+            else
+                _pc = 287
+            end
+        elseif _pc == 672 then
+            _pc = 258
+        elseif _pc == 674 then
+            _pc = 678
+        elseif _pc == 676 then
+            if (R[9] <= 8) then
+                _pc = 677
+            else
+                _pc = 763
+            end
+        elseif _pc == 677 then
+            _pc = 674
+        elseif _pc == 678 then
+            _pc = 169
+        elseif _pc == 680 then
+            _pc = 970
+        elseif _pc == 682 then
+            R[904] = 377085383
+            R[905] = nil
+            if R[9] then
+                _pc = 915
+            else
+                _pc = 907
+            end
+        elseif _pc == 684 then
+            R[9] = R[35]
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 655
+            end
+        elseif _pc == 686 then
+            _pc = 383
+        elseif _pc == 688 then
+            _pc = 169
+        elseif _pc == 690 then
+            R[0] = 0
+            R[1] = nil
+            _pc = 688
+        elseif _pc == 693 then
+            _pc = 704
+        elseif _pc == 695 then
+            R[2]()
+            R[9] = 33
+            if (R[9] <= 17) then
+                _pc = 698
+            else
+                _pc = 641
+            end
+        elseif _pc == 698 then
+            _pc = 693
+        elseif _pc == 699 then
+            R[0] = 0
+            R[1] = nil
+            _pc = 695
+        elseif _pc == 702 then
+            _pc = 688
+        elseif _pc == 704 then
+            if (R[9] <= 8) then
+                _pc = 705
+            else
+                _pc = 763
+            end
+        elseif _pc == 705 then
+            _pc = 702
+        elseif _pc == 706 then
+            R[35] = (not R[14])
+            R[9] = 29
+            if (R[9] <= 17) then
+                _pc = 709
+            else
+                _pc = 641
+            end
+        elseif _pc == 709 then
+            _pc = 727
+        elseif _pc == 712 then
+            R[3] = (R[3] == 350857908)
+            R[687] = 274854659
+            R[688] = nil
+            R[692] = 471593687
+            R[693] = nil
+            if R[3] then
+                _pc = 699
+            else
+                _pc = 690
+            end
+        elseif _pc == 716 then
+            if (R[9] <= 8) then
+                _pc = 717
+            else
+                _pc = 763
+            end
+        elseif _pc == 717 then
+            _pc = 729
+        elseif _pc == 718 then
+            R[2] = upval_4
+            R[2](nil, nil)
+            upval_5 = nil
+            R[2] = upval_6
+            _pc = 722
+        elseif _pc == 722 then
+            R[3] = upval_7
+            _pc = 712
+        elseif _pc == 725 then
+            _pc = 169
+        elseif _pc == 727 then
+            _pc = 716
+        elseif _pc == 729 then
+            _pc = 725
+        elseif _pc == 731 then
+            _pc = 718
+        elseif _pc == 733 then
+            _pc = 169
+        elseif _pc == 735 then
+            _pc = 733
+        elseif _pc == 737 then
+            if (R[9] <= 8) then
+                _pc = 738
+            else
+                _pc = 763
+            end
+        elseif _pc == 738 then
+            _pc = 735
+        elseif _pc == 739 then
+            R[687] = 349446411
+            R[688] = nil
+            if (R[9] <= 7) then
+                _pc = 741
+            else
+                _pc = 706
+            end
+        elseif _pc == 741 then
+            _pc = 731
+        elseif _pc == 742 then
+            R[35] = (not R[15])
+            R[9] = 10
+            R[732] = 27691941
+            R[733] = nil
+            if (R[9] <= 17) then
+                _pc = 746
+            else
+                _pc = 641
+            end
+        elseif _pc == 746 then
+            _pc = 737
+        elseif _pc == 748 then
+            if R[35] then
+                _pc = 575
+            else
+                _pc = 377
+            end
+        elseif _pc == 749 then
+            if (R[9] <= 21) then
+                _pc = 750
+            else
+                _pc = 196
+            end
+        elseif _pc == 750 then
+            _pc = 937
+        elseif _pc == 751 then
+            _pc = 169
+        elseif _pc == 753 then
+            if (R[9] <= 11) then
+                _pc = 754
+            else
+                _pc = 871
+            end
+        elseif _pc == 754 then
+            _pc = 290
+        elseif _pc == 755 then
+            _pc = 132
+        elseif _pc == 757 then
+            _pc = 615
+        elseif _pc == 759 then
+            if (R[9] <= 25) then
+                _pc = 760
+            else
+                _pc = 666
+            end
+        elseif _pc == 760 then
+            _pc = 267
+        elseif _pc == 761 then
+            _pc = 169
+        elseif _pc == 763 then
+            if (R[9] <= 12) then
+                _pc = 764
+            else
+                _pc = 945
+            end
+        elseif _pc == 764 then
+            _pc = 814
+        elseif _pc == 765 then
+            R[2] = bit32.bxor(R[2], 334618920)
+            R[2] = (R[2] == 119032732)
+            R[9] = 35
+            if R[2] then
+                _pc = 939
+            else
+                _pc = 923
+            end
+        elseif _pc == 769 then
+            _pc = 307
+        elseif _pc == 771 then
+            _pc = 831
+        elseif _pc == 773 then
+            _pc = 775
+        elseif _pc == 775 then
+            _pc = 169
+        elseif _pc == 777 then
+            if (R[9] <= 8) then
+                _pc = 778
+            else
+                _pc = 763
+            end
+        elseif _pc == 778 then
+            _pc = 773
+        elseif _pc == 779 then
+            _pc = 777
+        elseif _pc == 781 then
+            R[2] = upval_4
+            R[2](nil, nil)
+            upval_5 = nil
+            R[2] = upval_6
+            R[2]()
+            _pc = 786
+        elseif _pc == 786 then
+            R[9] = 11
+            if (R[9] <= 17) then
+                _pc = 788
+            else
+                _pc = 641
+            end
+        elseif _pc == 788 then
+            _pc = 779
+        elseif _pc == 789 then
+            _pc = 193
+        elseif _pc == 791 then
+            if (R[9] <= 10) then
+                _pc = 792
+            else
+                _pc = 753
+            end
+        elseif _pc == 792 then
+            _pc = 672
+        elseif _pc == 793 then
+            R[291] = 478687012
+            R[292] = nil
+            _pc = 292
+        elseif _pc == 795 then
+            _pc = 200
+        elseif _pc == 797 then
+            R[402] = 467504537
+            R[403] = nil
+            if (R[9] <= 22) then
+                _pc = 799
+            else
+                _pc = 431
+            end
+        elseif _pc == 799 then
+            _pc = 994
+        elseif _pc == 800 then
+            _pc = 396
+        elseif _pc == 802 then
+            if (R[9] <= 20) then
+                _pc = 803
+            else
+                _pc = 793
+            end
+        elseif _pc == 803 then
+            _pc = 508
+        elseif _pc == 804 then
+            R[2] = bit32.bxor(R[26], R[27])
+            R[28] = R[2]
+            R[5] = function() end
+            R[2] = upval_7
+            R[2] = (R[2] ~= 350857908)
+            R[438] = 343001912
+            R[439] = nil
+            _pc = 470
+        elseif _pc == 812 then
+            _pc = 169
+        elseif _pc == 814 then
+            _pc = 791
+        elseif _pc == 816 then
+            R[9] = 2
+            R[10] = R[7]
+            R[378] = 522640423
+            R[379] = nil
+            if (R[9] <= 17) then
+                _pc = 819
+            else
+                _pc = 641
+            end
+        elseif _pc == 819 then
+            _pc = 686
+        elseif _pc == 820 then
+            _pc = 949
+        elseif _pc == 822 then
+            R[35] = (R[10] + 0)
+            R[7] = (R[14] + 0)
+            R[17] = (R[15] + 0)
+            R[12] = (R[16] + 0)
+            R[13] = (R[23] + 0)
+            _pc = 299
+        elseif _pc == 829 then
+            if (R[9] <= 8) then
+                _pc = 830
+            else
+                _pc = 763
+            end
+        elseif _pc == 830 then
+            _pc = 893
+        elseif _pc == 831 then
+            R[2] = upval_4
+            R[2](nil, nil)
+            upval_5 = nil
+            R[2] = upval_7
+            _pc = 835
+        elseif _pc == 835 then
+            R[2] = upval_6
+            R[2]()
+            R[2] = nil
+            R[2] = (R[2] + -1910523791)
+            R[9] = 30
+            _pc = 584
+        elseif _pc == 844 then
+            _pc = 492
+        elseif _pc == 846 then
+            R[6] = string.find
+            R[4] = 1742739898
+            R[2] = R[6]
+            R[3] = R[35]
+            R[2], R[3] = R[2](R[3], R[4])
+            _pc = 850
+        elseif _pc == 850 then
+            R[15] = R[2]
+            R[16] = R[3]
+            R[2] = (not R[15])
+            R[601] = 8948173
+            R[602] = nil
+            R[308] = 274177995
+            R[309] = nil
+            if R[15] then
+                _pc = 313
+            else
+                _pc = 604
+            end
+        elseif _pc == 855 then
+            R[2] = upval_4
+            R[2](nil, nil)
+            upval_5 = nil
+            R[2] = upval_6
+            R[2]()
+            _pc = 860
+        elseif _pc == 860 then
+            R[9] = 21
+            _pc = 865
+        elseif _pc == 863 then
+            _pc = 175
+        elseif _pc == 865 then
+            if (R[9] <= 17) then
+                _pc = 866
+            else
+                _pc = 641
+            end
+        elseif _pc == 866 then
+            _pc = 863
+        elseif _pc == 867 then
+            if (R[9] <= 19) then
+                _pc = 868
+            else
+                _pc = 802
+            end
+        elseif _pc == 868 then
+            _pc = 990
+        elseif _pc == 869 then
+            _pc = 647
+        elseif _pc == 871 then
+            R[2] = upval_4
+            R[2](nil, nil)
+            upval_5 = nil
+            R[2] = upval_6
+            R[2]()
+            _pc = 876
+        elseif _pc == 876 then
+            R[9] = 27
+            R[485] = 344132084
+            R[486] = nil
+            if (R[9] <= 17) then
+                _pc = 879
+            else
+                _pc = 641
+            end
+        elseif _pc == 879 then
+            _pc = 322
+        elseif _pc == 880 then
+            _pc = 169
+        elseif _pc == 882 then
+            _pc = 886
+        elseif _pc == 884 then
+            _pc = 880
+        elseif _pc == 886 then
+            R[879] = 507599965
+            R[880] = nil
+            if (R[9] <= 8) then
+                _pc = 888
+            else
+                _pc = 763
+            end
+        elseif _pc == 888 then
+            _pc = 884
+        elseif _pc == 889 then
+            R[9] = 29
+            R[35] = R[2]
+            _pc = 891
+        elseif _pc == 891 then
+            if (R[9] <= 17) then
+                _pc = 892
+            else
+                _pc = 641
+            end
+        elseif _pc == 892 then
+            _pc = 882
+        elseif _pc == 893 then
+            _pc = 812
+        elseif _pc == 895 then
+            _pc = 573
+        elseif _pc == 897 then
+            R[9] = R[17]
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 269
+            end
+        elseif _pc == 899 then
+            _pc = 503
+        elseif _pc == 901 then
+            R[9] = 23
+            R[673] = 73822222
+            R[674] = nil
+            if (R[9] <= 17) then
+                _pc = 904
+            else
+                _pc = 641
+            end
+        elseif _pc == 904 then
+            _pc = 399
+        elseif _pc == 905 then
+            _pc = 913
+        elseif _pc == 907 then
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 908
+            end
+        elseif _pc == 908 then
+            R[9] = 13
+            if (R[9] <= 17) then
+                _pc = 910
+            else
+                _pc = 641
+            end
+        elseif _pc == 910 then
+            _pc = 917
+        elseif _pc == 911 then
+            if (R[9] <= 8) then
+                _pc = 912
+            else
+                _pc = 763
+            end
+        elseif _pc == 912 then
+            _pc = 905
+        elseif _pc == 913 then
+            _pc = 169
+        elseif _pc == 915 then
+            R[9] = 4
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 908
+            end
+        elseif _pc == 917 then
+            _pc = 911
+        elseif _pc == 919 then
+            _pc = 751
+        elseif _pc == 921 then
+            _pc = 177
+        elseif _pc == 923 then
+            R[9] = R[2]
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 124
+            end
+        elseif _pc == 925 then
+            R[6] = string.gmatch
+            R[4] = -28366815
+            R[2] = R[6]
+            R[3] = R[35]
+            R[2] = R[2](R[3], R[4])
+            _pc = 929
+        elseif _pc == 929 then
+            R[14] = R[2]()
+            _pc = 846
+        elseif _pc == 932 then
+            _pc = 373
+        elseif _pc == 937 then
+            _pc = 867
+        elseif _pc == 939 then
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 124
+            end
+        elseif _pc == 940 then
+            if (R[9] <= 18) then
+                _pc = 941
+            else
+                _pc = 389
+            end
+        elseif _pc == 941 then
+            _pc = 387
+        elseif _pc == 942 then
+            _pc = 276
+        elseif _pc == 945 then
+            if (R[9] <= 14) then
+                _pc = 946
+            else
+                _pc = 986
+            end
+        elseif _pc == 946 then
+            _pc = 645
+        elseif _pc == 947 then
+            R[9] = 7
+            if R[9] then
+                _pc = 164
+            else
+                _pc = 269
+            end
+        elseif _pc == 949 then
+            _pc = 169
+        elseif _pc == 951 then
+            _pc = 968
+        elseif _pc == 953 then
+            R[963] = 244200281
+            R[964] = nil
+            if (R[9] <= 17) then
+                _pc = 955
+            else
+                _pc = 641
+            end
+        elseif _pc == 955 then
+            _pc = 951
+        elseif _pc == 956 then
+            R[2] = upval_4
+            R[2](nil, nil)
+            upval_5 = nil
+            R[2] = upval_6
+            R[2]()
+            _pc = 961
+        elseif _pc == 961 then
+            R[9] = 16
+            _pc = 953
+        elseif _pc == 964 then
+            _pc = 169
+        elseif _pc == 966 then
+            _pc = 964
+        elseif _pc == 968 then
+            if (R[9] <= 8) then
+                _pc = 969
+            else
+                _pc = 763
+            end
+        elseif _pc == 969 then
+            _pc = 966
+        elseif _pc == 970 then
+            if (R[9] <= 31) then
+                _pc = 971
+            else
+                _pc = 822
+            end
+        elseif _pc == 971 then
+            _pc = 771
+        elseif _pc == 972 then
+            _pc = 169
+        elseif _pc == 974 then
+            _pc = 641
+        elseif _pc == 975 then
+            if (R[9] <= 8) then
+                _pc = 976
+            else
+                _pc = 763
+            end
+        elseif _pc == 976 then
+            _pc = 984
+        elseif _pc == 977 then
+            _pc = 169
+        elseif _pc == 979 then
+            _pc = 975
+        elseif _pc == 981 then
+            R[9] = 8
+            if (R[9] <= 17) then
+                _pc = 983
+            else
+                _pc = 641
+            end
+        elseif _pc == 983 then
+            _pc = 979
+        elseif _pc == 984 then
+            _pc = 977
+        elseif _pc == 986 then
+            R[216] = 506189881
+            R[217] = nil
+            R[950] = 186601399
+            R[951] = nil
+            if (R[9] <= 15) then
+                _pc = 989
+            else
+                _pc = 217
+            end
+        elseif _pc == 989 then
+            _pc = 297
+        elseif _pc == 990 then
+            _pc = 940
+        elseif _pc == 992 then
+            _pc = 342
+        elseif _pc == 994 then
+            _pc = 408
+        else
+            break
+        end
+    end
+end
+
+local _proto_14 = function()
+    local v1, v2, v4, v6, v8, v11, v12, v52, v53, v58, v59, v61, v69, v78, v79
+    local _pc = 63
+    while _pc do
+        if _pc == 1 then
+            if (388623482 <= v61) then
+                _pc = 2
+            else
+                _pc = 52
+            end
+        elseif _pc == 2 then
+            v11 = 51
+            v12 = 323894474
+            _pc = 3
+        elseif _pc == 3 then
+            if (v61 ~= 0) then
+                _pc = 3
+            else
+                _pc = 4
+            end
+        elseif _pc == 4 then
+            v69 = upval_0[nil]
+            _pc = 5
+        elseif _pc == 5 then
+            v58 = 1
+            v59 = nil
+            _pc = 59
+        elseif _pc == 15 then
+            _pc = 43
+        elseif _pc == 17 then
+            v6 = upval_1
+            v4(v6)
+            v6 = a
+            v8 = upval_2
+            v6(v8)
+            _pc = 68
+        elseif _pc == 24 then
+            v1 = 0
+            _pc = 52
+        elseif _pc == 26 then
+            _pc = 39
+        elseif _pc == 31 then
+            if (v2 <= 2) then
+                _pc = 32
+            else
+                _pc = 5
+            end
+        elseif _pc == 32 then
+            _pc = 15
+        elseif _pc == 33 then
+            v4 = a
+            v6 = upval_6
+            v2 = (v6 == 240684123)
+            v52 = 2
+            v53 = nil
+            v78 = 20
+            v79 = nil
+            if v2 then
+                _pc = 53
+            else
+                _pc = 98
+            end
+        elseif _pc == 39 then
+            if (v2 <= 0) then
+                _pc = 40
+            else
+                _pc = 17
+            end
+        elseif _pc == 40 then
+            _pc = 57
+        elseif _pc == 41 then
+            _pc = 33
+        elseif _pc == 43 then
+            v6 = upval_6
+            v6 = bit32.bxor(v6, -177825968)
+            upval_6 = v6
+            v2 = 1
+            if (v2 <= 1) then
+                _pc = 48
+            else
+                _pc = 31
+            end
+        elseif _pc == 48 then
+            _pc = 26
+        elseif _pc == 49 then
+            _pc = 33
+        elseif _pc == 51 then
+            _pc = 31
+        elseif _pc == 52 then
+            if (v1 ~= 73) then
+                _pc = 1
+            else
+                _pc = 53
+            end
+        elseif _pc == 53 then
+            v2 = 2
+            if v2 then
+                _pc = 83
+            else
+                _pc = 85
+            end
+        elseif _pc == 57 then
+            _pc = 49
+        elseif _pc == 59 then
+            return
+        elseif _pc == 60 then
+            _pc = 66
+        elseif _pc == 63 then
+            v2 = 0
+            if (v2 <= 1) then
+                _pc = 65
+            else
+                _pc = 51
+            end
+        elseif _pc == 65 then
+            _pc = 24
+        elseif _pc == 66 then
+            if (v2 <= 0) then
+                _pc = 67
+            else
+                _pc = 17
+            end
+        elseif _pc == 67 then
+            _pc = 77
+        elseif _pc == 68 then
+            v6 = upval_3
+            v6(nil, nil)
+            upval_4 = nil
+            v6 = upval_5
+            v6()
+            _pc = 73
+        elseif _pc == 73 then
+            v2 = 3
+            if (v2 <= 1) then
+                _pc = 75
+            else
+                _pc = 31
+            end
+        elseif _pc == 75 then
+            _pc = 60
+        elseif _pc == 77 then
+            _pc = 41
+        elseif _pc == 79 then
+            _pc = 33
+        elseif _pc == 81 then
+            _pc = 88
+        elseif _pc == 83 then
+            if (v2 <= 1) then
+                _pc = 84
+            else
+                _pc = 31
+            end
+        elseif _pc == 84 then
+            _pc = 92
+        elseif _pc == 85 then
+            v2 = 1
+            if (v2 <= 1) then
+                _pc = 87
+            else
+                _pc = 31
+            end
+        elseif _pc == 87 then
+            _pc = 81
+        elseif _pc == 88 then
+            if (v2 <= 0) then
+                _pc = 89
+            else
+                _pc = 17
+            end
+        elseif _pc == 89 then
+            _pc = 94
+        elseif _pc == 90 then
+            if (v2 <= 0) then
+                _pc = 91
+            else
+                _pc = 17
+            end
+        elseif _pc == 91 then
+            _pc = 96
+        elseif _pc == 92 then
+            _pc = 90
+        elseif _pc == 94 then
+            _pc = 79
+        elseif _pc == 96 then
+            _pc = 33
+        elseif _pc == 98 then
+            if v2 then
+                _pc = 83
+            else
+                _pc = 85
+            end
+        else
+            break
+        end
+    end
+end
+
+local _proto_15 = function()
+    local v1, v2, v3, v4, v5, v6, v7, v8, v10, v15, v20, v21, v24, v33, v34, v35
+    local v36, v37, v38, v60, v61, v87, v88, v93, v94, v107, v108, v115, v116, v153, v154, v218
+    local v219, v220, v221, v222
+    local _pc = 142
+    while _pc do
+        if _pc == 1 then
+            if (v1 <= 2) then
+                _pc = 2
+            else
+                _pc = 157
+            end
+        elseif _pc == 2 then
+            _pc = 243
+        elseif _pc == 3 then
+            _pc = 1
+        elseif _pc == 4 then
+            _pc = 179
+        elseif _pc == 6 then
+            if (v1 <= 4) then
+                _pc = 7
+            else
+                _pc = 150
+            end
+        elseif _pc == 7 then
+            _pc = 10
+        elseif _pc == 8 then
+            if (v1 <= 1) then
+                _pc = 9
+            else
+                _pc = 1
+            end
+        elseif _pc == 9 then
+            _pc = 12
+        elseif _pc == 10 then
+            _pc = 8
+        elseif _pc == 12 then
+            _pc = 4
+        elseif _pc == 14 then
+            _pc = 19
+        elseif _pc == 16 then
+            _pc = 202
+        elseif _pc == 19 then
+            if (v1 <= 1) then
+                _pc = 20
+            else
+                _pc = 1
+            end
+        elseif _pc == 20 then
+            _pc = 16
+        elseif _pc == 21 then
+            if v1 then
+                _pc = 184
+            else
+                _pc = 111
+            end
+        elseif _pc == 22 then
+            v1 = 0
+            if v1 then
+                _pc = 184
+            else
+                _pc = 111
+            end
+        elseif _pc == 24 then
+            _pc = 36
+        elseif _pc == 26 then
+            v60 = 18
+            v61 = nil
+            v87 = 23
+            v88 = nil
+            if (v1 <= 8) then
+                _pc = 29
+            else
+                _pc = 61
+            end
+        elseif _pc == 29 then
+            _pc = 81
+        elseif _pc == 30 then
+            v2 = upval_5
+            v35 = v2
+            v36 = v3
+            v37 = v4
+            v35 = v35(v36, v37)
+            _pc = 34
+        elseif _pc == 34 then
+            v1 = v35
+            if v1 then
+                _pc = 55
+            else
+                _pc = 57
+            end
+        elseif _pc == 36 then
+            if (v1 <= 1) then
+                _pc = 37
+            else
+                _pc = 1
+            end
+        elseif _pc == 37 then
+            _pc = 46
+        elseif _pc == 38 then
+            _pc = 40
+        elseif _pc == 40 then
+            _pc = 179
+        elseif _pc == 42 then
+            if (v1 <= 1) then
+                _pc = 43
+            else
+                _pc = 1
+            end
+        elseif _pc == 43 then
+            _pc = 38
+        elseif _pc == 44 then
+            _pc = 48
+        elseif _pc == 46 then
+            _pc = 58
+        elseif _pc == 48 then
+            v5 = (not v34)
+            v1 = upval_1[v5]
+            if v1 then
+                _pc = 22
+            else
+                _pc = 21
+            end
+        elseif _pc == 51 then
+            _pc = 42
+        elseif _pc == 53 then
+            _pc = 30
+        elseif _pc == 55 then
+            v1 = 3
+            if v1 then
+                _pc = 184
+            else
+                _pc = 83
+            end
+        elseif _pc == 57 then
+            if v1 then
+                _pc = 184
+            else
+                _pc = 83
+            end
+        elseif _pc == 58 then
+            _pc = 179
+        elseif _pc == 60 then
+            _pc = 87
+        elseif _pc == 61 then
+            v2 = upval_2
+            v2(nil, nil)
+            upval_3 = nil
+            v2 = upval_4
+            v2()
+            _pc = 66
+        elseif _pc == 66 then
+            _pc = 68
+        elseif _pc == 68 then
+            v1 = 0
+            if (v1 <= 4) then
+                _pc = 70
+            else
+                _pc = 150
+            end
+        elseif _pc == 70 then
+            _pc = 75
+        elseif _pc == 71 then
+            if (v1 <= 1) then
+                _pc = 72
+            else
+                _pc = 1
+            end
+        elseif _pc == 72 then
+            _pc = 77
+        elseif _pc == 73 then
+            _pc = 179
+        elseif _pc == 75 then
+            _pc = 71
+        elseif _pc == 77 then
+            _pc = 73
+        elseif _pc == 79 then
+            if (v1 <= 5) then
+                _pc = 80
+            else
+                _pc = 60
+            end
+        elseif _pc == 80 then
+            _pc = 44
+        elseif _pc == 81 then
+            _pc = 88
+        elseif _pc == 83 then
+            v1 = 4
+            v37 = 6
+            v38 = nil
+            if (v1 <= 4) then
+                _pc = 86
+            else
+                _pc = 150
+            end
+        elseif _pc == 86 then
+            _pc = 51
+        elseif _pc == 87 then
+            return
+        elseif _pc == 88 then
+            v2 = getmetatable
+            v4 = v2(v34)
+            v2 = v33
+            v1 = (v2 == 463352102)
+            v93 = 17
+            v94 = nil
+            if v1 then
+                _pc = 102
+            else
+                _pc = 107
+            end
+        elseif _pc == 94 then
+            _pc = 96
+        elseif _pc == 96 then
+            _pc = 179
+        elseif _pc == 98 then
+            v1 = 7
+            v3 = v38
+            _pc = 100
+        elseif _pc == 100 then
+            if (v1 <= 4) then
+                _pc = 101
+            else
+                _pc = 150
+            end
+        elseif _pc == 101 then
+            _pc = 109
+        elseif _pc == 102 then
+            v1 = 2
+            _pc = 107
+        elseif _pc == 105 then
+            if (v1 <= 1) then
+                _pc = 106
+            else
+                _pc = 1
+            end
+        elseif _pc == 106 then
+            _pc = 94
+        elseif _pc == 107 then
+            v3 = v38
+            if v1 then
+                _pc = 184
+            else
+                _pc = 98
+            end
+        elseif _pc == 109 then
+            _pc = 105
+        elseif _pc == 111 then
+            v1 = 9
+            if (v1 <= 4) then
+                _pc = 113
+            else
+                _pc = 150
+            end
+        elseif _pc == 113 then
+            _pc = 24
+        elseif _pc == 114 then
+            if (v1 <= 7) then
+                _pc = 115
+            else
+                _pc = 26
+            end
+        elseif _pc == 115 then
+            _pc = 53
+        elseif _pc == 116 then
+            if v1 then
+                _pc = 184
+            else
+                _pc = 128
+            end
+        elseif _pc == 117 then
+            _pc = 126
+        elseif _pc == 119 then
+            v2 = (v2 ~= 405865119)
+            v1 = 3
+            if v2 then
+                _pc = 116
+            else
+                _pc = 124
+            end
+        elseif _pc == 122 then
+            _pc = 131
+        elseif _pc == 124 then
+            v1 = v2
+            if v1 then
+                _pc = 184
+            else
+                _pc = 128
+            end
+        elseif _pc == 126 then
+            if (v1 <= 1) then
+                _pc = 127
+            else
+                _pc = 1
+            end
+        elseif _pc == 127 then
+            _pc = 122
+        elseif _pc == 128 then
+            v1 = 0
+            if (v1 <= 4) then
+                _pc = 130
+            else
+                _pc = 150
+            end
+        elseif _pc == 130 then
+            _pc = 117
+        elseif _pc == 131 then
+            _pc = 179
+        elseif _pc == 133 then
+            if (v1 <= 1) then
+                _pc = 134
+            else
+                _pc = 3
+            end
+        elseif _pc == 134 then
+            _pc = 169
+        elseif _pc == 135 then
+            _pc = 150
+        elseif _pc == 136 then
+            _pc = 219
+        elseif _pc == 138 then
+            v33 = bit32.bxor(v33, -36806664)
+            v1 = 7
+            if (v1 <= 4) then
+                _pc = 141
+            else
+                _pc = 150
+            end
+        elseif _pc == 141 then
+            _pc = 187
+        elseif _pc == 142 then
+            v1 = 5
+            v3 = v24
+            v4 = v15
+            if (v1 <= 4) then
+                _pc = 146
+            else
+                _pc = 135
+            end
+        elseif _pc == 146 then
+            _pc = 133
+        elseif _pc == 148 then
+            _pc = 171
+        elseif _pc == 150 then
+            v20 = 95
+            v21 = nil
+            if (v1 <= 6) then
+                _pc = 152
+            else
+                _pc = 114
+            end
+        elseif _pc == 152 then
+            _pc = 200
+        elseif _pc == 153 then
+            _pc = 179
+        elseif _pc == 154 then
+            if (v1 <= 1) then
+                _pc = 155
+            else
+                _pc = 1
+            end
+        elseif _pc == 155 then
+            _pc = 179
+        elseif _pc == 157 then
+            v107 = 192
+            v108 = nil
+            if (v1 <= 3) then
+                _pc = 159
+            else
+                _pc = 189
+            end
+        elseif _pc == 159 then
+            _pc = 148
+        elseif _pc == 160 then
+            v2 = upval_2
+            v2(nil, nil)
+            upval_3 = nil
+            v2 = upval_4
+            v2()
+            _pc = 165
+        elseif _pc == 165 then
+            v1 = 8
+            v3 = 10
+            v4 = nil
+            _pc = 6
+        elseif _pc == 169 then
+            _pc = 209
+        elseif _pc == 171 then
+            v5 = pcall
+            v6 = setmetatable
+            v8 = v38
+            v7 = v34
+            v5(v6, v7, v8)
+            _pc = 176
+        elseif _pc == 176 then
+            v1 = 6
+            if (v1 <= 4) then
+                _pc = 178
+            else
+                _pc = 150
+            end
+        elseif _pc == 178 then
+            _pc = 14
+        elseif _pc == 179 then
+            if (v1 <= 0) then
+                _pc = 180
+            else
+                _pc = 160
+            end
+        elseif _pc == 180 then
+            _pc = 239
+        elseif _pc == 184 then
+            v153 = 3
+            v154 = nil
+            if (v1 <= 4) then
+                _pc = 186
+            else
+                _pc = 150
+            end
+        elseif _pc == 186 then
+            _pc = 241
+        elseif _pc == 187 then
+            _pc = 245
+        elseif _pc == 189 then
+            v2 = upval_2
+            v2(nil, nil)
+            upval_3 = nil
+            v2 = upval_4
+            v2()
+            _pc = 194
+        elseif _pc == 194 then
+            v2 = type
+            v2 = v2(v10)
+            v115 = 17
+            v116 = nil
+            _pc = 119
+        elseif _pc == 200 then
+            _pc = 79
+        elseif _pc == 202 then
+            _pc = 179
+        elseif _pc == 209 then
+            _pc = 153
+        elseif _pc == 210 then
+            v2 = type
+            v37 = v2(v34)
+            v10 = upval_5
+            v2 = upval_5
+            v36 = -669920749
+            v35 = v2
+            v220 = 18
+            v221 = nil
+            _pc = 232
+        elseif _pc == 219 then
+            _pc = 179
+        elseif _pc == 221 then
+            if v1 then
+                _pc = 184
+            else
+                _pc = 228
+            end
+        elseif _pc == 222 then
+            _pc = 179
+        elseif _pc == 224 then
+            _pc = 222
+        elseif _pc == 226 then
+            if (v1 <= 1) then
+                _pc = 227
+            else
+                _pc = 1
+            end
+        elseif _pc == 227 then
+            _pc = 224
+        elseif _pc == 228 then
+            v1 = 1
+            v221 = 6
+            v222 = nil
+            if (v1 <= 4) then
+                _pc = 231
+            else
+                _pc = 150
+            end
+        elseif _pc == 231 then
+            _pc = 237
+        elseif _pc == 232 then
+            v35 = v35(v36, v37)
+            v1 = v35
+            if v1 then
+                _pc = 235
+            else
+                _pc = 221
+            end
+        elseif _pc == 235 then
+            v1 = 8
+            if v1 then
+                _pc = 184
+            else
+                _pc = 228
+            end
+        elseif _pc == 237 then
+            _pc = 226
+        elseif _pc == 239 then
+            _pc = 210
+        elseif _pc == 241 then
+            _pc = 154
+        elseif _pc == 243 then
+            _pc = 138
+        elseif _pc == 245 then
+            v218 = 2
+            v219 = nil
+            if (v1 <= 1) then
+                _pc = 247
+            else
+                _pc = 1
+            end
+        elseif _pc == 247 then
+            _pc = 136
+        else
+            break
+        end
+    end
+end
+
+local _proto_16 = function()
+    local R = {}
+    local _pc = 372
+    while _pc do
+        if _pc == 1 then
+            R[7] = 2
+            R[8] = nil
+            if (R[8] <= 14) then
+                _pc = 3
+            else
+                _pc = 203
+            end
+        elseif _pc == 3 then
+            _pc = 6
+        elseif _pc == 4 then
+            _pc = 325
+        elseif _pc == 6 then
+            _pc = 8
+        elseif _pc == 8 then
+            _pc = 325
+        elseif _pc == 10 then
+            R[8] = 22
+            R[15] = 256
+            if (R[8] <= 30) then
+                _pc = 13
+            else
+                _pc = 191
+            end
+        elseif _pc == 13 then
+            _pc = 18
+        elseif _pc == 14 then
+            if (R[8] <= 30) then
+                _pc = 15
+            else
+                _pc = 191
+            end
+        elseif _pc == 15 then
+            _pc = 20
+        elseif _pc == 16 then
+            if (R[8] <= 14) then
+                _pc = 17
+            else
+                _pc = 203
+            end
+        elseif _pc == 17 then
+            _pc = 4
+        elseif _pc == 18 then
+            _pc = 1
+        elseif _pc == 20 then
+            _pc = 16
+        elseif _pc == 28 then
+            R[12] = 2
+            R[13] = nil
+            R[42] = 5
+            R[43] = nil
+            if (R[8] <= 30) then
+                _pc = 31
+            else
+                _pc = 191
+            end
+        elseif _pc == 31 then
+            _pc = 41
+        elseif _pc == 41 then
+            _pc = 45
+        elseif _pc == 43 then
+            _pc = 325
+        elseif _pc == 45 then
+            if (R[8] <= 14) then
+                _pc = 46
+            else
+                _pc = 203
+            end
+        elseif _pc == 46 then
+            _pc = 43
+        elseif _pc == 50 then
+            _pc = 1224
+        elseif _pc == 52 then
+            _pc = 902
+        elseif _pc == 54 then
+            R[248] = 3
+            R[249] = nil
+            _pc = 249
+        elseif _pc == 57 then
+            R[248] = 3
+            R[249] = nil
+            _pc = 249
+        elseif _pc == 60 then
+            R[8] = R[2]
+            _pc = 334
+        elseif _pc == 63 then
+            _pc = 64
+        elseif _pc == 64 then
+            _pc = 891
+        elseif _pc == 74 then
+            if (R[8] <= 29) then
+                _pc = 75
+            else
+                _pc = 2088
+            end
+        elseif _pc == 75 then
+            _pc = 209
+        elseif _pc == 76 then
+            _pc = 291
+        elseif _pc == 78 then
+            R[0] = 0
+            R[1] = nil
+            _pc = 983
+        elseif _pc == 81 then
+            R[5] = (1 - R[4])
+            R[2] = (R[6] + 0)
+            R[1] = {}
+            R[6] = R[33]
+            R[94] = 57385073
+            R[95] = nil
+            _pc = 102
+        elseif _pc == 89 then
+            R[2] = upval_1
+            R[2] = (R[2] - 1)
+            upval_1 = R[2]
+            R[6] = upval_3
+            _pc = 107
+        elseif _pc == 102 then
+            R[125] = (R[7] * 37)
+            R[124] = R[112](-1114759240)
+            if (R[17] <= 497430179) then
+                _pc = 105
+            else
+                _pc = 64
+            end
+        elseif _pc == 105 then
+            R[58] = _G[Vector3.new(0, 1, 0)][-36806664]
+            R[35] = R[24]()
+            _pc = 107
+        elseif _pc == 107 then
+            R[4] = nil
+            R[4] = bit32.bor(R[4], R[32])
+            R[4] = 739072201
+            _pc = 81
+        elseif _pc == 113 then
+            R[0] = 0
+            R[1] = nil
+            _pc = 89
+        elseif _pc == 118 then
+            R[1] = R[1][3]
+            R[2] = (R[10] < 256)
+            R[3] = upval_7
+            R[3] = (R[3] == 371555242)
+            R[210] = 30
+            R[211] = nil
+            if R[3] then
+                _pc = 238
+            else
+                _pc = 234
+            end
+        elseif _pc == 124 then
+            _pc = 316
+        elseif _pc == 126 then
+            _pc = 325
+        elseif _pc == 128 then
+            _pc = 2086
+        elseif _pc == 132 then
+            _pc = 1563
+        elseif _pc == 134 then
+            break
+        elseif _pc == 135 then
+            _pc = 140
+        elseif _pc == 137 then
+            R[139] = 2
+            R[140] = nil
+            if (R[8] <= 14) then
+                _pc = 139
+            else
+                _pc = 203
+            end
+        elseif _pc == 139 then
+            _pc = 135
+        elseif _pc == 140 then
+            _pc = 325
+        elseif _pc == 143 then
+            _pc = 2092
+        elseif _pc == 145 then
+            _pc = 354
+        elseif _pc == 147 then
+            if (R[8] <= 30) then
+                _pc = 148
+            else
+                _pc = 1551
+            end
+        elseif _pc == 148 then
+            _pc = 205
+        elseif _pc == 149 then
+            R[1230] = 320
+            R[1231] = nil
+            if (R[8] <= 42) then
+                _pc = 151
+            else
+                _pc = 1398
+            end
+        elseif _pc == 151 then
+            _pc = 2040
+        elseif _pc == 152 then
+            R[14][R[9]] = 0
+            R[8] = 47
+            if (R[8] <= 30) then
+                _pc = 155
+            else
+                _pc = 191
+            end
+        elseif _pc == 155 then
+            _pc = 2047
+        elseif _pc == 156 then
+            _pc = 2042
+        elseif _pc == 158 then
+            if (R[8] <= 19) then
+                _pc = 159
+            else
+                _pc = 300
+            end
+        elseif _pc == 159 then
+            _pc = 52
+        elseif _pc == 160 then
+            _pc = 1802
+        elseif _pc == 162 then
+            if (R[8] <= 17) then
+                _pc = 163
+            else
+                _pc = 897
+            end
+        elseif _pc == 163 then
+            _pc = 279
+        elseif _pc == 165 then
+            _pc = 633
+        elseif _pc == 167 then
+            R[8] = 26
+            R[12] = 256
+            if (R[8] <= 30) then
+                _pc = 170
+            else
+                _pc = 191
+            end
+        elseif _pc == 170 then
+            _pc = 934
+        elseif _pc == 175 then
+            _pc = 158
+        elseif _pc == 177 then
+            if (R[8] <= 14) then
+                _pc = 178
+            else
+                _pc = 203
+            end
+        elseif _pc == 178 then
+            _pc = 350
+        elseif _pc == 179 then
+            R[3] = R[33]
+            R[6] = R[1]
+            R[8] = 0
+            R[14] = 0
+            R[1] = R[2]
+            _pc = 185
+        elseif _pc == 185 then
+            R[242] = 6
+            R[243] = nil
+            if (R[8] <= 30) then
+                _pc = 187
+            else
+                _pc = 191
+            end
+        elseif _pc == 187 then
+            _pc = 2074
+        elseif _pc == 189 then
+            if (R[8] <= 26) then
+                _pc = 190
+            else
+                _pc = 927
+            end
+        elseif _pc == 190 then
+            _pc = 145
+        elseif _pc == 191 then
+            if (R[8] <= 46) then
+                _pc = 192
+            else
+                _pc = 366
+            end
+        elseif _pc == 192 then
+            _pc = 76
+        elseif _pc == 193 then
+            _pc = 2038
+        elseif _pc == 196 then
+            R[8] = 21
+            R[14] = R[11]
+            _pc = 198
+        elseif _pc == 198 then
+            R[134] = 7
+            R[135] = nil
+            if (R[8] <= 30) then
+                _pc = 200
+            else
+                _pc = 191
+            end
+        elseif _pc == 200 then
+            _pc = 241
+        elseif _pc == 201 then
+            if (not (nil == 51)) then
+                R[7] = (R[292] == 367798906)
+            end
+            _pc = 293
+        elseif _pc == 203 then
+            if (R[8] <= 22) then
+                _pc = 204
+            else
+                _pc = 189
+            end
+        elseif _pc == 204 then
+            _pc = 1794
+        elseif _pc == 205 then
+            _pc = 201
+        elseif _pc == 207 then
+            _pc = 358
+        elseif _pc == 209 then
+            _pc = 2065
+        elseif _pc == 211 then
+            if (R[8] <= 14) then
+                _pc = 212
+            else
+                _pc = 203
+            end
+        elseif _pc == 212 then
+            _pc = 228
+        elseif _pc == 213 then
+            R[8] = 26
+            R[12] = R[10]
+            _pc = 215
+        elseif _pc == 215 then
+            if (R[8] <= 30) then
+                _pc = 216
+            else
+                _pc = 191
+            end
+        elseif _pc == 216 then
+            _pc = 222
+        elseif _pc == 217 then
+            _pc = 325
+        elseif _pc == 219 then
+            if R[2] then
+                _pc = 230
+            else
+                _pc = 213
+            end
+        elseif _pc == 220 then
+            if (R[8] <= 14) then
+                _pc = 221
+            else
+                _pc = 203
+            end
+        elseif _pc == 221 then
+            _pc = 226
+        elseif _pc == 222 then
+            _pc = 220
+        elseif _pc == 224 then
+            _pc = 325
+        elseif _pc == 226 then
+            _pc = 217
+        elseif _pc == 228 then
+            _pc = 224
+        elseif _pc == 230 then
+            R[8] = 17
+            if (R[8] <= 30) then
+                _pc = 232
+            else
+                _pc = 191
+            end
+        elseif _pc == 232 then
+            _pc = 211
+        elseif _pc == 234 then
+            R[0] = 0
+            R[1] = nil
+            R[210] = 23
+            R[211] = nil
+            _pc = 219
+        elseif _pc == 238 then
+            R[0] = 0
+            R[1] = nil
+            _pc = 2051
+        elseif _pc == 241 then
+            _pc = 137
+        elseif _pc == 243 then
+            _pc = 247
+        elseif _pc == 245 then
+            if (R[8] <= 14) then
+                _pc = 246
+            else
+                _pc = 203
+            end
+        elseif _pc == 246 then
+            _pc = 243
+        elseif _pc == 247 then
+            _pc = 325
+        elseif _pc == 249 then
+            R[94] = upval_38
+            R[104](nil, nil)
+            upval_21 = nil
+            R[20] = upval_64
+            R[0]()
+            _pc = 254
+        elseif _pc == 254 then
+            R[1797] = 240
+            R[1798] = nil
+            if (R[8] <= 34) then
+                _pc = 256
+            else
+                _pc = 1896
+            end
+        elseif _pc == 256 then
+            _pc = 160
+        elseif _pc == 257 then
+            _pc = 126
+        elseif _pc == 272 then
+            _pc = 254
+        elseif _pc == 277 then
+            if (R[8] <= 25) then
+                _pc = 278
+            else
+                _pc = 2060
+            end
+        elseif _pc == 278 then
+            _pc = 281
+        elseif _pc == 279 then
+            _pc = 167
+        elseif _pc == 281 then
+            _pc = 284
+        elseif _pc == 284 then
+            R[3] = R[1][4]
+            R[4] = upval_1
+            upval_2[R[4]] = 0
+            R[2] = R[32]
+            R[2] = (R[2] == 384556496)
+            _pc = 932
+        elseif _pc == 291 then
+            if (R[8] <= 38) then
+                _pc = 292
+            else
+                _pc = 149
+            end
+        elseif _pc == 292 then
+            _pc = 272
+        elseif _pc == 293 then
+            if (R[8] <= 14) then
+                _pc = 294
+            else
+                _pc = 298
+            end
+        elseif _pc == 294 then
+            _pc = 299
+        elseif _pc == 296 then
+            _pc = 325
+        elseif _pc == 298 then
+            _pc = 203
+        elseif _pc == 299 then
+            _pc = 296
+        elseif _pc == 300 then
+            upval_2[R[9]] = 0
+            R[8] = 32
+            R[343] = 6
+            R[344] = nil
+            if (R[8] <= 30) then
+                _pc = 304
+            else
+                _pc = 191
+            end
+        elseif _pc == 304 then
+            _pc = 352
+        elseif _pc == 305 then
+            R[2] = (R[2] + -1521039424)
+            R[17] = nil
+            R[8] = 57
+            if (R[8] <= 30) then
+                _pc = 309
+            else
+                _pc = 191
+            end
+        elseif _pc == 309 then
+            _pc = 1796
+        elseif _pc == 310 then
+            _pc = 325
+        elseif _pc == 312 then
+            if (R[8] <= 14) then
+                _pc = 313
+            else
+                _pc = 203
+            end
+        elseif _pc == 313 then
+            _pc = 2097
+        elseif _pc == 316 then
+            R[2] = R[1][1]
+            R[3] = R[1][4]
+            R[4] = R[1][2]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 325 then
+            R[1566] = 227
+            R[1567] = nil
+            R[647] = 247
+            R[648] = nil
+            if (R[8] <= 6) then
+                _pc = 328
+            else
+                _pc = 1634
+            end
+        elseif _pc == 328 then
+            _pc = 63
+        elseif _pc == 332 then
+            if (R[8] <= 18) then
+                _pc = 333
+            else
+                _pc = 918
+            end
+        elseif _pc == 333 then
+            _pc = 50
+        elseif _pc == 334 then
+            R[15] = 256
+            R[0] = 21
+            R[1] = nil
+            if R[8] then
+                _pc = 14
+            else
+                _pc = 10
+            end
+        elseif _pc == 337 then
+            R[2] = R[1][4]
+            R[3] = R[1][3]
+            R[4] = R[1][1]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 344 then
+            _pc = 325
+        elseif _pc == 346 then
+            _pc = 344
+        elseif _pc == 348 then
+            if (R[8] <= 14) then
+                _pc = 349
+            else
+                _pc = 203
+            end
+        elseif _pc == 349 then
+            _pc = 346
+        elseif _pc == 350 then
+            _pc = 2058
+        elseif _pc == 352 then
+            _pc = 348
+        elseif _pc == 354 then
+            if (R[8] <= 24) then
+                _pc = 355
+            else
+                _pc = 277
+            end
+        elseif _pc == 355 then
+            _pc = 143
+        elseif _pc == 358 then
+            R[8] = 59
+            R[1558] = 6
+            R[1559] = nil
+            if (R[8] <= 30) then
+                _pc = 361
+            else
+                _pc = 191
+            end
+        elseif _pc == 361 then
+            _pc = 132
+        elseif _pc == 362 then
+            _pc = 910
+        elseif _pc == 366 then
+            R[984] = 222
+            R[985] = nil
+            R[380] = 267
+            R[381] = nil
+            if (R[8] <= 54) then
+                _pc = 369
+            else
+                _pc = 1121
+            end
+        elseif _pc == 369 then
+            _pc = 165
+        elseif _pc == 370 then
+            _pc = 949
+        elseif _pc == 372 then
+            R[8] = 52
+            R[9] = R[26]
+            R[10] = R[19]
+            R[11] = R[15]
+            R[12] = R[21]
+            R[14] = R[16]
+            R[15] = R[7]
+            R[16] = R[23]
+            R[17] = R[33]
+            _pc = 147
+        elseif _pc == 381 then
+            _pc = 639
+        elseif _pc == 383 then
+            _pc = 594
+        elseif _pc == 385 then
+            _pc = 423
+        elseif _pc == 387 then
+            _pc = 398
+        elseif _pc == 389 then
+            if (R[8] <= 14) then
+                _pc = 390
+            else
+                _pc = 203
+            end
+        elseif _pc == 390 then
+            _pc = 387
+        elseif _pc == 391 then
+            _pc = 395
+        elseif _pc == 393 then
+            _pc = 635
+        elseif _pc == 395 then
+            R[431] = 160
+            R[432] = nil
+            if (R[8] <= 48) then
+                _pc = 397
+            else
+                _pc = 539
+            end
+        elseif _pc == 397 then
+            _pc = 627
+        elseif _pc == 398 then
+            _pc = 325
+        elseif _pc == 400 then
+            R[8] = 31
+            if (R[8] <= 30) then
+                _pc = 402
+            else
+                _pc = 191
+            end
+        elseif _pc == 402 then
+            _pc = 646
+        elseif _pc == 403 then
+            R[8] = 13
+            R[13] = R[9]
+            _pc = 405
+        elseif _pc == 405 then
+            if (R[8] <= 30) then
+                _pc = 406
+            else
+                _pc = 191
+            end
+        elseif _pc == 406 then
+            _pc = 381
+        elseif _pc == 407 then
+            _pc = 389
+        elseif _pc == 409 then
+            if (R[8] <= 52) then
+                _pc = 410
+            else
+                _pc = 623
+            end
+        elseif _pc == 410 then
+            _pc = 393
+        elseif _pc == 411 then
+            if (R[8] <= 14) then
+                _pc = 412
+            else
+                _pc = 203
+            end
+        elseif _pc == 412 then
+            _pc = 415
+        elseif _pc == 413 then
+            _pc = 325
+        elseif _pc == 415 then
+            _pc = 413
+        elseif _pc == 417 then
+            _pc = 411
+        elseif _pc == 419 then
+            R[8] = 47
+            R[410] = 6
+            R[411] = nil
+            if (R[8] <= 30) then
+                _pc = 422
+            else
+                _pc = 191
+            end
+        elseif _pc == 422 then
+            _pc = 417
+        elseif _pc == 423 then
+            R[3] = R[1][4]
+            R[2] = 739072201
+            R[6] = (1 - R[2])
+            R[5] = (R[10] + 0)
+            R[1] = {}
+            R[4] = R[33]
+            _pc = 419
+        elseif _pc == 445 then
+            R[2] = R[1][5]
+            R[3] = R[1][1]
+            R[4] = R[1][4]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 455 then
+            R[2] = R[1][2]
+            R[3] = R[1][5]
+            R[4] = R[1][1]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 483 then
+            _pc = 325
+        elseif _pc == 485 then
+            if (R[8] <= 14) then
+                _pc = 486
+            else
+                _pc = 203
+            end
+        elseif _pc == 486 then
+            _pc = 497
+        elseif _pc == 495 then
+            _pc = 485
+        elseif _pc == 497 then
+            _pc = 483
+        elseif _pc == 518 then
+            R[9] = (R[9] + 1)
+            R[2] = upval_4[R[11]]
+            R[12][R[9]] = R[2]
+            R[8] = 22
+            if (R[8] <= 30) then
+                _pc = 523
+            else
+                _pc = 191
+            end
+        elseif _pc == 523 then
+            _pc = 495
+        elseif _pc == 528 then
+            R[2] = R[1][1]
+            R[3] = R[1][5]
+            R[4] = R[1][2]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 537 then
+            _pc = 528
+        elseif _pc == 539 then
+            R[474] = 60
+            R[475] = nil
+            if (R[8] <= 49) then
+                _pc = 541
+            else
+                _pc = 518
+            end
+        elseif _pc == 541 then
+            _pc = 537
+        elseif _pc == 542 then
+            _pc = 445
+        elseif _pc == 590 then
+            if (R[8] <= 47) then
+                _pc = 591
+            else
+                _pc = 455
+            end
+        elseif _pc == 591 then
+            _pc = 542
+        elseif _pc == 592 then
+            _pc = 620
+        elseif _pc == 594 then
+            _pc = 325
+        elseif _pc == 596 then
+            _pc = 325
+        elseif _pc == 598 then
+            if (R[8] <= 14) then
+                _pc = 599
+            else
+                _pc = 203
+            end
+        elseif _pc == 599 then
+            _pc = 596
+        elseif _pc == 601 then
+            _pc = 598
+        elseif _pc == 603 then
+            R[9] = upval_2
+            R[10] = upval_1
+            R[11] = {}
+            R[6] = 739072201
+            R[3] = (0 - R[6])
+            R[4] = 403252261
+            R[2] = {}
+            R[7] = R[33]
+            R[5] = R[1]
+            R[8] = 15
+            R[1] = R[2]
+            _pc = 615
+        elseif _pc == 615 then
+            _pc = 617
+        elseif _pc == 617 then
+            R[595] = 5
+            R[596] = nil
+            if (R[8] <= 30) then
+                _pc = 619
+            else
+                _pc = 191
+            end
+        elseif _pc == 619 then
+            _pc = 601
+        elseif _pc == 620 then
+            R[1] = R[1][1]
+            if (R[9] < 256) then
+                _pc = 622
+            else
+                _pc = 403
+            end
+        elseif _pc == 622 then
+            _pc = 641
+        elseif _pc == 623 then
+            if (R[8] <= 53) then
+                _pc = 624
+            else
+                _pc = 629
+            end
+        elseif _pc == 624 then
+            _pc = 592
+        elseif _pc == 625 then
+            _pc = 325
+        elseif _pc == 627 then
+            _pc = 590
+        elseif _pc == 629 then
+            R[11][R[13]] = R[13]
+            R[8] = 46
+            if (R[8] <= 30) then
+                _pc = 632
+            else
+                _pc = 191
+            end
+        elseif _pc == 632 then
+            _pc = 407
+        elseif _pc == 633 then
+            if (R[8] <= 50) then
+                _pc = 634
+            else
+                _pc = 409
+            end
+        elseif _pc == 634 then
+            _pc = 391
+        elseif _pc == 635 then
+            R[410] = 21
+            R[411] = nil
+            R[595] = 24
+            R[596] = nil
+            if (R[8] <= 51) then
+                _pc = 638
+            else
+                _pc = 603
+            end
+        elseif _pc == 638 then
+            _pc = 385
+        elseif _pc == 639 then
+            if (R[8] <= 14) then
+                _pc = 640
+            else
+                _pc = 203
+            end
+        elseif _pc == 640 then
+            _pc = 383
+        elseif _pc == 641 then
+            _pc = 400
+        elseif _pc == 643 then
+            if (R[8] <= 14) then
+                _pc = 644
+            else
+                _pc = 203
+            end
+        elseif _pc == 644 then
+            _pc = 625
+        elseif _pc == 646 then
+            _pc = 643
+        elseif _pc == 648 then
+            R[686] = 2
+            R[687] = nil
+            if (R[8] <= 14) then
+                _pc = 650
+            else
+                _pc = 203
+            end
+        elseif _pc == 650 then
+            _pc = 737
+        elseif _pc == 651 then
+            _pc = 325
+        elseif _pc == 653 then
+            R[11] = {}
+            R[2] = (R[32] + 346177646)
+            R[2] = (R[2] == 425745233)
+            if R[2] then
+                _pc = 693
+            else
+                _pc = 698
+            end
+        elseif _pc == 659 then
+            R[8] = 46
+            R[1] = R[2]
+            _pc = 661
+        elseif _pc == 661 then
+            R[744] = 6
+            R[745] = nil
+            if (R[8] <= 30) then
+                _pc = 663
+            else
+                _pc = 191
+            end
+        elseif _pc == 663 then
+            _pc = 731
+        elseif _pc == 664 then
+            R[13][R[14]] = R[14]
+            R[8] = 39
+            if (R[8] <= 30) then
+                _pc = 667
+            else
+                _pc = 191
+            end
+        elseif _pc == 667 then
+            _pc = 713
+        elseif _pc == 673 then
+            R[2] = R[1][5]
+            R[3] = R[1][3]
+            R[4] = R[1][2]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 682 then
+            _pc = 651
+        elseif _pc == 685 then
+            if (R[8] <= 5) then
+                _pc = 686
+            else
+                _pc = 653
+            end
+        elseif _pc == 686 then
+            _pc = 733
+        elseif _pc == 687 then
+            _pc = 325
+        elseif _pc == 689 then
+            R[1] = R[1][4]
+            R[8] = 6
+            if (R[8] <= 30) then
+                _pc = 692
+            else
+                _pc = 191
+            end
+        elseif _pc == 692 then
+            _pc = 711
+        elseif _pc == 693 then
+            R[721] = 1
+            R[722] = nil
+            _pc = 722
+        elseif _pc == 696 then
+            if (R[8] <= 3) then
+                _pc = 697
+            else
+                _pc = 689
+            end
+        elseif _pc == 697 then
+            _pc = 709
+        elseif _pc == 698 then
+            R[721] = 1
+            R[722] = nil
+            _pc = 722
+        elseif _pc == 701 then
+            R[4] = (0 - R[7])
+            R[6] = 403252261
+            R[2] = {}
+            R[5] = R[33]
+            R[3] = R[1]
+            _pc = 659
+        elseif _pc == 709 then
+            _pc = 673
+        elseif _pc == 711 then
+            _pc = 648
+        elseif _pc == 713 then
+            if (R[8] <= 14) then
+                _pc = 714
+            else
+                _pc = 203
+            end
+        elseif _pc == 714 then
+            _pc = 682
+        elseif _pc == 722 then
+            R[80] = R[115]
+            R[79] = R[115][2078559582]
+            _pc = 701
+        elseif _pc == 727 then
+            if (R[8] <= 4) then
+                _pc = 728
+            else
+                _pc = 685
+            end
+        elseif _pc == 728 then
+            _pc = 758
+        elseif _pc == 731 then
+            _pc = 745
+        elseif _pc == 733 then
+            _pc = 664
+        elseif _pc == 737 then
+            _pc = 687
+        elseif _pc == 745 then
+            if (R[8] <= 14) then
+                _pc = 746
+            else
+                _pc = 203
+            end
+        elseif _pc == 746 then
+            _pc = 749
+        elseif _pc == 749 then
+            R[127] = nil
+            _pc = 134
+        elseif _pc == 758 then
+            _pc = 696
+        elseif _pc == 765 then
+            R[2] = R[1][3]
+            R[3] = R[1][5]
+            R[4] = R[1][2]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 774 then
+            R[815] = 66
+            R[816] = nil
+            if (R[8] <= 1) then
+                _pc = 776
+            else
+                _pc = 831
+            end
+        elseif _pc == 776 then
+            _pc = 786
+        elseif _pc == 786 then
+            _pc = 859
+        elseif _pc == 814 then
+            if (R[8] <= 0) then
+                _pc = 815
+            else
+                _pc = 774
+            end
+        elseif _pc == 815 then
+            _pc = 882
+        elseif _pc == 831 then
+            R[2] = R[1][4]
+            R[3] = R[1][2]
+            R[4] = R[1][3]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 846 then
+            R[8] = 41
+            if (R[8] <= 30) then
+                _pc = 849
+            else
+                _pc = 191
+            end
+        elseif _pc == 849 then
+            _pc = 855
+        elseif _pc == 851 then
+            _pc = 325
+        elseif _pc == 853 then
+            _pc = 851
+        elseif _pc == 855 then
+            if (R[8] <= 14) then
+                _pc = 856
+            else
+                _pc = 203
+            end
+        elseif _pc == 856 then
+            _pc = 853
+        elseif _pc == 859 then
+            R[3] = R[1][2]
+            R[5] = upval_5
+            R[4] = 739072201
+            R[2] = (1 - R[4])
+            R[5] = (R[5] + 0)
+            R[1] = {}
+            R[6] = R[33]
+            R[845] = 11
+            R[846] = nil
+            _pc = 846
+        elseif _pc == 882 then
+            _pc = 765
+        elseif _pc == 889 then
+            _pc = 814
+        elseif _pc == 891 then
+            R[647] = 117
+            R[648] = nil
+            R[764] = 124
+            R[765] = nil
+            if (R[8] <= 2) then
+                _pc = 894
+            else
+                _pc = 727
+            end
+        elseif _pc == 894 then
+            _pc = 889
+        elseif _pc == 897 then
+            R[2] = nil
+            R[2] = (R[2] + 43123471)
+            R[2] = (R[2] ~= 405295278)
+            R[8] = 9
+            if R[2] then
+                _pc = 334
+            else
+                _pc = 60
+            end
+        elseif _pc == 902 then
+            R[5] = R[1][1]
+            R[12] = {}
+            R[6] = 739072201
+            R[3] = (1 - R[6])
+            R[2] = -1534758783
+            R[1] = {}
+            _pc = 912
+        elseif _pc == 910 then
+            _pc = 325
+        elseif _pc == 912 then
+            R[4] = R[33]
+            R[8] = 48
+            R[9] = 0
+            R[10] = 0
+            if (R[8] <= 30) then
+                _pc = 917
+            else
+                _pc = 191
+            end
+        elseif _pc == 917 then
+            _pc = 2080
+        elseif _pc == 918 then
+            if (R[8] <= 20) then
+                _pc = 919
+            else
+                _pc = 2082
+            end
+        elseif _pc == 919 then
+            _pc = 175
+        elseif _pc == 927 then
+            if (R[8] <= 28) then
+                _pc = 928
+            else
+                _pc = 74
+            end
+        elseif _pc == 928 then
+            _pc = 1211
+        elseif _pc == 932 then
+            R[77] = 38
+            R[78] = nil
+            if R[2] then
+                _pc = 113
+            else
+                _pc = 78
+            end
+        elseif _pc == 934 then
+            _pc = 2063
+        elseif _pc == 936 then
+            upval_1 = R[2]
+            R[6] = (R[16] * 3791611)
+            upval_2[R[3]] = 242
+            R[10] = upval_2
+            R[11] = upval_1
+            R[13] = {}
+            R[3] = 739072201
+            R[5] = (0 - R[3])
+            R[4] = 403252261
+            _pc = 974
+        elseif _pc == 947 then
+            if (R[8] <= 14) then
+                _pc = 948
+            else
+                _pc = 203
+            end
+        elseif _pc == 948 then
+            _pc = 972
+        elseif _pc == 949 then
+            R[6] = R[1][4]
+            R[2] = upval_1
+            R[4] = upval_7
+            R[5] = nil
+            R[4] = (R[5] + R[4])
+            if (-334166473 <= R[18]) then
+                _pc = 956
+            else
+                _pc = 28
+            end
+        elseif _pc == 956 then
+            _pc = 936
+        elseif _pc == 958 then
+            _pc = 964
+        elseif _pc == 960 then
+            R[1] = R[1][2]
+            R[8] = 8
+            if (R[8] <= 30) then
+                _pc = 963
+            else
+                _pc = 191
+            end
+        elseif _pc == 963 then
+            _pc = 966
+        elseif _pc == 964 then
+            R[42](-413099718, R[38])
+            R[83] = (R[208] ~= 6976)
+            _pc = 966
+        elseif _pc == 966 then
+            _pc = 947
+        elseif _pc == 968 then
+            _pc = 980
+        elseif _pc == 970 then
+            _pc = 325
+        elseif _pc == 972 then
+            _pc = 970
+        elseif _pc == 974 then
+            R[1] = {}
+            R[2] = R[33]
+            R[32] = nil
+            if (R[8] <= 30) then
+                _pc = 979
+            else
+                _pc = 191
+            end
+        elseif _pc == 979 then
+            _pc = 968
+        elseif _pc == 980 then
+            R[963] = 238543622
+            R[964] = nil
+            if (R[8] <= 14) then
+                _pc = 982
+            else
+                _pc = 203
+            end
+        elseif _pc == 982 then
+            _pc = 958
+        elseif _pc == 983 then
+            if (R[8] <= 14) then
+                _pc = 984
+            else
+                _pc = 203
+            end
+        elseif _pc == 984 then
+            _pc = 193
+        elseif _pc == 985 then
+            _pc = 325
+        elseif _pc == 987 then
+            R[8] = 21
+            R[14] = 256
+            if (R[8] <= 30) then
+                _pc = 990
+            else
+                _pc = 191
+            end
+        elseif _pc == 990 then
+            _pc = 1023
+        elseif _pc == 991 then
+            R[12] = bit32.band(R[3], 255)
+            R[3] = R[11][R[12]]
+            R[4] = R[11][R[2]]
+            R[11][R[2]] = R[3]
+            R[11][R[12]] = R[4]
+            R[1029] = 13
+            R[1030] = nil
+            _pc = 1039
+        elseif _pc == 999 then
+            _pc = 1003
+        elseif _pc == 1003 then
+            R[2] = bit32.band(R[13], 255)
+            R[3] = R[11][R[2]]
+            R[3] = (R[12] + R[3])
+            R[4] = (R[13] % R[10])
+            R[4] = (R[4] + 1)
+            R[4] = R[9][R[4]]
+            R[3] = (R[3] + R[4])
+            _pc = 991
+        elseif _pc == 1012 then
+            R[2] = R[1][2]
+            R[3] = R[1][1]
+            R[4] = R[1][5]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 1023 then
+            _pc = 1141
+        elseif _pc == 1025 then
+            _pc = 1162
+        elseif _pc == 1030 then
+            _pc = 1036
+        elseif _pc == 1032 then
+            _pc = 325
+        elseif _pc == 1034 then
+            _pc = 1032
+        elseif _pc == 1036 then
+            R[1031] = 2
+            R[1032] = nil
+            if (R[8] <= 14) then
+                _pc = 1038
+            else
+                _pc = 203
+            end
+        elseif _pc == 1038 then
+            _pc = 1034
+        elseif _pc == 1039 then
+            R[8] = 2
+            R[1031] = 7
+            R[1032] = nil
+            if (R[8] <= 30) then
+                _pc = 1042
+            else
+                _pc = 191
+            end
+        elseif _pc == 1042 then
+            _pc = 1030
+        elseif _pc == 1043 then
+            _pc = 987
+        elseif _pc == 1048 then
+            R[5] = R[1][4]
+            R[14] = {}
+            R[4] = 739072201
+            R[6] = (1 - R[4])
+            R[3] = -1534758783
+            R[1] = {}
+            R[2] = R[33]
+            R[8] = 3
+            R[10] = 0
+            R[11] = 0
+            if (R[8] <= 30) then
+                _pc = 1059
+            else
+                _pc = 191
+            end
+        elseif _pc == 1059 then
+            _pc = 1127
+        elseif _pc == 1060 then
+            R[1144] = 2
+            R[1145] = nil
+            if (R[8] <= 14) then
+                _pc = 1062
+            else
+                _pc = 203
+            end
+        elseif _pc == 1062 then
+            _pc = 1149
+        elseif _pc == 1066 then
+            return R[11], R[17], R[13]
+        elseif _pc == 1070 then
+            R[2] = R[1][1]
+            R[3] = R[1][2]
+            R[4] = R[1][5]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 1086 then
+            if (R[8] <= 57) then
+                _pc = 1087
+            else
+                _pc = 1070
+            end
+        elseif _pc == 1087 then
+            _pc = 1097
+        elseif _pc == 1092 then
+            _pc = 1066
+        elseif _pc == 1097 then
+            _pc = 1092
+        elseif _pc == 1113 then
+            if (R[8] <= 61) then
+                _pc = 1114
+            else
+                _pc = 1048
+            end
+        elseif _pc == 1114 then
+            _pc = 999
+        elseif _pc == 1115 then
+            _pc = 1147
+        elseif _pc == 1119 then
+            _pc = 985
+        elseif _pc == 1121 then
+            if (R[8] <= 58) then
+                _pc = 1122
+            else
+                _pc = 1196
+            end
+        elseif _pc == 1122 then
+            _pc = 1139
+        elseif _pc == 1127 then
+            _pc = 1060
+        elseif _pc == 1130 then
+            R[1150] = 43
+            R[1151] = nil
+            R[1062] = 50
+            R[1063] = nil
+            if (R[8] <= 56) then
+                _pc = 1133
+            else
+                _pc = 1086
+            end
+        elseif _pc == 1133 then
+            _pc = 1025
+        elseif _pc == 1139 then
+            _pc = 1130
+        elseif _pc == 1141 then
+            if (R[8] <= 14) then
+                _pc = 1142
+            else
+                _pc = 203
+            end
+        elseif _pc == 1142 then
+            _pc = 1119
+        elseif _pc == 1145 then
+            _pc = 325
+        elseif _pc == 1147 then
+            if (R[8] <= 59) then
+                _pc = 1148
+            else
+                _pc = 1012
+            end
+        elseif _pc == 1148 then
+            _pc = 1043
+        elseif _pc == 1149 then
+            _pc = 1145
+        elseif _pc == 1151 then
+            _pc = 1168
+        elseif _pc == 1153 then
+            R[2] = bit32.band(R[15], 255)
+            R[3] = R[11][R[2]]
+            R[3] = (R[13] + R[3])
+            R[4] = (R[15] % R[9])
+            R[4] = (R[4] + 1)
+            R[4] = R[12][R[4]]
+            R[1170] = 19
+            R[1171] = nil
+            _pc = 1175
+        elseif _pc == 1162 then
+            if (R[8] <= 55) then
+                _pc = 1163
+            else
+                _pc = 1190
+            end
+        elseif _pc == 1163 then
+            _pc = 1166
+        elseif _pc == 1164 then
+            _pc = 325
+        elseif _pc == 1166 then
+            _pc = 1153
+        elseif _pc == 1168 then
+            if (R[8] <= 14) then
+                _pc = 1169
+            else
+                _pc = 203
+            end
+        elseif _pc == 1169 then
+            _pc = 1164
+        elseif _pc == 1171 then
+            R[8] = 44
+            R[1182] = 5
+            R[1183] = nil
+            if (R[8] <= 30) then
+                _pc = 1174
+            else
+                _pc = 191
+            end
+        elseif _pc == 1174 then
+            _pc = 1188
+        elseif _pc == 1175 then
+            R[3] = (R[3] + R[4])
+            R[13] = bit32.band(R[3], 255)
+            R[3] = R[11][R[13]]
+            R[4] = R[11][R[2]]
+            R[11][R[2]] = R[3]
+            R[11][R[13]] = R[4]
+            _pc = 1171
+        elseif _pc == 1183 then
+            _pc = 325
+        elseif _pc == 1185 then
+            if (R[8] <= 14) then
+                _pc = 1186
+            else
+                _pc = 203
+            end
+        elseif _pc == 1186 then
+            _pc = 1183
+        elseif _pc == 1188 then
+            _pc = 1185
+        elseif _pc == 1190 then
+            R[11][R[12]] = R[12]
+            R[8] = 15
+            if (R[8] <= 30) then
+                _pc = 1193
+            else
+                _pc = 191
+            end
+        elseif _pc == 1193 then
+            _pc = 1151
+        elseif _pc == 1196 then
+            if (R[8] <= 60) then
+                _pc = 1197
+            else
+                _pc = 1113
+            end
+        elseif _pc == 1197 then
+            _pc = 1115
+        elseif _pc == 1211 then
+            _pc = 1226
+        elseif _pc == 1224 then
+            if (R[8] <= 16) then
+                _pc = 1225
+            else
+                _pc = 162
+            end
+        elseif _pc == 1225 then
+            _pc = 156
+        elseif _pc == 1226 then
+            if (R[8] <= 27) then
+                _pc = 1227
+            else
+                _pc = 118
+            end
+        elseif _pc == 1227 then
+            _pc = 2095
+        elseif _pc == 1233 then
+            R[2] = R[1][2]
+            R[3] = R[1][5]
+            R[4] = R[1][4]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 1244 then
+            if (R[8] <= 14) then
+                _pc = 1245
+            else
+                _pc = 203
+            end
+        elseif _pc == 1245 then
+            _pc = 1278
+        elseif _pc == 1247 then
+            _pc = 325
+        elseif _pc == 1260 then
+            R[8] = 37
+            if (R[8] <= 30) then
+                _pc = 1263
+            else
+                _pc = 191
+            end
+        elseif _pc == 1263 then
+            _pc = 1285
+        elseif _pc == 1264 then
+            R[6] = R[1][3]
+            R[13] = {}
+            R[5] = 739072201
+            R[2] = (0 - R[5])
+            R[4] = 403252261
+            R[1] = {}
+            R[3] = R[33]
+            _pc = 1260
+        elseif _pc == 1278 then
+            _pc = 1247
+        elseif _pc == 1285 then
+            _pc = 1244
+        elseif _pc == 1295 then
+            _pc = 1481
+        elseif _pc == 1297 then
+            _pc = 1264
+        elseif _pc == 1299 then
+            R[1399] = 147
+            R[1400] = nil
+            if (R[8] <= 40) then
+                _pc = 1301
+            else
+                _pc = 1410
+            end
+        elseif _pc == 1301 then
+            _pc = 1295
+        elseif _pc == 1302 then
+            R[1307] = 90
+            R[1308] = nil
+            if (R[8] <= 43) then
+                _pc = 1304
+            else
+                _pc = 1338
+            end
+        elseif _pc == 1304 then
+            _pc = 1549
+        elseif _pc == 1305 then
+            R[1230] = 64
+            R[1231] = nil
+            if (R[8] <= 45) then
+                _pc = 1307
+            else
+                _pc = 1233
+            end
+        elseif _pc == 1307 then
+            _pc = 1297
+        elseif _pc == 1308 then
+            R[2] = R[1][1]
+            R[3] = R[1][3]
+            R[4] = R[1][4]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 1338 then
+            R[2] = R[1][5]
+            R[3] = R[1][1]
+            R[4] = R[1][2]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 1398 then
+            if (R[8] <= 44) then
+                _pc = 1399
+            else
+                _pc = 1305
+            end
+        elseif _pc == 1399 then
+            _pc = 1547
+        elseif _pc == 1404 then
+            _pc = 1451
+        elseif _pc == 1406 then
+            _pc = 1460
+        elseif _pc == 1410 then
+            if (R[8] <= 41) then
+                _pc = 1411
+            else
+                _pc = 1486
+            end
+        elseif _pc == 1411 then
+            _pc = 1404
+        elseif _pc == 1415 then
+            _pc = 1473
+        elseif _pc == 1422 then
+            _pc = 1424
+        elseif _pc == 1424 then
+            _pc = 325
+        elseif _pc == 1426 then
+            if (R[8] <= 14) then
+                _pc = 1427
+            else
+                _pc = 203
+            end
+        elseif _pc == 1427 then
+            _pc = 1422
+        elseif _pc == 1428 then
+            R[6] = (R[9] + 0)
+            R[1] = {}
+            R[4] = R[33]
+            R[8] = 60
+            if (R[8] <= 30) then
+                _pc = 1434
+            else
+                _pc = 191
+            end
+        elseif _pc == 1434 then
+            _pc = 1426
+        elseif _pc == 1436 then
+            R[62][3791611] = R[89]
+            R[1421] = 14
+            R[1422] = nil
+            _pc = 1428
+        elseif _pc == 1441 then
+            R[1435] = 2
+            R[1436] = nil
+            _pc = 1436
+        elseif _pc == 1444 then
+            R[5] = R[1][3]
+            R[4] = nil
+            R[4] = (R[4] + 46637480)
+            R[4] = (R[4] == 329949870)
+            R[1475] = 3
+            R[1476] = nil
+            R[1421] = 22
+            R[1422] = nil
+            if R[4] then
+                _pc = 1441
+            else
+                _pc = 1476
+            end
+        elseif _pc == 1451 then
+            R[2] = R[1][1]
+            R[3] = R[1][3]
+            R[4] = R[1][4]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 1460 then
+            R[2] = R[1][4]
+            R[3] = R[1][2]
+            R[4] = R[1][3]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 1473 then
+            R[1489] = 2
+            R[1490] = nil
+            if (R[8] <= 14) then
+                _pc = 1475
+            else
+                _pc = 203
+            end
+        elseif _pc == 1475 then
+            _pc = 1492
+        elseif _pc == 1476 then
+            R[1435] = 2
+            R[1436] = nil
+            _pc = 1436
+        elseif _pc == 1481 then
+            if (R[8] <= 39) then
+                _pc = 1482
+            else
+                _pc = 1444
+            end
+        elseif _pc == 1482 then
+            _pc = 1406
+        elseif _pc == 1486 then
+            R[12][R[9]] = 0
+            R[8] = 60
+            if (R[8] <= 30) then
+                _pc = 1489
+            else
+                _pc = 191
+            end
+        elseif _pc == 1489 then
+            _pc = 1415
+        elseif _pc == 1490 then
+            _pc = 325
+        elseif _pc == 1492 then
+            _pc = 1490
+        elseif _pc == 1547 then
+            _pc = 1302
+        elseif _pc == 1549 then
+            _pc = 1308
+        elseif _pc == 1551 then
+            _pc = 191
+        elseif _pc == 1552 then
+            R[3] = (R[14] - 1)
+            R[7] = 739072201
+            R[5] = (0 - R[7])
+            R[4] = (R[3] + 0)
+            R[2] = {}
+            _pc = 179
+        elseif _pc == 1559 then
+            _pc = 1561
+        elseif _pc == 1561 then
+            _pc = 325
+        elseif _pc == 1563 then
+            if (R[8] <= 14) then
+                _pc = 1564
+            else
+                _pc = 203
+            end
+        elseif _pc == 1564 then
+            _pc = 1559
+        elseif _pc == 1567 then
+            R[1770] = 23
+            R[1771] = nil
+            R[1659] = 26
+            R[1660] = nil
+            if (R[8] <= 9) then
+                _pc = 1570
+            else
+                _pc = 1660
+            end
+        elseif _pc == 1570 then
+            _pc = 1761
+        elseif _pc == 1571 then
+            _pc = 1731
+        elseif _pc == 1573 then
+            if (R[8] <= 14) then
+                _pc = 1574
+            else
+                _pc = 203
+            end
+        elseif _pc == 1574 then
+            _pc = 1577
+        elseif _pc == 1575 then
+            _pc = 325
+        elseif _pc == 1577 then
+            _pc = 1575
+        elseif _pc == 1579 then
+            _pc = 1573
+        elseif _pc == 1581 then
+            R[1] = {}
+            R[4] = R[33]
+            R[8] = 32
+            R[1572] = 6
+            R[1573] = nil
+            if (R[8] <= 30) then
+                _pc = 1587
+            else
+                _pc = 191
+            end
+        elseif _pc == 1587 then
+            _pc = 1579
+        elseif _pc == 1588 then
+            _pc = 1694
+        elseif _pc == 1590 then
+            R[3] = R[1][1]
+            R[5] = upval_3
+            R[4] = 739072201
+            R[2] = (1 - R[4])
+            R[5] = (R[5] + 0)
+            _pc = 1605
+        elseif _pc == 1597 then
+            _pc = 1603
+        elseif _pc == 1599 then
+            _pc = 325
+        elseif _pc == 1601 then
+            _pc = 1599
+        elseif _pc == 1603 then
+            if (R[8] <= 14) then
+                _pc = 1604
+            else
+                _pc = 203
+            end
+        elseif _pc == 1604 then
+            _pc = 1601
+        elseif _pc == 1605 then
+            R[1] = {}
+            R[6] = R[33]
+            R[8] = 43
+            if (R[8] <= 30) then
+                _pc = 1610
+            else
+                _pc = 191
+            end
+        elseif _pc == 1610 then
+            _pc = 1597
+        elseif _pc == 1611 then
+            R[5] = R[1]
+            R[8] = 44
+            R[13] = 0
+            R[1] = R[2]
+            _pc = 1616
+        elseif _pc == 1616 then
+            R[1619] = 6
+            R[1620] = nil
+            if (R[8] <= 30) then
+                _pc = 1618
+            else
+                _pc = 191
+            end
+        elseif _pc == 1618 then
+            _pc = 1620
+        elseif _pc == 1620 then
+            if (R[8] <= 14) then
+                _pc = 1621
+            else
+                _pc = 203
+            end
+        elseif _pc == 1621 then
+            _pc = 1624
+        elseif _pc == 1622 then
+            _pc = 325
+        elseif _pc == 1624 then
+            _pc = 1622
+        elseif _pc == 1626 then
+            R[4] = (R[13] - 1)
+            R[3] = 739072201
+            R[7] = (0 - R[3])
+            R[4] = (R[4] + 0)
+            R[2] = {}
+            R[6] = R[33]
+            _pc = 1611
+        elseif _pc == 1634 then
+            if (R[8] <= 10) then
+                _pc = 1635
+            else
+                _pc = 1729
+            end
+        elseif _pc == 1635 then
+            _pc = 1740
+        elseif _pc == 1636 then
+            _pc = 1738
+        elseif _pc == 1638 then
+            R[8] = 49
+            R[1] = R[2]
+            _pc = 1641
+        elseif _pc == 1641 then
+            if (R[8] <= 30) then
+                _pc = 1642
+            else
+                _pc = 191
+            end
+        elseif _pc == 1642 then
+            _pc = 1759
+        elseif _pc == 1643 then
+            R[8] = 0
+            R[1646] = 5
+            R[1647] = nil
+            if (R[8] <= 30) then
+                _pc = 1646
+            else
+                _pc = 191
+            end
+        elseif _pc == 1646 then
+            _pc = 1736
+        elseif _pc == 1647 then
+            if (R[8] <= 14) then
+                _pc = 1648
+            else
+                _pc = 203
+            end
+        elseif _pc == 1648 then
+            _pc = 1650
+        elseif _pc == 1650 then
+            _pc = 325
+        elseif _pc == 1652 then
+            R[2] = R[1][2]
+            R[6] = upval_1
+            R[3] = 739072201
+            R[5] = (1 - R[3])
+            R[6] = (R[6] + 0)
+            R[1572] = 15
+            R[1573] = nil
+            _pc = 1581
+        elseif _pc == 1660 then
+            R[2] = bit32.band(R[16], 255)
+            R[3] = R[13][R[2]]
+            R[3] = (R[15] + R[3])
+            R[4] = (R[16] % R[10])
+            R[4] = (R[4] + 1)
+            R[4] = R[14][R[4]]
+            R[3] = (R[3] + R[4])
+            R[15] = bit32.band(R[3], 255)
+            R[3] = R[13][R[15]]
+            _pc = 1675
+        elseif _pc == 1671 then
+            _pc = 325
+        elseif _pc == 1673 then
+            _pc = 1671
+        elseif _pc == 1675 then
+            R[4] = R[13][R[2]]
+            R[13][R[2]] = R[3]
+            R[13][R[15]] = R[4]
+            R[8] = 58
+            if (R[8] <= 30) then
+                _pc = 1680
+            else
+                _pc = 191
+            end
+        elseif _pc == 1680 then
+            _pc = 1684
+        elseif _pc == 1681 then
+            R[1670] = 2
+            R[1671] = nil
+            if (R[8] <= 14) then
+                _pc = 1683
+            else
+                _pc = 203
+            end
+        elseif _pc == 1683 then
+            _pc = 1673
+        elseif _pc == 1684 then
+            _pc = 1681
+        elseif _pc == 1686 then
+            _pc = 1626
+        elseif _pc == 1688 then
+            _pc = 1757
+        elseif _pc == 1690 then
+            if (R[8] <= 8) then
+                _pc = 1691
+            else
+                _pc = 1567
+            end
+        elseif _pc == 1691 then
+            _pc = 1688
+        elseif _pc == 1692 then
+            _pc = 1652
+        elseif _pc == 1694 then
+            R[3] = math.floor(R[15] / 64)
+            R[3] = bit32.band(R[3], 16383)
+            R[2] = (R[10] + 1)
+            R[10] = bit32.band(R[2], 255)
+            R[2] = 1741
+            R[4] = 2102
+            _pc = 1733
+        elseif _pc == 1702 then
+            if (R[8] <= 14) then
+                _pc = 1703
+            else
+                _pc = 203
+            end
+        elseif _pc == 1703 then
+            _pc = 1571
+        elseif _pc == 1704 then
+            R[2] = bit32.band(R[15], 255)
+            R[3] = R[13][R[2]]
+            R[3] = (R[14] + R[3])
+            R[4] = (R[15] % R[11])
+            R[4] = (R[4] + 1)
+            R[4] = R[10][R[4]]
+            R[3] = (R[3] + R[4])
+            R[14] = bit32.band(R[3], 255)
+            R[3] = R[13][R[14]]
+            R[4] = R[13][R[2]]
+            R[13][R[2]] = R[3]
+            R[13][R[14]] = R[4]
+            _pc = 1643
+        elseif _pc == 1729 then
+            if (R[8] <= 12) then
+                _pc = 1730
+            else
+                _pc = 1753
+            end
+        elseif _pc == 1730 then
+            _pc = 1636
+        elseif _pc == 1731 then
+            _pc = 325
+        elseif _pc == 1733 then
+            R[2] = (R[2] + R[3])
+            R[2] = (R[2] % R[4])
+            break
+        elseif _pc == 1736 then
+            _pc = 1647
+        elseif _pc == 1738 then
+            if (R[8] <= 11) then
+                _pc = 1739
+            else
+                _pc = 1704
+            end
+        elseif _pc == 1739 then
+            _pc = 1588
+        elseif _pc == 1740 then
+            _pc = 1690
+        elseif _pc == 1753 then
+            R[1610] = 23
+            R[1611] = nil
+            R[1589] = 21
+            R[1590] = nil
+            if (R[8] <= 13) then
+                _pc = 1756
+            else
+                _pc = 1590
+            end
+        elseif _pc == 1756 then
+            _pc = 1686
+        elseif _pc == 1757 then
+            if (R[8] <= 7) then
+                _pc = 1758
+            else
+                _pc = 1763
+            end
+        elseif _pc == 1758 then
+            _pc = 1692
+        elseif _pc == 1759 then
+            _pc = 1702
+        elseif _pc == 1761 then
+            _pc = 1771
+        elseif _pc == 1763 then
+            R[4] = upval_5
+            R[7] = 739072201
+            R[3] = (1 - R[7])
+            R[4] = (R[4] + 0)
+            R[2] = {}
+            R[5] = R[33]
+            R[6] = R[1]
+            _pc = 1638
+        elseif _pc == 1771 then
+            R[5] = (R[15] - 1)
+            R[4] = 739072201
+            R[3] = (0 - R[4])
+            R[7] = (R[5] + 0)
+            R[2] = {}
+            R[6] = R[33]
+            _pc = 1787
+        elseif _pc == 1779 then
+            _pc = 1781
+        elseif _pc == 1781 then
+            _pc = 325
+        elseif _pc == 1783 then
+            _pc = 1785
+        elseif _pc == 1785 then
+            if (R[8] <= 14) then
+                _pc = 1786
+            else
+                _pc = 203
+            end
+        elseif _pc == 1786 then
+            _pc = 1779
+        elseif _pc == 1787 then
+            R[5] = R[1]
+            R[8] = 58
+            R[15] = 0
+            R[1] = R[2]
+            _pc = 1792
+        elseif _pc == 1792 then
+            if (R[8] <= 30) then
+                _pc = 1793
+            else
+                _pc = 191
+            end
+        elseif _pc == 1793 then
+            _pc = 1783
+        elseif _pc == 1794 then
+            _pc = 332
+        elseif _pc == 1796 then
+            _pc = 312
+        elseif _pc == 1798 then
+            if (R[8] <= 35) then
+                _pc = 1799
+            else
+                _pc = 1932
+            end
+        elseif _pc == 1799 then
+            _pc = 1928
+        elseif _pc == 1800 then
+            _pc = 1924
+        elseif _pc == 1802 then
+            R[1947] = 90
+            R[1948] = nil
+            if (R[8] <= 32) then
+                _pc = 1804
+            else
+                _pc = 2014
+            end
+        elseif _pc == 1804 then
+            _pc = 1905
+        elseif _pc == 1828 then
+            R[2] = R[1][1]
+            R[3] = R[1][4]
+            R[4] = R[1][3]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 1852 then
+            R[4] = 2102
+            R[2] = (R[2] + R[3])
+            R[2] = (R[2] % R[4])
+            break
+        elseif _pc == 1886 then
+            _pc = 1892
+        elseif _pc == 1888 then
+            R[1909] = 14
+            R[1910] = nil
+            R[1804] = 47
+            R[1805] = nil
+            if (R[8] <= 37) then
+                _pc = 1891
+            else
+                _pc = 1918
+            end
+        elseif _pc == 1891 then
+            _pc = 1944
+        elseif _pc == 1892 then
+            R[8] = 18
+            R[1898] = 6
+            R[1899] = nil
+            if (R[8] <= 30) then
+                _pc = 1895
+            else
+                _pc = 191
+            end
+        elseif _pc == 1895 then
+            _pc = 1930
+        elseif _pc == 1896 then
+            if (R[8] <= 36) then
+                _pc = 1897
+            else
+                _pc = 1888
+            end
+        elseif _pc == 1897 then
+            _pc = 1798
+        elseif _pc == 1899 then
+            _pc = 1901
+        elseif _pc == 1901 then
+            _pc = 325
+        elseif _pc == 1903 then
+            if (R[8] <= 14) then
+                _pc = 1904
+            else
+                _pc = 203
+            end
+        elseif _pc == 1904 then
+            _pc = 1899
+        elseif _pc == 1905 then
+            _pc = 2030
+        elseif _pc == 1907 then
+            R[1] = R[1][5]
+            if (R[10] < 256) then
+                _pc = 1909
+            else
+                _pc = 1940
+            end
+        elseif _pc == 1909 then
+            _pc = 1886
+        elseif _pc == 1910 then
+            _pc = 1914
+        elseif _pc == 1912 then
+            _pc = 1916
+        elseif _pc == 1914 then
+            _pc = 325
+        elseif _pc == 1916 then
+            if (R[8] <= 14) then
+                _pc = 1917
+            else
+                _pc = 203
+            end
+        elseif _pc == 1917 then
+            _pc = 1910
+        elseif _pc == 1918 then
+            R[10] = (R[10] + 1)
+            R[2] = upval_6[R[11]]
+            R[14][R[10]] = R[2]
+            R[8] = 49
+            if (R[8] <= 30) then
+                _pc = 1923
+            else
+                _pc = 191
+            end
+        elseif _pc == 1923 then
+            _pc = 1912
+        elseif _pc == 1924 then
+            _pc = 325
+        elseif _pc == 1926 then
+            if (R[8] <= 14) then
+                _pc = 1927
+            else
+                _pc = 203
+            end
+        elseif _pc == 1927 then
+            _pc = 1800
+        elseif _pc == 1928 then
+            _pc = 1907
+        elseif _pc == 1930 then
+            _pc = 1903
+        elseif _pc == 1932 then
+            R[3] = math.floor(R[13] / 256)
+            R[3] = bit32.band(R[3], 16383)
+            R[2] = (R[9] + 1)
+            R[9] = bit32.band(R[2], 255)
+            R[2] = 1855
+            R[1851] = 34
+            R[1852] = nil
+            _pc = 1852
+        elseif _pc == 1940 then
+            R[8] = 9
+            R[15] = R[10]
+            _pc = 1942
+        elseif _pc == 1942 then
+            if (R[8] <= 30) then
+                _pc = 1943
+            else
+                _pc = 191
+            end
+        elseif _pc == 1943 then
+            _pc = 1946
+        elseif _pc == 1944 then
+            _pc = 1828
+        elseif _pc == 1946 then
+            _pc = 1926
+        elseif _pc == 1948 then
+            _pc = 2016
+        elseif _pc == 1951 then
+            R[8] = 13
+            R[13] = 256
+            if (R[8] <= 30) then
+                _pc = 1954
+            else
+                _pc = 191
+            end
+        elseif _pc == 1954 then
+            _pc = 1969
+        elseif _pc == 1958 then
+            R[2] = R[1][4]
+            R[3] = R[1][2]
+            R[4] = R[1][5]
+            R[2] = (R[2] + R[3])
+            R[3] = (R[3] <= 0)
+            break
+        elseif _pc == 1969 then
+            _pc = 1987
+        elseif _pc == 1971 then
+            _pc = 1993
+        elseif _pc == 1977 then
+            if (R[8] <= 14) then
+                _pc = 1978
+            else
+                _pc = 203
+            end
+        elseif _pc == 1978 then
+            _pc = 2032
+        elseif _pc == 1979 then
+            _pc = 1977
+        elseif _pc == 1987 then
+            if (R[8] <= 14) then
+                _pc = 1988
+            else
+                _pc = 203
+            end
+        elseif _pc == 1988 then
+            _pc = 2028
+        elseif _pc == 1993 then
+            upval_4[R[9]] = 0
+            R[8] = 43
+            if (R[8] <= 30) then
+                _pc = 1996
+            else
+                _pc = 191
+            end
+        elseif _pc == 1996 then
+            _pc = 1979
+        elseif _pc == 2002 then
+            _pc = 325
+        elseif _pc == 2005 then
+            upval_6[R[9]] = 0
+            R[8] = 41
+            R[2015] = 5
+            R[2016] = nil
+            if (R[8] <= 30) then
+                _pc = 2009
+            else
+                _pc = 191
+            end
+        elseif _pc == 2009 then
+            _pc = 1948
+        elseif _pc == 2014 then
+            if (R[8] <= 33) then
+                _pc = 2015
+            else
+                _pc = 2005
+            end
+        elseif _pc == 2015 then
+            _pc = 1971
+        elseif _pc == 2016 then
+            if (R[8] <= 14) then
+                _pc = 2017
+            else
+                _pc = 203
+            end
+        elseif _pc == 2017 then
+            _pc = 2019
+        elseif _pc == 2019 then
+            _pc = 325
+        elseif _pc == 2021 then
+            _pc = 1951
+        elseif _pc == 2028 then
+            _pc = 2036
+        elseif _pc == 2030 then
+            if (R[8] <= 31) then
+                _pc = 2031
+            else
+                _pc = 1958
+            end
+        elseif _pc == 2031 then
+            _pc = 2021
+        elseif _pc == 2032 then
+            _pc = 2002
+        elseif _pc == 2036 then
+            _pc = 325
+        elseif _pc == 2038 then
+            _pc = 325
+        elseif _pc == 2040 then
+            _pc = 1299
+        elseif _pc == 2042 then
+            if (R[8] <= 15) then
+                _pc = 2043
+            else
+                _pc = 2044
+            end
+        elseif _pc == 2043 then
+            _pc = 124
+        elseif _pc == 2044 then
+            R[1] = R[1][5]
+            if (R[11] < 256) then
+                _pc = 2046
+            else
+                _pc = 196
+            end
+        elseif _pc == 2046 then
+            _pc = 207
+        elseif _pc == 2047 then
+            _pc = 2051
+        elseif _pc == 2049 then
+            _pc = 177
+        elseif _pc == 2051 then
+            R[909] = 2
+            R[910] = nil
+            if (R[8] <= 14) then
+                _pc = 2053
+            else
+                _pc = 203
+            end
+        elseif _pc == 2053 then
+            _pc = 362
+        elseif _pc == 2058 then
+            _pc = 325
+        elseif _pc == 2060 then
+            R[4] = R[32]
+            R[4] = (R[4] ~= 384556496)
+            if R[4] then
+                _pc = 57
+            else
+                _pc = 54
+            end
+        elseif _pc == 2063 then
+            if (R[8] <= 14) then
+                _pc = 2064
+            else
+                _pc = 203
+            end
+        elseif _pc == 2064 then
+            _pc = 128
+        elseif _pc == 2065 then
+            R[1] = R[1][2]
+            upval_1 = -334166473
+            upval_3 = -334166473
+            upval_5 = -334166473
+            R[2] = nil
+            _pc = 305
+        elseif _pc == 2072 then
+            _pc = 1552
+        elseif _pc == 2074 then
+            _pc = 245
+        elseif _pc == 2080 then
+            _pc = 2084
+        elseif _pc == 2082 then
+            if (R[8] <= 21) then
+                _pc = 2083
+            else
+                _pc = 337
+            end
+        elseif _pc == 2083 then
+            _pc = 2072
+        elseif _pc == 2084 then
+            if (R[8] <= 14) then
+                _pc = 2085
+            else
+                _pc = 203
+            end
+        elseif _pc == 2085 then
+            _pc = 257
+        elseif _pc == 2086 then
+            _pc = 325
+        elseif _pc == 2088 then
+            R[13][R[15]] = R[15]
+            R[8] = 37
+            if (R[8] <= 30) then
+                _pc = 2091
+            else
+                _pc = 191
+            end
+        elseif _pc == 2091 then
+            _pc = 2049
+        elseif _pc == 2092 then
+            R[935] = 47
+            R[936] = nil
+            if (R[8] <= 23) then
+                _pc = 2094
+            else
+                _pc = 960
+            end
+        elseif _pc == 2094 then
+            _pc = 370
+        elseif _pc == 2095 then
+            _pc = 152
+        elseif _pc == 2097 then
+            _pc = 310
+        else
+            break
+        end
+    end
+end
+
+local _proto_17 = function()
+    local v1, v2, v3, v4, v6, v7, v8, v9, v10, v11, v12, v13, v14, v16, v17, v18
+    local v19, v21, v22, v23, v46, v47, v76, v94, v140, v141
+    local _pc = 25
+    while _pc do
+        if _pc == 1 then
+            v1 = (v22 * 16777619)
+            v22 = (v1 % 930113866)
+            v14 = 1
+            if (v14 <= 3) then
+                _pc = 5
+            else
+                _pc = 200
+            end
+        elseif _pc == 5 then
+            _pc = 13
+        elseif _pc == 6 then
+            _pc = 18
+        elseif _pc == 8 then
+            return v18, v22
+        elseif _pc == 9 then
+            _pc = 8
+        elseif _pc == 10 then
+            if (v14 <= 2) then
+                _pc = 11
+            else
+                _pc = 1
+            end
+        elseif _pc == 11 then
+            _pc = 9
+        elseif _pc == 13 then
+            _pc = 15
+        elseif _pc == 15 then
+            v17 = 2
+            v18 = nil
+            if (v14 <= 1) then
+                _pc = 17
+            else
+                _pc = 10
+            end
+        elseif _pc == 17 then
+            _pc = 6
+        elseif _pc == 18 then
+            _pc = 99
+        elseif _pc == 25 then
+            v14 = 6
+            if (not (nil == 51)) then
+                v240359832 = (v94 == 119)
+            end
+            if (not (nil == 51)) then
+                v137 = (v46 == 45)
+            end
+            if (not (nil == 51)) then
+                v516003357 = (v1 == 117)
+            end
+            if (not (nil == 51)) then
+                v187938976 = (v7 == 213)
+            end
+            if (not (nil == 51)) then
+                v269958656 = (v19 == 0)
+            end
+            if (not (nil == 51)) then
+                v78506074 = (v76 == 34)
+            end
+            if (v14 <= 3) then
+                _pc = 34
+            else
+                _pc = 118
+            end
+        elseif _pc == 34 then
+            _pc = 111
+        elseif _pc == 35 then
+            _pc = 51
+        elseif _pc == 37 then
+            v3 = (v22 % 65536)
+            v4 = (v22 - v3)
+            v4 = (v4 / 65536)
+            v8 = (v3 * 403)
+            v1 = (v4 * 403)
+            v2 = (v3 * 256)
+            v1 = (v1 + v2)
+            v1 = (v1 * 65536)
+            _pc = 93
+        elseif _pc == 47 then
+            _pc = 49
+        elseif _pc == 49 then
+            _pc = 99
+        elseif _pc == 51 then
+            if (v14 <= 1) then
+                _pc = 52
+            else
+                _pc = 10
+            end
+        elseif _pc == 52 then
+            _pc = 47
+        elseif _pc == 93 then
+            v1 = (v1 + v8)
+            v22 = (v1 % 930113866)
+            v14 = 1
+            v46 = 6
+            v47 = nil
+            if (v14 <= 3) then
+                _pc = 98
+            else
+                _pc = 200
+            end
+        elseif _pc == 98 then
+            _pc = 35
+        elseif _pc == 99 then
+            if (v14 <= 0) then
+                _pc = 100
+            else
+                _pc = 101
+            end
+        elseif _pc == 100 then
+            _pc = 109
+        elseif _pc == 101 then
+            v1 = v10[4]
+            v2 = v10[1]
+            v3 = v10[3]
+            v1 = (v1 + v2)
+            v2 = (v2 <= 0)
+            break
+        elseif _pc == 109 then
+            _pc = 37
+        elseif _pc == 111 then
+            _pc = 216
+        elseif _pc == 118 then
+            _pc = 200
+        elseif _pc == 120 then
+            if (v14 <= 4) then
+                _pc = 121
+            else
+                _pc = 130
+            end
+        elseif _pc == 121 then
+            _pc = 210
+        elseif _pc == 122 then
+            _pc = 124
+        elseif _pc == 124 then
+            if (v14 <= 1) then
+                _pc = 125
+            else
+                _pc = 10
+            end
+        elseif _pc == 125 then
+            _pc = 208
+        elseif _pc == 126 then
+            v10 = v10[2]
+            v14 = 5
+            if (v14 <= 3) then
+                _pc = 129
+            else
+                _pc = 200
+            end
+        elseif _pc == 129 then
+            _pc = 122
+        elseif _pc == 130 then
+            v22 = bit32.bxor(v22, -1964272451)
+            v18 = bit32.bxor(v21, 303846508)
+            v14 = 2
+            if (v14 <= 3) then
+                _pc = 134
+            else
+                _pc = 200
+            end
+        elseif _pc == 134 then
+            _pc = 206
+        elseif _pc == 135 then
+            if (v14 <= 1) then
+                _pc = 136
+            else
+                _pc = 10
+            end
+        elseif _pc == 136 then
+            _pc = 202
+        elseif _pc == 137 then
+            _pc = 99
+        elseif _pc == 139 then
+            _pc = 120
+        elseif _pc == 141 then
+            _pc = 145
+        elseif _pc == 143 then
+            if (v14 <= 1) then
+                _pc = 144
+            else
+                _pc = 10
+            end
+        elseif _pc == 144 then
+            _pc = 141
+        elseif _pc == 145 then
+            _pc = 99
+        elseif _pc == 147 then
+            v2 = v6[-337485405]
+            v9 = 739072201
+            v12 = (1 - v9)
+            v11 = (v2 + 0)
+            v8 = {}
+            v13 = v23
+            _pc = 169
+        elseif _pc == 155 then
+            _pc = 99
+        elseif _pc == 157 then
+            v8 = string.byte
+            v3 = 1
+            v4 = -285239087
+            v1 = v8
+            v2 = v22
+            v1 = { v1(v2, v3, v4) }
+            v6 = v1
+            _pc = 147
+        elseif _pc == 164 then
+            v14 = 3
+            if v14 then
+                _pc = 182
+            else
+                _pc = 184
+            end
+        elseif _pc == 166 then
+            if v14 then
+                _pc = 182
+            else
+                _pc = 184
+            end
+        elseif _pc == 167 then
+            _pc = 143
+        elseif _pc == 169 then
+            v14 = 1
+            v22 = -107300060
+            v10 = v8
+            v140 = 6
+            v141 = nil
+            if (v14 <= 3) then
+                _pc = 175
+            else
+                _pc = 200
+            end
+        elseif _pc == 175 then
+            _pc = 167
+        elseif _pc == 176 then
+            v1 = v6[v16]
+            v22 = bit32.bxor(v22, v1)
+            v14 = (v22 < 134217728)
+            if v14 then
+                _pc = 164
+            else
+                _pc = 166
+            end
+        elseif _pc == 180 then
+            _pc = 99
+        elseif _pc == 182 then
+            if (v14 <= 3) then
+                _pc = 183
+            else
+                _pc = 200
+            end
+        elseif _pc == 183 then
+            _pc = 193
+        elseif _pc == 184 then
+            v14 = 0
+            if (v14 <= 3) then
+                _pc = 186
+            else
+                _pc = 200
+            end
+        elseif _pc == 186 then
+            _pc = 189
+        elseif _pc == 187 then
+            if (v14 <= 1) then
+                _pc = 188
+            else
+                _pc = 10
+            end
+        elseif _pc == 188 then
+            _pc = 191
+        elseif _pc == 189 then
+            _pc = 187
+        elseif _pc == 191 then
+            _pc = 180
+        elseif _pc == 193 then
+            _pc = 195
+        elseif _pc == 195 then
+            if (v14 <= 1) then
+                _pc = 196
+            else
+                _pc = 10
+            end
+        elseif _pc == 196 then
+            _pc = 155
+        elseif _pc == 197 then
+            v140 = 56
+            v141 = nil
+            if (v14 <= 6) then
+                _pc = 199
+            else
+                _pc = 176
+            end
+        elseif _pc == 199 then
+            _pc = 212
+        elseif _pc == 200 then
+            if (v14 <= 5) then
+                _pc = 201
+            else
+                _pc = 197
+            end
+        elseif _pc == 201 then
+            _pc = 139
+        elseif _pc == 202 then
+            _pc = 137
+        elseif _pc == 204 then
+            _pc = 99
+        elseif _pc == 206 then
+            _pc = 135
+        elseif _pc == 208 then
+            _pc = 204
+        elseif _pc == 210 then
+            _pc = 126
+        elseif _pc == 212 then
+            _pc = 157
+        elseif _pc == 214 then
+            _pc = 220
+        elseif _pc == 216 then
+            if (v14 <= 1) then
+                _pc = 217
+            else
+                _pc = 218
+            end
+        elseif _pc == 217 then
+            _pc = 214
+        elseif _pc == 218 then
+            _pc = 10
+        elseif _pc == 219 then
+            _pc = 99
+        elseif _pc == 220 then
+            _pc = 219
+        else
+            break
+        end
+    end
+end
+
+local _proto_18 = function()
+    local v0, v2, v3, v10, v12, v22, v24, v180
+    local _pc = 1
+    while _pc do
+        if _pc == 1 then
+            v12 = 0
+            if (v12 <= 0) then
+                _pc = 4
+            else
+                _pc = 57
+            end
+        elseif _pc == 4 then
+            _pc = 55
+        elseif _pc == 24 then
+            upval_0[v180] = -770458459
+            _pc = 25
+        elseif _pc == 25 then
+            upval_0 = v0
+            _pc = 26
+        elseif _pc == 26 then
+            v3 = bit32.bxor(v2, nil)
+            _pc = 36
+        elseif _pc == 36 then
+            v22[v10] = v24
+            if (nil)() then
+                v5 = nil
+            end
+            _pc = 26
+        elseif _pc == 55 then
+            _pc = 24
+        elseif _pc == 57 then
+            _pc = 25
+        else
+            break
+        end
+    end
+end
+
+local _proto_19 = function()
+    local v2, v5, v7, v18785379, v473355591
+    local _pc = 4
+    while _pc do
+        if _pc == 1 then
+            _pc = 31
+        elseif _pc == 3 then
+            _pc = 7
+        elseif _pc == 4 then
+            v2 = 0
+            if (v2 <= 0) then
+                _pc = 6
+            else
+                _pc = 3
+            end
+        elseif _pc == 6 then
+            _pc = 43
+        elseif _pc == 7 then
+            return
+        elseif _pc == 8 then
+            upval_1 = v5
+            v7 = upval_2
+            v5 = (551265 * v7)
+            v5 = (v5 + 152161235)
+            v5 = (v5 % 268435456)
+            if (not (nil ~= 45)) then
+                return v473355591
+            end
+            _pc = 22
+        elseif _pc == 16 then
+            v2 = 1
+            if (v2 <= 0) then
+                _pc = 18
+            else
+                _pc = 30
+            end
+        elseif _pc == 18 then
+            _pc = 20
+        elseif _pc == 20 then
+            _pc = 31
+        elseif _pc == 22 then
+            upval_2 = v5
+            v7 = upval_2
+            v5 = (423661 * v7)
+            v5 = (v5 + 171693035)
+            v5 = (v5 % 268435456)
+            upval_2 = v5
+            _pc = 16
+        elseif _pc == 30 then
+            _pc = 7
+        elseif _pc == 31 then
+            v5 = upval_1
+            v7 = upval_1
+            v7 = (v7 % 2)
+            v5 = (v5 - v7)
+            v5 = (v5 + 1)
+            if (not (nil ~= 45)) then
+                return v18785379
+            end
+            _pc = 8
+        elseif _pc == 43 then
+            _pc = 1
+        else
+            break
+        end
+    end
+end
+
+local _proto_20 = function()
+    local v0, v5, v6, v10, v15, v25, v27, v29, v31, v36, v48, v55, v68, v69, v87, v90
+    local v92, v97, v108, v123, v130, v176, v180, v228, v458, v9467, v297113067
+    local _pc = 5
+    while _pc do
+        if _pc == 1 then
+            v228 = nil
+            v108 = bit32.bxor(v123, nil)
+            upval_0 = v25
+            upval_21 = v0
+            _pc = 5
+        elseif _pc == 5 then
+            _pc = 6
+        elseif _pc == 6 then
+            v31 = (3 * v0)
+            if v0 then
+                _pc = 11
+            else
+                _pc = 32
+            end
+        elseif _pc == 11 then
+            if v0 then
+                _pc = 26
+            else
+                _pc = 13
+            end
+        elseif _pc == 13 then
+            if (20 < v6) then
+                _pc = 19
+            else
+                _pc = 6
+            end
+        elseif _pc == 19 then
+            upval_0[v180] = nil
+            _pc = 21
+        elseif _pc == 21 then
+            break
+        elseif _pc == 26 then
+            _pc = 21
+        elseif _pc == 27 then
+            v48 = (v55 - v29)
+            _pc = 28
+        elseif _pc == 28 then
+            v176(nil, nil)
+            _pc = 141
+        elseif _pc == 30 then
+            if v0 then
+                _pc = 26
+            else
+                _pc = 27
+            end
+        elseif _pc == 32 then
+            v27[v25] = v0
+            upval_21 = v0
+            v297113067 = v130[v36]
+            v36(v10)
+            upval_31 = v0
+            v92 = nil
+            v9467 = nil
+            v0 = nil
+            upval_0 = v5
+            v69[v97] = v15
+            v27[v25] = v0
+            upval_21 = v0
+            v10 = bit32.lshift(v68, 54)
+            v27[v25] = v0
+            upval_21 = v0
+            if (v10 < 0) then
+                _pc = 49
+            else
+                _pc = 28
+            end
+        elseif _pc == 49 then
+            v458 = (v90 == 10)
+            upval_79 = v0
+            if v27 then
+                _pc = 26
+            else
+                _pc = 1
+            end
+        elseif _pc == 141 then
+            break
+        else
+            break
+        end
+    end
+end
+
+local _proto_21 = function()
+    local R = {}
+    local _pc = 1149
+    while _pc do
+        if _pc == 11 then
+            if (not (nil ~= 45)) then
+                return R[75]
+            end
+            R[14] = R[39]
+            R[15] = R[32]
+            if (not (nil ~= 45)) then
+                return R[75]
+            end
+            R[16] = R[19]
+            R[17] = R[49]
+            R[18] = R[39]
+            if (not (nil ~= 45)) then
+                return R[75]
+            end
+            if (R[55] <= 11) then
+                _pc = 18
+            else
+                _pc = 321
+            end
+        elseif _pc == 18 then
+            _pc = 326
+        elseif _pc == 19 then
+            R[107] = 192
+            R[108] = nil
+            R[107] = 192
+            R[108] = nil
+            if (R[55] <= 20) then
+                _pc = 22
+            else
+                _pc = 295
+            end
+        elseif _pc == 22 then
+            _pc = 1127
+        elseif _pc == 23 then
+            R[21](R[22], R[23], R[24])
+            R[3] = upval_3[{ __t = "buffer_ref", len = 426960331 }]
+            R[4] = R[34][854825989]
+            R[3](R[4], R[22])
+            R[38] = upval_3[{ __t = "buffer_ref", len = 426960331 }]
+            R[55] = 24
+            _pc = 151
+        elseif _pc == 31 then
+            _pc = 37
+        elseif _pc == 33 then
+            _pc = 503
+        elseif _pc == 35 then
+            _pc = 137
+        elseif _pc == 37 then
+            R[19] = 0
+            R[20] = 1
+            R[11] = R[1]
+            R[8](R[9], R[10], R[11], R[12], R[13], R[14], R[15], R[16], R[17], R[18], R[19], R[20])
+            _pc = 40
+        elseif _pc == 40 then
+            R[36] = upval_3[1252742269]
+            R[37] = R[6]
+            R[39] = R[44]
+            R[36](R[37], R[38], R[39])
+            _pc = 44
+        elseif _pc == 44 then
+            R[41] = upval_3[-2034765591]
+            R[42] = R[6]
+            R[43] = R[34]
+            _pc = 129
+        elseif _pc == 48 then
+            R[30] = -223126331
+            R[27] = R[3]
+            R[28] = R[4]
+            R[29] = R[37]
+            R[27](R[28], R[29], R[30])
+            _pc = 52
+        elseif _pc == 52 then
+            R[3] = R[6][-841076984]
+            _pc = 55
+        elseif _pc == 55 then
+            R[3] = R[6][-122555725]
+            R[3] = R[6][-778906756]
+            R[3] = R[6][-1301078907]
+            R[3] = (R[6] + R[37])
+            R[3] = (R[6] - R[37])
+            _pc = 76
+        elseif _pc == 62 then
+            _pc = 503
+        elseif _pc == 64 then
+            _pc = 74
+        elseif _pc == 66 then
+            _pc = 62
+        elseif _pc == 68 then
+            R[34] = R[6].EnumType
+            R[4] = R[34]
+            R[3] = R[34][2086999687]
+            R[3](R[4])
+            R[55] = 15
+            if (R[55] <= 11) then
+                _pc = 73
+            else
+                _pc = 777
+            end
+        elseif _pc == 73 then
+            _pc = 64
+        elseif _pc == 74 then
+            if (R[55] <= 5) then
+                _pc = 75
+            else
+                _pc = 242
+            end
+        elseif _pc == 75 then
+            _pc = 66
+        elseif _pc == 76 then
+            R[3] = _G[-513645748][104296553]
+            R[28] = R[3]
+            R[27] = R[3][3791611]
+            R[3] = R[27]
+            R[29] = 0
+            R[27] = R[3]
+            R[27] = R[27](R[28], R[29])
+            _pc = 82
+        elseif _pc == 82 then
+            R[3] = R[27].EnumType
+            R[6] = R[3][1298050952]
+            R[61] = 14
+            R[62] = nil
+            _pc = 68
+        elseif _pc == 87 then
+            R[39] = R[34][R[38]]
+            R[36] = R[3]
+            R[37] = R[4]
+            R[36](R[37], R[38], R[39])
+            _pc = 90
+        elseif _pc == 90 then
+            R[11] = upval_9
+            R[4] = R[11]
+            R[3] = R[11][-272088766]
+            R[94] = 32
+            R[95] = nil
+            _pc = 95
+        elseif _pc == 95 then
+            R[5] = R[35]
+            R[3](R[4], R[5], R[6])
+            _pc = 97
+        elseif _pc == 97 then
+            R[11] = upval_9
+            R[4] = R[11]
+            R[3] = R[11][-1685787266]
+            R[3](R[4], R[35])
+            R[3] = _G[-28366815][1978013648]
+            R[28] = 47
+            R[29] = 980
+            _pc = 117
+        elseif _pc == 105 then
+            _pc = 503
+        elseif _pc == 107 then
+            _pc = 125
+        elseif _pc == 109 then
+            R[29] = 1
+            R[28] = R[6]
+            R[27](R[28], R[29], R[30])
+            _pc = 112
+        elseif _pc == 112 then
+            R[55] = 4
+            if (R[55] <= 11) then
+                _pc = 114
+            else
+                _pc = 777
+            end
+        elseif _pc == 114 then
+            _pc = 107
+        elseif _pc == 115 then
+            _pc = 105
+        elseif _pc == 117 then
+            R[30] = 921939
+            R[27] = R[3]
+            R[27] = R[27](R[28], R[29], R[30])
+            _pc = 120
+        elseif _pc == 120 then
+            R[6] = R[27]
+            R[27] = _G[-28366815][2433.370257420476]
+            R[30] = (#R[6])
+            _pc = 109
+        elseif _pc == 125 then
+            if (R[55] <= 5) then
+                _pc = 126
+            else
+                _pc = 242
+            end
+        elseif _pc == 126 then
+            _pc = 115
+        elseif _pc == 127 then
+            _pc = 33
+        elseif _pc == 129 then
+            R[41](R[42], R[43], R[44])
+            R[21] = upval_3[-1393578276]
+            R[21](R[22], R[23], R[24])
+            R[21] = upval_3[287882135]
+            R[21](R[22], R[23], R[24])
+            R[21] = upval_3[1000607006]
+            _pc = 23
+        elseif _pc == 137 then
+            R[32] = 2
+            R[33] = nil
+            if (R[55] <= 5) then
+                _pc = 139
+            else
+                _pc = 242
+            end
+        elseif _pc == 139 then
+            _pc = 127
+        elseif _pc == 140 then
+            R[41] = 58
+            R[37] = R[34]
+            _pc = 142
+        elseif _pc == 142 then
+            R[39] = R[35]
+            R[40] = R[44]
+            R[37] = R[37](R[38], R[39], R[40], R[41])
+            _pc = 144
+        elseif _pc == 144 then
+            R[4] = R[6]
+            R[3] = R[6][564306828]
+            R[47] = 39
+            R[48] = nil
+            _pc = 48
+        elseif _pc == 148 then
+            if (R[55] <= 10) then
+                _pc = 149
+            else
+                _pc = 140
+            end
+        elseif _pc == 149 then
+            _pc = 155
+        elseif _pc == 151 then
+            if (R[55] <= 11) then
+                _pc = 152
+            else
+                _pc = 777
+            end
+        elseif _pc == 152 then
+            _pc = 35
+        elseif _pc == 153 then
+            if (R[55] <= 9) then
+                _pc = 154
+            else
+                _pc = 148
+            end
+        elseif _pc == 154 then
+            _pc = 31
+        elseif _pc == 155 then
+            R[11] = upval_9
+            R[4] = R[11]
+            R[3] = R[11][-1035785131]
+            R[3](R[4], 1695975296)
+            R[11] = upval_9
+            R[4] = R[11]
+            R[3] = R[11][-746822378]
+            R[86] = 40
+            R[87] = nil
+            _pc = 87
+        elseif _pc == 163 then
+            if (R[55] <= 13) then
+                _pc = 164
+            else
+                _pc = 516
+            end
+        elseif _pc == 164 then
+            _pc = 371
+        elseif _pc == 165 then
+            if (R[55] <= 5) then
+                _pc = 166
+            else
+                _pc = 242
+            end
+        elseif _pc == 166 then
+            _pc = 170
+        elseif _pc == 168 then
+            _pc = 165
+        elseif _pc == 170 then
+            _pc = 503
+        elseif _pc == 172 then
+            if (R[55] <= 11) then
+                _pc = 173
+            else
+                _pc = 777
+            end
+        elseif _pc == 173 then
+            _pc = 168
+        elseif _pc == 174 then
+            R[4] = R[56]
+            R[3] = R[56][970652516]
+            R[3](R[4], R[6])
+            R[4] = R[56]
+            R[3] = R[56].PointToObjectSpace
+            R[3](R[4], R[6])
+            R[4] = R[56]
+            R[3] = R[56][1611748873]
+            _pc = 181
+        elseif _pc == 181 then
+            R[107] = 192
+            R[108] = nil
+            R[3](R[4], R[34])
+            R[4] = R[56]
+            R[3] = R[56][-389305836]
+            R[3](R[4], R[34])
+            R[4] = R[56]
+            R[3] = R[56][816930325]
+            R[3](R[4], R[25])
+            _pc = 198
+        elseif _pc == 189 then
+            R[3](R[4], R[31])
+            R[4] = R[56]
+            R[3] = R[56][nil]
+            R[3](R[4], R[31])
+            R[3] = R[56].Position
+            R[55] = 0
+            R[6] = nil
+            R[164] = 9
+            R[165] = nil
+            _pc = 172
+        elseif _pc == 198 then
+            R[4] = R[56]
+            R[3] = R[56][nil]
+            R[3](R[4])
+            R[4] = R[56]
+            R[3] = R[56][854825989]
+            R[3](R[4])
+            R[4] = R[56]
+            R[3] = R[56][nil]
+            R[3](R[4])
+            R[4] = R[56]
+            R[3] = R[56][{ __t = "buffer", len = 12363, hex = "606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060" }]
+            _pc = 189
+        elseif _pc == 207 then
+            _pc = 174
+        elseif _pc == 209 then
+            return
+        elseif _pc == 210 then
+            _pc = 209
+        elseif _pc == 211 then
+            R[164] = 42
+            R[165] = nil
+            R[208] = 2
+            R[209] = nil
+            R[107] = 192
+            R[108] = nil
+            R[107] = 192
+            R[108] = nil
+            if (R[55] <= 21) then
+                _pc = 216
+            else
+                _pc = 210
+            end
+        elseif _pc == 216 then
+            _pc = 207
+        elseif _pc == 217 then
+            R[29] = 10
+            R[30] = 1071124946
+            R[28] = R[6]
+            R[27](R[28], R[29], R[30])
+            _pc = 220
+        elseif _pc == 220 then
+            R[27] = buffer.writef32
+            R[29] = 4
+            R[30] = 7915
+            R[28] = R[6]
+            R[27](R[28], R[29], R[30])
+            _pc = 224
+        elseif _pc == 224 then
+            R[34] = buffer.writef64
+            _pc = 929
+        elseif _pc == 227 then
+            if (R[55] <= 5) then
+                _pc = 228
+            else
+                _pc = 242
+            end
+        elseif _pc == 228 then
+            _pc = 233
+        elseif _pc == 229 then
+            _pc = 227
+        elseif _pc == 231 then
+            _pc = 503
+        elseif _pc == 233 then
+            _pc = 231
+        elseif _pc == 235 then
+            R[55] = 7
+            if (R[55] <= 11) then
+                _pc = 237
+            else
+                _pc = 777
+            end
+        elseif _pc == 237 then
+            _pc = 229
+        elseif _pc == 238 then
+            _pc = 573
+        elseif _pc == 240 then
+            _pc = 976
+        elseif _pc == 242 then
+            R[964] = 145
+            R[965] = nil
+            R[22] = 140
+            R[23] = nil
+            if (R[55] <= 8) then
+                _pc = 245
+            else
+                _pc = 153
+            end
+        elseif _pc == 245 then
+            _pc = 240
+        elseif _pc == 246 then
+            _pc = 248
+        elseif _pc == 248 then
+            _pc = 503
+        elseif _pc == 250 then
+            R[39] = R[39](R[40], R[41], R[42], R[43])
+            R[6] = R[39]
+            R[3] = upval_6
+            R[40] = -2013199741
+            R[41] = 15
+            R[42] = -567342975
+            R[43] = 8
+            R[39] = R[3]
+            R[39] = R[39](R[40], R[41], R[42], R[43])
+            _pc = 257
+        elseif _pc == 257 then
+            R[34] = R[39]
+            R[3] = upval_6
+            R[40] = 0.5008759387203161
+            R[41] = 138
+            R[42] = nil
+            R[43] = 169
+            _pc = 263
+        elseif _pc == 263 then
+            R[39] = R[3]
+            R[39] = R[39](R[40], R[41], R[42], R[43])
+            _pc = 265
+        elseif _pc == 265 then
+            R[38] = R[39]
+            R[55] = 6
+            R[35] = upval_7
+            if (R[55] <= 11) then
+                _pc = 269
+            else
+                _pc = 777
+            end
+        elseif _pc == 269 then
+            _pc = 272
+        elseif _pc == 270 then
+            if (R[55] <= 5) then
+                _pc = 271
+            else
+                _pc = 242
+            end
+        elseif _pc == 271 then
+            _pc = 246
+        elseif _pc == 272 then
+            _pc = 270
+        elseif _pc == 274 then
+            R[3] = R[6].EnumType
+            R[3] = upval_6
+            R[40] = -1910523791
+            R[41] = 10
+            R[42] = 478492199
+            R[43] = 52
+            R[39] = R[3]
+            R[245] = 28
+            R[246] = nil
+            _pc = 250
+        elseif _pc == 282 then
+            _pc = 369
+        elseif _pc == 284 then
+            _pc = 722
+        elseif _pc == 286 then
+            _pc = 309
+        elseif _pc == 288 then
+            R[27](R[28], R[29], R[30])
+            R[27] = buffer.writeu16
+            R[29] = 25
+            R[30] = 29549
+            R[28] = R[6]
+            R[27](R[28], R[29], R[30])
+            _pc = 293
+        elseif _pc == 293 then
+            _pc = 544
+        elseif _pc == 295 then
+            R[388] = 84
+            R[389] = nil
+            R[164] = 52
+            R[165] = nil
+            if (R[55] <= 22) then
+                _pc = 298
+            else
+                _pc = 442
+            end
+        elseif _pc == 298 then
+            _pc = 506
+        elseif _pc == 299 then
+            _pc = 503
+        elseif _pc == 301 then
+            R[4] = R[6]
+            R[3] = R[6][407966291]
+            R[3](R[4], R[34])
+            R[4] = R[6]
+            R[3] = R[6][480222796]
+            R[3](R[4], R[34])
+            R[4] = R[6]
+            R[3] = R[6][{ __t = "buffer", len = 12363, hex = "606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060" }]
+            R[3](R[4], R[34])
+            _pc = 381
+        elseif _pc == 309 then
+            R[3] = R[56][R[6]]
+            R[3] = R[56][-841076984]
+            R[3] = R[56][-122555725]
+            R[3] = R[56][735378894]
+            R[3] = R[56].LookVector
+            R[3] = R[56][-253113813]
+            R[3] = R[56][807996011]
+            R[3] = (R[56] * R[31])
+            R[3] = (R[56] + R[35])
+            R[740] = 21
+            R[741] = nil
+            _pc = 753
+        elseif _pc == 321 then
+            _pc = 777
+        elseif _pc == 322 then
+            _pc = 508
+        elseif _pc == 324 then
+            if (R[55] <= 12) then
+                _pc = 325
+            else
+                _pc = 163
+            end
+        elseif _pc == 325 then
+            _pc = 284
+        elseif _pc == 326 then
+            _pc = 553
+        elseif _pc == 328 then
+            _pc = 764
+        elseif _pc == 330 then
+            _pc = 503
+        elseif _pc == 332 then
+            R[4] = R[44]
+            R[3] = R[44][-145712718]
+            R[3](R[4], 166349812)
+            R[11] = upval_9
+            R[4] = R[11]
+            R[3] = R[11][0]
+            R[3](R[4])
+            R[11] = upval_9
+            _pc = 565
+        elseif _pc == 340 then
+            _pc = 342
+        elseif _pc == 342 then
+            _pc = 503
+        elseif _pc == 344 then
+            if (R[55] <= 5) then
+                _pc = 345
+            else
+                _pc = 242
+            end
+        elseif _pc == 345 then
+            _pc = 340
+        elseif _pc == 346 then
+            R[3](R[6], nil)
+            R[3] = buffer.readf32
+            R[3](R[6], nil)
+            R[55] = 1
+            R[339] = 6
+            R[340] = nil
+            if (R[55] <= 11) then
+                _pc = 352
+            else
+                _pc = 777
+            end
+        elseif _pc == 352 then
+            _pc = 344
+        elseif _pc == 354 then
+            R[786] = 76
+            R[787] = nil
+            R[895] = 33
+            R[896] = nil
+            if (R[55] <= 3) then
+                _pc = 357
+            else
+                _pc = 832
+            end
+        elseif _pc == 357 then
+            _pc = 1129
+        elseif _pc == 358 then
+            _pc = 735
+        elseif _pc == 360 then
+            R[4] = R[34]
+            R[3] = R[34][204842711]
+            R[5] = R[6][-607900226]
+            R[3](R[4], R[5])
+            R[4] = R[34]
+            R[3] = R[34][3791611]
+            R[5] = R[6][42167445]
+            R[3](R[4], R[5])
+            R[245] = 36
+            R[246] = nil
+            _pc = 274
+        elseif _pc == 369 then
+            if (R[55] <= 5) then
+                _pc = 370
+            else
+                _pc = 242
+            end
+        elseif _pc == 370 then
+            _pc = 771
+        elseif _pc == 371 then
+            _pc = 554
+        elseif _pc == 373 then
+            R[27](R[28], R[29], R[30])
+            R[4] = R[5]
+            R[3] = R[5][-1628452799]
+            R[3](R[4])
+            R[4] = R[5]
+            R[3] = R[5][-1260540225]
+            R[3](R[4])
+            R[942] = 22
+            R[943] = nil
+            _pc = 950
+        elseif _pc == 381 then
+            R[4] = R[6]
+            R[3] = R[6][nil]
+            R[30] = nil
+            R[27] = R[3]
+            R[28] = R[4]
+            R[29] = R[34]
+            R[27](R[28], R[29], R[30])
+            _pc = 386
+        elseif _pc == 386 then
+            R[226] = 11
+            R[227] = nil
+            _pc = 235
+        elseif _pc == 389 then
+            R[4] = R[56]
+            R[3] = R[56][-1236705202]
+            R[3](R[4])
+            R[30] = R[56]
+            R[29] = R[56][564306828]
+            R[32] = 0.2619975075914177
+            R[29](R[30], R[31], R[32])
+            _pc = 398
+        elseif _pc == 396 then
+            _pc = 470
+        elseif _pc == 398 then
+            R[4] = R[56]
+            R[3] = R[56][1742739898]
+            R[3](R[4], R[31])
+            R[4] = R[56]
+            R[3] = R[56][-1200508301]
+            R[3](R[4], R[31])
+            R[4] = R[56]
+            R[3] = R[56][2086999687]
+            R[3](R[4])
+            R[4] = R[56]
+            R[3] = R[56][1665955302]
+            R[3](R[4])
+            _pc = 445
+        elseif _pc == 408 then
+            R[3] = tonumber
+            R[3](1642259404)
+            R[3] = tostring
+            R[3](2132300050)
+            R[3] = _G[-1155232354]
+            _pc = 417
+        elseif _pc == 415 then
+            _pc = 426
+        elseif _pc == 417 then
+            R[4] = scratch
+            R[5] = scratch
+            R[3](R[4], R[5])
+            R[6] = {}
+            R[34] = next
+            _pc = 430
+        elseif _pc == 424 then
+            if (R[55] <= 5) then
+                _pc = 425
+            else
+                _pc = 242
+            end
+        elseif _pc == 425 then
+            _pc = 415
+        elseif _pc == 426 then
+            _pc = 503
+        elseif _pc == 428 then
+            _pc = 424
+        elseif _pc == 430 then
+            R[55] = 19
+            if (R[55] <= 11) then
+                _pc = 432
+            else
+                _pc = 777
+            end
+        elseif _pc == 432 then
+            _pc = 428
+        elseif _pc == 433 then
+            R[3] = typeof
+            R[3](-52062713)
+            R[39] = select
+            R[40] = -1003635185
+            R[41] = 564306828
+            R[42] = 774349989
+            R[43] = 1509563140
+            R[39](R[40], R[41], R[42], R[43])
+            R[407] = 25
+            R[408] = nil
+            _pc = 408
+        elseif _pc == 442 then
+            if (R[55] <= 23) then
+                _pc = 443
+            else
+                _pc = 459
+            end
+        elseif _pc == 443 then
+            _pc = 450
+        elseif _pc == 445 then
+            R[55] = 21
+            if (R[55] <= 11) then
+                _pc = 447
+            else
+                _pc = 777
+            end
+        elseif _pc == 447 then
+            _pc = 396
+        elseif _pc == 448 then
+            _pc = 503
+        elseif _pc == 450 then
+            R[3] = (R[6] == 10469)
+            R[3] = assert
+            R[3](1220657731)
+            R[3] = getfenv
+            R[3](-678426134)
+            R[3] = type
+            R[3](0.07201588946245951)
+            _pc = 433
+        elseif _pc == 459 then
+            R[38](R[35], R[44])
+            R[41] = upval_3[1691213359]
+            R[42] = R[6]
+            R[43] = R[35]
+            R[45] = R[54]
+            R[41](R[42], R[43], R[44], R[45])
+            _pc = 464
+        elseif _pc == 464 then
+            R[21] = upval_3[-607900226]
+            R[21](R[22], R[23], R[24], R[25])
+            R[4] = R[56]
+            R[3] = R[56][1684359797]
+            R[3](R[4])
+            _pc = 389
+        elseif _pc == 470 then
+            if (R[55] <= 5) then
+                _pc = 471
+            else
+                _pc = 242
+            end
+        elseif _pc == 471 then
+            _pc = 448
+        elseif _pc == 473 then
+            if (R[55] <= 5) then
+                _pc = 474
+            else
+                _pc = 242
+            end
+        elseif _pc == 474 then
+            _pc = 492
+        elseif _pc == 476 then
+            R[11] = upval_9
+            R[4] = R[11]
+            R[3] = R[11][nil]
+            R[3](R[4], 0.28236655411154843)
+            R[55] = 10
+            if (R[55] <= 11) then
+                _pc = 481
+            else
+                _pc = 777
+            end
+        elseif _pc == 481 then
+            _pc = 490
+        elseif _pc == 482 then
+            R[11] = upval_9
+            R[4] = R[11]
+            R[3] = R[11][-107300060]
+            R[3](R[4], 95856416)
+            R[11] = upval_9
+            R[4] = R[11]
+            R[3] = R[11][1518068813]
+            R[3](R[4], 0)
+            _pc = 476
+        elseif _pc == 490 then
+            _pc = 473
+        elseif _pc == 492 then
+            _pc = 503
+        elseif _pc == 494 then
+            if (R[55] <= 5) then
+                _pc = 495
+            else
+                _pc = 242
+            end
+        elseif _pc == 495 then
+            _pc = 737
+        elseif _pc == 496 then
+            R[4] = upval_5
+            R[20] = 502202264
+            R[21] = 10
+            R[19] = R[4]
+            R[19] = R[19](R[20], R[21])
+            _pc = 500
+        elseif _pc == 500 then
+            R[4] = R[3][298980284]
+            _pc = 1110
+        elseif _pc == 503 then
+            R[107] = 192
+            R[108] = nil
+            if (R[55] <= 2) then
+                _pc = 505
+            else
+                _pc = 354
+            end
+        elseif _pc == 505 then
+            _pc = 238
+        elseif _pc == 506 then
+            _pc = 211
+        elseif _pc == 508 then
+            R[3] = R[35][453275134]
+            R[38](R[3])
+            R[4] = R[6]
+            R[3] = R[6][-1521192191]
+            R[3](R[4])
+            R[4] = R[6]
+            R[3] = R[6][-2034765591]
+            R[3](R[4])
+            _pc = 526
+        elseif _pc == 516 then
+            R[6](R[34])
+            R[3] = buffer.create
+            R[6] = R[3](1518068813)
+            R[3] = buffer.len
+            R[3](R[6])
+            R[3] = buffer.fromstring
+            _pc = 779
+        elseif _pc == 524 then
+            if (R[55] <= 16) then
+                _pc = 525
+            else
+                _pc = 875
+            end
+        elseif _pc == 525 then
+            _pc = 322
+        elseif _pc == 526 then
+            R[4] = R[6]
+            R[3] = R[6][-1824774698]
+            R[3](R[4])
+            R[4] = R[6]
+            R[3] = R[6][-1350041342]
+            R[3](R[4])
+            R[4] = R[6]
+            R[3] = R[6][970652516]
+            R[3](R[4], R[34])
+            _pc = 301
+        elseif _pc == 534 then
+            R[45](R[46], R[47], R[48], R[49], R[50], R[51], R[52])
+            R[8] = upval_3[-1596360037]
+            R[9] = R[6][-841076984]
+            R[10] = R[6][-122555725]
+            R[1] = R[6][735378894]
+            R[55] = 9
+            R[12] = 1
+            R[13] = 0
+            R[14] = 0
+            R[15] = 0
+            _pc = 773
+        elseif _pc == 544 then
+            R[27] = buffer.writei32
+            R[29] = 25
+            R[30] = nil
+            R[28] = R[6]
+            R[27](R[28], R[29], R[30])
+            _pc = 548
+        elseif _pc == 548 then
+            R[27] = buffer.writeu32
+            _pc = 217
+        elseif _pc == 551 then
+            if (R[55] <= 1) then
+                _pc = 552
+            else
+                _pc = 332
+            end
+        elseif _pc == 552 then
+            _pc = 328
+        elseif _pc == 553 then
+            _pc = 580
+        elseif _pc == 554 then
+            R[3] = R[6][-1596360037]
+            R[5] = R[3]()
+            R[28] = R[5]
+            R[27] = R[5][955331315]
+            R[29] = 58
+            R[30] = 315
+            R[27](R[28], R[29], R[30])
+            R[28] = R[5]
+            R[27] = R[5][-1260540225]
+            R[29] = 52
+            R[30] = 800
+            _pc = 373
+        elseif _pc == 563 then
+            if (R[55] <= 15) then
+                _pc = 564
+            else
+                _pc = 524
+            end
+        elseif _pc == 564 then
+            _pc = 1125
+        elseif _pc == 565 then
+            R[4] = R[11]
+            R[3] = R[11][1009112647]
+            R[3](R[4])
+            R[11] = upval_9
+            R[4] = R[11]
+            R[3] = R[11].GetMaxControlPoints
+            R[3](R[4])
+            R[472] = 21
+            R[473] = nil
+            _pc = 482
+        elseif _pc == 573 then
+            R[107] = 192
+            R[108] = nil
+            if (R[55] <= 0) then
+                _pc = 575
+            else
+                _pc = 551
+            end
+        elseif _pc == 575 then
+            _pc = 286
+        elseif _pc == 576 then
+            R[632] = 89
+            R[633] = nil
+            R[581] = 51
+            R[582] = nil
+            if (R[55] <= 18) then
+                _pc = 579
+            else
+                _pc = 712
+            end
+        elseif _pc == 579 then
+            _pc = 762
+        elseif _pc == 580 then
+            if (R[55] <= 5) then
+                _pc = 581
+            else
+                _pc = 242
+            end
+        elseif _pc == 581 then
+            _pc = 299
+        elseif _pc == 582 then
+            R[45](R[46], R[47], R[48], R[49], R[50])
+            R[39] = buffer.fill
+            R[41] = 0
+            R[42] = 139
+            R[43] = 27
+            R[40] = R[6]
+            R[39](R[40], R[41], R[42], R[43])
+            _pc = 588
+        elseif _pc == 588 then
+            R[55] = 13
+            R[6] = upval_2
+            if (R[55] <= 11) then
+                _pc = 591
+            else
+                _pc = 777
+            end
+        elseif _pc == 591 then
+            _pc = 606
+        elseif _pc == 592 then
+            if (R[55] <= 5) then
+                _pc = 593
+            else
+                _pc = 242
+            end
+        elseif _pc == 593 then
+            _pc = 631
+        elseif _pc == 595 then
+            R[27] = buffer.readbits
+            R[29] = 135
+            R[30] = 18
+            R[28] = R[6]
+            R[27](R[28], R[29], R[30])
+            _pc = 599
+        elseif _pc == 599 then
+            R[39] = buffer.writebits
+            R[41] = 21
+            R[42] = 16
+            R[43] = -1114759240
+            R[40] = R[6]
+            R[39](R[40], R[41], R[42], R[43])
+            _pc = 604
+        elseif _pc == 604 then
+            _pc = 608
+        elseif _pc == 606 then
+            _pc = 592
+        elseif _pc == 608 then
+            R[45] = buffer.copy
+            R[47] = 32
+            R[49] = 0
+            R[50] = 16
+            R[46] = R[6]
+            R[48] = R[6]
+            _pc = 582
+        elseif _pc == 615 then
+            R[29] = 8
+            R[30] = 61571
+            R[27] = R[34]
+            R[28] = R[6]
+            R[27](R[28], R[29], R[30])
+            _pc = 618
+        elseif _pc == 618 then
+            R[27] = buffer.readstring
+            R[29] = 29
+            R[30] = 20
+            R[28] = R[6]
+            R[27](R[28], R[29], R[30])
+            _pc = 622
+        elseif _pc == 622 then
+            _pc = 624
+        elseif _pc == 624 then
+            R[39] = buffer.writestring
+            R[41] = 20
+            R[42] = 1867039170
+            R[43] = 5
+            R[40] = R[6]
+            R[39](R[40], R[41], R[42], R[43])
+            _pc = 629
+        elseif _pc == 629 then
+            _pc = 595
+        elseif _pc == 631 then
+            _pc = 503
+        elseif _pc == 633 then
+            _pc = 696
+        elseif _pc == 635 then
+            if (R[55] <= 5) then
+                _pc = 636
+            else
+                _pc = 242
+            end
+        elseif _pc == 636 then
+            _pc = 644
+        elseif _pc == 637 then
+            R[3](R[4], R[34])
+            R[3] = R[6][-841076984]
+            R[3] = R[6][nil]
+            R[3] = R[6][854825989]
+            R[55] = 12
+            if (R[55] <= 11) then
+                _pc = 643
+            else
+                _pc = 777
+            end
+        elseif _pc == 643 then
+            _pc = 703
+        elseif _pc == 644 then
+            _pc = 694
+        elseif _pc == 646 then
+            R[3](R[4], R[34])
+            R[4] = R[6]
+            R[3] = R[6][480222796]
+            R[3](R[4], R[34])
+            R[4] = R[6]
+            R[3] = R[6][1128974691]
+            R[3](R[4], R[34])
+            R[4] = R[6]
+            R[3] = R[6][564306828]
+            R[30] = -152608615
+            R[27] = R[3]
+            R[28] = R[4]
+            R[29] = R[34]
+            R[27](R[28], R[29], R[30])
+            _pc = 656
+        elseif _pc == 656 then
+            R[4] = R[6]
+            R[3] = R[6][-699973511]
+            R[3](R[4], R[34])
+            R[4] = R[6]
+            R[3] = R[6][-2021607078]
+            _pc = 637
+        elseif _pc == 661 then
+            R[3](R[6], 930113866)
+            R[27] = rawset
+            R[29] = { __t = "buffer_ref", len = 426960331 }
+            R[30] = { __t = "buffer_ref", len = 426960331 }
+            R[28] = R[6]
+            R[27](R[28], R[29], R[30])
+            _pc = 666
+        elseif _pc == 666 then
+            R[668] = 25
+            R[669] = nil
+            _pc = 678
+        elseif _pc == 669 then
+            R[3](R[6], R[57])
+            R[3] = upval_1
+            R[3](nil, nil)
+            R[3] = bit32.bor
+            R[3](nil, nil)
+            R[55] = 5
+            R[684] = 7
+            R[685] = nil
+            if (R[55] <= 11) then
+                _pc = 677
+            else
+                _pc = 777
+            end
+        elseif _pc == 677 then
+            _pc = 692
+        elseif _pc == 678 then
+            R[3] = getmetatable
+            R[3](R[6])
+            R[3] = setmetatable
+            R[3](R[6], R[6])
+            R[3] = setmetatable
+            _pc = 669
+        elseif _pc == 685 then
+            _pc = 687
+        elseif _pc == 687 then
+            _pc = 503
+        elseif _pc == 689 then
+            R[686] = 2
+            R[687] = nil
+            if (R[55] <= 5) then
+                _pc = 691
+            else
+                _pc = 242
+            end
+        elseif _pc == 691 then
+            _pc = 685
+        elseif _pc == 692 then
+            _pc = 689
+        elseif _pc == 694 then
+            _pc = 503
+        elseif _pc == 696 then
+            R[34](R[6])
+            R[3] = pairs
+            R[3] = R[3](R[6])
+            R[3](R[6])
+            R[3] = ipairs
+            _pc = 714
+        elseif _pc == 703 then
+            _pc = 635
+        elseif _pc == 705 then
+            R[4] = R[6]
+            R[3] = R[6][-1350041342]
+            R[3](R[4])
+            R[4] = R[6]
+            R[3] = R[6][970652516]
+            R[3](R[4], R[34])
+            R[4] = R[6]
+            R[3] = R[6][407966291]
+            _pc = 646
+        elseif _pc == 712 then
+            if (R[55] <= 19) then
+                _pc = 713
+            else
+                _pc = 705
+            end
+        elseif _pc == 713 then
+            _pc = 633
+        elseif _pc == 714 then
+            R[3] = R[3](R[6])
+            R[3](R[6], 1417498335)
+            R[3] = _G[1455931641]
+            R[3](R[6])
+            R[3] = rawget
+            R[660] = 33
+            R[661] = nil
+            _pc = 661
+        elseif _pc == 722 then
+            R[3] = R[6][-949456554]
+            R[3] = (R[6] + R[34])
+            R[3] = (R[6] - R[34])
+            R[3] = (R[6] * R[34])
+            R[3] = (R[6] / R[34])
+            R[3] = math.floor(R[6] / R[34])
+            R[3] = (-R[6])
+            R[11] = upval_5
+            R[4] = 142705155
+            R[5] = 2127538337
+            R[3] = R[11]
+            R[3] = R[3](R[4], R[5])
+            _pc = 733
+        elseif _pc == 733 then
+            _pc = 496
+        elseif _pc == 735 then
+            if (R[55] <= 14) then
+                _pc = 736
+            else
+                _pc = 563
+            end
+        elseif _pc == 736 then
+            _pc = 1131
+        elseif _pc == 737 then
+            _pc = 330
+        elseif _pc == 739 then
+            _pc = 494
+        elseif _pc == 741 then
+            R[55] = 16
+            R[6] = nil
+            R[34] = Vector3.new(0.18723800778388977, 0.9128009676933289, 0.95595383644104)
+            R[747] = 5
+            R[748] = nil
+            if (R[55] <= 11) then
+                _pc = 746
+            else
+                _pc = 777
+            end
+        elseif _pc == 746 then
+            _pc = 748
+        elseif _pc == 748 then
+            if (R[55] <= 5) then
+                _pc = 749
+            else
+                _pc = 242
+            end
+        elseif _pc == 749 then
+            _pc = 751
+        elseif _pc == 751 then
+            _pc = 503
+        elseif _pc == 753 then
+            R[3] = (R[56] - R[35])
+            R[3] = upval_4[2132300050]
+            R[4] = _G[nil][nil]
+            R[4] = R[4][-841076984]
+            R[3](R[4])
+            R[38] = upval_4[nil]
+            R[35] = _G[nil][377979065]
+            _pc = 741
+        elseif _pc == 762 then
+            _pc = 615
+        elseif _pc == 764 then
+            R[3] = buffer.readf64
+            R[3](R[6], -1677347161)
+            R[27] = buffer.writei8
+            R[29] = 29
+            R[30] = 65803526
+            R[28] = R[6]
+            _pc = 863
+        elseif _pc == 771 then
+            _pc = 873
+        elseif _pc == 773 then
+            R[16] = 1
+            R[17] = 0
+            R[18] = 0
+            if (R[55] <= 11) then
+                _pc = 776
+            else
+                _pc = 777
+            end
+        elseif _pc == 776 then
+            _pc = 282
+        elseif _pc == 777 then
+            if (R[55] <= 17) then
+                _pc = 778
+            else
+                _pc = 19
+            end
+        elseif _pc == 778 then
+            _pc = 358
+        elseif _pc == 779 then
+            R[3](-464691537)
+            R[3] = buffer.tostring
+            R[3](R[6])
+            R[3] = buffer.readi8
+            R[3](R[6], 1509563140)
+            R[3] = buffer.readu8
+            _pc = 885
+        elseif _pc == 787 then
+            _pc = 503
+        elseif _pc == 789 then
+            if (R[55] <= 5) then
+                _pc = 790
+            else
+                _pc = 242
+            end
+        elseif _pc == 790 then
+            _pc = 787
+        elseif _pc == 792 then
+            R[3](R[6], -746822378)
+            R[11] = _G[-28366815][277441227]
+            R[3] = R[11]
+            R[4] = R[6]
+            R[3], R[4], R[5] = R[3](R[4])
+            _pc = 796
+        elseif _pc == 796 then
+            R[3](R[4], R[5])
+            _pc = 808
+        elseif _pc == 799 then
+            _pc = 503
+        elseif _pc == 801 then
+            _pc = 799
+        elseif _pc == 803 then
+            R[798] = 2
+            R[799] = nil
+            if (R[55] <= 5) then
+                _pc = 805
+            else
+                _pc = 242
+            end
+        elseif _pc == 805 then
+            _pc = 801
+        elseif _pc == 806 then
+            _pc = 803
+        elseif _pc == 808 then
+            R[5] = _G[-28366815][-207878730]
+            R[21] = 2
+            R[19] = R[5]
+            R[20] = R[6]
+            R[19] = { R[19](R[20], R[21]) }
+            R[3](R[4], table.unpack(R[19]))
+            R[11] = _G[-28366815][1978013648]
+            R[4] = 107
+            R[5] = 879
+            _pc = 817
+        elseif _pc == 817 then
+            R[3] = R[11]
+            R[3] = R[3](R[4], R[5])
+            _pc = 819
+        elseif _pc == 819 then
+            R[34] = R[3]
+            R[55] = 8
+            R[798] = 7
+            R[799] = nil
+            if (R[55] <= 11) then
+                _pc = 823
+            else
+                _pc = 777
+            end
+        elseif _pc == 823 then
+            _pc = 806
+        elseif _pc == 824 then
+            R[3] = bit32.rshift
+            R[3](453275134, 2016506419)
+            R[3] = bit32.lrotate
+            R[3](-1551059674, -387882397)
+            R[3] = bit32.rrotate
+            R[3](870073846, -77279778)
+            _pc = 854
+        elseif _pc == 832 then
+            if (R[55] <= 4) then
+                _pc = 833
+            else
+                _pc = 844
+            end
+        elseif _pc == 833 then
+            _pc = 861
+        elseif _pc == 834 then
+            R[3] = _G[-28366815][220098376]
+            R[3](R[6])
+            R[3] = _G[-28366815][-207878730]
+            R[3](R[6], -1044233428)
+            R[3] = _G[-28366815][-207878730]
+            R[791] = 32
+            R[792] = nil
+            _pc = 792
+        elseif _pc == 842 then
+            _pc = 789
+        elseif _pc == 844 then
+            R[3] = bit32.bxor
+            R[3](-223126331, -2122185748)
+            R[3] = bit32.band
+            R[3](1695975296, 1742739898)
+            R[3] = bit32.bnot
+            R[3](-1724228796)
+            R[3] = bit32.lshift
+            R[3](-935247165, -1044233428)
+            _pc = 824
+        elseif _pc == 854 then
+            R[3] = bit32.countlz
+            R[3](-207878730)
+            R[6] = bit32.countrz
+            R[55] = 14
+            R[34] = 217
+            if (R[55] <= 11) then
+                _pc = 860
+            else
+                _pc = 777
+            end
+        elseif _pc == 860 then
+            _pc = 842
+        elseif _pc == 861 then
+            _pc = 834
+        elseif _pc == 863 then
+            R[27](R[28], R[29], R[30])
+            R[27] = buffer.writeu8
+            R[29] = 19
+            R[30] = 117
+            R[28] = R[6]
+            R[27](R[28], R[29], R[30])
+            _pc = 868
+        elseif _pc == 868 then
+            R[27] = buffer.writei16
+            R[29] = 19
+            R[30] = { __t = "buffer_ref", len = 426960331 }
+            R[28] = R[6]
+            _pc = 288
+        elseif _pc == 873 then
+            _pc = 503
+        elseif _pc == 875 then
+            R[11] = R[6][R[1]]
+            R[8](R[9], R[10], R[11])
+            R[45] = upval_3[-1596360037]
+            R[46] = R[6][-841076984]
+            R[47] = R[6][-122555725]
+            R[48] = R[6][735378894]
+            R[49] = 0
+            R[50] = 0
+            R[51] = 0
+            R[52] = 1
+            _pc = 534
+        elseif _pc == 885 then
+            R[3](R[6], 440116237)
+            R[3] = buffer.readi16
+            R[3](R[6], 789086594)
+            R[3] = buffer.readu16
+            R[3](R[6], { __t = "buffer_ref", len = 426960331 })
+            R[3] = buffer.readi32
+            R[3](R[6], { __t = "buffer_ref", len = 426960331 })
+            R[3] = buffer.readu32
+            R[339] = 14
+            R[340] = nil
+            _pc = 346
+        elseif _pc == 896 then
+            R[3] = upval_3[-1596360037]
+            R[56] = R[3]()
+            R[3] = upval_3[-1596360037]
+            R[31] = R[3](R[6])
+            R[27] = upval_3[1485918867]
+            R[28] = -678426134
+            R[29] = 95856416
+            R[30] = 0.16582928257219076
+            R[27](R[28], R[29], R[30])
+            _pc = 919
+        elseif _pc == 906 then
+            if (R[55] <= 5) then
+                _pc = 907
+            else
+                _pc = 242
+            end
+        elseif _pc == 907 then
+            _pc = 917
+        elseif _pc == 909 then
+            R[10] = R[6][nil]
+            R[55] = 17
+            R[22] = nil
+            R[23] = 95856416
+            R[24] = 0.16582928257219076
+            R[1] = nil
+            if (R[55] <= 11) then
+                _pc = 915
+            else
+                _pc = 777
+            end
+        elseif _pc == 915 then
+            _pc = 906
+        elseif _pc == 917 then
+            _pc = 503
+        elseif _pc == 919 then
+            R[107] = 192
+            R[108] = nil
+            R[3] = _G[-513645748][1386439753]
+            R[25] = R[3][-1878398389]
+            R[3] = upval_3[-1596360037]
+            R[3](R[6], R[38])
+            R[8] = upval_3[-1596360037]
+            R[9] = R[6][-841076984]
+            R[905] = 13
+            R[906] = nil
+            _pc = 909
+        elseif _pc == 929 then
+            R[55] = 18
+            if (R[55] <= 11) then
+                _pc = 931
+            else
+                _pc = 777
+            end
+        elseif _pc == 931 then
+            _pc = 739
+        elseif _pc == 932 then
+            R[35] = 101
+            R[44] = -0.5150962006035729
+            if (R[55] <= 11) then
+                _pc = 935
+            else
+                _pc = 777
+            end
+        elseif _pc == 935 then
+            _pc = 941
+        elseif _pc == 936 then
+            _pc = 503
+        elseif _pc == 938 then
+            if (R[55] <= 5) then
+                _pc = 939
+            else
+                _pc = 242
+            end
+        elseif _pc == 939 then
+            _pc = 936
+        elseif _pc == 941 then
+            _pc = 938
+        elseif _pc == 943 then
+            _pc = 503
+        elseif _pc == 945 then
+            _pc = 947
+        elseif _pc == 947 then
+            R[942] = 2
+            R[943] = nil
+            if (R[55] <= 5) then
+                _pc = 949
+            else
+                _pc = 242
+            end
+        elseif _pc == 949 then
+            _pc = 963
+        elseif _pc == 950 then
+            R[4] = R[5]
+            R[3] = R[5][{ __t = "buffer_ref", len = 426960331 }]
+            R[11] = {}
+            R[3](R[4], R[11])
+            R[4] = R[5]
+            R[3] = R[5].Clone
+            R[3](R[4])
+            R[38] = (nil + -1160002515)
+            R[55] = 3
+            R[6] = nil
+            R[34] = -1160002515
+            R[35] = nil
+            R[44] = Vector3.new(0, 1, 0)
+            R[54] = nil
+            if (R[55] <= 11) then
+                _pc = 962
+            else
+                _pc = 777
+            end
+        elseif _pc == 962 then
+            _pc = 945
+        elseif _pc == 963 then
+            _pc = 943
+        elseif _pc == 965 then
+            R[30] = (#R[34])
+            R[29] = 1
+            R[27] = R[3]
+            R[28] = R[34]
+            R[27] = R[27](R[28], R[29], R[30])
+            _pc = 969
+        elseif _pc == 969 then
+            R[27]()
+            R[4] = upval_10
+            R[3] = (649811 * R[4])
+            R[3] = (R[3] + 103901539)
+            R[1064] = 21
+            R[1065] = nil
+            _pc = 1065
+        elseif _pc == 976 then
+            if (R[55] <= 6) then
+                _pc = 977
+            else
+                _pc = 1057
+            end
+        elseif _pc == 977 then
+            _pc = 994
+        elseif _pc == 978 then
+            R[40] = 0
+            R[41] = 342
+            R[42] = 0
+            R[43] = 439
+            R[39] = R[3]
+            R[39] = R[39](R[40], R[41], R[42], R[43])
+            _pc = 982
+        elseif _pc == 982 then
+            R[4][-1731095853] = R[39]
+            _pc = 985
+        elseif _pc == 985 then
+            R[11] = upval_9
+            R[4] = R[11]
+            R[3] = R[11].GetControlPoints
+            R[3](R[4])
+            R[11] = upval_9
+            R[4] = R[11]
+            R[3] = R[11][nil]
+            R[3](R[4], R[34])
+            R[55] = 2
+            _pc = 1059
+        elseif _pc == 994 then
+            _pc = 1005
+        elseif _pc == 996 then
+            _pc = 998
+        elseif _pc == 998 then
+            _pc = 503
+        elseif _pc == 1000 then
+            R[997] = 2
+            R[998] = nil
+            if (R[55] <= 5) then
+                _pc = 1002
+            else
+                _pc = 242
+            end
+        elseif _pc == 1002 then
+            _pc = 996
+        elseif _pc == 1003 then
+            _pc = 1088
+        elseif _pc == 1005 then
+            R[27] = R[35]
+            R[28] = R[6]
+            R[29] = R[34]
+            R[30] = R[34]
+            R[27] = R[27](R[28], R[29], R[30])
+            _pc = 1008
+        elseif _pc == 1008 then
+            R[5] = upval_7
+            R[4] = R[6]
+            R[3] = R[6][564306828]
+            _pc = 1049
+        elseif _pc == 1012 then
+            R[3] = _G[-28366815][-199364865]
+            R[3](R[34])
+            R[3] = _G[-28366815][1417498335]
+            R[3](R[6])
+            R[3] = _G[-28366815][-98892691]
+            _pc = 965
+        elseif _pc == 1019 then
+            R[3] = (R[6] / R[34])
+            R[3] = math.floor(R[6] / R[34])
+            R[3] = (-R[6])
+            R[11] = nil
+            R[4] = R[11]
+            R[3] = R[11][-1521192191]
+            _pc = 1038
+        elseif _pc == 1026 then
+            if (R[55] <= 5) then
+                _pc = 1027
+            else
+                _pc = 242
+            end
+        elseif _pc == 1027 then
+            _pc = 1032
+        elseif _pc == 1028 then
+            _pc = 503
+        elseif _pc == 1030 then
+            _pc = 1026
+        elseif _pc == 1032 then
+            _pc = 1028
+        elseif _pc == 1034 then
+            R[6] = nil
+            R[34] = nil
+            if (R[55] <= 11) then
+                _pc = 1037
+            else
+                _pc = 777
+            end
+        elseif _pc == 1037 then
+            _pc = 1030
+        elseif _pc == 1038 then
+            R[3](R[4])
+            R[11] = nil
+            R[4] = R[11]
+            R[3] = R[11][-2034765591]
+            R[3](R[4])
+            R[11] = nil
+            R[4] = R[11]
+            R[3] = R[11][-1824774698]
+            R[3](R[4])
+            R[55] = 20
+            R[1025] = 12
+            R[1026] = nil
+            _pc = 1034
+        elseif _pc == 1049 then
+            R[39] = { __t = "buffer_ref", len = 433301326 }
+            R[36] = R[3]
+            R[37] = R[4]
+            R[36] = { R[36](R[37], R[38], R[39]) }
+            R[6] = R[5](table.unpack(R[36]))
+            R[34] = {}
+            R[3] = upval_7
+            _pc = 1103
+        elseif _pc == 1057 then
+            if (R[55] <= 7) then
+                _pc = 1058
+            else
+                _pc = 1012
+            end
+        elseif _pc == 1058 then
+            _pc = 1003
+        elseif _pc == 1059 then
+            R[38] = 2
+            R[35] = 3
+            R[44] = upval_9
+            R[995] = 7
+            R[996] = nil
+            if (R[55] <= 11) then
+                _pc = 1064
+            else
+                _pc = 777
+            end
+        elseif _pc == 1064 then
+            _pc = 1086
+        elseif _pc == 1065 then
+            R[3] = (R[3] % 268435456)
+            upval_10 = R[3]
+            R[4] = upval_11
+            R[3] = (1 * R[4])
+            R[3] = (R[3] + 31099020)
+            R[3] = (R[3] % 268435456)
+            upval_11 = R[3]
+            R[1074] = 11
+            R[1075] = nil
+            _pc = 1081
+        elseif _pc == 1075 then
+            _pc = 1077
+        elseif _pc == 1077 then
+            if (R[55] <= 5) then
+                _pc = 1078
+            else
+                _pc = 242
+            end
+        elseif _pc == 1078 then
+            _pc = 1084
+        elseif _pc == 1079 then
+            _pc = 503
+        elseif _pc == 1081 then
+            R[55] = 22
+            if (R[55] <= 11) then
+                _pc = 1083
+            else
+                _pc = 777
+            end
+        elseif _pc == 1083 then
+            _pc = 1075
+        elseif _pc == 1084 then
+            _pc = 1079
+        elseif _pc == 1086 then
+            _pc = 1000
+        elseif _pc == 1088 then
+            R[4] = R[6]
+            R[3] = R[6][-699973511]
+            R[3](R[4], R[34])
+            R[4] = R[6]
+            R[3] = R[6][-2021607078]
+            R[3](R[4], R[34])
+            R[3] = R[6][-841076984]
+            R[3] = R[6][-122555725]
+            R[3] = R[6][735378894]
+            R[3] = R[6][854825989]
+            R[3] = R[6][-949456554]
+            R[3] = (R[6] + R[34])
+            R[3] = (R[6] - R[34])
+            R[3] = (R[6] * R[34])
+            R[1018] = 30
+            R[1019] = nil
+            _pc = 1019
+        elseif _pc == 1103 then
+            R[5] = R[3](R[38])
+            R[3] = R[34]
+            R[4] = R[27]
+            R[4] = upval_8
+            R[3] = upval_6
+            _pc = 978
+        elseif _pc == 1110 then
+            R[4] = R[3][{ __t = "buffer_ref", len = 426960331 }]
+            R[4] = (R[3] + R[19])
+            R[3] = (R[3] - R[19])
+            R[3] = upval_6
+            R[40] = 0.8484585057337344
+            R[41] = 34
+            R[42] = 1853823057
+            R[43] = 92
+            R[39] = R[3]
+            R[39] = R[39](R[40], R[41], R[42], R[43])
+            _pc = 1118
+        elseif _pc == 1118 then
+            R[6] = R[39]
+            R[55] = 11
+            R[34] = upval_6
+            R[38] = -77279778
+            R[931] = 11
+            R[932] = nil
+            _pc = 932
+        elseif _pc == 1125 then
+            _pc = 360
+        elseif _pc == 1127 then
+            _pc = 576
+        elseif _pc == 1129 then
+            _pc = 896
+        elseif _pc == 1131 then
+            _pc = 324
+        elseif _pc == 1138 then
+            if (not (nil == 51)) then
+                v137 = (R[46] == 45)
+            end
+            R[31] = R[17]
+            R[25] = R[1]
+            R[8] = R[46]
+            R[9] = R[41]
+            R[10] = R[14]
+            R[1] = R[43]
+            R[12] = R[20]
+            R[13] = R[36]
+            if (not (nil == 51)) then
+                v137 = (R[46] == 45)
+            end
+            if (not (nil == 51)) then
+                v6840097 = (R[1122] == 10)
+            end
+            _pc = 11
+        elseif _pc == 1149 then
+            if (not (nil == 51)) then
+                v137 = (R[46] == 45)
+            end
+            R[55] = 23
+            if (not (nil == 51)) then
+                v137 = (R[46] == 45)
+            end
+            R[23] = R[18]
+            R[24] = R[57]
+            R[56] = R[57]
+            if (not (nil == 51)) then
+                v137 = (R[46] == 45)
+            end
+            _pc = 1138
+        else
+            break
+        end
+    end
+end
+
+local _proto_22 = function()
+    local v2, v4, v6, v302176539, v386727906, v386903786, v444020298
+    local _pc = 62
+    while _pc do
+        if _pc == 1 then
+            _pc = 4
+        elseif _pc == 3 then
+            _pc = 70
+        elseif _pc == 4 then
+            return
+        elseif _pc == 5 then
+            v4 = upval_2
+            v4()
+            v6 = upval_3
+            v4 = (978969 * v6)
+            v4 = (v4 + 228205143)
+            v4 = (v4 % 268435456)
+            upval_3 = v4
+            _pc = 14
+        elseif _pc == 14 then
+            v6 = upval_4
+            v4 = (1 * v6)
+            v4 = (v4 + 139035506)
+            v4 = (v4 % 268435456)
+            upval_4 = v4
+            return
+        elseif _pc == 20 then
+            _pc = 5
+        elseif _pc == 27 then
+            v4 = upval_1
+            if (not (nil ~= 45)) then
+                return v386727906
+            end
+            if (v4 ~= 2498) then
+                _pc = 35
+            else
+                _pc = 30
+            end
+        elseif _pc == 30 then
+            _pc = 57
+        elseif _pc == 31 then
+            _pc = 33
+        elseif _pc == 33 then
+            if (not (nil ~= 45)) then
+                return v444020298
+            end
+            _pc = 52
+        elseif _pc == 35 then
+            v6 = upval_3
+            v4 = (61167 * v6)
+            v4 = (v4 + 112479269)
+            v4 = (v4 % 268435456)
+            upval_3 = v4
+            _pc = 42
+        elseif _pc == 42 then
+            v6 = upval_4
+            v4 = (1 * v6)
+            v4 = (v4 + 14429774)
+            v4 = (v4 % 268435456)
+            upval_4 = v4
+            v4 = upval_6
+            v4()
+            v2 = 0
+            if (v2 <= 0) then
+                _pc = 51
+            else
+                _pc = 70
+            end
+        elseif _pc == 51 then
+            _pc = 31
+        elseif _pc == 52 then
+            return
+        elseif _pc == 53 then
+            v4 = upval_5
+            v4()
+            _pc = 35
+        elseif _pc == 57 then
+            _pc = 53
+        elseif _pc == 62 then
+            v2 = 1
+            if (v2 <= 0) then
+                _pc = 64
+            else
+                _pc = 3
+            end
+        elseif _pc == 64 then
+            _pc = 1
+        elseif _pc == 68 then
+            _pc = 20
+        elseif _pc == 70 then
+            v4 = upval_1
+            v4 = (v4 + 1)
+            upval_1 = v4
+            v4 = upval_1
+            if (not (nil ~= 45)) then
+                return v302176539
+            end
+            if (not (nil ~= 45)) then
+                return v386903786
+            end
+            if (v4 ~= 2499) then
+                _pc = 27
+            else
+                _pc = 77
+            end
+        elseif _pc == 77 then
+            _pc = 68
+        else
+            break
+        end
+    end
+end
+
+local _proto_23 = function()
+    local v3, v4, v5, v7, v9, v11, v19, v21, v23, v40, v45, v123, v145, v294986109
+    local _pc = 176
+    while _pc do
+        if _pc == 1 then
+            _pc = 98
+        elseif _pc == 3 then
+            if (not (nil == 51)) then
+                v191026014 = (v23 == 49)
+            end
+            v45 = (v145 % v40)
+            break
+        elseif _pc == 10 then
+            _pc = 12
+        elseif _pc == 12 then
+            v3 = upval_4
+            v3(v9)
+            _pc = 127
+        elseif _pc == 21 then
+            _pc = 118
+        elseif _pc == 23 then
+            v3 = upval_12
+            v3()
+            v3 = upval_13
+            if v3 then
+                _pc = 3
+            else
+                _pc = 82
+            end
+        elseif _pc == 27 then
+            _pc = 145
+        elseif _pc == 29 then
+            v4 = upval_2
+            v3 = (24259 * v4)
+            v3 = (v3 + 28577467)
+            v3 = (v3 % 268435456)
+            upval_2 = v3
+            _pc = 49
+        elseif _pc == 36 then
+            if v3 then
+                _pc = 208
+            else
+                _pc = 23
+            end
+        elseif _pc == 37 then
+            v3 = upval_3
+            v4 = upval_3
+            v4 = (v4 % 2)
+            v3 = nil
+            v3 = (v3 + 1)
+            upval_3 = v3
+            _pc = 29
+        elseif _pc == 49 then
+            return
+        elseif _pc == 73 then
+            v3 = upval_8
+            v3()
+            v3 = upval_9
+            v4 = upval_1
+            v3 = v3(v4)
+            if v3 then
+                _pc = 147
+            else
+                _pc = 116
+            end
+        elseif _pc == 82 then
+            v4 = upval_2
+            v3 = (569227 * v4)
+            v3 = (v3 + 217662791)
+            v3 = (v3 % 268435456)
+            upval_2 = v3
+            v4 = upval_3
+            v3 = (1 * v4)
+            v3 = (v3 + 17124288)
+            v3 = (v3 % 268435456)
+            upval_3 = v3
+            _pc = 132
+        elseif _pc == 94 then
+            _pc = 182
+        elseif _pc == 96 then
+            if (v9 ~= 10469) then
+                _pc = 127
+            else
+                _pc = 97
+            end
+        elseif _pc == 97 then
+            _pc = 94
+        elseif _pc == 98 then
+            v7 = upval_6
+            v4 = upval_1
+            v5 = upval_7
+            v3 = v7
+            v3 = v3(v4, v5)
+            if v3 then
+                _pc = 73
+            else
+                _pc = 174
+            end
+        elseif _pc == 104 then
+            if (v9 ~= 19997) then
+                _pc = 96
+            else
+                _pc = 105
+            end
+        elseif _pc == 105 then
+            _pc = 10
+        elseif _pc == 106 then
+            _pc = 180
+        elseif _pc == 108 then
+            v4 = upval_3
+            v3 = (1 * v4)
+            v3 = (v3 + 50976324)
+            v3 = (v3 % 268435456)
+            upval_3 = v3
+            return
+        elseif _pc == 114 then
+            if (v9 ~= 19998) then
+                _pc = 104
+            else
+                _pc = 115
+            end
+        elseif _pc == 115 then
+            _pc = 21
+        elseif _pc == 116 then
+            if (not (nil == 51)) then
+                v259055278 = (v21 == 186)
+            end
+            _pc = 187
+        elseif _pc == 118 then
+            v3 = upval_1
+            v3()
+            v4 = upval_2
+            v3 = (183621 * v4)
+            v3 = (v3 + 64837723)
+            v3 = (v3 % 268435456)
+            upval_2 = v3
+            _pc = 108
+        elseif _pc == 127 then
+            v3 = upval_5
+            v4 = (v9 + 1)
+            v3(v4)
+            if (v9 ~= 19997) then
+                _pc = 132
+            else
+                _pc = 131
+            end
+        elseif _pc == 131 then
+            _pc = 1
+        elseif _pc == 132 then
+            v4 = upval_2
+            v3 = (621599 * v4)
+            v3 = (v3 + 245032975)
+            v3 = (v3 % 268435456)
+            upval_2 = v3
+            v4 = upval_3
+            v3 = (1 * v4)
+            v3 = (v3 + 140540400)
+            v3 = (v3 % 268435456)
+            upval_3 = v3
+            v11 = 0
+            if (v11 <= 0) then
+                _pc = 144
+            else
+                _pc = 114
+            end
+        elseif _pc == 144 then
+            _pc = 27
+        elseif _pc == 145 then
+            _pc = 209
+        elseif _pc == 147 then
+            v7 = upval_6
+            v4 = upval_10
+            v5 = upval_11
+            v3 = v7
+            v3 = v3(v4, v5)
+            _pc = 36
+        elseif _pc == 155 then
+            v3 = upval_3
+            v4 = upval_3
+            v4 = (v4 % 2)
+            v3 = (v3 - v4)
+            v3 = (v3 + 1)
+            upval_3 = v3
+            v4 = upval_2
+            v3 = (419069 * v4)
+            v3 = (v3 + 202290425)
+            _pc = 166
+        elseif _pc == 166 then
+            v3 = (v3 % 268435456)
+            upval_2 = v3
+            v4 = upval_2
+            v3 = (83061 * v4)
+            v3 = (v3 + 28393089)
+            v3 = (v3 % 268435456)
+            upval_2 = v3
+            return
+        elseif _pc == 174 then
+            if (not (nil == 51)) then
+                v441396013 = (v19 == 154)
+            end
+            _pc = 155
+        elseif _pc == 176 then
+            v11 = 1
+            if (v11 <= 0) then
+                _pc = 179
+            else
+                _pc = 114
+            end
+        elseif _pc == 179 then
+            _pc = 106
+        elseif _pc == 180 then
+            return
+        elseif _pc == 182 then
+            v3 = upval_4
+            v3(v9)
+            _pc = 127
+        elseif _pc == 187 then
+            v3 = upval_3
+            v4 = upval_3
+            v4 = (v4 % 2)
+            v3 = (v3 - v4)
+            v3 = (v3 + 1)
+            upval_3 = v3
+            v4 = upval_2
+            if (not (nil ~= 45)) then
+                return v294986109
+            end
+            _pc = 199
+        elseif _pc == 197 then
+            upval_2 = v3
+            return
+        elseif _pc == 199 then
+            v3 = (489607 * v4)
+            v3 = (v3 + 113352581)
+            v3 = (v3 % 268435456)
+            upval_2 = v3
+            v4 = upval_2
+            v3 = (184903 * v4)
+            v3 = (v3 + 18867299)
+            v3 = (v3 % 268435456)
+            _pc = 197
+        elseif _pc == 208 then
+            _pc = 37
+        elseif _pc == 209 then
+            return
+        else
+            break
+        end
+    end
+end
+
+return (function(...)
+    local R = {}
+    local _pc = 2
+    while _pc do
+        if _pc == 2 then
+            if (5 <= R[0]) then
+                _pc = 3
+            else
+                _pc = 87
+            end
+        elseif _pc == 3 then
+            if (R[77] <= 72) then
+                _pc = 4
+            else
+                _pc = 28
+            end
+        elseif _pc == 4 then
+            if (R[40] ~= 47) then
+                _pc = 93
+            else
+                _pc = 5
+            end
+        elseif _pc == 5 then
+            R[176] = R[51][R[66]]
+            if (R[18] ~= 47) then
+                _pc = 78
+            else
+                _pc = 7
+            end
+        elseif _pc == 7 then
+            R[176] = R[51][R[66]]
+            R[32] = R[72]
+            R[63], R[64], R[65], R[66], R[67], R[68], R[69], R[70], R[71], R[72], R[73], R[74], R[75], R[76], R[77], R[78], R[79], R[80], R[81], R[82], R[83], R[84], R[85], R[86], R[87], R[88], R[89] = R[63](R[64], R[65], R[66], R[67], R[68], R[69], R[70], R[71], R[72], R[73], R[74], R[75], R[76], R[77], R[78], R[79], R[80], R[81], R[82], R[83], R[84], R[85], R[86], R[87], R[88], R[89], R[90], R[91], R[92], R[93], R[94], R[95], R[96], R[97], R[98], R[99], R[100], R[101], R[102], R[103], R[104], R[105], R[106], R[107], R[108], R[109], R[110], R[111], R[112], R[113], R[114], R[115], R[116], R[117], R[118], R[119], R[120], R[121], R[122], R[123], R[124], R[125], R[126], R[127], R[128], R[129], R[130], R[131], R[132], R[133], R[134], R[135])
+            _pc = 10
+        elseif _pc == 10 then
+            R[74] = { R[74](table.unpack(R[141])) }
+            if (R[50] ~= 47) then
+                _pc = 83
+            else
+                _pc = 12
+            end
+        elseif _pc == 12 then
+            R[176] = R[51][R[66]]
+            R[51] = R[9880](nil)
+            R[215] = upval_51
+            R[11](nil, nil)
+            upval_11 = nil
+            R[242] = upval_6
+            R[35]()
+            _pc = 19
+        elseif _pc == 19 then
+            R[121](nil, R[121])
+            R[35](nil, nil)
+            R[56] = (R[68] == nil)
+            break
+        elseif _pc == 28 then
+            R[55] = (nil + R[82])
+            R[14970297](R[75], table.unpack(R[9838]))
+            R[100] = 99
+            R[101] = nil
+            R[105] = (R[123] + R[50])
+            R[99] = nil
+            R[100] = 62
+            R[43] = (nil + nil)
+            R[26] = bit32.bxor(R[106], nil)
+            R[0] = (R[30] == nil)
+            R[41](nil, R[119])
+            R[42] = nil
+            if R[103] then
+                _pc = 59
+            else
+                _pc = 3
+            end
+        elseif _pc == 42 then
+            R[9736] = nil
+            R[101] = 90
+            R[102] = nil
+            R[52] = nil
+            R[114] = 6
+            R[115] = nil
+            R[100] = R[198](table.unpack(R[23]))
+            R[117] = (R[101] < R[58])
+            R[5] = R[30](table.unpack(R[108]))
+            R[97] = 10
+            R[98] = nil
+            R[73] = 36
+            R[74] = "NormalId"
+            R[9827] = 15
+            R[9828] = nil
+            R[9829] = 88
+            R[9830] = nil
+            R[189] = 56
+            R[190] = nil
+            R[117] = (R[40] * nil)
+            R[89] = upval_59[R[109]]
+            R[49] = {}
+            _pc = 57
+        elseif _pc == 57 then
+            R[254] = 62
+            R[255] = nil
+            _pc = 59
+        elseif _pc == 59 then
+            R[54][54] = R[102]
+            R[30] = (R[115] <= R[75])
+            R[43] = (nil + R[26])
+            R[61] = (9851 * R[80])
+            R[101] = R[60][67]
+            R[50] = R[220][217]
+            R[79] = R[96][80]
+            R[41] = (R[20] + R[28])
+            R[1] = (R[41] <= 12)
+            R[217] = 50
+            R[218] = nil
+            R[79] = (R[96] * 4)
+            R[28] = (R[20] + nil)
+            if R[12] then
+                _pc = 42
+            else
+                _pc = 2
+            end
+        elseif _pc == 78 then
+            R[18] = (not R[25])
+            R[96] = 52
+            R[97] = nil
+            R[158] = 10
+            R[159] = nil
+            R[42] = 94
+            R[43] = "IsA"
+            R[14] = R[73][49]
+            R[64] = R[76][94]
+            R[51] = R[85][83]
+            R[32] = (R[52] + R[107])
+            R[116] = (R[172] <= 147)
+            _pc = 83
+        elseif _pc == 83 then
+            return R[64]
+        elseif _pc == 87 then
+            R[79]["function"] = R[70]
+            R[40] = bit32.band(R[9806], R[121])
+            R[90](nil, nil)
+            R[3068] = 189
+            R[97]()
+            R[64] = 65
+            _pc = 93
+        elseif _pc == 93 then
+            R[683][39] = 75
+            R[16] = 239
+            R[17] = nil
+            R[77] = 201
+            R[78] = nil
+            if (R[7] ~= 188) then
+                _pc = 57
+            else
+                _pc = 97
+            end
+        elseif _pc == 97 then
+            if (R[77] < R[112]) then
+                _pc = 98
+            else
+                _pc = 253
+            end
+        elseif _pc == 98 then
+            R[117] = bit32.bor(nil, R[23])
+            R[436] = (R[72] < R[111])
+            R[77] = 193
+            R[78] = nil
+            R[4] = 182
+            R[5] = nil
+            R[12] = { R[12](table.unpack(R[138])) }
+            break
+        elseif _pc == 116 then
+            R[47] = {}
+            R[50] = 94
+            R[51] = nil
+            R[115] = 152
+            R[116] = nil
+            R[105] = 168
+            R[106] = nil
+            R[81] = R[0]()
+            R[172] = (R[97] == nil)
+            R[123] = (0 - R[91])
+            break
+        elseif _pc == 253 then
+            if (nil <= R[1984]) then
+                _pc = 254
+            else
+                _pc = 116
+            end
+        elseif _pc == 254 then
+            R[79] = 157
+            R[80] = nil
+            R[356], R[357], R[358], R[359], R[360], R[361], R[362], R[363], R[364], R[365], R[366], R[367], R[368], R[369], R[370], R[371], R[372], R[373], R[374], R[375], R[376], R[377], R[378], R[379], R[380], R[381], R[382], R[383], R[384], R[385], R[386], R[387], R[388], R[389], R[390], R[391], R[392], R[393], R[394], R[395], R[396], R[397], R[398], R[399], R[400], R[401], R[402], R[403], R[404], R[405], R[406], R[407], R[408], R[409], R[410], R[411], R[412], R[413], R[414], R[415], R[416], R[417], R[418], R[419], R[420], R[421], R[422], R[423], R[424], R[425], R[426], R[427], R[428], R[429], R[430], R[431], R[432], R[433], R[434], R[435], R[436], R[437], R[438], R[439], R[440], R[441], R[442], R[443], R[444], R[445] = R[356](table.unpack(R[634]))
+            break
+        else
+            break
+        end
+    end
+end)(...)
