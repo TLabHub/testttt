@@ -3,12623 +3,10251 @@
 -- Prototypes recovered: 24 / 24 (100%)
 
 
-local _proto_1 = function()
-    local v0, v1, v2, v3, v4, v6, v7, v9, v10, v11, v12, v13, v14, v15, v16, v17
-    local v19, v20, v21, v22, v23, v24, v25, v27, v31, v34, v39, v40, v69, v70, v72, v74
-    local v75, v83, v84, v107, v108, v109, v110, v118, v120, v121, v122, v123, v177, v178, v184, v185
-    local v188, v189, v201, v202, v203, v204, v228, v229, v252, v253, v266, v267, v294, v295, v309, v310
-    local v326, v327, v336, v337, v353, v354, v367, v368, v378, v379, v406, v407, v428, v429, v454, v455
-    local v468, v469, v499, v500, v512, v513, v517, v518, v533, v534, v540, v541, v549, v550, v551, v552
-    local v747, v748, v1475
-    local _pc = 198
+return (function(...)
+    local R = {}
+    local _pc = 3
     while _pc do
-        if _pc == 1 then
-            v6 = 8
-            if v6 then
-                _pc = 77
-            else
-                _pc = 442
-            end
-        elseif _pc == 3 then
-            v120 = 299722595
-            v121 = nil
-            if (v6 <= 6) then
-                _pc = 5
-            else
-                _pc = 214
-            end
-        elseif _pc == 5 then
-            _pc = 193
-        elseif _pc == 6 then
-            v6 = 12
-            _pc = 639
-        elseif _pc == 9 then
-            v7 = upval_7
-            v2 = nil
-            v2 = (v2 + 531008797)
-            v2 = (v2 == 449562742)
-            if v2 then
-                _pc = 417
-            else
-                _pc = 446
-            end
-        elseif _pc == 14 then
-            _pc = 392
-        elseif _pc == 16 then
-            v13 = 421953485
-            v14 = nil
-            if (v6 <= 6) then
-                _pc = 18
-            else
-                _pc = 214
-            end
-        elseif _pc == 18 then
-            _pc = 14
+        if _pc == 3 then
+            R[92] = R[40]
+            R[77] = R[18]
+            R[93] = R[32]
+            R[94] = R[23]
+            R[95] = R[63]
+            R[96] = R[27]
+            R[97] = R[67]
+            R[98] = R[74]
+            R[82] = R[50]
+            _pc = 9888
         elseif _pc == 20 then
-            if v11 then
-                _pc = 1
-            else
-                _pc = 176
-            end
+            _pc = 21
         elseif _pc == 21 then
-            _pc = 44
-        elseif _pc == 23 then
-            _pc = 72
-        elseif _pc == 25 then
-            _pc = 185
-        elseif _pc == 27 then
-            v2 = upval_8
-            v2(nil, nil)
-            upval_9 = nil
-            v2 = upval_10
-            v2()
-            _pc = 32
-        elseif _pc == 32 then
-            v6 = 3
-            if (v6 <= 13) then
-                _pc = 34
-            else
-                _pc = 384
-            end
-        elseif _pc == 34 then
-            _pc = 394
-        elseif _pc == 35 then
-            _pc = 541
-        elseif _pc == 37 then
-            _pc = 642
-        elseif _pc == 39 then
-            if v6 then
-                _pc = 77
-            else
-                _pc = 706
-            end
-        elseif _pc == 40 then
-            v6 = 20
-            if v6 then
-                _pc = 77
-            else
-                _pc = 211
-            end
-        elseif _pc == 42 then
-            _pc = 132
-        elseif _pc == 44 then
-            if (v6 <= 6) then
-                _pc = 45
-            else
-                _pc = 214
-            end
-        elseif _pc == 45 then
-            _pc = 750
-        elseif _pc == 46 then
-            v7 = upval_7
-            v2 = v7
-            v3 = v9
-            v4 = v24
-            v2 = v2(v3, v4)
-            _pc = 50
-        elseif _pc == 50 then
-            v6 = v2
-            _pc = 699
-        elseif _pc == 53 then
-            _pc = 97
+            R[81] = R[16]
+            R[110] = R[86]
+            R[52] = R[18]
+            R[111] = R[122]
+            R[112] = R[71]
+            R[113] = R[16]
+            R[114] = R[34]
+            _pc = 9862
+        elseif _pc == 54 then
+            R[87] = R[45]
+            R[83] = R[50]
+            R[65] = R[45]
+            R[79] = R[57]
+            R[60] = R[45]
+            R[67] = R[124]
+            R[68] = R[49]
+            _pc = 9820
         elseif _pc == 55 then
-            _pc = 388
+            R[83] = R[50]
+            R[65] = R[45]
+            _pc = 57
         elseif _pc == 57 then
-            v6 = 20
-            v69 = 298319658
-            v70 = nil
-            if (v6 <= 13) then
-                _pc = 60
-            else
-                _pc = 384
-            end
-        elseif _pc == 60 then
-            _pc = 23
-        elseif _pc == 61 then
-            v2 = upval_8
-            v2(1867039170, 1430681520)
-            v2 = nil
-            v2 = nil
-            v122 = 72
-            v123 = nil
-            v468 = 349896466
-            v469 = nil
-            _pc = 469
+            R[79] = R[57]
+            R[60] = R[45]
+            R[67] = R[124]
+            R[68] = R[49]
+            _pc = 9820
         elseif _pc == 70 then
-            _pc = 75
-        elseif _pc == 72 then
-            v74 = 473353555
-            v75 = nil
-            if (v6 <= 6) then
-                _pc = 74
-            else
-                _pc = 214
-            end
-        elseif _pc == 74 then
-            _pc = 70
+            R[4] = R[42]
+            R[85] = R[57]
+            R[69] = R[41]
+            _pc = 54
         elseif _pc == 75 then
-            _pc = 392
-        elseif _pc == 77 then
-            if (v6 <= 13) then
-                _pc = 78
-            else
-                _pc = 384
-            end
-        elseif _pc == 78 then
-            _pc = 107
-        elseif _pc == 79 then
-            if (v6 <= 17) then
-                _pc = 80
-            else
-                _pc = 400
-            end
-        elseif _pc == 80 then
-            _pc = 113
-        elseif _pc == 81 then
-            _pc = 704
-        elseif _pc == 87 then
-            if v6 then
-                _pc = 77
-            else
-                _pc = 676
-            end
-        elseif _pc == 88 then
-            if (v6 <= 24) then
-                _pc = 89
-            else
-                _pc = 461
-            end
-        elseif _pc == 89 then
-            _pc = 710
+            R[69] = R[41]
+            _pc = 54
         elseif _pc == 90 then
-            _pc = 79
-        elseif _pc == 97 then
-            _pc = 146
-        elseif _pc == 98 then
-            v2 = upval_8
-            v2(1867039170, 1430681520)
-            v3 = nil
-            v3 = bit32.band(v3, v10)
-            upval_9 = -199364865
-            v2 = upval_10
-            _pc = 179
-        elseif _pc == 107 then
-            _pc = 465
-        elseif _pc == 109 then
-            if (v6 <= 15) then
-                _pc = 110
+            if R[88] <= 221 then
+                _pc = 4164
             else
-                _pc = 669
+                _pc = 3049
             end
-        elseif _pc == 110 then
-            _pc = 374
-        elseif _pc == 111 then
-            if (v6 <= 25) then
-                _pc = 112
-            else
-                _pc = 755
-            end
-        elseif _pc == 112 then
-            _pc = 649
-        elseif _pc == 113 then
-            _pc = 351
-        elseif _pc == 116 then
-            v6 = v2
-            v39 = 205740047
-            v40 = nil
-            v177 = 215067912
-            v178 = nil
-            v201 = 261394862
-            v202 = nil
-            if v6 then
-                _pc = 40
-            else
-                _pc = 178
-            end
-        elseif _pc == 121 then
-            _pc = 392
-        elseif _pc == 123 then
-            v6 = 4
-            if v6 then
-                _pc = 77
-            else
-                _pc = 496
-            end
-        elseif _pc == 125 then
-            v7 = upval_7
-            v3 = -2013199741
-            v2 = v7
-            v4 = v12
-            v2 = v2(v3, v4)
-            _pc = 130
-        elseif _pc == 130 then
-            _pc = 116
-        elseif _pc == 132 then
-            if (v6 <= 6) then
+        elseif _pc == 129 then
+            if R[88] <= 160 then
                 _pc = 133
             else
-                _pc = 214
+                _pc = 3752
             end
         elseif _pc == 133 then
-            _pc = 225
-        elseif _pc == 134 then
-            if (v6 <= 18) then
-                _pc = 135
+            if R[109][not R[67]] then
+                _pc = 4409
             else
-                _pc = 457
-            end
-        elseif _pc == 135 then
-            _pc = 90
-        elseif _pc == 136 then
-            v13 = 419928611
-            v14 = nil
-            if (v6 <= 13) then
-                _pc = 138
-            else
-                _pc = 384
+                _pc = 583
             end
         elseif _pc == 138 then
-            _pc = 702
-        elseif _pc == 139 then
-            if (v6 <= 5) then
-                _pc = 140
-            else
-                _pc = 680
-            end
-        elseif _pc == 140 then
-            _pc = 507
-        elseif _pc == 141 then
-            if (v6 <= 1) then
-                _pc = 142
-            else
-                _pc = 735
-            end
-        elseif _pc == 142 then
-            _pc = 742
-        elseif _pc == 143 then
-            v6 = 18
-            if (v6 <= 13) then
-                _pc = 145
-            else
-                _pc = 384
-            end
-        elseif _pc == 145 then
-            _pc = 21
-        elseif _pc == 146 then
-            return v27
-        elseif _pc == 147 then
-            _pc = 222
-        elseif _pc == 149 then
-            _pc = 98
-        elseif _pc == 151 then
-            _pc = 392
-        elseif _pc == 153 then
-            if (v6 <= 23) then
-                _pc = 154
-            else
-                _pc = 61
-            end
-        elseif _pc == 154 then
-            _pc = 149
-        elseif _pc == 155 then
-            _pc = 748
-        elseif _pc == 157 then
-            _pc = 714
-        elseif _pc == 159 then
-            if (v6 <= 6) then
-                _pc = 160
-            else
-                _pc = 214
-            end
-        elseif _pc == 160 then
-            _pc = 55
-        elseif _pc == 161 then
-            _pc = 392
-        elseif _pc == 163 then
-            _pc = 195
-        elseif _pc == 165 then
-            if v6 then
-                _pc = 77
-            else
-                _pc = 653
-            end
-        elseif _pc == 166 then
-            if (v6 <= 27) then
-                _pc = 167
-            else
-                _pc = 727
-            end
-        elseif _pc == 167 then
-            _pc = 712
+            R[105](R[69], 18191881)
+            R[88] = 0
+            R[104] = R[4]
+            _pc = 7111
         elseif _pc == 168 then
-            v2 = upval_8
-            v2(nil, nil)
-            upval_9 = nil
-            v2 = upval_10
-            _pc = 172
+            if R[88] <= 286 then
+                _pc = 3913
+            else
+                _pc = 1022
+            end
         elseif _pc == 172 then
-            v3 = nil
-            v517 = 155347370
-            v518 = nil
-            _pc = 518
-        elseif _pc == 176 then
-            v6 = v11
-            if v6 then
-                _pc = 77
+            if R[88] <= 247 then
+                _pc = 1552
             else
-                _pc = 442
+                _pc = 1658
             end
-        elseif _pc == 178 then
-            if v6 then
-                _pc = 77
-            else
-                _pc = 211
-            end
-        elseif _pc == 179 then
-            v2()
-            v2 = nil
-            v2 = bit32.bxor(v2, -1130015033)
-            _pc = 57
         elseif _pc == 185 then
-            v188 = 102774304
-            v189 = nil
-            if (v6 <= 6) then
-                _pc = 187
+            R[88] = R[4]
+            if R[4] then
+                _pc = 4843
             else
-                _pc = 214
+                _pc = 4314
             end
-        elseif _pc == 187 then
-            _pc = 189
-        elseif _pc == 189 then
-            _pc = 392
-        elseif _pc == 191 then
-            v6 = v2
-            if v6 then
-                _pc = 77
-            else
-                _pc = 653
-            end
-        elseif _pc == 193 then
-            _pc = 121
-        elseif _pc == 195 then
-            v454 = 367670917
-            v455 = nil
-            if (v6 <= 6) then
-                _pc = 197
-            else
-                _pc = 214
-            end
-        elseif _pc == 197 then
-            _pc = 488
-        elseif _pc == 198 then
-            v6 = 26
-            if (v6 <= 13) then
-                _pc = 201
-            else
-                _pc = 739
-            end
-        elseif _pc == 201 then
-            _pc = 398
         elseif _pc == 202 then
-            _pc = 208
-        elseif _pc == 204 then
-            _pc = 392
-        elseif _pc == 206 then
-            _pc = 204
-        elseif _pc == 208 then
-            v203 = 176340053
-            v204 = nil
-            if (v6 <= 6) then
-                _pc = 210
+            if R[88] <= 269 then
+                _pc = 4818
             else
-                _pc = 214
+                _pc = 4351
             end
         elseif _pc == 210 then
-            _pc = 206
-        elseif _pc == 211 then
-            v6 = 23
-            if (v6 <= 13) then
-                _pc = 213
+            if R[88] <= 258 then
+                _pc = 1705
             else
-                _pc = 384
-            end
-        elseif _pc == 213 then
-            _pc = 202
-        elseif _pc == 214 then
-            v549 = 351674290
-            v550 = nil
-            v252 = 8147448
-            v253 = nil
-            if (v6 <= 9) then
-                _pc = 217
-            else
-                _pc = 256
-            end
-        elseif _pc == 217 then
-            _pc = 227
-        elseif _pc == 218 then
-            v6 = 16
-            v25 = -394556848
-            if (v6 <= 13) then
-                _pc = 221
-            else
-                _pc = 384
-            end
-        elseif _pc == 221 then
-            _pc = 771
-        elseif _pc == 222 then
-            v747 = 168543096
-            v748 = nil
-            if (v6 <= 6) then
-                _pc = 224
-            else
-                _pc = 214
+                _pc = 3953
             end
         elseif _pc == 224 then
-            _pc = 155
-        elseif _pc == 225 then
-            _pc = 151
-        elseif _pc == 227 then
-            _pc = 636
-        elseif _pc == 229 then
-            _pc = 246
-        elseif _pc == 231 then
-            v6 = 27
-            if (v6 <= 13) then
-                _pc = 233
+            break
+        elseif _pc == 230 then
+            if R[88] <= 242 then
+                _pc = 2366
             else
-                _pc = 384
+                _pc = 1713
             end
-        elseif _pc == 233 then
-            _pc = 229
-        elseif _pc == 234 then
-            v2 = v2(v3, v4)
-            v6 = v2
-            if v6 then
-                _pc = 248
+        elseif _pc == 252 then
+            if R[88] <= 233 then
+                _pc = 3189
             else
-                _pc = 250
+                _pc = 4295
             end
-        elseif _pc == 237 then
-            _pc = 251
-        elseif _pc == 239 then
-            v2 = type
-            v4 = v2(v9)
-            v7 = upval_7
-            v3 = 2086999687
-            v2 = v7
-            _pc = 234
-        elseif _pc == 246 then
-            if (v6 <= 6) then
-                _pc = 247
+        elseif _pc == 254 then
+            R[108] = nil
+            if R[88] <= 275 then
+                _pc = 3985
             else
-                _pc = 214
+                _pc = 380
             end
-        elseif _pc == 247 then
-            _pc = 237
-        elseif _pc == 248 then
-            v6 = 7
-            if v6 then
-                _pc = 77
-            else
-                _pc = 231
-            end
-        elseif _pc == 250 then
-            if v6 then
-                _pc = 77
-            else
-                _pc = 231
-            end
-        elseif _pc == 251 then
-            _pc = 392
-        elseif _pc == 253 then
-            v309 = 445935509
-            v310 = nil
-            if (v6 <= 12) then
-                _pc = 255
-            else
-                _pc = 318
-            end
-        elseif _pc == 255 then
-            _pc = 261
-        elseif _pc == 256 then
-            if (v6 <= 11) then
-                _pc = 257
-            else
-                _pc = 253
-            end
-        elseif _pc == 257 then
-            _pc = 293
-        elseif _pc == 258 then
-            if v6 then
-                _pc = 77
-            else
-                _pc = 282
-            end
-        elseif _pc == 259 then
-            if (v6 <= 10) then
-                _pc = 260
-            else
-                _pc = 274
-            end
-        elseif _pc == 260 then
-            _pc = 272
-        elseif _pc == 261 then
-            _pc = 342
-        elseif _pc == 263 then
-            _pc = 288
-        elseif _pc == 265 then
-            if (v6 <= 13) then
-                _pc = 266
-            else
-                _pc = 384
-            end
-        elseif _pc == 266 then
-            _pc = 263
-        elseif _pc == 267 then
-            _pc = 392
-        elseif _pc == 269 then
-            v2 = v2(v3, v4)
-            v6 = v2
-            if v6 then
-                _pc = 291
-            else
-                _pc = 258
-            end
-        elseif _pc == 272 then
-            _pc = 303
-        elseif _pc == 274 then
-            v2 = upval_8
-            v2(nil, nil)
-            upval_9 = nil
-            v2 = upval_10
-            v2()
-            _pc = 279
-        elseif _pc == 279 then
-            v6 = 6
-            _pc = 265
-        elseif _pc == 282 then
-            v6 = 22
-            v294 = 299767301
-            v295 = nil
-            if (v6 <= 13) then
-                _pc = 285
-            else
-                _pc = 384
-            end
-        elseif _pc == 285 then
-            _pc = 301
-        elseif _pc == 286 then
-            _pc = 267
-        elseif _pc == 288 then
-            v266 = 402865275
-            v267 = nil
-            if (v6 <= 6) then
-                _pc = 290
-            else
-                _pc = 214
-            end
-        elseif _pc == 290 then
-            _pc = 286
-        elseif _pc == 291 then
-            v6 = 2
-            if v6 then
-                _pc = 77
-            else
-                _pc = 282
-            end
-        elseif _pc == 293 then
-            _pc = 259
-        elseif _pc == 295 then
-            _pc = 297
-        elseif _pc == 297 then
-            _pc = 392
-        elseif _pc == 299 then
-            if (v6 <= 6) then
-                _pc = 300
-            else
-                _pc = 214
-            end
-        elseif _pc == 300 then
-            _pc = 295
-        elseif _pc == 301 then
-            _pc = 299
-        elseif _pc == 303 then
-            v2 = upval_5
-            v4 = v2(v9)
-            v7 = upval_7
-            v3 = 643240073
-            v2 = v7
-            _pc = 269
+        elseif _pc == 294 then
+            R[88] = 191
+            R[55] = 226
+            _pc = 353
         elseif _pc == 310 then
-            _pc = 337
-        elseif _pc == 312 then
-            v6 = 21
-            v336 = 312679635
-            v337 = nil
-            if (v6 <= 13) then
-                _pc = 315
+            if R[88] <= 246 then
+                _pc = 2001
             else
-                _pc = 384
+                _pc = 172
             end
-        elseif _pc == 315 then
-            _pc = 310
-        elseif _pc == 316 then
-            if v6 then
-                _pc = 325
+        elseif _pc == 314 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 26
+            _pc = 7111
+        elseif _pc == 320 then
+            if R[88] <= 278 then
+                _pc = 1494
             else
-                _pc = 317
-            end
-        elseif _pc == 317 then
-            if v6 then
-                _pc = 77
-            else
-                _pc = 312
-            end
-        elseif _pc == 318 then
-            v2 = upval_7
-            v21 = 0
-            v20 = v2
-            v20 = v20(v21, v22)
-            _pc = 322
-        elseif _pc == 322 then
-            v6 = v20
-            _pc = 316
-        elseif _pc == 325 then
-            v6 = 5
-            if v6 then
-                _pc = 77
-            else
-                _pc = 312
-            end
-        elseif _pc == 327 then
-            _pc = 392
-        elseif _pc == 329 then
-            if (v6 <= 6) then
-                _pc = 330
-            else
-                _pc = 214
+                _pc = 1411
             end
         elseif _pc == 330 then
-            _pc = 327
-        elseif _pc == 332 then
-            _pc = 329
-        elseif _pc == 334 then
-            v326 = 387880585
-            v327 = nil
-            if (v6 <= 13) then
-                _pc = 336
+            R[88] = 79
+            R[87] = 94
+            _pc = 9060
+        elseif _pc == 353 then
+            R[108] = nil
+            if R[88] <= 217 then
+                _pc = 3972
             else
-                _pc = 384
+                _pc = 4130
             end
-        elseif _pc == 336 then
-            _pc = 332
-        elseif _pc == 337 then
-            if (v6 <= 6) then
-                _pc = 338
-            else
-                _pc = 214
-            end
-        elseif _pc == 338 then
-            _pc = 340
-        elseif _pc == 340 then
-            _pc = 392
-        elseif _pc == 342 then
-            v2 = upval_8
-            v2(nil, nil)
-            upval_9 = nil
-            v2 = upval_10
-            v2()
-            _pc = 347
-        elseif _pc == 347 then
-            v6 = 16
-            v326 = 264766781
-            v327 = nil
-            _pc = 334
-        elseif _pc == 351 then
-            v2 = upval_3
-            v6 = upval_3
-            if v2 then
-                _pc = 424
-            else
-                _pc = 39
-            end
-        elseif _pc == 354 then
-            v2 = nil
-            v2 = bit32.bxor(v2, nil)
-            v6 = 17
-            if (v6 <= 13) then
-                _pc = 359
-            else
-                _pc = 384
-            end
-        elseif _pc == 359 then
-            _pc = 366
-        elseif _pc == 360 then
-            _pc = 364
         elseif _pc == 362 then
-            if (v6 <= 6) then
-                _pc = 363
+            R[88] = 10
+            R[63] = 245
+            _pc = 7111
+        elseif _pc == 367 then
+            if R[88] <= 251 then
+                _pc = 1885
             else
-                _pc = 214
+                _pc = 1834
             end
-        elseif _pc == 363 then
-            _pc = 360
-        elseif _pc == 364 then
-            _pc = 392
-        elseif _pc == 366 then
-            _pc = 362
-        elseif _pc == 368 then
-            _pc = 372
         elseif _pc == 370 then
-            if (v6 <= 6) then
-                _pc = 371
+            R[105](R[68], R[57])
+            R[7] = bit32.bxor(1619, R[58][58])
+            _pc = 753
+        elseif _pc == 380 then
+            if R[88] <= 277 then
+                _pc = 443
             else
-                _pc = 214
+                _pc = 320
             end
-        elseif _pc == 371 then
-            _pc = 368
-        elseif _pc == 372 then
-            _pc = 392
-        elseif _pc == 374 then
-            _pc = 687
-        elseif _pc == 376 then
-            v540 = 141366575
-            v541 = nil
-            if (v6 <= 6) then
-                _pc = 378
-            else
-                _pc = 214
-            end
-        elseif _pc == 378 then
-            _pc = 35
-        elseif _pc == 379 then
-            _pc = 392
-        elseif _pc == 381 then
-            if (v6 <= 6) then
-                _pc = 382
-            else
-                _pc = 214
-            end
-        elseif _pc == 382 then
-            _pc = 379
         elseif _pc == 384 then
-            if (v6 <= 20) then
-                _pc = 385
+            if R[88] <= 152 then
+                _pc = 439
             else
-                _pc = 88
+                _pc = 416
             end
-        elseif _pc == 385 then
-            _pc = 651
         elseif _pc == 386 then
-            if (v6 <= 14) then
-                _pc = 387
+            R[88] = 250
+            _pc = 353
+        elseif _pc == 404 then
+            if R[63] then
+                _pc = 427
             else
-                _pc = 109
+                _pc = 405
             end
-        elseif _pc == 387 then
-            _pc = 396
-        elseif _pc == 388 then
-            _pc = 392
-        elseif _pc == 390 then
-            _pc = 354
-        elseif _pc == 392 then
-            if (v6 <= 2) then
-                _pc = 393
-            else
-                _pc = 420
-            end
-        elseif _pc == 393 then
-            _pc = 658
-        elseif _pc == 394 then
-            _pc = 503
-        elseif _pc == 396 then
-            _pc = 9
-        elseif _pc == 398 then
-            _pc = 426
-        elseif _pc == 400 then
-            v2 = upval_8
-            v2(nil, nil)
-            upval_9 = nil
-            v2 = upval_10
-            v2()
-            _pc = 405
         elseif _pc == 405 then
-            _pc = 752
-        elseif _pc == 407 then
-            v1475(277441227, -1542644113)
-            v118 = 38
-            v34()
-            v31 = 3
-            _pc = 411
-        elseif _pc == 411 then
-            _pc = 505
-        elseif _pc == 413 then
-            _pc = 386
-        elseif _pc == 415 then
-            _pc = 392
-        elseif _pc == 417 then
-            v406 = 506210886
-            v407 = nil
-            _pc = 407
-        elseif _pc == 420 then
-            if (v6 <= 4) then
-                _pc = 421
+            R[88] = R[63]
+            if R[63] then
+                _pc = 4843
             else
-                _pc = 139
+                _pc = 386
             end
-        elseif _pc == 421 then
-            _pc = 157
-        elseif _pc == 422 then
-            _pc = 392
-        elseif _pc == 424 then
-            v6 = 1
-            if v6 then
-                _pc = 77
-            else
-                _pc = 706
-            end
-        elseif _pc == 426 then
-            v6 = v0[v83]
-            v0 = 69
-            v1 = nil
-            _pc = 429
-        elseif _pc == 429 then
-            if (v6 <= 6) then
-                _pc = 430
-            else
-                _pc = 214
-            end
-        elseif _pc == 430 then
-            _pc = 432
-        elseif _pc == 432 then
-            _pc = 392
-        elseif _pc == 434 then
-            _pc = 429
-        elseif _pc == 436 then
-            v6 = 0
-            if v6 then
-                _pc = 77
-            else
-                _pc = 438
-            end
-        elseif _pc == 438 then
-            v6 = 28
-            v428 = 156904269
-            v429 = nil
-            if (v6 <= 13) then
-                _pc = 441
+        elseif _pc == 409 then
+            if R[88] <= 151 then
+                _pc = 404
             else
                 _pc = 384
             end
-        elseif _pc == 441 then
-            _pc = 434
-        elseif _pc == 442 then
-            v6 = 17
-            v378 = 254612737
-            v379 = nil
-            if (v6 <= 13) then
-                _pc = 445
+        elseif _pc == 416 then
+            R[6] = R[4](R[85])
+            R[6] = R[58] + R[6]
+            R[44] = 1
+            R[42] = R[55] - 1
+            R[41] = R[6] + 0
+            R[39] = {}
+            R[43] = R[0]
+            R[88] = 78
+            R[40] = {}
+            _pc = 9060
+        elseif _pc == 427 then
+            R[88] = 10
+            _pc = 7111
+        elseif _pc == 439 then
+            break
+        elseif _pc == 443 then
+            if R[88] <= 276 then
+                _pc = 370
             else
-                _pc = 384
+                _pc = 4389
             end
         elseif _pc == 445 then
-            _pc = 746
-        elseif _pc == 446 then
-            v406 = 506211015
-            v407 = nil
-            _pc = 407
-        elseif _pc == 451 then
-            _pc = 168
-        elseif _pc == 453 then
-            _pc = 161
-        elseif _pc == 455 then
-            _pc = 392
-        elseif _pc == 457 then
-            if (v6 <= 19) then
-                _pc = 458
-            else
-                _pc = 46
-            end
-        elseif _pc == 458 then
-            _pc = 53
-        elseif _pc == 459 then
-            _pc = 392
-        elseif _pc == 461 then
-            if (v6 <= 26) then
-                _pc = 462
-            else
-                _pc = 166
-            end
-        elseif _pc == 462 then
-            _pc = 684
-        elseif _pc == 463 then
-            if (v6 <= 0) then
-                _pc = 464
-            else
-                _pc = 141
-            end
-        elseif _pc == 464 then
-            _pc = 773
-        elseif _pc == 465 then
-            if (v6 <= 6) then
-                _pc = 466
-            else
-                _pc = 214
-            end
-        elseif _pc == 466 then
-            _pc = 422
-        elseif _pc == 467 then
-            _pc = 515
-        elseif _pc == 469 then
-            v109 = v84
-            v110 = v72
-            -- generic for setup (base v77)
-            _pc = 111
-        elseif _pc == 488 then
-            _pc = 455
-        elseif _pc == 490 then
-            if (v6 <= 6) then
-                _pc = 491
-            else
-                _pc = 214
-            end
-        elseif _pc == 491 then
-            _pc = 674
-        elseif _pc == 492 then
-            v6 = 13
-            if v6 then
-                _pc = 77
-            else
-                _pc = 143
-            end
-        elseif _pc == 494 then
-            _pc = 490
-        elseif _pc == 496 then
-            v6 = 2
-            v512 = 335072795
-            v513 = nil
-            if (v6 <= 13) then
-                _pc = 499
-            else
-                _pc = 384
-            end
-        elseif _pc == 499 then
-            _pc = 467
-        elseif _pc == 500 then
-            if v6 then
-                _pc = 77
-            else
-                _pc = 438
-            end
-        elseif _pc == 501 then
-            _pc = 376
-        elseif _pc == 503 then
-            if (v6 <= 6) then
-                _pc = 504
-            else
-                _pc = 214
-            end
-        elseif _pc == 504 then
-            _pc = 453
-        elseif _pc == 505 then
-            v6 = v2
-            if v6 then
-                _pc = 492
-            else
-                _pc = 662
-            end
-        elseif _pc == 507 then
-            _pc = 125
-        elseif _pc == 509 then
-            v6 = 6
-            if v6 then
-                _pc = 77
-            else
-                _pc = 666
-            end
-        elseif _pc == 511 then
-            if (v6 <= 16) then
-                _pc = 512
-            else
-                _pc = 134
-            end
-        elseif _pc == 512 then
-            _pc = 413
-        elseif _pc == 513 then
-            _pc = 392
-        elseif _pc == 515 then
-            if (v6 <= 6) then
-                _pc = 516
-            else
-                _pc = 214
-            end
-        elseif _pc == 516 then
-            _pc = 513
-        elseif _pc == 518 then
-            v3 = (v3 == 278189696)
-            if v3 then
-                _pc = 538
-            else
-                _pc = 527
-            end
-        elseif _pc == 520 then
-            v2()
-            v6 = 5
-            if (v6 <= 13) then
-                _pc = 523
-            else
-                _pc = 384
-            end
-        elseif _pc == 523 then
-            _pc = 530
-        elseif _pc == 524 then
-            v533 = 479150511
-            v534 = nil
-            if (v6 <= 6) then
-                _pc = 526
-            else
-                _pc = 214
-            end
-        elseif _pc == 526 then
-            _pc = 532
-        elseif _pc == 527 then
-            v0 = 0
-            v1 = nil
-            _pc = 520
-        elseif _pc == 530 then
-            _pc = 524
-        elseif _pc == 532 then
-            _pc = 534
-        elseif _pc == 534 then
-            _pc = 392
-        elseif _pc == 538 then
-            v0 = 0
-            v1 = nil
-            _pc = 6
-        elseif _pc == 541 then
-            _pc = 392
-        elseif _pc == 543 then
-            v2 = upval_8
-            v2(nil, nil)
-            upval_9 = nil
-            v2 = upval_10
-            v2()
-            _pc = 548
-        elseif _pc == 548 then
-            _pc = 663
-        elseif _pc == 550 then
-            _pc = 571
-        elseif _pc == 552 then
-            _pc = 582
-        elseif _pc == 554 then
-            v2 = upval_2
-            v3 = (v10 + 290898989)
-            v3 = (v3 ~= 65482704)
-            if v3 then
-                _pc = 568
-            else
-                _pc = 598
-            end
-        elseif _pc == 558 then
-            v6 = 25
-            if (v6 <= 13) then
-                _pc = 560
-            else
-                _pc = 384
-            end
-        elseif _pc == 560 then
-            _pc = 552
-        elseif _pc == 561 then
-            if v6 then
-                _pc = 77
-            else
-                _pc = 588
-            end
-        elseif _pc == 562 then
-            _pc = 392
-        elseif _pc == 564 then
-            _pc = 596
-        elseif _pc == 566 then
-            _pc = 584
-        elseif _pc == 568 then
-            v0 = 0
-            v1 = nil
-            _pc = 606
-        elseif _pc == 571 then
-            v3 = setfenv
-            v16 = upval_1
-            v2 = pcall
-            v13 = v2
-            v14 = v3
-            v15 = v9
-            _pc = 601
-        elseif _pc == 578 then
-            v15 = v2
-            v16 = v11
-            v15 = v15(v16, v17)
-            _pc = 580
-        elseif _pc == 580 then
-            v6 = v15
-            if v6 then
-                _pc = 586
-            else
-                _pc = 595
-            end
-        elseif _pc == 582 then
-            if (v6 <= 6) then
-                _pc = 583
-            else
-                _pc = 214
-            end
-        elseif _pc == 583 then
-            _pc = 593
-        elseif _pc == 584 then
-            if (v6 <= 6) then
-                _pc = 585
-            else
-                _pc = 214
-            end
-        elseif _pc == 585 then
-            _pc = 564
-        elseif _pc == 586 then
-            v6 = 3
-            if v6 then
-                _pc = 77
-            else
-                _pc = 558
-            end
-        elseif _pc == 588 then
-            v6 = 15
-            if (v6 <= 13) then
+            if R[88] <= 274 then
                 _pc = 590
             else
-                _pc = 384
+                _pc = 1783
             end
-        elseif _pc == 590 then
-            _pc = 566
-        elseif _pc == 591 then
-            _pc = 621
-        elseif _pc == 593 then
-            _pc = 562
-        elseif _pc == 595 then
-            if v6 then
-                _pc = 77
+        elseif _pc == 449 then
+            if R[69] then
+                _pc = 463
             else
-                _pc = 558
+                _pc = 523
             end
-        elseif _pc == 596 then
-            _pc = 392
-        elseif _pc == 598 then
-            v0 = 0
-            v1 = nil
-            _pc = 505
-        elseif _pc == 601 then
-            v13, v14 = v13(v14, v15, v16)
-            v17 = v14
-            v3 = (not v13)
-            v6 = upval_6[v3]
-            if v6 then
-                _pc = 6
+        elseif _pc == 452 then
+            R[105](R[55], 2742811713)
+            R[6] = R[58].Z
+            R[6] = R[6] == 0
+            if R[6] then
+                _pc = 481
             else
-                _pc = 639
+                _pc = 517
             end
-        elseif _pc == 606 then
-            v3 = -911602764
-            v19 = v2
-            v20 = v9
-            v21 = v3
-            _pc = 613
-        elseif _pc == 611 then
-            if (v6 <= 8) then
-                _pc = 612
-            else
-                _pc = 554
-            end
-        elseif _pc == 612 then
-            _pc = 591
-        elseif _pc == 613 then
-            v19, v20, v21, v22, v23, v24 = v19(v20, v21)
-            v25 = v20
-            v17 = v21
-            v12 = v23
-            v7 = upval_7
-            v3 = 1620654683
-            _pc = 627
-        elseif _pc == 621 then
-            v2 = upval_7
-            v3 = nil
-            v3 = nil
-            _pc = 578
-        elseif _pc == 627 then
-            v2 = v7
-            v4 = v19
-            v2 = v2(v3, v4)
-            _pc = 630
-        elseif _pc == 630 then
-            v6 = v2
-            if v6 then
-                _pc = 632
-            else
-                _pc = 561
-            end
-        elseif _pc == 632 then
-            v6 = 14
-            if v6 then
-                _pc = 77
-            else
-                _pc = 588
-            end
-        elseif _pc == 636 then
-            v551 = 130992798
-            v552 = nil
-            if (v6 <= 7) then
-                _pc = 638
-            else
-                _pc = 611
-            end
-        elseif _pc == 638 then
-            _pc = 550
-        elseif _pc == 639 then
-            v107 = 192
-            v108 = nil
-            v25 = -394556848
-            if v6 then
-                _pc = 77
-            else
-                _pc = 218
-            end
-        elseif _pc == 642 then
-            if (v6 <= 6) then
-                _pc = 643
-            else
-                _pc = 214
-            end
-        elseif _pc == 643 then
-            _pc = 759
-        elseif _pc == 649 then
-            _pc = 27
-        elseif _pc == 651 then
-            _pc = 511
-        elseif _pc == 653 then
-            v6 = 7
-            v184 = 218714475
-            v185 = nil
-            if (v6 <= 13) then
-                _pc = 656
-            else
-                _pc = 384
-            end
-        elseif _pc == 656 then
-            _pc = 25
-        elseif _pc == 658 then
-            _pc = 463
-        elseif _pc == 660 then
-            _pc = 392
-        elseif _pc == 662 then
-            if v6 then
-                _pc = 77
-            else
-                _pc = 143
-            end
-        elseif _pc == 663 then
-            v6 = 7
-            if (v6 <= 13) then
-                _pc = 665
-            else
-                _pc = 384
-            end
-        elseif _pc == 665 then
-            _pc = 501
-        elseif _pc == 666 then
-            v6 = 11
-            if (v6 <= 13) then
-                _pc = 668
-            else
-                _pc = 384
-            end
-        elseif _pc == 668 then
-            _pc = 42
-        elseif _pc == 669 then
-            v2 = upval_7
-            v15 = v2
-            v16 = v25
-            v15 = v15(v16, v17)
-            _pc = 672
-        elseif _pc == 672 then
-            v6 = v15
-            if v6 then
-                _pc = 761
-            else
-                _pc = 87
-            end
-        elseif _pc == 674 then
-            _pc = 415
-        elseif _pc == 676 then
-            v6 = 24
-            v367 = 310815062
-            v368 = nil
-            if (v6 <= 13) then
-                _pc = 679
-            else
-                _pc = 384
-            end
-        elseif _pc == 679 then
-            _pc = 697
-        elseif _pc == 680 then
-            v2 = nil
-            v2 = (v2 ~= 195184692)
-            v6 = 10
-            if v2 then
-                _pc = 165
-            else
-                _pc = 191
-            end
-        elseif _pc == 684 then
-            _pc = 111
-        elseif _pc == 686 then
-            if v6 then
-                _pc = 509
-            else
-                _pc = 709
-            end
-        elseif _pc == 687 then
-            v2 = upval_8
-            v2(nil, nil)
-            upval_9 = nil
-            v2 = upval_10
-            v2()
-            _pc = 692
-        elseif _pc == 692 then
-            v6 = 14
-            if (v6 <= 13) then
-                _pc = 694
-            else
-                _pc = 384
-            end
-        elseif _pc == 694 then
-            _pc = 163
-        elseif _pc == 697 then
-            _pc = 370
-        elseif _pc == 699 then
-            v428 = 112107461
-            v429 = nil
-            v499 = 171191668
-            v500 = nil
-            if v6 then
-                _pc = 436
-            else
-                _pc = 500
-            end
-        elseif _pc == 702 then
-            _pc = 16
-        elseif _pc == 704 then
-            if (v6 <= 21) then
-                _pc = 705
-            else
-                _pc = 763
-            end
-        elseif _pc == 705 then
-            _pc = 451
-        elseif _pc == 706 then
-            v6 = 2
-            if (v6 <= 13) then
-                _pc = 708
-            else
-                _pc = 384
-            end
-        elseif _pc == 708 then
-            _pc = 494
-        elseif _pc == 709 then
-            if v6 then
-                _pc = 77
-            else
-                _pc = 666
-            end
-        elseif _pc == 710 then
-            _pc = 744
-        elseif _pc == 712 then
-            _pc = 543
-        elseif _pc == 714 then
-            v228 = 251173783
-            v229 = nil
-            v353 = 13328499
-            v354 = nil
-            if (v6 <= 3) then
-                _pc = 717
-            else
-                _pc = 239
-            end
-        elseif _pc == 717 then
-            _pc = 390
-        elseif _pc == 718 then
-            v2 = upval_4
-            v4 = v2(v9)
-            v7 = upval_7
-            v3 = -2013199741
-            v2 = v7
-            v2 = v2(v3, v4)
-            _pc = 724
-        elseif _pc == 724 then
-            v6 = v2
-            _pc = 686
-        elseif _pc == 727 then
-            v2 = upval_8
-            v2(nil, nil)
-            upval_9 = nil
-            v2 = upval_10
-            v2()
-            _pc = 732
-        elseif _pc == 732 then
-            v6 = 0
-            _pc = 136
-        elseif _pc == 735 then
-            v27 = bit32.bxor(v10, 319350395)
-            v6 = 19
-            if (v6 <= 13) then
-                _pc = 738
-            else
-                _pc = 384
-            end
-        elseif _pc == 738 then
-            _pc = 740
-        elseif _pc == 739 then
-            _pc = 384
-        elseif _pc == 740 then
-            _pc = 159
-        elseif _pc == 742 then
-            _pc = 718
-        elseif _pc == 744 then
-            if (v6 <= 22) then
-                _pc = 745
-            else
-                _pc = 153
-            end
-        elseif _pc == 745 then
-            _pc = 81
-        elseif _pc == 746 then
-            _pc = 381
-        elseif _pc == 748 then
-            _pc = 392
-        elseif _pc == 750 then
-            _pc = 459
-        elseif _pc == 752 then
-            v6 = 13
-            if (v6 <= 13) then
-                _pc = 754
-            else
-                _pc = 384
-            end
-        elseif _pc == 754 then
-            _pc = 147
-        elseif _pc == 755 then
-            v3 = (not v9)
-            v6 = upval_6[v3]
-            if v6 then
-                _pc = 123
-            else
-                _pc = 758
-            end
-        elseif _pc == 758 then
-            if v6 then
-                _pc = 77
-            else
-                _pc = 496
-            end
-        elseif _pc == 759 then
-            _pc = 660
-        elseif _pc == 761 then
-            v6 = 9
-            if v6 then
-                _pc = 77
-            else
-                _pc = 676
-            end
-        elseif _pc == 763 then
-            v2 = upval_8
-            v2(nil, nil)
-            upval_9 = nil
-            v2 = upval_10
-            v2()
-            _pc = 768
-        elseif _pc == 768 then
-            v6 = 2
-            if (v6 <= 13) then
-                _pc = 770
-            else
-                _pc = 384
-            end
-        elseif _pc == 770 then
-            _pc = 37
-        elseif _pc == 771 then
-            _pc = 3
-        elseif _pc == 773 then
-            _pc = 20
-        else
-            break
-        end
-    end
-end
-
-local _proto_2 = function()
-    local R = {}
-    local _pc = 817
-    while _pc do
-        if _pc == 1 then
-            R[11] = 6
-            if R[11] then
-                _pc = 831
-            else
-                _pc = 14
-            end
-        elseif _pc == 3 then
-            if R[11] then
-                _pc = 1
-            else
-                _pc = 13
-            end
-        elseif _pc == 4 then
-            _pc = 842
-        elseif _pc == 6 then
-            R[2] = upval_5
-            R[8] = R[2]
-            R[9] = R[12]
-            R[10] = R[24]
-            R[8] = R[8](R[9], R[10])
-            _pc = 10
-        elseif _pc == 10 then
-            R[11] = R[8]
-            _pc = 3
-        elseif _pc == 13 then
-            if R[11] then
-                _pc = 831
-            else
-                _pc = 14
-            end
-        elseif _pc == 14 then
-            R[11] = 21
-            if (R[11] <= 13) then
-                _pc = 16
-            else
-                _pc = 399
-            end
-        elseif _pc == 16 then
-            _pc = 4
-        elseif _pc == 17 then
-            R[240] = 71
-            R[241] = nil
-            R[26] = 485162686
-            R[27] = nil
-            _pc = 19
-        elseif _pc == 19 then
-            if (R[11] <= 7) then
-                _pc = 20
-            else
-                _pc = 44
-            end
-        elseif _pc == 20 then
-            _pc = 132
-        elseif _pc == 21 then
-            if (R[11] <= 2) then
-                _pc = 22
-            else
-                _pc = 249
-            end
-        elseif _pc == 22 then
-            _pc = 629
-        elseif _pc == 23 then
-            _pc = 127
-        elseif _pc == 25 then
-            if (R[11] <= 6) then
-                _pc = 26
-            else
-                _pc = 545
-            end
-        elseif _pc == 26 then
-            _pc = 23
-        elseif _pc == 27 then
-            R[2] = (R[18] + 0)
-            R[4](R[2], 2078559582)
-            R[2] = string.gmatch
-            R[10] = 1984945175
-            R[8] = R[2]
-            R[9] = R[23]
-            _pc = 46
-        elseif _pc == 34 then
-            _pc = 111
-        elseif _pc == 36 then
-            R[11] = 17
-            if (R[11] <= 13) then
-                _pc = 38
-            else
-                _pc = 399
-            end
-        elseif _pc == 38 then
-            _pc = 80
-        elseif _pc == 39 then
-            if R[17] then
-                _pc = 89
-            else
-                _pc = 92
-            end
-        elseif _pc == 40 then
-            R[8] = R[2]
-            R[8] = R[8](R[9], R[10])
-            _pc = 42
-        elseif _pc == 42 then
-            R[11] = R[8]
-            if R[11] then
-                _pc = 118
-            else
-                _pc = 55
-            end
-        elseif _pc == 44 then
-            if (R[11] <= 8) then
-                _pc = 45
-            else
-                _pc = 27
-            end
-        elseif _pc == 45 then
-            _pc = 71
-        elseif _pc == 46 then
-            R[8] = R[8](R[9], R[10])
-            R[4] = R[8]()
-            R[9] = R[8]()
-            R[2] = upval_5
-            R[10] = R[35]
-            _pc = 40
-        elseif _pc == 53 then
-            if (R[11] <= 6) then
-                _pc = 54
-            else
-                _pc = 545
-            end
-        elseif _pc == 54 then
-            _pc = 67
-        elseif _pc == 55 then
-            if R[11] then
-                _pc = 831
-            else
-                _pc = 36
-            end
-        elseif _pc == 56 then
-            R[2] = string.find
-            R[3] = -903097091
-            R[8] = R[2]
-            R[9] = R[23]
-            R[10] = R[3]
-            R[8], R[9], R[10] = R[8](R[9], R[10])
-            _pc = 61
-        elseif _pc == 61 then
-            R[17] = R[8]
-            R[7] = R[9]
-            R[4] = R[10]
-            R[2] = (not R[17])
-            _pc = 39
-        elseif _pc == 67 then
-            _pc = 75
-        elseif _pc == 69 then
-            _pc = 73
-        elseif _pc == 71 then
-            _pc = 56
-        elseif _pc == 73 then
-            _pc = 21
-        elseif _pc == 75 then
-            _pc = 21
-        elseif _pc == 77 then
-            R[72] = 98561739
-            R[73] = nil
-            if (R[11] <= 6) then
-                _pc = 79
-            else
-                _pc = 545
-            end
-        elseif _pc == 79 then
-            _pc = 69
-        elseif _pc == 80 then
-            _pc = 53
-        elseif _pc == 82 then
-            _pc = 77
-        elseif _pc == 84 then
-            _pc = 86
-        elseif _pc == 86 then
-            R[110] = 196384432
-            R[111] = nil
-            if (R[11] <= 6) then
-                _pc = 88
-            else
-                _pc = 545
-            end
-        elseif _pc == 88 then
-            _pc = 34
-        elseif _pc == 89 then
-            R[11] = 18
-            if (R[11] <= 13) then
-                _pc = 91
-            else
-                _pc = 399
-            end
-        elseif _pc == 91 then
-            _pc = 84
-        elseif _pc == 92 then
-            R[11] = 23
-            R[5] = R[2]
-            _pc = 94
-        elseif _pc == 94 then
-            if (R[11] <= 13) then
-                _pc = 95
-            else
-                _pc = 399
-            end
-        elseif _pc == 95 then
-            _pc = 82
-        elseif _pc == 96 then
-            _pc = 21
-        elseif _pc == 98 then
-            _pc = 107
-        elseif _pc == 100 then
-            _pc = 96
-        elseif _pc == 102 then
-            R[11] = 27
-            if (R[11] <= 13) then
-                _pc = 104
-            else
-                _pc = 399
-            end
-        elseif _pc == 104 then
-            _pc = 98
-        elseif _pc == 105 then
-            R[11] = R[18]
-            if R[11] then
-                _pc = 831
-            else
-                _pc = 102
-            end
-        elseif _pc == 107 then
-            if (R[11] <= 6) then
-                _pc = 108
-            else
-                _pc = 545
-            end
-        elseif _pc == 108 then
-            _pc = 100
-        elseif _pc == 109 then
-            R[11] = 9
-            if R[11] then
-                _pc = 831
-            else
-                _pc = 102
-            end
-        elseif _pc == 111 then
-            _pc = 21
-        elseif _pc == 113 then
-            R[2] = (R[4] + 0)
-            R[5](R[2], 2078559582)
-            R[4] = upval_1
-            R[95] = 391412611
-            R[96] = nil
-            if R[18] then
-                _pc = 109
-            else
-                _pc = 105
-            end
-        elseif _pc == 118 then
-            R[11] = 1
-            if R[11] then
-                _pc = 831
-            else
-                _pc = 36
-            end
-        elseif _pc == 120 then
-            _pc = 347
-        elseif _pc == 122 then
-            _pc = 21
-        elseif _pc == 124 then
-            R[359] = 145629784
-            R[360] = nil
-            if (R[11] <= 5) then
-                _pc = 126
-            else
-                _pc = 385
-            end
-        elseif _pc == 126 then
-            _pc = 262
-        elseif _pc == 127 then
-            _pc = 21
-        elseif _pc == 129 then
-            _pc = 399
-        elseif _pc == 130 then
-            if (R[11] <= 6) then
-                _pc = 131
-            else
-                _pc = 396
-            end
-        elseif _pc == 131 then
-            _pc = 397
-        elseif _pc == 132 then
-            _pc = 113
-        elseif _pc == 134 then
-            _pc = 534
-        elseif _pc == 139 then
-            _pc = 184
-        elseif _pc == 141 then
-            _pc = 21
-        elseif _pc == 143 then
-            _pc = 152
-        elseif _pc == 145 then
-            _pc = 154
-        elseif _pc == 147 then
-            R[11] = 9
-            R[18] = 0
-            R[153] = 429223736
-            R[154] = nil
-            if (R[11] <= 13) then
-                _pc = 151
-            else
-                _pc = 399
-            end
-        elseif _pc == 151 then
-            _pc = 145
-        elseif _pc == 152 then
-            if (R[11] <= 6) then
-                _pc = 153
-            else
-                _pc = 545
-            end
-        elseif _pc == 153 then
-            _pc = 171
-        elseif _pc == 154 then
-            if (R[11] <= 6) then
-                _pc = 155
-            else
-                _pc = 545
-            end
-        elseif _pc == 155 then
-            _pc = 157
-        elseif _pc == 157 then
-            _pc = 21
-        elseif _pc == 159 then
-            if (R[11] <= 13) then
-                _pc = 160
-            else
-                _pc = 399
-            end
-        elseif _pc == 160 then
-            _pc = 143
-        elseif _pc == 161 then
-            R[2] = upval_1
-            R[2](nil, nil)
-            upval_3 = nil
-            R[2] = upval_4
-            R[2]()
-            _pc = 166
-        elseif _pc == 166 then
-            R[11] = 22
-            _pc = 159
-        elseif _pc == 169 then
-            _pc = 161
-        elseif _pc == 171 then
-            _pc = 141
-        elseif _pc == 173 then
-            if (R[11] <= 26) then
-                _pc = 174
-            else
-                _pc = 147
-            end
-        elseif _pc == 174 then
-            _pc = 169
-        elseif _pc == 184 then
-            if (R[11] <= 24) then
-                _pc = 185
-            else
-                _pc = 194
-            end
-        elseif _pc == 185 then
-            _pc = 208
-        elseif _pc == 194 then
-            R[2] = R[27][1]
-            R[3] = R[27][5]
-            R[6] = R[27][3]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 208 then
-            _pc = 211
-        elseif _pc == 210 then
-            return
-        elseif _pc == 211 then
-            _pc = 210
-        elseif _pc == 226 then
-            R[140] = 190627681
-            R[141] = nil
-            R[174] = 461672672
-            R[175] = nil
-            if (R[11] <= 25) then
-                _pc = 229
-            else
-                _pc = 173
-            end
-        elseif _pc == 229 then
-            _pc = 139
-        elseif _pc == 230 then
-            _pc = 617
-        elseif _pc == 232 then
-            R[2] = (R[4] + 0)
-            R[5](R[2], 2078559582)
-            R[2] = string.sub
-            R[3] = nil
-            R[3] = (R[3] + R[22])
-            R[14] = (R[17] + 1)
-            R[15] = (R[7] - 1)
-            R[12] = R[2]
-            R[13] = R[23]
-            R[12] = R[12](R[13], R[14], R[15])
-            _pc = 242
-        elseif _pc == 242 then
-            R[4] = R[12]
-            R[59][1] = 99
-            R[2] = string.byte
-            R[14] = (R[17] + 1)
-            R[15] = (R[7] - 1)
-            _pc = 536
-        elseif _pc == 249 then
-            if (R[11] <= 4) then
-                _pc = 250
-            else
-                _pc = 124
-            end
-        elseif _pc == 250 then
-            _pc = 840
-        elseif _pc == 251 then
-            _pc = 757
-        elseif _pc == 253 then
-            R[630] = 350141115
-            R[631] = nil
-            if (R[11] <= 18) then
-                _pc = 255
-            else
-                _pc = 644
-            end
-        elseif _pc == 255 then
-            _pc = 548
-        elseif _pc == 256 then
-            R[758] = 451801858
-            R[759] = nil
-            if (R[11] <= 3) then
-                _pc = 258
-            else
-                _pc = 768
-            end
-        elseif _pc == 258 then
-            _pc = 737
-        elseif _pc == 259 then
-            break
-        elseif _pc == 260 then
-            if (R[11] <= 14) then
-                _pc = 261
-            else
-                _pc = 272
-            end
-        elseif _pc == 261 then
-            _pc = 836
-        elseif _pc == 262 then
-            _pc = 366
-        elseif _pc == 264 then
-            _pc = 21
-        elseif _pc == 266 then
-            R[11] = 14
-            R[7] = 0
-            if (R[11] <= 13) then
-                _pc = 269
-            else
-                _pc = 399
-            end
-        elseif _pc == 269 then
-            _pc = 754
-        elseif _pc == 270 then
-            if (not (nil == 51)) then
-                R[1] = (R[755] == 482474575)
-            end
-            _pc = 756
-        elseif _pc == 272 then
-            if (R[11] <= 15) then
-                _pc = 273
-            else
-                _pc = 266
-            end
-        elseif _pc == 273 then
-            _pc = 741
-        elseif _pc == 274 then
-            R[138] = 293579388
-            R[139] = nil
-            R[549] = 168458275
-            R[550] = nil
-            if (R[11] <= 23) then
-                _pc = 277
-            else
-                _pc = 226
-            end
-        elseif _pc == 277 then
-            _pc = 230
-        elseif _pc == 278 then
-            _pc = 334
-        elseif _pc == 280 then
-            _pc = 338
-        elseif _pc == 282 then
-            if (R[11] <= 6) then
-                _pc = 283
-            else
-                _pc = 545
-            end
-        elseif _pc == 283 then
-            _pc = 285
-        elseif _pc == 285 then
-            _pc = 21
-        elseif _pc == 287 then
-            R[2] = upval_1
-            R[2](nil, nil)
-            upval_3 = nil
-            R[2] = upval_4
-            R[2]()
-            _pc = 292
-        elseif _pc == 292 then
-            _pc = 298
-        elseif _pc == 294 then
-            if (R[11] <= 12) then
-                _pc = 295
-            else
-                _pc = 304
-            end
-        elseif _pc == 295 then
-            _pc = 302
-        elseif _pc == 296 then
-            _pc = 282
-        elseif _pc == 298 then
-            R[2] = (not R[17])
-            R[2] = (not R[2])
-            R[11] = 13
-            if R[17] then
-                _pc = 355
-            else
-                _pc = 356
-            end
-        elseif _pc == 302 then
-            _pc = 314
-        elseif _pc == 304 then
-            R[2] = upval_5
-            R[8] = 1
-            R[6] = R[2]
-            R[6] = R[6](R[7], R[8])
-            _pc = 308
-        elseif _pc == 308 then
-            R[11] = R[6]
-            R[332] = 414365046
-            R[333] = nil
-            R[319] = 165172881
-            R[320] = nil
-            if R[11] then
-                _pc = 331
-            else
-                _pc = 333
-            end
-        elseif _pc == 312 then
-            _pc = 345
-        elseif _pc == 314 then
-            R[11] = 7
-            R[2] = 0
-            R[18] = R[4]
-            _pc = 317
-        elseif _pc == 317 then
-            R[4] = R[2]
-            if (R[11] <= 13) then
-                _pc = 319
-            else
-                _pc = 399
-            end
-        elseif _pc == 319 then
-            _pc = 312
-        elseif _pc == 320 then
-            _pc = 21
-        elseif _pc == 322 then
-            R[11] = 26
-            if (R[11] <= 13) then
-                _pc = 324
-            else
-                _pc = 399
-            end
-        elseif _pc == 324 then
-            _pc = 327
-        elseif _pc == 325 then
-            if (R[11] <= 6) then
-                _pc = 326
-            else
-                _pc = 545
-            end
-        elseif _pc == 326 then
-            _pc = 329
-        elseif _pc == 327 then
-            _pc = 325
-        elseif _pc == 329 then
-            _pc = 320
-        elseif _pc == 331 then
-            R[11] = 22
-            if R[11] then
-                _pc = 831
-            else
-                _pc = 322
-            end
-        elseif _pc == 333 then
-            if R[11] then
-                _pc = 831
-            else
-                _pc = 322
-            end
-        elseif _pc == 334 then
-            R[27] = R[27][2]
-            R[11] = 0
-            if (R[11] <= 13) then
-                _pc = 337
-            else
-                _pc = 399
-            end
-        elseif _pc == 337 then
-            _pc = 280
-        elseif _pc == 338 then
-            R[352] = 88389863
-            R[353] = nil
-            if (R[11] <= 6) then
-                _pc = 340
-            else
-                _pc = 545
-            end
-        elseif _pc == 340 then
-            _pc = 349
-        elseif _pc == 341 then
-            R[11] = 0
-            R[281] = 58983192
-            R[282] = nil
-            if (R[11] <= 13) then
-                _pc = 344
-            else
-                _pc = 399
-            end
-        elseif _pc == 344 then
-            _pc = 296
-        elseif _pc == 345 then
-            if (R[11] <= 6) then
-                _pc = 346
-            else
-                _pc = 545
-            end
-        elseif _pc == 346 then
-            _pc = 358
-        elseif _pc == 347 then
-            if (R[11] <= 10) then
-                _pc = 348
-            else
-                _pc = 287
-            end
-        elseif _pc == 348 then
-            _pc = 278
-        elseif _pc == 349 then
-            _pc = 353
-        elseif _pc == 351 then
-            _pc = 21
-        elseif _pc == 353 then
-            _pc = 21
-        elseif _pc == 355 then
-            if R[11] then
-                _pc = 831
-            else
-                _pc = 341
-            end
-        elseif _pc == 356 then
-            R[11] = R[2]
-            if R[11] then
-                _pc = 831
-            else
-                _pc = 341
-            end
-        elseif _pc == 358 then
-            _pc = 351
-        elseif _pc == 360 then
-            if (R[11] <= 6) then
-                _pc = 361
-            else
-                _pc = 545
-            end
-        elseif _pc == 361 then
-            _pc = 378
-        elseif _pc == 362 then
-            _pc = 380
-        elseif _pc == 364 then
-            _pc = 360
-        elseif _pc == 366 then
-            R[2] = upval_1
-            R[2](nil, nil)
-            upval_3 = nil
-            R[2] = upval_4
-            R[2]()
-            _pc = 371
-        elseif _pc == 371 then
-            R[11] = 3
-            if (R[11] <= 13) then
-                _pc = 373
-            else
-                _pc = 399
-            end
-        elseif _pc == 373 then
-            _pc = 362
-        elseif _pc == 374 then
-            _pc = 383
-        elseif _pc == 376 then
-            _pc = 21
-        elseif _pc == 378 then
-            _pc = 376
-        elseif _pc == 380 then
-            R[382] = 298723875
-            R[383] = nil
-            if (R[11] <= 6) then
-                _pc = 382
-            else
-                _pc = 545
-            end
-        elseif _pc == 382 then
-            _pc = 374
-        elseif _pc == 383 then
-            _pc = 21
-        elseif _pc == 385 then
-            R[3] = upval_2
-            R[2] = string.byte
-            R[14] = 2
-            R[15] = 2
-            R[12] = R[2]
-            R[13] = R[23]
-            R[12] = R[12](R[13], R[14], R[15])
-            _pc = 390
-        elseif _pc == 390 then
-            _pc = 392
-        elseif _pc == 392 then
-            R[3](R[12], -1551059674)
-            R[11] = 24
-            if (R[11] <= 13) then
-                _pc = 395
-            else
-                _pc = 399
-            end
-        elseif _pc == 395 then
-            _pc = 364
-        elseif _pc == 396 then
-            _pc = 545
-        elseif _pc == 397 then
-            _pc = 270
-        elseif _pc == 399 then
-            if (R[11] <= 20) then
-                _pc = 400
-            else
-                _pc = 274
-            end
-        elseif _pc == 400 then
-            _pc = 735
-        elseif _pc == 401 then
-            _pc = 21
-        elseif _pc == 403 then
-            R[400] = 264593664
-            R[401] = nil
-            if (R[11] <= 6) then
-                _pc = 405
-            else
-                _pc = 545
-            end
-        elseif _pc == 405 then
-            _pc = 401
-        elseif _pc == 407 then
-            if (R[11] <= 1) then
-                _pc = 408
-            else
-                _pc = 417
-            end
-        elseif _pc == 408 then
-            _pc = 518
-        elseif _pc == 409 then
-            R[510] = 108149242
-            R[511] = nil
-            _pc = 511
-        elseif _pc == 417 then
-            R[19] = R[34]
-            R[2] = nil
-            R[2] = math.floor(R[2] / R[22])
-            R[6] = 1
-            R[2] = R[7]
-            R[3] = R[23]
-            R[2], R[3] = R[2](R[3], R[4], R[5], R[6])
-            _pc = 424
-        elseif _pc == 424 then
-            R[9] = R[32]
-            R[2] = upval_5
-            R[6] = nil
-            R[6] = (R[6] + 512713469)
-            R[6] = (R[6] == 428781322)
-            _pc = 533
-        elseif _pc == 431 then
-            R[3] = nil
-            R[3] = (R[3] + 2809476706)
-            R[3] = nil
-            R[19] = R[3]
-            R[240] = 71
-            R[241] = nil
-            R[5] = function() end
-            R[3] = nil
-            R[3] = bit32.bxor(R[3], 1907520284)
-            R[34] = bit32.bxor(R[19], R[3])
-            R[11] = 2
-            R[4] = 643240073
-            R[17] = R[2]
-            R[400] = 517511442
-            R[401] = nil
-            if (R[11] <= 13) then
-                _pc = 445
-            else
-                _pc = 399
-            end
-        elseif _pc == 445 then
-            _pc = 520
-        elseif _pc == 446 then
-            R[510] = 108149115
-            R[511] = nil
-            _pc = 511
-        elseif _pc == 451 then
-            R[2] = upval_1
-            R[3] = nil
-            R[3] = (R[3] + 82203161)
-            R[3] = (R[3] ~= 524450475)
-            if R[3] then
-                _pc = 409
-            else
-                _pc = 446
-            end
-        elseif _pc == 456 then
-            R[119] = 71
-            R[120] = nil
-            _pc = 496
         elseif _pc == 459 then
-            if (R[11] <= 6) then
-                _pc = 460
+            if R[88] <= 191 then
+                _pc = 477
             else
-                _pc = 545
+                _pc = 503
             end
-        elseif _pc == 460 then
-            _pc = 492
-        elseif _pc == 482 then
-            R[415] = R[105](nil)
-            R[121] = bit32.bor(-473107098, R[127])
-            R[331] = bit32.band(R[21], 85)
-            R[405] = upval_88[1482184792]
-            R[49] = (R[91] == 735378894)
-            R[418] = nil
-            _pc = 459
-        elseif _pc == 492 then
-            _pc = 494
-        elseif _pc == 494 then
-            _pc = 21
+        elseif _pc == 463 then
+            R[88] = 286
+            R[187] = R[4]
+            R[4] = R[69]
+            R[69] = R[187]
+            _pc = 353
+        elseif _pc == 469 then
+            R[88] = 176
+            R[69] = R[63]
+            R[63] = 234
+            _pc = 353
+        elseif _pc == 477 then
+            if R[88] <= 190 then
+                _pc = 449
+            else
+                _pc = 452
+            end
+        elseif _pc == 481 then
+            R[88] = 82
+            _pc = 5033
         elseif _pc == 496 then
-            R[10] = 1
-            R[8] = R[2]
-            R[8] = R[8](R[9], R[10])
-            _pc = 499
-        elseif _pc == 499 then
-            R[11] = R[8]
-            R[460] = 131805666
-            R[461] = nil
-            _pc = 482
-        elseif _pc == 511 then
-            R[417], R[418], R[419], R[420], R[421], R[422], R[423], R[424], R[425], R[426], R[427], R[428], R[429], R[430], R[431], R[432], R[433], R[434], R[435], R[436], R[437], R[438], R[439], R[440], R[441], R[442], R[443], R[444], R[445], R[446] = R[417]()
-            R[105] = (R[49] % nil)
-            R[382] = function() end
-            R[468] = bit32.bxor(R[104], -1114759240)
-            return 1796488462
-        elseif _pc == 518 then
-            _pc = 451
-        elseif _pc == 520 then
-            _pc = 403
-        elseif _pc == 522 then
-            R[0] = 0
-            R[1] = nil
-            R[16] = 841
-            R[119] = (321 * R[71])
-            _pc = 525
-        elseif _pc == 525 then
-            R[2] = upval_1
-            R[3] = upval_1
-            R[3](R[17], 2078559582)
-            R[21] = R[35]
-            R[32] = 0
-            R[7] = string.gsub
-            _pc = 431
-        elseif _pc == 533 then
-            if R[6] then
-                _pc = 522
+            R[63] = R[104]
+            if R[109][R[69]] then
+                _pc = 569
             else
-                _pc = 456
+                _pc = 469
             end
-        elseif _pc == 534 then
-            if (R[11] <= 6) then
-                _pc = 535
+        elseif _pc == 503 then
+            if R[88] <= 192 then
+                _pc = 496
             else
-                _pc = 545
+                _pc = 530
             end
-        elseif _pc == 535 then
-            _pc = 264
-        elseif _pc == 536 then
-            R[12] = R[2]
-            R[13] = R[23]
-            R[12] = { R[12](R[13], R[14], R[15]) }
-            R[5] = R[3](table.unpack(R[12]))
-            R[2] = string.byte
-            R[12] = (R[5] <= R[98])
-            _pc = 824
-        elseif _pc == 543 then
-            if (R[11] <= 16) then
-                _pc = 544
-            else
-                _pc = 253
-            end
-        elseif _pc == 544 then
-            _pc = 752
-        elseif _pc == 545 then
-            if (R[11] <= 9) then
-                _pc = 546
-            else
-                _pc = 812
-            end
-        elseif _pc == 546 then
-            _pc = 815
-        elseif _pc == 548 then
-            _pc = 665
-        elseif _pc == 550 then
-            _pc = 609
-        elseif _pc == 552 then
-            if (R[11] <= 6) then
-                _pc = 553
-            else
-                _pc = 545
-            end
-        elseif _pc == 553 then
-            _pc = 579
-        elseif _pc == 554 then
-            R[11] = 5
-            if R[11] then
-                _pc = 831
-            else
-                _pc = 568
-            end
-        elseif _pc == 556 then
-            R[11] = R[5]
-            if R[11] then
-                _pc = 831
-            else
-                _pc = 568
-            end
-        elseif _pc == 558 then
-            _pc = 21
-        elseif _pc == 560 then
-            _pc = 564
-        elseif _pc == 562 then
-            if (R[11] <= 6) then
-                _pc = 563
-            else
-                _pc = 545
-            end
-        elseif _pc == 563 then
-            _pc = 560
-        elseif _pc == 564 then
-            _pc = 21
-        elseif _pc == 566 then
-            _pc = 562
-        elseif _pc == 568 then
-            R[11] = 3
-            R[559] = 109071823
-            R[560] = nil
-            if (R[11] <= 13) then
-                _pc = 571
-            else
-                _pc = 399
-            end
-        elseif _pc == 571 then
-            _pc = 566
-        elseif _pc == 572 then
-            _pc = 606
+        elseif _pc == 517 then
+            R[88] = 169
+            R[55] = R[6]
+            _pc = 353
+        elseif _pc == 523 then
+            R[88] = 271
+            _pc = 353
+        elseif _pc == 530 then
+            R[7] = 2724619832
+            R[9] = nil
+            R[1] = bit32.bxor(R[1], nil)
+            R[36] = 1
+            R[18] = R[8] % 120
+            R[37] = 9
+            R[39] = R[0]
+            R[88] = 179
+            R[40] = {}
+            _pc = 353
+        elseif _pc == 569 then
+            R[88] = 39
+            _pc = 7111
         elseif _pc == 574 then
-            R[553] = 131361368
-            R[554] = nil
-            R[559] = 391403960
-            R[560] = nil
-            if R[5] then
-                _pc = 554
+            if R[88] <= 181 then
+                _pc = 1732
             else
-                _pc = 556
+                _pc = 3148
             end
-        elseif _pc == 577 then
-            if (R[11] <= 22) then
-                _pc = 578
-            else
-                _pc = 574
-            end
-        elseif _pc == 578 then
-            _pc = 572
-        elseif _pc == 579 then
-            _pc = 558
-        elseif _pc == 581 then
-            _pc = 552
         elseif _pc == 583 then
-            _pc = 585
-        elseif _pc == 585 then
-            if (R[11] <= 6) then
-                _pc = 586
-            else
-                _pc = 545
-            end
-        elseif _pc == 586 then
-            _pc = 600
-        elseif _pc == 587 then
-            R[11] = 16
-            if (R[11] <= 13) then
-                _pc = 589
-            else
-                _pc = 399
-            end
-        elseif _pc == 589 then
-            _pc = 583
+            R[88] = 11
+            R[67] = 171
+            _pc = 7111
         elseif _pc == 590 then
-            _pc = 604
-        elseif _pc == 592 then
-            _pc = 602
-        elseif _pc == 594 then
-            R[11] = 14
-            R[7] = R[21]
-            _pc = 596
-        elseif _pc == 596 then
-            if (R[11] <= 13) then
-                _pc = 597
-            else
-                _pc = 399
+            R[40] = R[40][1]
+            R[122] = buffer.create(16)
+            R[6] = function() end
+            R[92] = bit32.bxor(R[1], 948047922)
+            R[123] = 458460312
+            R[71] = function()
+                local v2, v3, v4, v5, v7, v8, v9, v10, v11, v12, v13, v17, v19, v20, v21, v22
+                local v23, v25, v26, v27, v35, v47, v51, v71, v76, v82, v83, v116, v125, v262, v310, v378
+                local v1035, v1062, v1132, v1159, v134922399, v284237163, v321804354
+                local _pc = 119
+                while _pc do
+                    if _pc == 1 then
+                        v310 = 3
+                        if v26 <= 18 then
+                            _pc = 311
+                        else
+                            _pc = 294
+                        end
+                    elseif _pc == 8 then
+                        v7 = table.create(v5)
+                        v25[6] = v7
+                        v26 = 11
+                        v17 = {}
+                        v5 = v7
+                        _pc = 303
+                    elseif _pc == 34 then
+                        if v26 <= 22 then
+                            _pc = 69
+                        else
+                            _pc = 46
+                        end
+                    elseif _pc == 36 then
+                        if v26 <= 19 then
+                            _pc = 8
+                        else
+                            _pc = 86
+                        end
+                    elseif _pc == 38 then
+                        v5[v12] = v2
+                        _pc = 259
+                    elseif _pc == 44 then
+                        if v26 <= 20 then
+                            _pc = 36
+                        else
+                            _pc = 93
+                        end
+                    elseif _pc == 46 then
+                        v7 = v12 % v19
+                        v7 = v2 + v7
+                        v8 = v12 % 128
+                        v8 = v12 - v8
+                        v8 = v8 * 2097152
+                        v12 = v7 + v8
+                        v11 = v11 + 4
+                        v26 = 38
+                        _pc = 275
+                    elseif _pc == 69 then
+                        v7 = buffer.readu8(v4, v11 + 2)
+                        _pc = 73
+                    elseif _pc == 71 then
+                        v7 = v10(v4, v9)
+                        _pc = 73
+                    elseif _pc == 73 then
+                        v19 = v7
+                        v26 = v7 < 128
+                        if v26 then
+                            _pc = 273
+                        else
+                            _pc = 272
+                        end
+                    elseif _pc == 86 then
+                        v23 = (v23 - 128) + (v12 * 128)
+                        v11 = v11 + 2
+                        v26 = 18
+                        _pc = 574
+                    elseif _pc == 93 then
+                        if v26 <= 21 then
+                            _pc = 38
+                        else
+                            _pc = 34
+                        end
+                    elseif _pc == 112 then
+                        if v26 <= 3 then
+                            _pc = 1016
+                        else
+                            _pc = 697
+                        end
+                    elseif _pc == 119 then
+                        v26 = 24
+                        _pc = 122
+                    elseif _pc == 122 then
+                        v3 = 108
+                        v4 = nil
+                        if v26 <= 23 then
+                            _pc = 44
+                        else
+                            _pc = 1150
+                        end
+                    elseif _pc == 130 then
+                        v7 = v12 - 128
+                        v8 = v2 - 128
+                        v8 = v8 * 128
+                        v7 = v7 + v8
+                        v12 = v7 + (v19 * 16384)
+                        v11 = v11 + 3
+                        v26 = 38
+                        _pc = 275
+                    elseif _pc == 148 then
+                        v7 = buffer.readu8(v4, v11 + 3)
+                        v8 = v2 - 128
+                        v9 = v19 - 128
+                        v9 = v9 * 2097152
+                        v8 = v8 + v9
+                        v9 = v21 - 128
+                        v9 = v9 * 16384
+                        v8 = v8 + v9
+                        v9 = v7 % 128
+                        v9 = v9 * 128
+                        v8 = v8 + v9
+                        v7 = v7 - (v7 % 128)
+                        v7 = v7 * 2097152
+                        v2 = v8 + v7
+                        v11 = v11 + 4
+                        v26 = 21
+                        _pc = 122
+                    elseif _pc == 166 then
+                        if v12 ~= 365287792 then
+                            _pc = 224
+                        else
+                            _pc = 219
+                        end
+                    elseif _pc == 214 then
+                        v76(v321804354, -2013199741)
+                        break
+                    elseif _pc == 219 then
+                        _pc = 214
+                    elseif _pc == 224 then
+                        _pc = 214
+                    elseif _pc == 233 then
+                        v26 = 22
+                        _pc = 122
+                    elseif _pc == 236 then
+                        v26 = 37
+                        _pc = 1
+                    elseif _pc == 240 then
+                        if v26 then
+                            _pc = 1
+                        else
+                            _pc = 233
+                        end
+                    elseif _pc == 247 then
+                        v7 = buffer.readu8(v4, v11 + 1)
+                        v2 = v7
+                        v26 = v7 < 128
+                        if v26 then
+                            _pc = 236
+                        else
+                            _pc = 240
+                        end
+                    elseif _pc == 256 then
+                        if v26 <= 12 then
+                            _pc = 508
+                        else
+                            _pc = 556
+                        end
+                    elseif _pc == 259 then
+                        break
+                    elseif _pc == 272 then
+                        if v26 then
+                            _pc = 1
+                        else
+                            _pc = 579
+                        end
+                    elseif _pc == 273 then
+                        v26 = 6
+                        _pc = 1
+                    elseif _pc == 275 then
+                        if v26 <= 33 then
+                            _pc = 449
+                        else
+                            _pc = 864
+                        end
+                    elseif _pc == 283 then
+                        if v26 <= 2 then
+                            _pc = 1032
+                        else
+                            _pc = 1186
+                        end
+                    elseif _pc == 287 then
+                        if v26 <= 4 then
+                            _pc = 669
+                        else
+                            _pc = 678
+                        end
+                    elseif _pc == 294 then
+                        if v26 <= 28 then
+                            _pc = 122
+                        else
+                            _pc = 275
+                        end
+                    elseif _pc == 296 then
+                        if v26 <= 11 then
+                            _pc = 259
+                        else
+                            _pc = 256
+                        end
+                    elseif _pc == 303 then
+                        if v26 <= 7 then
+                            _pc = 713
+                        else
+                            _pc = 247
+                        end
+                    elseif _pc == 311 then
+                        if v26 <= 8 then
+                            _pc = 112
+                        else
+                            _pc = 489
+                        end
+                    elseif _pc == 314 then
+                        v7 = v2 * v19
+                        v7 = v12 + v7
+                        v8 = v23 % 128
+                        v8 = v23 - v8
+                        v8 = v8 * 2097152
+                        v23 = v7 + v8
+                        v11 = v11 + 4
+                        v3 = v3 - 497890940
+                        v20[-1465834973] = v134922399
+                        v378 = (nil)[-1388408984]
+                        v51 = function() end
+                        upval_36[v1035] = 102
+                        v82(-881549970, 399526186)
+                        v125 = 87
+                        v83()
+                        v76 = bit32.bxor(v35, v310)
+                        _pc = 776
+                    elseif _pc == 325 then
+                        v7 = v2 - 128
+                        v8 = v19 - 128
+                        v8 = v8 * 128
+                        v7 = v7 + v8
+                        v2 = v7 + (v21 * 16384)
+                        v11 = v11 + 3
+                        v26 = 21
+                        _pc = 122
+                    elseif _pc == 337 then
+                        if v26 <= 6 then
+                            _pc = 130
+                        else
+                            _pc = 303
+                        end
+                    elseif _pc == 365 then
+                        _pc = 366
+                    elseif _pc == 366 then
+                        v10 = buffer.readu8
+                        v7 = buffer.readu8(v4, v11 + 1)
+                        v12 = v7
+                        v9 = 1317789692
+                        if v7 < 128 then
+                            _pc = 473
+                        else
+                            _pc = 365
+                        end
+                    elseif _pc == 374 then
+                        v11 = v11 + 1
+                        v26 = 38
+                        _pc = 275
+                    elseif _pc == 378 then
+                        v7 = buffer.readu8(v4, v11 + 2)
+                        v21 = v7
+                        v26 = v7 < 128
+                        if v26 then
+                            _pc = 451
+                        else
+                            _pc = 423
+                        end
+                    elseif _pc == 390 then
+                        v26 = 25
+                        _pc = 122
+                    elseif _pc == 401 then
+                        v26 = 16
+                        _pc = 1
+                    elseif _pc == 403 then
+                        if v26 then
+                            _pc = 1
+                        else
+                            _pc = 390
+                        end
+                    elseif _pc == 408 then
+                        if v26 <= 29 then
+                            _pc = 378
+                        else
+                            _pc = 374
+                        end
+                    elseif _pc == 423 then
+                        if v26 then
+                            _pc = 1
+                        else
+                            _pc = 424
+                        end
+                    elseif _pc == 424 then
+                        v26 = 9
+                        _pc = 1183
+                    elseif _pc == 437 then
+                        if v26 <= 32 then
+                            _pc = 457
+                        else
+                            _pc = 439
+                        end
+                    elseif _pc == 439 then
+                        v7 = v11 - 128
+                        v8 = v23 - 128
+                        v8 = v8 * 128
+                        v7 = v7 + v8
+                        v11 = v7 + (v12 * 16384)
+                        v5 = v5 + 3
+                        v26 = 34
+                        _pc = 275
+                    elseif _pc == 449 then
+                        if v26 <= 30 then
+                            _pc = 408
+                        else
+                            _pc = 467
+                        end
+                    elseif _pc == 451 then
+                        _pc = 424
+                    elseif _pc == 457 then
+                        v7 = buffer.readu8(v4, v11 + 2)
+                        v2 = v7
+                        v26 = v7 < 128
+                        if v26 then
+                            _pc = 401
+                        else
+                            _pc = 403
+                        end
+                    elseif _pc == 467 then
+                        if v26 <= 31 then
+                            _pc = 366
+                        else
+                            _pc = 437
+                        end
+                    elseif _pc == 473 then
+                        if v71 then _pc = 71 else break end
+                    elseif _pc == 489 then
+                        if v26 <= 13 then
+                            _pc = 618
+                        else
+                            _pc = 574
+                        end
+                    elseif _pc == 503 then
+                        _pc = 1020
+                    elseif _pc == 508 then
+                        v7 = buffer.readu8(v4, v5 + 3)
+                        v8 = v11 - 128
+                        v9 = v23 - 128
+                        v9 = v9 * 2097152
+                        v8 = v8 + v9
+                        if R[92] ~= 293816362 then
+                            _pc = 564
+                        else
+                            _pc = 503
+                        end
+                    elseif _pc == 556 then
+                        v7 = buffer.readu8(v4, v11 + 3)
+                        v8 = v12 - 128
+                        v9 = v2 - 128
+                        v9 = v9 * 2097152
+                        v8 = v8 + v9
+                        v9 = v19 - 128
+                        v9 = v9 * 16384
+                        v2 = v8 + v9
+                        v26 = 23
+                        v19 = 128
+                        v12 = v7
+                        _pc = 122
+                    elseif _pc == 564 then
+                        v9 = v12 - 128
+                        v9 = v9 * 16384
+                        v23 = v8 + v9
+                        v12 = R[92] + 153751695
+                        v26 = 10
+                        v11 = v7
+                        _pc = 1183
+                    elseif _pc == 574 then
+                        if v26 <= 15 then
+                            _pc = 776
+                        else
+                            _pc = 779
+                        end
+                    elseif _pc == 579 then
+                        v26 = 13
+                        _pc = 256
+                    elseif _pc == 618 then
+                        if v26 <= 10 then
+                            _pc = 1183
+                        else
+                            _pc = 296
+                        end
+                    elseif _pc == 659 then
+                        v26 = v7
+                        if v7 then
+                            _pc = 1
+                        else
+                            _pc = 684
+                        end
+                    elseif _pc == 669 then
+                        v11 = v11 + 1
+                        v26 = 21
+                        _pc = 122
+                    elseif _pc == 678 then
+                        v5 = v5 + 1
+                        v7 = type(v23)
+                        v7 = v7 ~= 2086999687
+                        v26 = 34
+                        if v7 then
+                            _pc = 1
+                        else
+                            _pc = 659
+                        end
+                    elseif _pc == 684 then
+                        v26 = 18
+                        _pc = 574
+                    elseif _pc == 697 then
+                        if v26 <= 5 then
+                            _pc = 287
+                        else
+                            _pc = 337
+                        end
+                    elseif _pc == 712 then
+                        if v26 then
+                            _pc = 1
+                        else
+                            _pc = 721
+                        end
+                    elseif _pc == 713 then
+                        v26 = v12 < 128
+                        if v26 then
+                            _pc = 717
+                        else
+                            _pc = 712
+                        end
+                    elseif _pc == 717 then
+                        v26 = 33
+                        _pc = 1
+                    elseif _pc == 721 then
+                        v26 = 12
+                        _pc = 256
+                    elseif _pc == 736 then
+                        v26 = v7
+                        if v7 then
+                            _pc = 1
+                        else
+                            _pc = 746
+                        end
+                    elseif _pc == 738 then
+                        v7 = buffer.readu8(v4, v11)
+                        v2 = v7
+                        v26 = v7 < 128
+                        if v26 then
+                            _pc = 766
+                        else
+                            _pc = 762
+                        end
+                    elseif _pc == 746 then
+                        v26 = 23
+                        _pc = 122
+                    elseif _pc == 751 then
+                        v7 = buffer.readu8(v4, v5 + 2)
+                        v12 = v7
+                        v7 = not (not v25)
+                        v26 = 7
+                        if v25 then
+                            _pc = 1
+                        else
+                            _pc = 736
+                        end
+                    elseif _pc == 762 then
+                        if v26 then
+                            _pc = 1
+                        else
+                            _pc = 763
+                        end
+                    elseif _pc == 763 then
+                        v26 = 26
+                        _pc = 122
+                    elseif _pc == 766 then
+                        v26 = 4
+                        _pc = 1
+                    elseif _pc == 776 then
+                        if v26 <= 14 then
+                            _pc = 738
+                        else
+                            _pc = 751
+                        end
+                    elseif _pc == 779 then
+                        if v26 <= 16 then
+                            _pc = 782
+                        else
+                            _pc = 818
+                        end
+                    elseif _pc == 782 then
+                        v7 = v23 - 128
+                        v8 = v12 - 128
+                        v8 = v8 * 128
+                        v7 = v7 + v8
+                        v23 = v7 + (v2 * 16384)
+                        v11 = v11 + 3
+                        v26 = 18
+                        _pc = 574
+                    elseif _pc == 797 then
+                        v11 = (v11 - 128) + (v23 * 128)
+                        v5 = v5 + 2
+                        v26 = 34
+                        _pc = 275
+                    elseif _pc == 818 then
+                        if v26 <= 17 then
+                            _pc = 797
+                        else
+                            _pc = 830
+                        end
+                    elseif _pc == 830 then
+                        return 377979065
+                    elseif _pc == 853 then
+                        v7 = buffer.readu8(v4, v5 + 1)
+                        v23 = v7
+                        v26 = v7 < 128
+                        if v26 then
+                            _pc = 987
+                        else
+                            _pc = 977
+                        end
+                    elseif _pc == 861 then
+                        if v26 <= 37 then
+                            _pc = 873
+                        else
+                            _pc = 938
+                        end
+                    elseif _pc == 864 then
+                        if v26 <= 35 then
+                            _pc = 993
+                        else
+                            _pc = 967
+                        end
+                    elseif _pc == 866 then
+                        v2 = (v2 - 128) + (v19 * 128)
+                        v11 = v11 + 2
+                        v26 = 21
+                        _pc = 122
+                    elseif _pc == 873 then
+                        break
+                    elseif _pc == 938 then
+                        v8 = buffer.create(v12)
+                        buffer.copy(v8, 0, v4, v11, v12)
+                        v25[v5] = v8
+                        v13 = (nil)[101]
+                        v7 = v13(v25, v23, 131)
+                        R[123] = bit32.bxor(v3, 48870556)
+                        break
+                    elseif _pc == 953 then
+                        v26 = 15
+                        _pc = 574
+                    elseif _pc == 958 then
+                        v7 = buffer.readu8(v4, v5)
+                        _pc = 1020
+                    elseif _pc == 967 then
+                        if v26 <= 36 then
+                            _pc = 853
+                        else
+                            _pc = 861
+                        end
+                    elseif _pc == 977 then
+                        if v26 then
+                            _pc = 1
+                        else
+                            _pc = 953
+                        end
+                    elseif _pc == 987 then
+                        v26 = 17
+                        _pc = 1
+                    elseif _pc == 993 then
+                        if v26 <= 34 then
+                            _pc = 958
+                        else
+                            _pc = 866
+                        end
+                    elseif _pc == 1016 then
+                        if v26 <= 1 then
+                            _pc = 1030
+                        else
+                            _pc = 283
+                        end
+                    elseif _pc == 1020 then
+                        v1062 = v27(table.unpack(v47))
+                        break
+                    elseif _pc == 1030 then
+                        if v26 <= 0 then
+                            _pc = 325
+                        else
+                            _pc = 314
+                        end
+                    elseif _pc == 1032 then
+                        v17 = v17[4]
+                        v26 = 27
+                        _pc = 122
+                    elseif _pc == 1037 then
+                        v10 = buffer.readu8
+                        _pc = 1176
+                    elseif _pc == 1044 then
+                        if v26 <= 26 then
+                            _pc = 1137
+                        else
+                            _pc = 1101
+                        end
+                    elseif _pc == 1073 then
+                        if v26 <= 24 then
+                            _pc = 1037
+                        else
+                            _pc = 1114
+                        end
+                    elseif _pc == 1079 then
+                        v9 = buffer.readu8(v4, v11)
+                        v12 = v9
+                        v26 = v9 < 128
+                        if v26 then
+                            _pc = 1107
+                        else
+                            _pc = 1093
+                        end
+                    elseif _pc == 1085 then
+                        v26 = 8
+                        v5 = 5
+                        _pc = 303
+                    elseif _pc == 1093 then
+                        v5 = 5
+                        if v26 then
+                            _pc = 1
+                        else
+                            _pc = 1085
+                        end
+                    elseif _pc == 1095 then
+                        v11 = v11 + 1
+                        v26 = 19
+                        _pc = 122
+                    elseif _pc == 1101 then
+                        if v26 <= 27 then
+                            _pc = 1079
+                        else
+                            _pc = 1095
+                        end
+                    elseif _pc == 1107 then
+                        v26 = 30
+                        _pc = 1093
+                    elseif _pc == 1114 then
+                        v7 = buffer.readu8(v4, v11 + 3)
+                        v8 = v23 - 128
+                        v9 = v12 - 128
+                        v9 = v9 * 2097152
+                        v8 = v8 + v9
+                        v9 = v2 - 128
+                        v3 = v3 + 497890940
+                        v9 = v9 * 16384
+                        v12 = v8 + v9
+                        v2 = v7 % 128
+                        v26 = 1
+                        v19 = 128
+                        v23 = v7
+                        _pc = 314
+                    elseif _pc == 1137 then
+                        v7 = buffer.readu8(v4, v11 + 1)
+                        v19 = v7
+                        v26 = v7 < 128
+                        if v26 then
+                            _pc = 1148
+                        else
+                            _pc = 1144
+                        end
+                    elseif _pc == 1144 then
+                        if v26 then
+                            _pc = 1
+                        else
+                            _pc = 1145
+                        end
+                    elseif _pc == 1145 then
+                        v26 = 29
+                        _pc = 275
+                    elseif _pc == 1148 then
+                        v26 = 35
+                        _pc = 1
+                    elseif _pc == 1150 then
+                        if v26 <= 25 then
+                            _pc = 1073
+                        else
+                            _pc = 1044
+                        end
+                    elseif _pc == 1168 then
+                        v19[-1185252380] = v47
+                        v1159[174789693] = v284237163
+                        _pc = 38
+                    elseif _pc == 1172 then
+                        v116[v262] = v21
+                        _pc = 1176
+                    elseif _pc == 1176 then
+                        v7 = v10(v4, v5)
+                        if v7 < 128 then
+                            _pc = 1172
+                        else
+                            _pc = 1168
+                        end
+                    elseif _pc == 1183 then
+                        if v26 <= 9 then
+                            _pc = 148
+                        else
+                            _pc = 166
+                        end
+                    elseif _pc == 1186 then
+                        return v4
+                    else
+                        break
+                    end
+                end
             end
-        elseif _pc == 597 then
-            _pc = 590
-        elseif _pc == 598 then
-            _pc = 21
-        elseif _pc == 600 then
-            _pc = 598
-        elseif _pc == 602 then
-            _pc = 21
-        elseif _pc == 604 then
-            if (R[11] <= 6) then
-                _pc = 605
+            R[50] = game
+            R[51] = "RunService"
+            R[49] = game:GetService("RunService")
+            R[7] = R[49]
+            R[88] = R[49]:IsClient()
+            if R[88] then
+                _pc = 1634
             else
-                _pc = 545
+                _pc = 1638
             end
-        elseif _pc == 605 then
-            _pc = 592
-        elseif _pc == 606 then
-            R[17] = upval_1
-            R[582] = 17761173
-            R[583] = nil
-            if R[21] then
-                _pc = 594
+        elseif _pc == 690 then
+            _pc = 3307
+        elseif _pc == 693 then
+            R[105](R[58], 18191881)
+            R[88] = 219
+            _pc = 353
+        elseif _pc == 705 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 60
+            _pc = 7111
+        elseif _pc == 711 then
+            R[106](R[55], 8)
+            R[7] = 3347926219
+            R[88] = game.GameId ~= 994732206
+            if R[88] then
+                _pc = 3051
             else
-                _pc = 587
+                _pc = 4243
             end
-        elseif _pc == 609 then
-            R[2] = upval_1
-            R[2](nil, nil)
-            upval_3 = nil
-            R[2] = upval_4
-            R[2]()
-            _pc = 614
-        elseif _pc == 614 then
-            R[11] = 6
-            if (R[11] <= 13) then
-                _pc = 616
-            else
-                _pc = 399
-            end
-        elseif _pc == 616 then
-            _pc = 581
-        elseif _pc == 617 then
-            R[551] = 106348238
-            R[552] = nil
-            if (R[11] <= 21) then
-                _pc = 619
-            else
-                _pc = 577
-            end
-        elseif _pc == 619 then
-            _pc = 550
-        elseif _pc == 620 then
-            R[2] = (R[7] + 0)
-            R[17](R[2], 2078559582)
-            R[2] = string.sub
-            R[14] = 2
-            R[15] = 2
-            R[12] = R[2]
-            R[13] = R[23]
-            R[12] = R[12](R[13], R[14], R[15])
-            _pc = 626
-        elseif _pc == 626 then
-            R[0] = 231435071
-            R[1] = nil
-            _pc = 6
-        elseif _pc == 629 then
-            _pc = 747
-        elseif _pc == 631 then
-            R[2](R[3], 2078559582)
-            R[2] = upval_2
-            R[2](R[18], -1551059674)
-            R[2] = (R[17] + 1)
-            R[3] = (R[7] - 1)
-            R[6] = nil
-            R[6] = (R[6] + 450086891)
-            _pc = 640
-        elseif _pc == 640 then
-            R[6] = (R[6] ~= 276879601)
-            if R[6] then
-                _pc = 692
-            else
-                _pc = 680
-            end
-        elseif _pc == 642 then
-            _pc = 652
-        elseif _pc == 644 then
-            if (R[11] <= 19) then
-                _pc = 645
-            else
-                _pc = 656
-            end
-        elseif _pc == 645 then
-            _pc = 695
-        elseif _pc == 648 then
-            R[5] = (not R[7])
-            R[11] = 23
-            if (R[11] <= 13) then
-                _pc = 651
-            else
-                _pc = 399
-            end
-        elseif _pc == 651 then
-            _pc = 699
-        elseif _pc == 652 then
-            if (R[11] <= 6) then
-                _pc = 653
-            else
-                _pc = 545
-            end
-        elseif _pc == 653 then
-            _pc = 697
-        elseif _pc == 656 then
-            R[11] = 15
-            R[2] = 0
-            R[5] = R[4]
-            _pc = 659
-        elseif _pc == 659 then
-            R[4] = R[2]
-            R[684] = 253403469
-            R[685] = nil
-            if (R[11] <= 13) then
-                _pc = 662
-            else
-                _pc = 399
-            end
-        elseif _pc == 662 then
-            _pc = 667
-        elseif _pc == 663 then
-            _pc = 21
-        elseif _pc == 665 then
-            if (R[11] <= 17) then
-                _pc = 666
-            else
-                _pc = 648
-            end
-        elseif _pc == 666 then
-            _pc = 675
-        elseif _pc == 667 then
-            _pc = 689
-        elseif _pc == 675 then
-            _pc = 715
-        elseif _pc == 677 then
-            R[11] = 1
-            if (R[11] <= 13) then
-                _pc = 679
-            else
-                _pc = 399
-            end
-        elseif _pc == 679 then
-            _pc = 642
-        elseif _pc == 680 then
-            R[709] = 50682978
-            R[710] = nil
-            _pc = 710
-        elseif _pc == 683 then
-            _pc = 21
-        elseif _pc == 685 then
-            _pc = 687
-        elseif _pc == 687 then
-            _pc = 21
-        elseif _pc == 689 then
-            R[686] = 493748775
-            R[687] = nil
-            if (R[11] <= 6) then
-                _pc = 691
-            else
-                _pc = 545
-            end
-        elseif _pc == 691 then
-            _pc = 685
-        elseif _pc == 692 then
-            R[709] = 50682979
-            R[710] = nil
-            _pc = 710
-        elseif _pc == 695 then
-            _pc = 703
-        elseif _pc == 697 then
-            _pc = 663
-        elseif _pc == 699 then
-            _pc = 722
-        elseif _pc == 701 then
-            _pc = 683
-        elseif _pc == 703 then
-            R[2] = upval_1
-            R[3] = (R[4] + 0)
-            R[2](R[3], 2078559582)
-            R[2] = upval_1
-            R[3] = (R[5] + 0)
-            _pc = 631
-        elseif _pc == 710 then
-            R[96] = (R[124] + R[31])
-            if (31 < R[125]) then
-                _pc = 712
-            else
-                _pc = 19
-            end
-        elseif _pc == 712 then
-            R[32] = R[76]
-            R[16]()
-            _pc = 714
-        elseif _pc == 714 then
-            _pc = 259
-        elseif _pc == 715 then
-            R[2] = upval_1
-            R[2](nil, nil)
-            upval_3 = nil
-            R[2] = upval_4
-            R[2]()
-            _pc = 720
-        elseif _pc == 720 then
-            _pc = 677
-        elseif _pc == 722 then
-            if (R[11] <= 6) then
-                _pc = 723
-            else
-                _pc = 545
-            end
-        elseif _pc == 723 then
-            _pc = 701
-        elseif _pc == 735 then
-            _pc = 543
+        elseif _pc == 724 then
+            R[8] = utf8.nfdnormalize("\236\159\182\234\176\172\235\181\130\235\189\165\237\155\162\237\153\134\236\186\136\236\178\168\235\148\183")
+            R[7] = R[8]
+            R[8] = R[8].byte
+            R[8] = { R[8](R[7], 1, -1) }
+            break
         elseif _pc == 737 then
-            _pc = 799
+            if R[88] <= 239 then
+                _pc = 4368
+            else
+                _pc = 2892
+            end
         elseif _pc == 739 then
-            _pc = 745
-        elseif _pc == 741 then
-            _pc = 232
-        elseif _pc == 743 then
-            _pc = 130
-        elseif _pc == 745 then
-            _pc = 21
-        elseif _pc == 747 then
-            R[400] = 120225395
-            R[401] = nil
-            if (R[11] <= 0) then
-                _pc = 749
+            R[52](R[58][R[4]], 397389165, "Clone")
+            R[71] = R[71](332846741)
+            R[42] = R[71]:NextInteger(123, 996)
+            break
+        elseif _pc == 753 then
+            R[52](R[7], R[8], R[9])
+            R[52](buffer.writei8, 397389165, "writei8")
+            R[52](buffer.writeu8, 397389165, "writeu8")
+            R[52](buffer.writei16, 397389165, "writei16")
+            _pc = 790
+        elseif _pc == 790 then
+            R[52](buffer.writeu16, 397389165, "writeu16")
+            R[52](buffer.writei32, 397389165, -1388408984)
+            R[7] = buffer.writeu32
+            R[52](buffer.writeu32, 397389165, 196402606)
+            R[4923](42167445, 1152204431)
+            upval_829 = 735378894
+            R[0]()
+            R[52](R[7], 397389165, "writei16")
+            _pc = 790
+        elseif _pc == 801 then
+            R[1] = bit32.bxor(R[1], nil)
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[1] = bit32.bxor(R[1], 133)
+            R[88] = 76
+            _pc = 9060
+        elseif _pc == 806 then
+            if R[88] <= 159 then
+                _pc = 4317
             else
-                _pc = 407
+                _pc = 129
             end
-        elseif _pc == 749 then
-            _pc = 838
-        elseif _pc == 750 then
-            _pc = 122
-        elseif _pc == 752 then
-            _pc = 260
-        elseif _pc == 754 then
-            _pc = 25
-        elseif _pc == 756 then
-            _pc = 21
-        elseif _pc == 757 then
-            if (R[11] <= 6) then
-                _pc = 758
+        elseif _pc == 813 then
+            R[88] = 196
+            _pc = 353
+        elseif _pc == 835 then
+            if R[88] <= 183 then
+                _pc = 724
             else
-                _pc = 545
+                _pc = 3925
             end
-        elseif _pc == 758 then
-            _pc = 739
-        elseif _pc == 759 then
-            _pc = 791
-        elseif _pc == 761 then
-            if (R[11] <= 6) then
-                _pc = 762
+        elseif _pc == 837 then
+            R[105](R[87], 18191881)
+            R[88] = 280
+            R[104] = R[55]
+            _pc = 353
+        elseif _pc == 842 then
+            if R[88] <= 153 then
+                _pc = 3053
             else
-                _pc = 545
+                _pc = 4493
             end
-        elseif _pc == 762 then
-            _pc = 807
-        elseif _pc == 763 then
-            R[11] = 12
-            R[4] = R[8]
-            _pc = 765
-        elseif _pc == 765 then
-            if (R[11] <= 13) then
-                _pc = 766
+        elseif _pc == 852 then
+            R[88] = 98
+            _pc = 9053
+        elseif _pc == 859 then
+            R[88] = 18
+            R[4] = 84
+            _pc = 7111
+        elseif _pc == 874 then
+            if R[88] <= 271 then
+                _pc = 4385
             else
-                _pc = 399
+                _pc = 3983
             end
-        elseif _pc == 766 then
-            _pc = 809
-        elseif _pc == 768 then
-            R[3] = (R[17] * 10)
-            R[2] = string.byte
-            R[12] = R[2]
-            R[13] = R[23]
-            R[14] = R[7]
-            R[15] = R[7]
-            R[12] = R[12](R[13], R[14], R[15])
-            _pc = 773
-        elseif _pc == 773 then
-            R[2] = (R[3] + R[12])
-            R[17] = (R[2] - 48)
-            R[11] = 25
-            if (R[11] <= 13) then
-                _pc = 777
+        elseif _pc == 889 then
+            R[88] = 63
+            R[4] = R[6]
+            _pc = 7111
+        elseif _pc == 901 then
+            R[7] = 2724619832
+            _pc = 70
+        elseif _pc == 913 then
+            R[40] = R[40][5]
+            R[88] = 66
+            _pc = 7111
+        elseif _pc == 925 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 106
+            _pc = 8520
+        elseif _pc == 945 then
+            if R[88] <= 185 then
+                _pc = 9763
             else
-                _pc = 399
+                _pc = 1589
             end
-        elseif _pc == 777 then
-            _pc = 780
-        elseif _pc == 778 then
-            _pc = 21
-        elseif _pc == 780 then
-            _pc = 761
-        elseif _pc == 782 then
-            R[11] = 7
-            R[18] = R[8]
-            _pc = 784
-        elseif _pc == 784 then
-            if (R[11] <= 13) then
-                _pc = 785
+        elseif _pc == 949 then
+            R[88] = 199
+            R[4] = 118
+            _pc = 353
+        elseif _pc == 954 then
+            R[106](R[55], 8)
+            R[6] = (nil).b
+            R[6] = not R[6]
+            R[6] = R[109][R[6]]
+            if R[6] then
+                _pc = 1510
             else
-                _pc = 399
+                _pc = 3642
             end
-        elseif _pc == 785 then
-            _pc = 797
-        elseif _pc == 786 then
-            if (R[11] <= 6) then
-                _pc = 787
-            else
-                _pc = 545
-            end
-        elseif _pc == 787 then
-            _pc = 778
-        elseif _pc == 789 then
-            _pc = 21
-        elseif _pc == 791 then
-            _pc = 21
-        elseif _pc == 793 then
-            R[8] = R[2]
-            R[9] = R[23]
-            R[8] = R[8](R[9], R[10])
-            _pc = 795
-        elseif _pc == 795 then
-            R[5] = upval_1
+        elseif _pc == 961 then
+            R[88] = R[4]
             if R[4] then
-                _pc = 782
+                _pc = 4843
             else
-                _pc = 763
+                _pc = 4216
             end
-        elseif _pc == 797 then
-            _pc = 786
-        elseif _pc == 799 then
-            R[2] = upval_1
-            R[2](R[17], 2078559582)
-            R[2] = upval_1
-            R[2](R[7], 2078559582)
-            R[2] = string.match
-            R[10] = -1395276041
-            _pc = 793
-        elseif _pc == 807 then
-            _pc = 789
-        elseif _pc == 809 then
-            R[790] = 435889659
-            R[791] = nil
-            if (R[11] <= 6) then
-                _pc = 811
+        elseif _pc == 1022 then
+            R[9] = (nil).m
+            R[6], R[7] = pcall(R[9])
+            R[71] = R[6]
+            R[4] = R[7]
+            R[9] = (nil).d
+            R[6], R[7] = pcall(R[9])
+            R[69] = R[7]
+            R[9] = pcall
+            R[10] = (nil).u
+            R[7], R[8] = pcall(R[10])
+            R[87] = R[7]
+            R[65] = R[8]
+            if R[71] then
+                _pc = 1039
             else
-                _pc = 545
+                _pc = 1051
             end
-        elseif _pc == 811 then
-            _pc = 759
-        elseif _pc == 812 then
-            R[277] = 367495011
-            R[278] = nil
-            if (R[11] <= 11) then
-                _pc = 814
+        elseif _pc == 1039 then
+            R[88] = 32
+            _pc = 7111
+        elseif _pc == 1051 then
+            R[88] = 32
+            R[71] = R[6]
+            _pc = 7111
+        elseif _pc == 1057 then
+            if R[88] <= 272 then
+                _pc = 2600
+            else
+                _pc = 4337
+            end
+        elseif _pc == 1059 then
+            if (nil)() then
+                R[9] = nil
+            end
+            if R[88] <= 71 then
+                _pc = 7111
+            else
+                _pc = 4871
+            end
+        elseif _pc == 1067 then
+            R[105](R[63], 18191881)
+            R[88] = 7
+            R[104] = R[69]
+            R[63] = R[69]
+            _pc = 7111
+        elseif _pc == 1080 then
+            R[9] = rawget
+            R[8] = "__index"
+            R[7] = R[69]
+            R[6] = rawget(R[69], "__index")
+            R[88] = 190
+            R[69] = R[6]
+            _pc = 353
+        elseif _pc == 1111 then
+            if R[88] <= 177 then
+                _pc = 1320
+            else
+                _pc = 1308
+            end
+        elseif _pc == 1145 then
+            R[67] = coroutine.create(R[77])
+            coroutine.resume(R[67], 0)
+            R[8] = coroutine.status(R[67])
+            R[7] = "suspended"
+            R[6] = R[54]("suspended", R[8])
+            R[88] = R[6]
+            if R[6] then
+                _pc = 1381
+            else
+                _pc = 1246
+            end
+        elseif _pc == 1180 then
+            R[88] = 109
+            R[63] = 228
+            _pc = 8559
+        elseif _pc == 1184 then
+            break
+        elseif _pc == 1195 then
+            if R[88] <= 174 then
+                _pc = 1080
+            else
+                _pc = 1180
+            end
+        elseif _pc == 1219 then
+            R[88] = 108
+            _pc = 8559
+        elseif _pc == 1235 then
+            if R[88] <= 172 then
+                _pc = 1288
+            else
+                _pc = 1145
+            end
+        elseif _pc == 1240 then
+            if R[88] <= 179 then
+                _pc = 1313
+            else
+                _pc = 1184
+            end
+        elseif _pc == 1244 then
+            if R[88] <= 175 then
+                _pc = 1362
+            else
+                _pc = 1111
+            end
+        elseif _pc == 1246 then
+            if R[88] then
+                _pc = 4843
+            else
+                _pc = 1219
+            end
+        elseif _pc == 1247 then
+            break
+        elseif _pc == 1270 then
+            R[106](R[69], 4)
+            R[45] = R[87]:NextNumber()
+            break
+        elseif _pc == 1288 then
+            break
+        elseif _pc == 1308 then
+            if R[88] <= 178 then
+                _pc = 1247
+            else
+                _pc = 1240
+            end
+        elseif _pc == 1313 then
+            break
+        elseif _pc == 1320 then
+            if R[88] <= 176 then
+                _pc = 1067
+            else
+                _pc = 1270
+            end
+        elseif _pc == 1362 then
+            if R[88] <= 173 then
+                _pc = 1235
+            else
+                _pc = 1195
+            end
+        elseif _pc == 1381 then
+            _pc = 6591
+        elseif _pc == 1411 then
+            if R[88] <= 279 then
+                _pc = 837
+            else
+                _pc = 1526
+            end
+        elseif _pc == 1421 then
+            R[105](R[69], 18191881)
+            R[88] = 60
+            _pc = 7111
+        elseif _pc == 1434 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 170
+            _pc = 353
+        elseif _pc == 1446 then
+            if R[88] <= 284 then
+                _pc = 1466
+            else
+                _pc = 1434
+            end
+        elseif _pc == 1466 then
+            R[87][2665336154] = R[69]
+            R[87][3982782158] = R[69]
+            R[87][2914040392] = R[71]
+            R[87][3626251726] = R[69]
+            R[87][983771856] = R[71]
+            R[87][1992822588] = R[71]
+            R[87][2451368650] = R[71]
+            R[87][3911210258] = R[69]
+            R[87][3542363851] = R[69]
+            R[87][3726918512] = R[69]
+            R[87][741398998] = R[71]
+            R[4] = getfenv()
+            R[65] = {}
+            R[79] = {}
+            R[38] = 1
+            R[37] = 0
+            R[36] = 3
+            R[39] = R[0]
+            R[88] = 286
+            R[69] = 0
+            R[40] = {}
+            _pc = 353
+        elseif _pc == 1490 then
+            if R[88] <= 146 then
+                _pc = 1550
+            else
+                _pc = 4276
+            end
+        elseif _pc == 1492 then
+            if R[88] <= 248 then
+                _pc = 310
+            else
+                _pc = 1941
+            end
+        elseif _pc == 1494 then
+            R[10] = bit32.bor(nil, R[76])
+            R[57] = bit32.bxor(bit32.bnot(nil), R[10])
+            R[9] = nil
+            R[7] = nil
+            R[8] = nil
+            R[88] = 234
+            R[76] = nil
+            _pc = 353
+        elseif _pc == 1502 then
+            R[105](R[4], 18191881)
+            R[88] = 30
+            _pc = 7111
+        elseif _pc == 1510 then
+            R[88] = 147
+            R[55] = 128
+            _pc = 353
+        elseif _pc == 1518 then
+            return R[53]
+        elseif _pc == 1526 then
+            R[7] = R[4]
+            R[8] = R[69]
+            R[6] = R[54](R[4], R[69])
+            if R[6] then
+                _pc = 859
+            else
+                _pc = 852
+            end
+        elseif _pc == 1531 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 107
+            _pc = 8520
+        elseif _pc == 1539 then
+            if R[88] <= 189 then
+                _pc = 3939
+            else
+                _pc = 3089
+            end
+        elseif _pc == 1541 then
+            R[87][R[65]] = R[4]
+            R[87][791386267] = R[69]
+            R[87][3136265349] = R[69]
+            R[87][1674005545] = R[69]
+            R[87][662861002] = R[71]
+            R[87][2549100088] = R[71]
+            R[87][3429878659] = R[71]
+            R[87][777216372] = R[71]
+            R[87][1814338330] = R[71]
+            R[87][374733718] = R[69]
+            R[87][3266910230] = R[71]
+            R[87][869993001] = R[69]
+            R[87][1700162999] = R[71]
+            R[87][2126314892] = R[71]
+            R[87][26637526] = R[4]
+            R[87][3371519040] = R[69]
+            R[88] = 284
+            _pc = 353
+        elseif _pc == 1550 then
+            if R[88] <= 145 then
+                _pc = 4123
             else
                 _pc = 294
             end
-        elseif _pc == 814 then
-            _pc = 120
-        elseif _pc == 815 then
-            _pc = 17
-        elseif _pc == 817 then
-            R[11] = 8
-            R[4] = R[9]
-            R[5] = R[9]
-            R[18] = R[35]
-            R[34] = R[25]
-            if (R[11] <= 13) then
-                _pc = 823
-            else
-                _pc = 129
+        elseif _pc == 1552 then
+            R[67][R[68]] = R[124]
+            R[67].isvararg = true
+            R[67].linedefined = -1
+            R[52] = function()
+                local v2, v3, v4, v5, v6, v9, v10, v11, v12, v13, v14, v15, v17, v19, v20, v21
+                local v22, v23, v24, v25, v27, v34, v69, v123, v1475
+                local _pc = 199
+                while _pc do
+                    if _pc == 1 then
+                        v6 = 8
+                        _pc = 214
+                    elseif _pc == 6 then
+                        v6 = 12
+                        _pc = 639
+                    elseif _pc == 9 then
+                        v2 = false
+                        v1475(277441227, -1542644113)
+                        v34()
+                        _pc = 505
+                    elseif _pc == 20 then
+                        if v11 then
+                            _pc = 1
+                        else
+                            _pc = 176
+                        end
+                    elseif _pc == 27 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        v2 = R[108]
+                        R[108]()
+                        v6 = 3
+                        _pc = 714
+                    elseif _pc == 39 then
+                        if v6 then
+                            _pc = 77
+                        else
+                            _pc = 706
+                        end
+                    elseif _pc == 40 then
+                        v9 = nil
+                        if v6 <= 6 then
+                            _pc = 392
+                        else
+                            _pc = 214
+                        end
+                    elseif _pc == 46 then
+                        v2 = R[54](v9, v24)
+                        v6 = v2
+                        if v2 then
+                            _pc = 436
+                        else
+                            _pc = 500
+                        end
+                    elseif _pc == 61 then
+                        R[106](1867039170, 1430681520)
+                        v2 = nil
+                        v123 = nil
+                        _pc = 111
+                    elseif _pc == 77 then
+                        if v6 <= 13 then
+                            _pc = 465
+                        else
+                            _pc = 384
+                        end
+                    elseif _pc == 79 then
+                        if v6 <= 17 then
+                            _pc = 351
+                        else
+                            _pc = 400
+                        end
+                    elseif _pc == 87 then
+                        if v6 then
+                            _pc = 77
+                        else
+                            _pc = 676
+                        end
+                    elseif _pc == 88 then
+                        if v6 <= 24 then
+                            _pc = 744
+                        else
+                            _pc = 461
+                        end
+                    elseif _pc == 98 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v69 = 298319658
+                        _pc = 46
+                    elseif _pc == 109 then
+                        if v6 <= 15 then
+                            _pc = 687
+                        else
+                            _pc = 669
+                        end
+                    elseif _pc == 111 then
+                        if v6 <= 25 then
+                            _pc = 27
+                        else
+                            _pc = 755
+                        end
+                    elseif _pc == 123 then
+                        v6 = 4
+                        _pc = 714
+                    elseif _pc == 125 then
+                        v2 = R[54](-2013199741, v12)
+                        v6 = v2
+                        if v2 then
+                            _pc = 40
+                        else
+                            _pc = 178
+                        end
+                    elseif _pc == 134 then
+                        if v6 <= 18 then
+                            _pc = 79
+                        else
+                            _pc = 457
+                        end
+                    elseif _pc == 139 then
+                        if v6 <= 5 then
+                            _pc = 125
+                        else
+                            _pc = 680
+                        end
+                    elseif _pc == 141 then
+                        if v6 <= 1 then
+                            _pc = 718
+                        else
+                            _pc = 735
+                        end
+                    elseif _pc == 143 then
+                        _pc = 400
+                    elseif _pc == 146 then
+                        return v27
+                    elseif _pc == 153 then
+                        if v6 <= 23 then
+                            _pc = 98
+                        else
+                            _pc = 61
+                        end
+                    elseif _pc == 166 then
+                        if v6 <= 27 then
+                            _pc = 543
+                        else
+                            _pc = 727
+                        end
+                    elseif _pc == 168 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 125
+                    elseif _pc == 176 then
+                        v6 = v11
+                        if v11 then
+                            _pc = 77
+                        else
+                            _pc = 442
+                        end
+                    elseif _pc == 178 then
+                        if v6 then
+                            _pc = 77
+                        else
+                            _pc = 211
+                        end
+                    elseif _pc == 199 then
+                        _pc = 755
+                    elseif _pc == 211 then
+                        _pc = 98
+                    elseif _pc == 214 then
+                        if v6 <= 9 then
+                            _pc = 636
+                        else
+                            _pc = 256
+                        end
+                    elseif _pc == 218 then
+                        v25 = -394556848
+                        _pc = 669
+                    elseif _pc == 231 then
+                        _pc = 543
+                    elseif _pc == 239 then
+                        v4 = type(v9)
+                        v2 = R[54](2086999687, v4)
+                        v6 = v2
+                        if v2 then
+                            _pc = 248
+                        else
+                            _pc = 250
+                        end
+                    elseif _pc == 248 then
+                        v6 = 7
+                        _pc = 214
+                    elseif _pc == 250 then
+                        if v6 then
+                            _pc = 77
+                        else
+                            _pc = 231
+                        end
+                    elseif _pc == 253 then
+                        if v6 <= 12 then
+                            _pc = 342
+                        else
+                            _pc = 318
+                        end
+                    elseif _pc == 256 then
+                        if v6 <= 11 then
+                            _pc = 259
+                        else
+                            _pc = 253
+                        end
+                    elseif _pc == 258 then
+                        if v6 then
+                            _pc = 77
+                        else
+                            _pc = 282
+                        end
+                    elseif _pc == 259 then
+                        if v6 <= 10 then
+                            _pc = 303
+                        else
+                            _pc = 274
+                        end
+                    elseif _pc == 274 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 680
+                    elseif _pc == 282 then
+                        _pc = 763
+                    elseif _pc == 291 then
+                        _pc = 735
+                    elseif _pc == 303 then
+                        v4 = R[97](v9)
+                        v2 = R[54](643240073, v4)
+                        v6 = v2
+                        if v2 then
+                            _pc = 291
+                        else
+                            _pc = 258
+                        end
+                    elseif _pc == 312 then
+                        _pc = 168
+                    elseif _pc == 317 then
+                        if v6 then
+                            _pc = 77
+                        else
+                            _pc = 312
+                        end
+                    elseif _pc == 318 then
+                        v2 = R[54]
+                        v20 = R[54](0, v22)
+                        v6 = v20
+                        if v20 then
+                            _pc = 325
+                        else
+                            _pc = 317
+                        end
+                    elseif _pc == 325 then
+                        _pc = 125
+                    elseif _pc == 329 then
+                        _pc = 392
+                    elseif _pc == 342 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 669
+                    elseif _pc == 351 then
+                        v2 = R[96]
+                        v6 = R[96]
+                        if R[96] then
+                            _pc = 424
+                        else
+                            _pc = 39
+                        end
+                    elseif _pc == 354 then
+                        v69[44] = v2
+                        if v5 < 8 then
+                            _pc = 356
+                        else
+                            _pc = 329
+                        end
+                    elseif _pc == 356 then
+                        v24 = 2523226152
+                        v34 = v123 * 121
+                        if v6 <= 13 then
+                            _pc = 362
+                        else
+                            _pc = 384
+                        end
+                    elseif _pc == 362 then
+                        if v6 <= 6 then
+                            _pc = 392
+                        else
+                            _pc = 214
+                        end
+                    elseif _pc == 384 then
+                        if v6 <= 20 then
+                            _pc = 511
+                        else
+                            _pc = 88
+                        end
+                    elseif _pc == 386 then
+                        if v6 <= 14 then
+                            _pc = 9
+                        else
+                            _pc = 109
+                        end
+                    elseif _pc == 392 then
+                        if v6 <= 2 then
+                            _pc = 463
+                        else
+                            _pc = 420
+                        end
+                    elseif _pc == 400 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v6 = 13
+                        _pc = 214
+                    elseif _pc == 420 then
+                        if v6 <= 4 then
+                            _pc = 714
+                        else
+                            _pc = 139
+                        end
+                    elseif _pc == 424 then
+                        _pc = 718
+                    elseif _pc == 436 then
+                        _pc = 438
+                    elseif _pc == 438 then
+                        _pc = 727
+                    elseif _pc == 442 then
+                        _pc = 351
+                    elseif _pc == 457 then
+                        if v6 <= 19 then
+                            _pc = 146
+                        else
+                            _pc = 46
+                        end
+                    elseif _pc == 461 then
+                        if v6 <= 26 then
+                            _pc = 111
+                        else
+                            _pc = 166
+                        end
+                    elseif _pc == 463 then
+                        if v6 <= 0 then
+                            _pc = 20
+                        else
+                            _pc = 141
+                        end
+                    elseif _pc == 465 then
+                        if v6 <= 6 then
+                            _pc = 392
+                        else
+                            _pc = 214
+                        end
+                    elseif _pc == 492 then
+                        v6 = 13
+                        _pc = 214
+                    elseif _pc == 496 then
+                        _pc = 735
+                    elseif _pc == 500 then
+                        if v6 then
+                            _pc = 77
+                        else
+                            _pc = 438
+                        end
+                    elseif _pc == 505 then
+                        v6 = v2
+                        if v2 then
+                            _pc = 492
+                        else
+                            _pc = 662
+                        end
+                    elseif _pc == 509 then
+                        _pc = 680
+                    elseif _pc == 511 then
+                        if v6 <= 16 then
+                            _pc = 386
+                        else
+                            _pc = 134
+                        end
+                    elseif _pc == 543 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v6 = 7
+                        _pc = 214
+                    elseif _pc == 554 then
+                        v2 = R[78]
+                        v3 = v10 + 290898989
+                        v3 = v3 ~= 65482704
+                        if v3 then
+                            _pc = 568
+                        else
+                            _pc = 598
+                        end
+                    elseif _pc == 558 then
+                        _pc = 27
+                    elseif _pc == 561 then
+                        if v6 then
+                            _pc = 77
+                        else
+                            _pc = 588
+                        end
+                    elseif _pc == 568 then
+                        v19, v20, v21, v22, v23, v24 = v2(v9, -911602764)
+                        v25 = v20
+                        v17 = v21
+                        v12 = v23
+                        v2 = R[54](1620654683, v19)
+                        v6 = v2
+                        if v2 then
+                            _pc = 632
+                        else
+                            _pc = 561
+                        end
+                    elseif _pc == 571 then
+                        v2 = pcall
+                        v13, v14 = pcall(setfenv, v9, R[110])
+                        v17 = v14
+                        v6 = R[109][not v13]
+                        if v6 then
+                            _pc = 6
+                        else
+                            _pc = 639
+                        end
+                    elseif _pc == 586 then
+                        v6 = 3
+                        _pc = 714
+                    elseif _pc == 588 then
+                        _pc = 687
+                    elseif _pc == 595 then
+                        if v6 then
+                            _pc = 77
+                        else
+                            _pc = 558
+                        end
+                    elseif _pc == 598 then
+                        _pc = 505
+                    elseif _pc == 611 then
+                        if v6 <= 8 then
+                            _pc = 621
+                        else
+                            _pc = 554
+                        end
+                    elseif _pc == 621 then
+                        v2 = R[54]
+                        v15 = R[54](v11, v17)
+                        v6 = v15
+                        if v15 then
+                            _pc = 586
+                        else
+                            _pc = 595
+                        end
+                    elseif _pc == 632 then
+                        _pc = 9
+                    elseif _pc == 636 then
+                        if v6 <= 7 then
+                            _pc = 571
+                        else
+                            _pc = 611
+                        end
+                    elseif _pc == 639 then
+                        v25 = -394556848
+                        if v6 then
+                            _pc = 77
+                        else
+                            _pc = 218
+                        end
+                    elseif _pc == 662 then
+                        if v6 then
+                            _pc = 77
+                        else
+                            _pc = 143
+                        end
+                    elseif _pc == 666 then
+                        v6 = 11
+                        _pc = 214
+                    elseif _pc == 669 then
+                        v2 = R[54]
+                        v15 = R[54](v25, v17)
+                        v6 = v15
+                        if v15 then
+                            _pc = 761
+                        else
+                            _pc = 87
+                        end
+                    elseif _pc == 676 then
+                        v6 = 24
+                        _pc = 61
+                    elseif _pc == 680 then
+                        v6 = 10
+                        _pc = 214
+                    elseif _pc == 687 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 9
+                    elseif _pc == 704 then
+                        if v6 <= 21 then
+                            _pc = 168
+                        else
+                            _pc = 763
+                        end
+                    elseif _pc == 706 then
+                        _pc = 735
+                    elseif _pc == 709 then
+                        if v6 then
+                            _pc = 77
+                        else
+                            _pc = 666
+                        end
+                    elseif _pc == 714 then
+                        if v6 <= 3 then
+                            _pc = 354
+                        else
+                            _pc = 239
+                        end
+                    elseif _pc == 718 then
+                        v4 = R[98](v9)
+                        v2 = R[54](-2013199741, v4)
+                        v6 = v2
+                        if v2 then
+                            _pc = 509
+                        else
+                            _pc = 709
+                        end
+                    elseif _pc == 727 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        v2 = R[108]
+                        R[108]()
+                        _pc = 20
+                    elseif _pc == 735 then
+                        v27 = bit32.bxor(v10, 319350395)
+                        _pc = 146
+                    elseif _pc == 744 then
+                        if v6 <= 22 then
+                            _pc = 704
+                        else
+                            _pc = 153
+                        end
+                    elseif _pc == 755 then
+                        v6 = R[109][not v9]
+                        if v6 then
+                            _pc = 123
+                        else
+                            _pc = 758
+                        end
+                    elseif _pc == 758 then
+                        if v6 then
+                            _pc = 77
+                        else
+                            _pc = 496
+                        end
+                    elseif _pc == 761 then
+                        v6 = 9
+                        _pc = 214
+                    elseif _pc == 763 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 735
+                    else
+                        break
+                    end
+                end
             end
-        elseif _pc == 823 then
-            _pc = 743
-        elseif _pc == 824 then
-            R[15] = (R[17] + 1)
-            R[12] = R[2]
-            R[13] = R[23]
-            R[12] = R[12](R[13], R[14], R[15])
-            _pc = 827
-        elseif _pc == 827 then
-            R[18] = R[12]
-            R[11] = 19
-            if (R[11] <= 13) then
-                _pc = 830
-            else
-                _pc = 399
-            end
-        elseif _pc == 830 then
-            _pc = 251
-        elseif _pc == 831 then
-            if (R[11] <= 13) then
-                _pc = 832
-            else
-                _pc = 399
-            end
-        elseif _pc == 832 then
-            _pc = 134
-        elseif _pc == 836 then
-            _pc = 620
-        elseif _pc == 838 then
-            _pc = 525
-        elseif _pc == 840 then
-            _pc = 256
-        elseif _pc == 842 then
-            if (R[11] <= 6) then
-                _pc = 843
-            else
-                _pc = 545
-            end
-        elseif _pc == 843 then
-            _pc = 750
-        else
-            break
-        end
-    end
-end
-
-local _proto_3 = function()
-    local v0, v2, v3, v5, v7, v66, v67, v69, v71, v72, v82, v83
-    local _pc = 19
-    while _pc do
-        if _pc == 1 then
-            _pc = 13
-        elseif _pc == 3 then
-            _pc = 4
-        elseif _pc == 4 then
-            _pc = 85
-        elseif _pc == 5 then
-            _pc = 30
-        elseif _pc == 6 then
-            if (v3 <= 0) then
-                _pc = 7
-            else
-                _pc = 5
-            end
-        elseif _pc == 7 then
-            _pc = 3
-        elseif _pc == 9 then
-            v5 = upval_1
-            v7 = upval_4
-            v3 = (v7 == 189365799)
-            if v3 then
-                _pc = 42
-            else
-                _pc = 58
-            end
-        elseif _pc == 13 then
-            if (v83 ~= 0) then
-                _pc = 4
-            else
-                _pc = 14
-            end
-        elseif _pc == 14 then
-            v0(v69, table.unpack(v0))
-            _pc = 15
-        elseif _pc == 15 then
-            if (v3 <= 0) then
-                _pc = 16
-            else
-                _pc = 41
-            end
-        elseif _pc == 16 then
-            _pc = 38
-        elseif _pc == 17 then
-            _pc = 85
-        elseif _pc == 19 then
-            v3 = 2
-            if (v3 <= 1) then
-                _pc = 21
-            else
-                _pc = 29
-            end
-        elseif _pc == 21 then
-            _pc = 1
-        elseif _pc == 29 then
-            _pc = 48
-        elseif _pc == 30 then
-            return
-        elseif _pc == 32 then
-            _pc = 72
-        elseif _pc == 36 then
-            _pc = 15
-        elseif _pc == 38 then
-            _pc = 17
-        elseif _pc == 41 then
-            _pc = 30
-        elseif _pc == 42 then
-            v3 = 3
-            if v3 then
-                _pc = 55
-            else
-                _pc = 74
-            end
-        elseif _pc == 44 then
-            _pc = 70
-        elseif _pc == 46 then
-            _pc = 9
-        elseif _pc == 48 then
-            if (v3 <= 2) then
-                _pc = 49
-            else
-                _pc = 59
-            end
-        elseif _pc == 49 then
-            _pc = 46
-        elseif _pc == 50 then
-            v71 = 2
-            v72 = nil
-            v82 = 1
-            v83 = nil
-            if (v3 <= 0) then
-                _pc = 53
-            else
-                _pc = 83
-            end
-        elseif _pc == 53 then
-            _pc = 32
-        elseif _pc == 55 then
-            v66 = 5
-            v67 = nil
-            if (v3 <= 1) then
-                _pc = 57
-            else
-                _pc = 48
-            end
-        elseif _pc == 57 then
-            _pc = 44
-        elseif _pc == 58 then
-            if v3 then
-                _pc = 55
-            else
-                _pc = 74
-            end
-        elseif _pc == 59 then
-            v7 = upval_4
-            v7 = bit32.bxor(v7, 117455322)
-            upval_4 = v7
-            v3 = 0
-            v2 = 6
-            v3 = nil
-            if (v3 <= 1) then
-                _pc = 65
-            else
-                _pc = 48
-            end
-        elseif _pc == 65 then
-            _pc = 6
-        elseif _pc == 67 then
-            _pc = 85
-        elseif _pc == 69 then
-            _pc = 30
-        elseif _pc == 70 then
-            if (v3 <= 0) then
-                _pc = 71
-            else
-                _pc = 69
-            end
-        elseif _pc == 71 then
-            _pc = 67
-        elseif _pc == 72 then
-            _pc = 85
-        elseif _pc == 74 then
-            v3 = 0
-            if (v3 <= 1) then
-                _pc = 76
-            else
-                _pc = 48
-            end
-        elseif _pc == 76 then
-            _pc = 81
-        elseif _pc == 81 then
-            _pc = 50
-        elseif _pc == 83 then
-            _pc = 30
-        elseif _pc == 85 then
-            v5(1867039170, 1430681520)
-            upval_2 = nil
-            v7 = upval_3
-            v7()
-            _pc = 89
-        elseif _pc == 89 then
-            v3 = 1
-            if (v3 <= 1) then
-                _pc = 91
-            else
-                _pc = 48
-            end
-        elseif _pc == 91 then
-            _pc = 36
-        else
-            break
-        end
-    end
-end
-
-local _proto_4 = function()
-    local v1, v3, v9, v10
-    local _pc = 12
-    while _pc do
-        if _pc == 1 then
-            v9 = upval_2
-            upval_1.Parent = v9
-            v3 = 1
-            if (v3 <= 0) then
-                _pc = 5
-            else
-                _pc = 10
-            end
-        elseif _pc == 5 then
-            _pc = 7
-        elseif _pc == 7 then
-            _pc = 1
-        elseif _pc == 9 then
-            _pc = 1
-        elseif _pc == 10 then
-            _pc = 27
-        elseif _pc == 11 then
-            _pc = 27
-        elseif _pc == 12 then
-            v3 = 0
-            if (not (nil == 51)) then
-                v155419947 = (v10 == 0)
-            end
-            if (not (nil == 51)) then
-                v138504453 = (v1 == 10)
-            end
-            if (not (nil == 51)) then
-                v433842979 = (v1 == 26)
-            end
-            if (v3 <= 0) then
-                _pc = 17
-            else
-                _pc = 11
-            end
-        elseif _pc == 17 then
-            _pc = 28
-        elseif _pc == 27 then
-            return
-        elseif _pc == 28 then
-            _pc = 9
-        else
-            break
-        end
-    end
-end
-
-local _proto_5 = function()
-    local v1, v2, v4, v6, v9, v10, v39, v40, v48, v49, v60, v61
-    local _pc = 20
-    while _pc do
-        if _pc == 1 then
-            _pc = 76
-        elseif _pc == 2 then
-            _pc = 4
-        elseif _pc == 4 then
-            upval_2 = v4
-            v6 = upval_3
-            v6()
-            v2 = 3
-            if (v2 <= 1) then
-                _pc = 9
-            else
-                _pc = 96
-            end
-        elseif _pc == 9 then
-            _pc = 23
-        elseif _pc == 10 then
-            _pc = 77
-        elseif _pc == 12 then
-            _pc = 10
-        elseif _pc == 14 then
-            if (v2 <= 0) then
-                _pc = 15
-            else
-                _pc = 19
-            end
-        elseif _pc == 15 then
-            _pc = 25
-        elseif _pc == 16 then
-            if (v2 <= 0) then
-                _pc = 17
-            else
-                _pc = 69
-            end
-        elseif _pc == 17 then
-            _pc = 36
-        elseif _pc == 18 then
-            _pc = 96
-        elseif _pc == 19 then
-            _pc = 69
-        elseif _pc == 20 then
-            v2 = 0
-            if (v2 <= 1) then
-                _pc = 22
-            else
-                _pc = 18
-            end
-        elseif _pc == 22 then
-            _pc = 38
-        elseif _pc == 23 then
-            _pc = 16
-        elseif _pc == 25 then
-            _pc = 86
-        elseif _pc == 36 then
-            _pc = 92
-        elseif _pc == 38 then
-            _pc = 14
-        elseif _pc == 40 then
-            v4 = 339587350
-            v60 = 8
-            v61 = nil
-            v48 = 12
-            v49 = nil
-            if v2 then
-                _pc = 65
-            else
-                _pc = 51
-            end
-        elseif _pc == 44 then
-            v2 = (v6 == 317955568)
-            if v2 then
-                _pc = 46
-            else
-                _pc = 40
-            end
-        elseif _pc == 46 then
-            v2 = 1
-            _pc = 40
-        elseif _pc == 49 then
-            _pc = 77
-        elseif _pc == 51 then
-            v2 = 2
-            v4 = 339587350
-            if (v2 <= 1) then
-                _pc = 54
-            else
-                _pc = 96
-            end
-        elseif _pc == 54 then
-            _pc = 59
-        elseif _pc == 55 then
-            _pc = 49
-        elseif _pc == 57 then
-            if (v2 <= 0) then
-                _pc = 58
-            else
-                _pc = 69
-            end
-        elseif _pc == 58 then
-            _pc = 55
-        elseif _pc == 59 then
+            R[52](getmetatable, 397389165, "getmetatable")
+            R[52](setmetatable, 397389165, "setmetatable")
+            R[7] = tonumber
+            R[8] = 397389165
+            R[9] = "tonumber"
             _pc = 57
-        elseif _pc == 61 then
-            _pc = 77
-        elseif _pc == 63 then
-            _pc = 67
-        elseif _pc == 65 then
-            if (v2 <= 1) then
-                _pc = 66
-            else
-                _pc = 96
-            end
-        elseif _pc == 66 then
-            _pc = 63
-        elseif _pc == 67 then
-            if (v2 <= 0) then
-                _pc = 68
-            else
-                _pc = 69
-            end
-        elseif _pc == 68 then
-            _pc = 61
-        elseif _pc == 69 then
-            v6 = upval_4
-            v6 = bit32.bxor(v6, -1331066133)
-            upval_4 = v6
-            v2 = 2
-            if (v2 <= 1) then
-                _pc = 74
-            else
-                _pc = 96
-            end
-        elseif _pc == 74 then
-            _pc = 94
-        elseif _pc == 76 then
-            return
-        elseif _pc == 77 then
-            v6 = a
-            v6()
-            v6 = upval_1
-            v6(1867039170, 1430681520)
-            v6 = upval_4
-            v6 = bit32.bxor(v6, 351123233)
-            v39 = 29
-            v40 = nil
-            _pc = 44
-        elseif _pc == 86 then
-            if (not (nil == 51)) then
-                v357629367 = (v1 == 90)
-            end
-            _pc = 91
-        elseif _pc == 88 then
-            v9 = 2
-            v10 = nil
-            if (v2 <= 0) then
-                _pc = 90
-            else
-                _pc = 69
-            end
-        elseif _pc == 90 then
-            _pc = 12
-        elseif _pc == 91 then
-            _pc = 77
-        elseif _pc == 92 then
-            _pc = 77
-        elseif _pc == 94 then
-            _pc = 88
-        elseif _pc == 96 then
-            if (v2 <= 2) then
-                _pc = 97
-            else
-                _pc = 1
-            end
-        elseif _pc == 97 then
-            _pc = 2
-        else
-            break
-        end
-    end
-end
-
-local _proto_6 = function()
-    local v0, v2, v4, v5, v47, v48, v88, v89
-    local _pc = 55
-    while _pc do
-        if _pc == 1 then
-            if v2 then
-                _pc = 87
-            else
-                _pc = 31
-            end
-        elseif _pc == 2 then
-            if (v0 ~= 46) then
-                _pc = 1
-            else
-                _pc = 3
-            end
-        elseif _pc == 3 then
-            if (v2 <= 1) then
-                _pc = 4
-            else
-                _pc = 43
-            end
-        elseif _pc == 4 then
-            _pc = 58
-        elseif _pc == 5 then
-            v2 = 3
-            v47 = 7
-            v48 = nil
-            if (v2 <= 1) then
-                _pc = 8
-            else
-                _pc = 43
-            end
-        elseif _pc == 8 then
-            _pc = 64
-        elseif _pc == 9 then
-            v5 = upval_4
-            v5(1867039170, 1430681520)
-            v5 = upval_7
-            v5 = bit32.bxor(v5, 442843218)
-            v2 = (v5 == 60588061)
-            _pc = 1
-        elseif _pc == 16 then
-            _pc = 70
-        elseif _pc == 19 then
-            if (v2 <= 0) then
-                _pc = 20
-            else
-                _pc = 42
-            end
-        elseif _pc == 20 then
-            _pc = 16
-        elseif _pc == 21 then
-            v5 = upval_7
-            v5 = bit32.bxor(v5, 440116237)
-            upval_7 = v5
-            v2 = 3
-            if (v2 <= 1) then
-                _pc = 26
-            else
-                _pc = 43
-            end
-        elseif _pc == 26 then
-            _pc = 98
-        elseif _pc == 31 then
-            if v2 then
-                _pc = 3
-            else
-                _pc = 5
-            end
-        elseif _pc == 32 then
-            if (v4 ~= 73) then
-                _pc = 1
-            else
-                _pc = 33
-            end
-        elseif _pc == 33 then
-            upval_5 = -199364865
-            v5 = upval_6
-            v5()
-            v2 = 1
-            v88 = 7
-            v89 = nil
-            if (v2 <= 1) then
-                _pc = 39
-            else
-                _pc = 43
-            end
-        elseif _pc == 39 then
-            _pc = 85
-        elseif _pc == 40 then
-            _pc = 21
-        elseif _pc == 42 then
-            _pc = 2
-        elseif _pc == 43 then
-            if (v2 <= 2) then
-                _pc = 44
-            else
-                _pc = 33
-            end
-        elseif _pc == 44 then
-            _pc = 66
-        elseif _pc == 48 then
-            if (v2 <= 0) then
-                _pc = 49
-            else
-                _pc = 50
-            end
-        elseif _pc == 49 then
-            _pc = 53
-        elseif _pc == 50 then
-            _pc = 2
-        elseif _pc == 51 then
-            _pc = 21
-        elseif _pc == 53 then
-            _pc = 51
-        elseif _pc == 55 then
-            v2 = 2
-            if (v2 <= 1) then
-                _pc = 57
-            else
-                _pc = 84
-            end
-        elseif _pc == 57 then
-            _pc = 68
-        elseif _pc == 58 then
-            _pc = 96
-        elseif _pc == 63 then
-            _pc = 2
-        elseif _pc == 64 then
-            _pc = 48
-        elseif _pc == 66 then
-            _pc = 76
-        elseif _pc == 68 then
-            v4 = 26
-            _pc = 32
-        elseif _pc == 70 then
-            _pc = 21
-        elseif _pc == 76 then
-            v5 = coroutine.running
-            v5 = v5()
-            upval_1 = v5
-            v5 = upval_2
-            v5(-334166473)
-            upval_3 = -2013199741
-            _pc = 9
-        elseif _pc == 84 then
-            _pc = 43
-        elseif _pc == 85 then
-            _pc = 89
-        elseif _pc == 87 then
-            v2 = 0
-            if v2 then
-                _pc = 3
-            else
-                _pc = 5
-            end
-        elseif _pc == 89 then
-            if (v2 <= 0) then
-                _pc = 90
-            else
-                _pc = 95
-            end
-        elseif _pc == 90 then
-            _pc = 93
-        elseif _pc == 91 then
-            _pc = 21
-        elseif _pc == 93 then
-            _pc = 91
-        elseif _pc == 95 then
-            _pc = 2
-        elseif _pc == 96 then
-            if (v2 <= 0) then
-                _pc = 97
-            else
-                _pc = 63
-            end
-        elseif _pc == 97 then
-            _pc = 40
-        elseif _pc == 98 then
-            _pc = 19
-        else
-            break
-        end
-    end
-end
-
-local _proto_7 = function()
-    local v21, v25, v104, v123, v293
-    local _pc = 118
-    while _pc do
-        if _pc == 118 then
-            v25 = nil
-            if not ((v123 ~= v104)) then _pc = 121 else break end
-        elseif _pc == 121 then
-            v293 = function() end
-            break
-        else
-            break
-        end
-    end
-end
-
-local _proto_8 = function()
-    local v0, v1, v2, v3, v5, v6, v8, v10, v14, v23, v24, v90, v91
-    local _pc = 49
-    while _pc do
-        if _pc == 1 then
-            _pc = 57
-        elseif _pc == 3 then
-            v23 = 4
-            v24 = nil
-            if (v5 <= 1) then
-                _pc = 5
-            else
-                _pc = 40
-            end
-        elseif _pc == 5 then
-            _pc = 15
-        elseif _pc == 6 then
-            v5 = 0
-            if (v5 <= 1) then
-                _pc = 8
-            else
-                _pc = 40
-            end
-        elseif _pc == 8 then
-            _pc = 21
-        elseif _pc == 9 then
-            if (v5 <= 0) then
-                _pc = 10
-            else
-                _pc = 11
-            end
-        elseif _pc == 10 then
-            _pc = 19
-        elseif _pc == 11 then
-            _pc = 56
-        elseif _pc == 12 then
-            v10 = bit32.bxor(v3, 484999293)
-            v5 = (v10 ~= 503125620)
-            if v5 then
-                _pc = 17
-            else
-                _pc = 23
-            end
-        elseif _pc == 15 then
-            _pc = 24
-        elseif _pc == 17 then
-            v5 = 2
-            if v5 then
-                _pc = 3
-            else
-                _pc = 6
-            end
-        elseif _pc == 19 then
-            _pc = 1
-        elseif _pc == 21 then
-            _pc = 9
-        elseif _pc == 23 then
-            if v5 then
-                _pc = 3
-            else
-                _pc = 6
-            end
-        elseif _pc == 24 then
-            if (v5 <= 0) then
-                _pc = 25
-            else
-                _pc = 27
-            end
-        elseif _pc == 25 then
-            _pc = 57
-        elseif _pc == 27 then
-            _pc = 56
-        elseif _pc == 28 then
-            v10 = upval_1
-            v10 = (v10 + 1)
-            upval_1 = v10
-            v6 = upval_2
-            v8 = upval_1
-            v0 = 27
-            v1 = nil
-            _pc = 12
-        elseif _pc == 36 then
-            _pc = 66
-        elseif _pc == 38 then
-            _pc = 92
-        elseif _pc == 40 then
-            if (v5 <= 2) then
-                _pc = 41
-            else
-                _pc = 28
-            end
-        elseif _pc == 41 then
-            _pc = 36
-        elseif _pc == 42 then
-            v90 = 3
-            v91 = nil
-            if (v5 <= 0) then
-                _pc = 44
-            else
-                _pc = 91
-            end
-        elseif _pc == 44 then
-            _pc = 38
-        elseif _pc == 45 then
-            _pc = 81
-        elseif _pc == 47 then
-            _pc = 54
-        elseif _pc == 49 then
-            v5 = 3
-            v6 = v14
-            if (v5 <= 1) then
-                _pc = 52
-            else
-                _pc = 63
-            end
-        elseif _pc == 52 then
-            _pc = 64
-        elseif _pc == 53 then
-            _pc = 57
-        elseif _pc == 54 then
-            _pc = 53
-        elseif _pc == 55 then
-            _pc = 56
-        elseif _pc == 56 then
-            return
-        elseif _pc == 57 then
-            v10 = (v2 % 256)
-            v6[v8] = v10
-            v5 = 1
-            if (v5 <= 1) then
-                _pc = 61
-            else
-                _pc = 40
-            end
-        elseif _pc == 61 then
-            _pc = 94
-        elseif _pc == 63 then
-            _pc = 40
-        elseif _pc == 64 then
-            _pc = 85
-        elseif _pc == 66 then
-            v3 = bit32.bxor(v3, -1856859332)
-            v5 = 0
-            if (v5 <= 1) then
-                _pc = 69
-            else
-                _pc = 40
-            end
-        elseif _pc == 69 then
-            _pc = 89
-        elseif _pc == 80 then
-            _pc = 56
-        elseif _pc == 81 then
-            _pc = 57
-        elseif _pc == 83 then
-            if (v5 <= 0) then
-                _pc = 84
-            else
-                _pc = 80
-            end
-        elseif _pc == 84 then
-            _pc = 45
-        elseif _pc == 85 then
-            if (not (nil == 51)) then
-                v57248896 = (v2 == 52)
-            end
-            if (not (nil == 51)) then
-                v215136649 = (v1 == 54)
-            end
-            if (v5 <= 0) then
-                _pc = 88
-            else
-                _pc = 55
-            end
-        elseif _pc == 88 then
-            _pc = 47
-        elseif _pc == 89 then
-            _pc = 83
-        elseif _pc == 91 then
-            _pc = 56
-        elseif _pc == 92 then
-            _pc = 57
-        elseif _pc == 94 then
-            _pc = 42
-        else
-            break
-        end
-    end
-end
-
-local _proto_9 = function()
-    local v2, v4, v6, v8, v10, v11, v12, v13, v14, v15, v16, v17, v18, v37, v38, v64
-    local v65
-    local _pc = 113
-    while _pc do
-        if _pc == 1 then
-            if (v2 <= 0) then
-                _pc = 2
-            else
-                _pc = 120
-            end
-        elseif _pc == 2 then
-            _pc = 103
-        elseif _pc == 9 then
-            if (v2 <= 0) then
-                _pc = 10
-            else
-                _pc = 14
-            end
-        elseif _pc == 10 then
-            _pc = 12
-        elseif _pc == 11 then
-            _pc = 15
-        elseif _pc == 12 then
-            _pc = 11
-        elseif _pc == 14 then
-            _pc = 120
-        elseif _pc == 15 then
-            v4 = (v10 % 256)
-            v6 = (v10 - v4)
-            v10 = (v6 / 256)
-            v6 = upval_1
-            v6 = (v6 + 1)
-            upval_1 = v6
-            v8 = upval_1
-            upval_2[v8] = v4
-            v2 = 4
-            if (v2 <= 1) then
-                _pc = 25
-            else
-                _pc = 33
-            end
-        elseif _pc == 25 then
-            _pc = 132
-        elseif _pc == 31 then
-            _pc = 1
-        elseif _pc == 33 then
-            v37 = 65
-            v38 = nil
-            if (v2 <= 2) then
-                _pc = 35
-            else
-                _pc = 80
-            end
-        elseif _pc == 35 then
-            _pc = 118
-        elseif _pc == 36 then
-            if (not (nil == 51)) then
-                v307822060 = (v6 == 8)
-            end
-            _pc = 9
-        elseif _pc == 42 then
-            _pc = 92
-        elseif _pc == 44 then
-            return
-        elseif _pc == 56 then
-            _pc = 65
-        elseif _pc == 65 then
-            if (v2 <= 0) then
-                _pc = 66
-            else
-                _pc = 120
-            end
-        elseif _pc == 66 then
-            _pc = 68
-        elseif _pc == 68 then
-            _pc = 15
-        elseif _pc == 70 then
-            _pc = 44
-        elseif _pc == 71 then
-            v4 = v16[2]
-            v6 = v16[3]
-            v8 = v16[5]
-            v4 = (v4 + v6)
-            v6 = (v6 <= 0)
-            break
-        elseif _pc == 80 then
-            if (v2 <= 3) then
-                _pc = 81
-            else
-                _pc = 71
-            end
-        elseif _pc == 81 then
-            _pc = 42
-        elseif _pc == 92 then
-            v16 = v16[4]
-            v2 = 2
-            v64 = 5
-            v65 = nil
-            if (v2 <= 1) then
-                _pc = 96
-            else
-                _pc = 33
-            end
-        elseif _pc == 96 then
-            _pc = 56
-        elseif _pc == 103 then
-            _pc = 129
-        elseif _pc == 105 then
-            _pc = 110
-        elseif _pc == 107 then
-            v16 = v12
-            if (v2 <= 1) then
-                _pc = 109
-            else
-                _pc = 33
-            end
-        elseif _pc == 109 then
-            _pc = 31
-        elseif _pc == 110 then
-            _pc = 15
-        elseif _pc == 113 then
-            v2 = 1
-            if (v2 <= 1) then
-                _pc = 116
-            else
-                _pc = 117
-            end
-        elseif _pc == 116 then
-            _pc = 137
-        elseif _pc == 117 then
-            _pc = 33
-        elseif _pc == 118 then
-            _pc = 70
-        elseif _pc == 120 then
-            v15 = 739072201
-            v14 = (1 - v15)
-            v17 = (v11 + 0)
-            v12 = {}
-            v13 = v18
-            v2 = 4
-            _pc = 107
-        elseif _pc == 129 then
-            _pc = 15
-        elseif _pc == 132 then
-            _pc = 139
-        elseif _pc == 137 then
-            _pc = 36
-        elseif _pc == 139 then
-            if (v2 <= 0) then
-                _pc = 140
-            else
-                _pc = 120
-            end
-        elseif _pc == 140 then
-            _pc = 105
-        else
-            break
-        end
-    end
-end
-
-local _proto_10 = function()
-    local v1, v2, v3, v5, v14, v46
-    local _pc = 17
-    while _pc do
-        if _pc == 1 then
-            return v1
-        elseif _pc == 6 then
-            _pc = 8
-        elseif _pc == 8 then
-            v2 = upval_10
-            v2 = bit32.bxor(v2, -956878807)
-            upval_10 = v2
-            if (not (nil == 51)) then
-                v416957649 = (v2 == 12)
-            end
-            if v1 then
-                _pc = 13
-            else
-                _pc = 14
-            end
-        elseif _pc == 13 then
-            _pc = 1
-        elseif _pc == 14 then
-            _pc = 35
-        elseif _pc == 15 then
-            return v1
-        elseif _pc == 17 then
-            v1 = v14[7]
-            v2 = upval_10
-            v2 = (v2 + 251933305)
-            if (not (nil == 51)) then
-                v137 = (v46 == 45)
-            end
-            if (v2 ~= 218096147) then
-                _pc = 24
-            else
-                _pc = 23
-            end
-        elseif _pc == 23 then
-            _pc = 6
-        elseif _pc == 24 then
-            if (not (nil == 51)) then
-                v467969843 = (v3 == 30)
-            end
-            _pc = 32
-        elseif _pc == 31 then
-            _pc = 35
-        elseif _pc == 32 then
-            if v1 then
-                _pc = 33
-            else
-                _pc = 31
-            end
-        elseif _pc == 33 then
-            _pc = 1
-        elseif _pc == 35 then
-            v2 = v14[6]
-            v1 = {}
-            v5 = function() end
-            v1[1791718557] = v5
-            v14[7] = v1
-            _pc = 15
-        else
-            break
-        end
-    end
-end
-
-local _proto_11 = function()
-    local v4, v6, v8, v121677646
-    local _pc = 17
-    while _pc do
-        if _pc == 1 then
-            _pc = 10
-        elseif _pc == 3 then
-            v6 = (v6 + 252678501)
-            v6 = (v6 % 268435456)
-            upval_2 = v6
-            v4 = 1
-            if (v4 <= 0) then
-                _pc = 8
-            else
-                _pc = 9
-            end
-        elseif _pc == 8 then
-            _pc = 1
-        elseif _pc == 9 then
-            _pc = 20
-        elseif _pc == 10 then
-            _pc = 27
-        elseif _pc == 17 then
-            v4 = 0
-            if (v4 <= 0) then
-                _pc = 19
-            else
-                _pc = 22
-            end
-        elseif _pc == 19 then
-            _pc = 23
-        elseif _pc == 20 then
-            return
-        elseif _pc == 22 then
-            _pc = 20
-        elseif _pc == 23 then
-            _pc = 26
-        elseif _pc == 26 then
-            _pc = 27
-        elseif _pc == 27 then
-            v8 = upval_1
-            v6 = (1 * v8)
-            v6 = (v6 + 189556788)
-            v6 = (v6 % 268435456)
-            upval_1 = v6
-            v8 = upval_2
-            v6 = (214193 * v8)
-            if (not (nil ~= 45)) then
-                return v121677646
-            end
-            _pc = 3
-        else
-            break
-        end
-    end
-end
-
-local _proto_12 = function()
-    local v0, v2, v3, v5, v7, v9, v11, v12, v13, v17, v18, v134, v184983163, v282302814, v434390931, v440015325
-    local v525514513
-    local _pc = 11
-    while _pc do
-        if _pc == 4 then
-            _pc = 37
-        elseif _pc == 11 then
-            v5 = 6
-            if (not (nil == 51)) then
-                v226557289 = (v134 == 17)
-            end
-            if (v5 <= 3) then
-                _pc = 15
-            else
-                _pc = 86
-            end
-        elseif _pc == 15 then
-            _pc = 4
-        elseif _pc == 20 then
-            return 643240073
-        elseif _pc == 21 then
-            _pc = 20
-        elseif _pc == 22 then
-            _pc = 151
-        elseif _pc == 24 then
-            if (v5 <= 3) then
-                _pc = 25
-            else
-                _pc = 87
-            end
-        elseif _pc == 25 then
-            _pc = 39
-        elseif _pc == 26 then
-            _pc = 81
-        elseif _pc == 27 then
-            v9 = (not v2)
-            v5 = upval_2[v9]
-            if v5 then
-                _pc = 32
-            else
-                _pc = 47
-            end
-        elseif _pc == 30 then
-            if v5 then
-                _pc = 24
-            else
-                _pc = 103
-            end
-        elseif _pc == 31 then
-            _pc = 146
-        elseif _pc == 32 then
-            v5 = 1
-            if v5 then
-                _pc = 24
-            else
-                _pc = 136
-            end
-        elseif _pc == 34 then
-            if (not (nil ~= 45)) then
-                return v282302814
-            end
-            if (v5 <= 2) then
-                _pc = 36
-            else
-                _pc = 61
-            end
-        elseif _pc == 36 then
-            _pc = 134
-        elseif _pc == 37 then
-            if (v5 <= 1) then
-                _pc = 38
-            else
-                _pc = 140
-            end
-        elseif _pc == 38 then
-            _pc = 22
-        elseif _pc == 39 then
-            _pc = 90
-        elseif _pc == 41 then
-            _pc = 101
-        elseif _pc == 43 then
-            _pc = 82
-        elseif _pc == 45 then
-            if (v5 <= 0) then
-                _pc = 46
-            else
-                _pc = 113
-            end
-        elseif _pc == 46 then
-            _pc = 121
-        elseif _pc == 47 then
-            if v5 then
-                _pc = 24
-            else
-                _pc = 136
-            end
-        elseif _pc == 48 then
-            if v5 then
-                _pc = 24
-            else
-                _pc = 54
-            end
-        elseif _pc == 49 then
-            _pc = 63
-        elseif _pc == 51 then
-            v5 = (v2 == v13)
-            if (not (nil ~= 45)) then
-                return v184983163
-            end
-            if v5 then
-                _pc = 67
-            else
-                _pc = 78
-            end
-        elseif _pc == 54 then
-            v5 = 8
-            if (v5 <= 3) then
-                _pc = 56
-            else
-                _pc = 87
-            end
-        elseif _pc == 56 then
-            _pc = 49
-        elseif _pc == 57 then
-            _pc = 45
-        elseif _pc == 59 then
-            _pc = 57
-        elseif _pc == 61 then
-            v5 = (v3 == v11)
-            if v5 then
-                _pc = 79
-            else
-                _pc = 48
-            end
-        elseif _pc == 63 then
-            if (v5 <= 1) then
-                _pc = 64
-            else
-                _pc = 34
-            end
-        elseif _pc == 64 then
-            _pc = 59
-        elseif _pc == 65 then
-            _pc = 76
-        elseif _pc == 67 then
-            v5 = 0
-            if v5 then
-                _pc = 24
-            else
-                _pc = 73
-            end
-        elseif _pc == 69 then
-            _pc = 71
-        elseif _pc == 71 then
-            if (v5 <= 1) then
-                _pc = 72
-            else
-                _pc = 34
-            end
-        elseif _pc == 72 then
-            _pc = 65
-        elseif _pc == 73 then
-            v5 = 1
-            if (v5 <= 3) then
-                _pc = 75
-            else
-                _pc = 87
-            end
-        elseif _pc == 75 then
-            _pc = 69
-        elseif _pc == 76 then
-            _pc = 45
-        elseif _pc == 78 then
-            if v5 then
-                _pc = 24
-            else
-                _pc = 73
-            end
-        elseif _pc == 79 then
-            v5 = 4
-            if v5 then
-                _pc = 24
-            else
-                _pc = 54
-            end
-        elseif _pc == 81 then
-            upval_33 = v0
-            _pc = 82
-        elseif _pc == 82 then
-            _pc = 45
-        elseif _pc == 84 then
-            if (v5 <= 6) then
-                _pc = 85
-            else
-                _pc = 31
-            end
-        elseif _pc == 85 then
-            _pc = 95
-        elseif _pc == 86 then
-            _pc = 87
-        elseif _pc == 87 then
-            if (v5 <= 5) then
-                _pc = 88
-            else
-                _pc = 84
-            end
-        elseif _pc == 88 then
-            _pc = 41
-        elseif _pc == 89 then
-            _pc = 120
-        elseif _pc == 90 then
-            if (v5 <= 1) then
-                _pc = 91
-            else
-                _pc = 34
-            end
-        elseif _pc == 91 then
-            _pc = 45
-        elseif _pc == 93 then
-            _pc = 99
-        elseif _pc == 95 then
-            _pc = 27
-        elseif _pc == 97 then
-            _pc = 132
-        elseif _pc == 99 then
-            _pc = 45
-        elseif _pc == 101 then
-            if (v5 <= 4) then
-                _pc = 102
-            else
-                _pc = 89
-            end
-        elseif _pc == 102 then
-            _pc = 141
-        elseif _pc == 103 then
-            v5 = 3
-            if (v5 <= 3) then
-                _pc = 105
-            else
-                _pc = 87
-            end
-        elseif _pc == 105 then
-            _pc = 97
-        elseif _pc == 106 then
-            if (not (nil ~= 45)) then
-                return v440015325
-            end
-            if (v5 <= 1) then
-                _pc = 108
-            else
-                _pc = 34
-            end
-        elseif _pc == 108 then
-            _pc = 111
-        elseif _pc == 109 then
-            _pc = 45
-        elseif _pc == 111 then
-            _pc = 109
-        elseif _pc == 113 then
-            upval_1[v2] = -2013199741
-            v7 = upval_1[v3]
-            upval_1[v2] = v12
-            v5 = 7
-            v2 = v7
-            if (v5 <= 3) then
-                _pc = 119
-            else
-                _pc = 87
-            end
-        elseif _pc == 119 then
-            _pc = 149
-        elseif _pc == 120 then
-            return 643240073
-        elseif _pc == 121 then
-            _pc = 123
-        elseif _pc == 123 then
-            v9 = (not v3)
-            v5 = upval_2[v9]
-            if v5 then
-                _pc = 128
-            else
-                _pc = 30
-            end
-        elseif _pc == 126 then
-            return
-        elseif _pc == 128 then
-            v5 = 5
-            if v5 then
-                _pc = 24
-            else
-                _pc = 103
-            end
-        elseif _pc == 130 then
-            _pc = 106
-        elseif _pc == 132 then
-            if (v5 <= 1) then
-                _pc = 133
-            else
-                _pc = 34
-            end
-        elseif _pc == 133 then
-            _pc = 43
-        elseif _pc == 134 then
-            _pc = 51
-        elseif _pc == 136 then
-            v5 = 2
-            if (not (nil ~= 45)) then
-                return v525514513
-            end
-            if (v5 <= 3) then
-                _pc = 139
-            else
-                _pc = 87
-            end
-        elseif _pc == 139 then
-            _pc = 130
-        elseif _pc == 140 then
-            _pc = 34
-        elseif _pc == 141 then
-            _pc = 26
-        elseif _pc == 143 then
-            if (not (nil ~= 45)) then
-                return v434390931
-            end
-            if (v5 <= 1) then
-                _pc = 145
-            else
-                _pc = 34
-            end
-        elseif _pc == 145 then
-            _pc = 93
-        elseif _pc == 146 then
-            v17 = 4
-            v18 = nil
-            if (v5 <= 7) then
-                _pc = 148
-            else
-                _pc = 21
-            end
-        elseif _pc == 148 then
-            _pc = 126
-        elseif _pc == 149 then
-            _pc = 143
-        elseif _pc == 151 then
-            _pc = 45
-        else
-            break
-        end
-    end
-end
-
-local _proto_13 = function()
-    local R = {}
-    local _pc = 180
-    while _pc do
-        if _pc == 1 then
-            R[9] = R[35]
-            _pc = 2
-        elseif _pc == 2 then
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 500
-            end
-        elseif _pc == 3 then
-            break
-        elseif _pc == 4 then
-            if (R[9] <= 33) then
-                _pc = 5
-            else
-                _pc = 524
-            end
-        elseif _pc == 5 then
-            _pc = 757
-        elseif _pc == 6 then
-            if R[17] then
-                _pc = 947
-            else
-                _pc = 897
-            end
-        elseif _pc == 7 then
-            _pc = 527
-        elseif _pc == 9 then
-            R[9] = 19
-            if (R[9] <= 17) then
-                _pc = 11
-            else
-                _pc = 641
-            end
-        elseif _pc == 11 then
-            _pc = 571
-        elseif _pc == 12 then
-            if (R[9] <= 8) then
-                _pc = 13
-            else
-                _pc = 763
-            end
-        elseif _pc == 13 then
-            _pc = 320
-        elseif _pc == 14 then
-            _pc = 18
-        elseif _pc == 16 then
-            if (R[9] <= 8) then
-                _pc = 17
-            else
-                _pc = 763
-            end
-        elseif _pc == 17 then
-            _pc = 14
-        elseif _pc == 18 then
-            _pc = 169
-        elseif _pc == 20 then
-            R[69] = 527717471
-            R[70] = nil
-            _pc = 70
-        elseif _pc == 23 then
-            R[3] = upval_7
-            R[3] = (R[3] == 350857908)
-            if R[3] then
-                _pc = 64
-            else
-                _pc = 20
-            end
-        elseif _pc == 26 then
-            R[6] = upval_3
-            R[2] = R[6]
-            R[3] = R[35]
-            R[4] = R[10]
-            R[2] = R[2](R[3], R[4])
-            _pc = 30
-        elseif _pc == 30 then
-            R[9] = R[2]
-            _pc = 67
-        elseif _pc == 51 then
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 60
-            end
-        elseif _pc == 52 then
-            R[2] = upval_4
-            R[2](nil, nil)
-            upval_5 = nil
-            R[2] = upval_6
-            R[2]()
-            _pc = 57
-        elseif _pc == 57 then
-            R[2] = upval_7
-            _pc = 23
-        elseif _pc == 60 then
-            R[9] = 31
-            R[13] = 137226558
-            R[14] = nil
-            if (R[9] <= 17) then
-                _pc = 63
-            else
-                _pc = 641
-            end
-        elseif _pc == 63 then
-            _pc = 76
-        elseif _pc == 64 then
-            R[69] = 527717598
-            R[70] = nil
-            _pc = 70
-        elseif _pc == 67 then
-            if R[9] then
-                _pc = 74
-            else
-                _pc = 51
-            end
-        elseif _pc == 70 then
-            R[88] = nil
-            R[53] = _G[nil]
-            if (R[111] < 31) then
-                _pc = 73
-            else
-                _pc = 2
-            end
-        elseif _pc == 73 then
-            _pc = 3
-        elseif _pc == 74 then
-            R[9] = 30
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 60
-            end
-        elseif _pc == 76 then
-            _pc = 16
-        elseif _pc == 78 then
-            R[9] = 23
-            if R[9] then
-                _pc = 262
-            else
-                _pc = 816
-            end
-        elseif _pc == 80 then
-            R[772] = 10041640
-            R[773] = nil
-            R[199] = 451162315
-            R[200] = nil
-            if (R[9] <= 13) then
-                _pc = 83
-            else
-                _pc = 781
-            end
-        elseif _pc == 83 then
-            _pc = 795
-        elseif _pc == 84 then
-            _pc = 280
-        elseif _pc == 86 then
-            if (R[9] <= 8) then
-                _pc = 87
-            else
-                _pc = 763
-            end
-        elseif _pc == 87 then
-            _pc = 755
-        elseif _pc == 88 then
-            R[9] = 35
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 577
-            end
-        elseif _pc == 90 then
-            _pc = 122
-        elseif _pc == 92 then
-            R[2] = upval_4
-            R[2](nil, nil)
-            upval_5 = nil
-            R[2] = upval_6
-            R[2]()
-            _pc = 97
-        elseif _pc == 97 then
-            _pc = 9
-        elseif _pc == 99 then
-            R[102] = 523447271
-            R[103] = nil
-            R[104] = 446088327
-            R[105] = nil
-            R[106] = 533608942
-            R[107] = nil
-            if R[35] then
-                _pc = 105
-            else
-                _pc = 103
-            end
-        elseif _pc == 103 then
-            R[9] = R[35]
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 109
-            end
-        elseif _pc == 105 then
-            R[9] = 3
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 109
-            end
-        elseif _pc == 107 then
-            _pc = 113
-        elseif _pc == 109 then
-            R[9] = 24
-            R[112] = 282161430
-            R[113] = nil
-            if (R[9] <= 17) then
-                _pc = 112
-            else
-                _pc = 641
-            end
-        elseif _pc == 112 then
-            _pc = 107
-        elseif _pc == 113 then
-            R[115] = 335210977
-            R[116] = nil
-            if (R[9] <= 8) then
-                _pc = 115
-            else
-                _pc = 763
-            end
-        elseif _pc == 115 then
-            _pc = 118
-        elseif _pc == 116 then
-            _pc = 169
-        elseif _pc == 118 then
-            _pc = 116
-        elseif _pc == 120 then
-            _pc = 972
-        elseif _pc == 122 then
-            if (R[9] <= 8) then
-                _pc = 123
-            else
-                _pc = 763
-            end
-        elseif _pc == 123 then
-            _pc = 820
-        elseif _pc == 124 then
-            R[9] = 32
-            if (R[9] <= 17) then
-                _pc = 126
-            else
-                _pc = 641
-            end
-        elseif _pc == 126 then
-            _pc = 869
-        elseif _pc == 127 then
-            _pc = 169
-        elseif _pc == 129 then
-            R[9] = 9
-            if (R[9] <= 17) then
-                _pc = 131
-            else
-                _pc = 641
-            end
-        elseif _pc == 131 then
-            _pc = 401
-        elseif _pc == 132 then
-            _pc = 169
-        elseif _pc == 134 then
-            R[16] = R[3](table.unpack(R[19]))
-            R[23] = R[38]
-            R[25] = 0
-            _pc = 158
-        elseif _pc == 140 then
-            R[2] = string.byte
-            R[21] = (R[15] + 1)
-            R[22] = (R[16] - 1)
-            R[19] = R[2]
-            R[20] = R[35]
-            R[19] = { R[19](R[20], R[21], R[22]) }
-            R[2] = upval_7
-            R[4] = nil
-            R[2] = bit32.bor(R[4], R[2])
-            _pc = 134
-        elseif _pc == 150 then
-            _pc = 156
-        elseif _pc == 152 then
-            if (R[9] <= 8) then
-                _pc = 153
-            else
-                _pc = 763
-            end
-        elseif _pc == 153 then
-            _pc = 150
-        elseif _pc == 154 then
-            _pc = 152
-        elseif _pc == 156 then
-            _pc = 169
-        elseif _pc == 158 then
-            R[26] = nil
-            R[9] = 1
-            R[27] = 1173808992
-            R[15] = R[34]
-            if (R[9] <= 17) then
-                _pc = 163
-            else
-                _pc = 641
-            end
-        elseif _pc == 163 then
-            _pc = 154
-        elseif _pc == 164 then
-            if (R[9] <= 17) then
-                _pc = 165
-            else
-                _pc = 641
-            end
-        elseif _pc == 165 then
-            _pc = 895
-        elseif _pc == 167 then
-            _pc = 169
-        elseif _pc == 169 then
-            if (R[9] <= 3) then
-                _pc = 170
-            else
-                _pc = 191
-            end
-        elseif _pc == 170 then
-            _pc = 293
-        elseif _pc == 171 then
-            _pc = 649
-        elseif _pc == 172 then
-            R[9] = 22
-            if (R[9] <= 17) then
-                _pc = 174
-            else
-                _pc = 641
-            end
-        elseif _pc == 174 then
-            _pc = 272
-        elseif _pc == 175 then
-            if (R[9] <= 8) then
-                _pc = 176
-            else
-                _pc = 763
-            end
-        elseif _pc == 176 then
-            _pc = 338
-        elseif _pc == 177 then
-            R[365] = 165268224
-            R[366] = nil
-            if (R[9] <= 8) then
-                _pc = 179
-            else
-                _pc = 763
-            end
-        elseif _pc == 179 then
-            _pc = 632
-        elseif _pc == 180 then
-            R[9] = 25
-            R[2] = R[36]
-            R[3] = R[36]
-            R[10] = R[31]
-            R[14] = R[20]
-            R[15] = R[37]
-            _pc = 634
-        elseif _pc == 187 then
-            if (R[9] <= 27) then
-                _pc = 188
-            else
-                _pc = 624
-            end
-        elseif _pc == 188 then
-            _pc = 643
-        elseif _pc == 189 then
-            R[9] = 10
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 655
-            end
-        elseif _pc == 191 then
-            if (R[9] <= 5) then
-                _pc = 192
-            else
-                _pc = 333
-            end
-        elseif _pc == 192 then
-            _pc = 789
-        elseif _pc == 193 then
-            R[13] = 418123835
-            R[14] = nil
-            if (R[9] <= 4) then
-                _pc = 195
-            else
-                _pc = 52
-            end
-        elseif _pc == 195 then
-            _pc = 663
-        elseif _pc == 196 then
-            if (R[9] <= 23) then
-                _pc = 197
-            else
-                _pc = 329
-            end
-        elseif _pc == 197 then
-            _pc = 265
-        elseif _pc == 198 then
-            _pc = 169
-        elseif _pc == 200 then
-            R[2] = upval_4
-            R[2](nil, nil)
-            upval_5 = nil
-            R[2] = upval_6
-            R[2]()
-            _pc = 205
-        elseif _pc == 205 then
-            _pc = 213
-        elseif _pc == 207 then
-            if (R[9] <= 8) then
-                _pc = 208
-            else
-                _pc = 763
-            end
-        elseif _pc == 208 then
-            _pc = 211
-        elseif _pc == 209 then
-            _pc = 169
-        elseif _pc == 211 then
-            _pc = 209
-        elseif _pc == 213 then
-            R[9] = 4
-            if (R[9] <= 17) then
-                _pc = 215
-            else
-                _pc = 641
-            end
-        elseif _pc == 215 then
-            _pc = 207
-        elseif _pc == 217 then
-            R[220] = 393913611
-            R[221] = nil
-            R[234] = 155951761
-            R[235] = nil
-            if (R[9] <= 16) then
-                _pc = 220
-            else
-                _pc = 229
-            end
-        elseif _pc == 220 then
-            _pc = 233
-        elseif _pc == 221 then
-            _pc = 227
-        elseif _pc == 223 then
-            _pc = 225
-        elseif _pc == 225 then
-            if (R[9] <= 8) then
-                _pc = 226
-            else
-                _pc = 763
-            end
-        elseif _pc == 226 then
-            _pc = 221
-        elseif _pc == 227 then
-            _pc = 169
-        elseif _pc == 229 then
-            R[17] = (not R[16])
-            R[9] = 18
-            if (R[9] <= 17) then
-                _pc = 232
-            else
-                _pc = 641
-            end
-        elseif _pc == 232 then
-            _pc = 223
-        elseif _pc == 233 then
-            _pc = 249
-        elseif _pc == 235 then
-            R[9] = 11
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 237
-            end
-        elseif _pc == 237 then
-            R[9] = 14
-            if (R[9] <= 17) then
-                _pc = 239
-            else
-                _pc = 641
-            end
-        elseif _pc == 239 then
-            _pc = 246
-        elseif _pc == 240 then
-            _pc = 242
-        elseif _pc == 242 then
-            _pc = 169
-        elseif _pc == 244 then
-            if (R[9] <= 8) then
-                _pc = 245
-            else
-                _pc = 763
-            end
-        elseif _pc == 245 then
-            _pc = 240
-        elseif _pc == 246 then
-            _pc = 244
-        elseif _pc == 248 then
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 237
-            end
-        elseif _pc == 249 then
-            R[6] = upval_3
-            R[4] = 1
-            R[2] = R[6]
-            R[3] = R[35]
-            R[2] = R[2](R[3], R[4])
-            _pc = 253
-        elseif _pc == 253 then
-            R[9] = R[2]
-            R[236] = 228934326
-            R[237] = nil
-            R[234] = 511282327
-            R[235] = nil
-            R[247] = 424437147
-            R[248] = nil
-            if R[9] then
-                _pc = 235
-            else
-                _pc = 248
-            end
-        elseif _pc == 258 then
-            R[98] = 11530015
-            R[99] = nil
-            R[854] = 128063498
-            R[855] = nil
-            if (R[9] <= 9) then
-                _pc = 261
-            else
-                _pc = 99
-            end
-        elseif _pc == 261 then
-            _pc = 288
-        elseif _pc == 262 then
-            R[10] = R[7]
-            if (R[9] <= 17) then
-                _pc = 264
-            else
-                _pc = 641
-            end
-        elseif _pc == 264 then
-            _pc = 375
-        elseif _pc == 265 then
-            _pc = 797
-        elseif _pc == 267 then
-            _pc = 510
-        elseif _pc == 269 then
-            R[9] = 33
-            if (R[9] <= 17) then
-                _pc = 271
-            else
-                _pc = 641
-            end
-        elseif _pc == 271 then
-            _pc = 90
-        elseif _pc == 272 then
-            _pc = 667
-        elseif _pc == 274 then
-            _pc = 749
-        elseif _pc == 276 then
-            if (R[9] <= 28) then
-                _pc = 277
-            else
-                _pc = 385
-            end
-        elseif _pc == 277 then
-            _pc = 340
-        elseif _pc == 278 then
-            _pc = 522
-        elseif _pc == 280 then
-            R[2] = upval_4
-            R[2](nil, nil)
-            upval_5 = nil
-            R[2] = upval_6
-            R[2]()
-            _pc = 285
-        elseif _pc == 285 then
-            _pc = 901
-        elseif _pc == 287 then
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 129
-            end
-        elseif _pc == 288 then
-            _pc = 855
-        elseif _pc == 290 then
-            _pc = 651
-        elseif _pc == 292 then
-            return R[35]
-        elseif _pc == 293 then
-            _pc = 324
-        elseif _pc == 295 then
-            if (R[9] <= 8) then
-                _pc = 296
-            else
-                _pc = 368
-            end
-        elseif _pc == 296 then
-            _pc = 599
-        elseif _pc == 297 then
-            _pc = 956
-        elseif _pc == 299 then
-            R[6] = upval_3
-            R[2] = R[6]
-            R[3] = R[10]
-            R[4] = R[14]
-            R[2] = R[2](R[3], R[4])
-            _pc = 303
-        elseif _pc == 303 then
-            R[9] = R[2]
-            if R[9] then
-                _pc = 78
-            else
-                _pc = 507
-            end
-        elseif _pc == 305 then
-            R[9] = 5
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 500
-            end
-        elseif _pc == 307 then
-            if (R[9] <= 0) then
-                _pc = 308
-            else
-                _pc = 804
-            end
-        elseif _pc == 308 then
-            _pc = 844
-        elseif _pc == 309 then
-            _pc = 318
-        elseif _pc == 311 then
-            _pc = 316
-        elseif _pc == 313 then
-            R[9] = 17
-            if (R[9] <= 17) then
-                _pc = 315
-            else
-                _pc = 641
-            end
-        elseif _pc == 315 then
-            _pc = 309
-        elseif _pc == 316 then
-            _pc = 169
-        elseif _pc == 318 then
-            if (R[9] <= 8) then
-                _pc = 319
-            else
-                _pc = 763
-            end
-        elseif _pc == 319 then
-            _pc = 311
-        elseif _pc == 320 then
-            _pc = 167
-        elseif _pc == 322 then
-            _pc = 486
-        elseif _pc == 324 then
-            R[107] = 192
+        elseif _pc == 1568 then
             R[108] = nil
-            if (R[9] <= 1) then
-                _pc = 326
+            if R[88] <= 232 then
+                _pc = 3075
             else
-                _pc = 582
+                _pc = 252
             end
-        elseif _pc == 326 then
-            _pc = 769
-        elseif _pc == 327 then
-            _pc = 169
-        elseif _pc == 329 then
-            if (R[9] <= 24) then
-                _pc = 330
+        elseif _pc == 1573 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 193
+            _pc = 353
+        elseif _pc == 1585 then
+            if R[88] <= 186 then
+                _pc = 945
             else
-                _pc = 759
+                _pc = 3851
             end
-        elseif _pc == 330 then
-            _pc = 992
-        elseif _pc == 331 then
-            _pc = 517
-        elseif _pc == 333 then
-            R[687] = 334352072
-            R[688] = nil
-            if (R[9] <= 6) then
-                _pc = 335
+        elseif _pc == 1589 then
+            R[8] = R[70]
+            R[6] = R[68](table.unpack(R[8]))
+            R[106](R[6], 4)
+            R[43] = R[125]:GetTangentOnCurveArcLength(0.5625)
+            break
+        elseif _pc == 1602 then
+            R[4] = not R[71]
+            R[88] = 63
+            _pc = 7111
+        elseif _pc == 1616 then
+            R[88] = 141
+            _pc = 8559
+        elseif _pc == 1620 then
+            if R[4] then
+                _pc = 4060
             else
-                _pc = 739
+                _pc = 961
             end
-        elseif _pc == 335 then
-            _pc = 346
-        elseif _pc == 336 then
-            _pc = 761
-        elseif _pc == 338 then
-            _pc = 198
-        elseif _pc == 340 then
-            _pc = 187
-        elseif _pc == 342 then
-            R[35] = (not R[16])
-            R[9] = 3
-            if (R[9] <= 17) then
-                _pc = 345
+        elseif _pc == 1634 then
+            R[88] = 135
+            _pc = 8559
+        elseif _pc == 1638 then
+            if R[88] then
+                _pc = 4843
             else
-                _pc = 641
+                _pc = 1639
             end
-        elseif _pc == 345 then
-            _pc = 484
-        elseif _pc == 346 then
-            _pc = 742
-        elseif _pc == 348 then
-            R[4] = R[23]
-            R[6] = upval_3
-            R[2] = R[6]
-            R[3] = R[16]
-            R[2] = R[2](R[3], R[4])
-            _pc = 352
-        elseif _pc == 352 then
-            R[9] = R[2]
-            _pc = 682
-        elseif _pc == 355 then
-            _pc = 357
-        elseif _pc == 357 then
-            if (R[9] <= 8) then
-                _pc = 358
+        elseif _pc == 1639 then
+            R[88] = 119
+            _pc = 8559
+        elseif _pc == 1654 then
+            if R[88] <= 244 then
+                _pc = 737
             else
-                _pc = 763
+                _pc = 1492
             end
-        elseif _pc == 358 then
-            _pc = 360
-        elseif _pc == 360 then
-            _pc = 169
-        elseif _pc == 362 then
-            R[9] = 34
-            R[356] = 459691301
-            R[357] = nil
-            if (R[9] <= 17) then
-                _pc = 365
+        elseif _pc == 1658 then
+            R[1] = bit32.bxor(R[1], nil)
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[1] = bit32.bxor(R[1], 225)
+            R[88] = 184
+            _pc = 353
+        elseif _pc == 1705 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 71
+            _pc = 7111
+        elseif _pc == 1713 then
+            if R[88] <= 243 then
+                _pc = 3122
             else
-                _pc = 641
+                _pc = 1602
             end
-        elseif _pc == 365 then
-            _pc = 355
-        elseif _pc == 366 then
-            _pc = 169
-        elseif _pc == 368 then
-            _pc = 763
-        elseif _pc == 369 then
-            if (R[9] <= 32) then
-                _pc = 370
+        elseif _pc == 1732 then
+            break
+        elseif _pc == 1737 then
+            if R[4] then
+                _pc = 1616
             else
-                _pc = 4
+                _pc = 185
             end
-        elseif _pc == 370 then
-            _pc = 680
-        elseif _pc == 371 then
-            R[9] = 21
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 129
+        elseif _pc == 1741 then
+            return
+        elseif _pc == 1783 then
+            R[55][R[58]] = 160605469
+            R[69](R[65], R[55], 206232396)
+            R[8] = {}
+            R[8][1358304171] = 1063205201
+            R[8][3787031486] = 690518607
+            R[34] = R[206232339] ~= 1586440162
+            R[69](R[71], R[8], 2724619832)
+            R[71] = game
+            R[10] = workspace
+            R[55] = function()
+                local v0, v1, v2, v3, v4, v5, v6, v7, v9, v10, v11, v12, v13, v14, v15, v16
+                local v17, v18, v19, v20, v23, v24, v25, v26, v27, v28, v29, v31, v32, v33, v35, v36
+                local v37, v38, v39, v42, v43, v62, v70, v74, v76, v78, v79, v86, v87, v90, v91, v92
+                local v93, v94, v96, v104, v111, v115, v116, v122, v125, v127, v203, v297, v398, v500, v506, v511
+                local v737, v856, v859, v1016, v519170104
+                local _pc = 7
+                while _pc do
+                    if _pc == 1 then
+                        return nil
+                    elseif _pc == 2 then
+                        return nil
+                    elseif _pc == 7 then
+                        v10 = 31
+                        v2 = v16
+                        v3 = v17
+                        v5 = v20
+                        v6 = v4
+                        v7 = v26
+                        v4 = v15
+                        v11 = v15
+                        v13 = v20
+                        v15 = v26
+                        _pc = 137
+                    elseif _pc == 25 then
+                        v0 = 0 % v37
+                        v62 = (nil)[1227524916]
+                        _pc = 30
+                    elseif _pc == 27 then
+                        v62 = (nil)[1227524916]
+                        _pc = 30
+                    elseif _pc == 30 then
+                        if v25 ~= 76 then
+                            _pc = 27
+                        else
+                            _pc = 31
+                        end
+                    elseif _pc == 31 then
+                        _pc = 103
+                    elseif _pc == 34 then
+                        if v10 <= 38 then
+                            _pc = 103
+                        else
+                            _pc = 37
+                        end
+                    elseif _pc == 37 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v10 = 3
+                        v96 = nil
+                        _pc = 744
+                    elseif _pc == 57 then
+                        _pc = 64
+                    elseif _pc == 61 then
+                        _pc = 64
+                    elseif _pc == 64 then
+                        v5 = v9(v6, bit32.bxor(v31, 440116237), -36806664)
+                        v5 = R[52]
+                        _pc = 70
+                    elseif _pc == 70 then
+                        v16 = v5(v17, bit32.bxor(3989674338, 1691213359), -36806664)
+                        v5 = R[54](v6, v17)
+                        break
+                    elseif _pc == 103 then
+                        v6 = v12[-36806664]
+                        v17 = v12[-36806664]
+                        if not (not v11) then
+                            _pc = 61
+                        else
+                            _pc = 57
+                        end
+                    elseif _pc == 108 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v10 = 1
+                        _pc = 744
+                    elseif _pc == 116 then
+                        v10 = 40
+                        _pc = 461
+                    elseif _pc == 118 then
+                        if v10 <= 23 then
+                            _pc = 801
+                        else
+                            _pc = 756
+                        end
+                    elseif _pc == 124 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        v5 = R[108]
+                        R[108]()
+                        v10 = 9
+                        if v519170104 <= 51 then
+                            _pc = 734
+                        else
+                            _pc = 787
+                        end
+                    elseif _pc == 137 then
+                        if v10 <= 30 then
+                            _pc = 713
+                        else
+                            _pc = 394
+                        end
+                    elseif _pc == 214 then
+                        if -1596360037 <= v19 then
+                            _pc = 215
+                        else
+                            _pc = 25
+                        end
+                    elseif _pc == 215 then
+                        _pc = 217
+                    elseif _pc == 217 then
+                        if v10 <= 42 then
+                            _pc = 461
+                        else
+                            _pc = 399
+                        end
+                    elseif _pc == 219 then
+                        v10 = 28
+                        _pc = 137
+                    elseif _pc == 222 then
+                        if v10 <= 7 then
+                            _pc = 277
+                        else
+                            _pc = 285
+                        end
+                    elseif _pc == 226 then
+                        if v96 <= 43 then _pc = 228 else break end
+                    elseif _pc == 228 then
+                        _pc = 234
+                    elseif _pc == 234 then
+                        if v11 then
+                            _pc = 273
+                        else
+                            _pc = 268
+                        end
+                    elseif _pc == 240 then
+                        v14(v42, v18)
+                        _pc = 245
+                    elseif _pc == 245 then
+                        if v10 <= 9 then
+                            _pc = 226
+                        else
+                            _pc = 234
+                        end
+                    elseif _pc == 268 then
+                        v398(1455931641, -1363191663)
+                        v91[1665955302] = v94
+                        _pc = 273
+                    elseif _pc == 273 then
+                        _pc = 277
+                    elseif _pc == 277 then
+                        if (nil)() then
+                            v351 = nil
+                        end
+                        break
+                    elseif _pc == 285 then
+                        if v10 <= 8 then
+                            _pc = 240
+                        else
+                            _pc = 245
+                        end
+                    elseif _pc == 350 then
+                        if v10 <= 27 then
+                            _pc = 750
+                        else
+                            _pc = 137
+                        end
+                    elseif _pc == 357 then
+                        if v10 <= 16 then
+                            _pc = 1116
+                        else
+                            _pc = 1134
+                        end
+                    elseif _pc == 371 then
+                        _pc = 372
+                    elseif _pc == 372 then
+                        if v93 <= 299 then
+                            _pc = 374
+                        else
+                            _pc = 387
+                        end
+                    elseif _pc == 374 then
+                        v506(1986519065, 1867039170)
+                        upval_22 = -1596360037
+                        v0()
+                        _pc = 379
+                    elseif _pc == 379 then
+                        v5 = v5(v6, v7)
+                        if v5 then
+                            _pc = 372
+                        else
+                            _pc = 371
+                        end
+                    elseif _pc == 387 then
+                        v7 = type(v32)
+                        v6 = "userdata"
+                        v5 = R[54]
+                        _pc = 379
+                    elseif _pc == 394 then
+                        if v10 <= 31 then
+                            _pc = 387
+                        else
+                            _pc = 642
+                        end
+                    elseif _pc == 396 then
+                        _pc = 422
+                    elseif _pc == 399 then
+                        if v10 <= 43 then
+                            _pc = 434
+                        else
+                            _pc = 860
+                        end
+                    elseif _pc == 409 then
+                        v10 = 42
+                        _pc = 461
+                    elseif _pc == 414 then
+                        if v10 <= 25 then
+                            _pc = 624
+                        else
+                            _pc = 848
+                        end
+                    elseif _pc == 418 then
+                        v5 = v12 == v33
+                        v5 = not v5
+                        v10 = R[109][v5]
+                        if v10 then
+                            _pc = 640
+                        else
+                            _pc = 468
+                        end
+                    elseif _pc == 422 then
+                        v7 = getmetatable(v32)
+                        v6 = 1152204431
+                        v5 = R[54](1152204431, v7)
+                        v10 = v5
+                        if v5 then
+                            _pc = 1372
+                        else
+                            _pc = 1193
+                        end
+                    elseif _pc == 432 then
+                        if v10 <= 39 then
+                            _pc = 438
+                        else
+                            _pc = 217
+                        end
+                    elseif _pc == 434 then
+                        v5 = v33[713765981]
+                        v5 = not v5
+                        v10 = R[109][v5]
+                        if v10 then
+                            _pc = 1361
+                        else
+                            _pc = 1190
+                        end
+                    elseif _pc == 438 then
+                        if v10 <= 36 then
+                            _pc = 450
+                        else
+                            _pc = 1186
+                        end
+                    elseif _pc == 440 then
+                        _pc = 815
+                    elseif _pc == 450 then
+                        if v10 <= 34 then
+                            _pc = 650
+                        else
+                            _pc = 1365
+                        end
+                    elseif _pc == 452 then
+                        v10 = 11
+                        _pc = 357
+                    elseif _pc == 456 then
+                        if v11 then
+                            _pc = 452
+                        else
+                            _pc = 854
+                        end
+                    elseif _pc == 457 then
+                        if v10 <= 22 then
+                            _pc = 1204
+                        else
+                            _pc = 459
+                        end
+                    elseif _pc == 459 then
+                        if v10 <= 33 then
+                            _pc = 350
+                        else
+                            _pc = 432
+                        end
+                    elseif _pc == 461 then
+                        if v10 <= 40 then
+                            _pc = 1349
+                        else
+                            _pc = 1344
+                        end
+                    elseif _pc == 468 then
+                        if v10 then
+                            _pc = 457
+                        else
+                            _pc = 219
+                        end
+                    elseif _pc == 499 then
+                        if v10 <= 0 then
+                            _pc = 503
+                        else
+                            _pc = 511
+                        end
+                    elseif _pc == 503 then
+                        v23(v87, 1867039170)
+                        v127(377979065, "Clone")
+                        upval_60 = "Parent"
+                        v29()
+                        v297 = nil
+                        return
+                    elseif _pc == 511 then
+                        break
+                    elseif _pc == 624 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        v5 = R[108]
+                        R[108]()
+                        v10 = 29
+                        _pc = 137
+                    elseif _pc == 634 then
+                        _pc = 744
+                    elseif _pc == 639 then
+                        if v11 then
+                            _pc = 116
+                        else
+                            _pc = 858
+                        end
+                    elseif _pc == 640 then
+                        v10 = 38
+                        _pc = 1186
+                    elseif _pc == 642 then
+                        if v10 <= 32 then
+                            _pc = 456
+                        else
+                            _pc = 639
+                        end
+                    elseif _pc == 650 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v10 = 44
+                        if v74 < v39 then _pc = 634 else break end
+                    elseif _pc == 672 then
+                        if v10 <= 29 then
+                            _pc = 715
+                        else
+                            _pc = 682
+                        end
+                    elseif _pc == 682 then
+                        v5 = true
+                        v10 = 14
+                        _pc = 357
+                    elseif _pc == 706 then
+                        v25 = 703
+                        v79[-2090035834] = -1724228796
+                        _pc = 715
+                    elseif _pc == 713 then
+                        if v10 <= 28 then
+                            _pc = 726
+                        else
+                            _pc = 672
+                        end
+                    elseif _pc == 715 then
+                        v5 = v32.Parent
+                        v6 = v32.Parent
+                        v7 = R[109][not v5]
+                        v737()
+                        v10 = v5
+                        if v5 then
+                            _pc = 457
+                        else
+                            _pc = 706
+                        end
+                    elseif _pc == 726 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v10 = 38
+                        _pc = 1186
+                    elseif _pc == 734 then
+                        _pc = 456
+                    elseif _pc == 744 then
+                        if v10 <= 4 then
+                            _pc = 499
+                        else
+                            _pc = 222
+                        end
+                    elseif _pc == 750 then
+                        if v10 <= 24 then
+                            _pc = 118
+                        else
+                            _pc = 414
+                        end
+                    elseif _pc == 756 then
+                        v15 = v12[-1948085825]
+                        v9 = R[52]
+                        v7 = 397389165
+                        v6 = v15
+                        v5 = R[52](v15, 397389165, -1948085825)
+                        v4 = v5
+                        v23 = nil
+                        if v79 < v43 then
+                            _pc = 214
+                        else
+                            _pc = 2
+                        end
+                    elseif _pc == 787 then
+                        v1 = bit32.bxor(v116, -1918963768)
+                        v856 = (nil)[572722229]
+                        _pc = 713
+                    elseif _pc == 801 then
+                        v7 = coroutine.status(v33)
+                        v5 = R[54](870073846, v7)
+                        v76[42] = v28
+                        v500(1009112647, v38)
+                        _pc = 815
+                    elseif _pc == 815 then
+                        v9 = coroutine.close
+                        v5, v6 = pcall(coroutine.close, v33)
+                        v11 = v6
+                        if v859 < 848 then
+                            _pc = 829
+                        else
+                            _pc = 103
+                        end
+                    elseif _pc == 829 then
+                        v511(-28366815, -1114759240)
+                        v78 = { v78(table.unpack(v203)) }
+                        v90[nil] = 1455931641
+                        _pc = 832
+                    elseif _pc == 832 then
+                        v78 = { v78(table.unpack(v203)) }
+                        v90[nil] = 1455931641
+                        _pc = 832
+                    elseif _pc == 848 then
+                        if v10 <= 26 then
+                            _pc = 124
+                        else
+                            _pc = 422
+                        end
+                    elseif _pc == 854 then
+                        v10 = v11
+                        if v11 then
+                            _pc = 457
+                        else
+                            _pc = 396
+                        end
+                    elseif _pc == 858 then
+                        v10 = v11
+                        if v11 then
+                            _pc = 457
+                        else
+                            _pc = 1194
+                        end
+                    elseif _pc == 860 then
+                        if v10 <= 44 then
+                            _pc = 418
+                        else
+                            _pc = 108
+                        end
+                    elseif _pc == 869 then
+                        if v10 <= 15 then
+                            _pc = 1109
+                        else
+                            _pc = 879
+                        end
+                    elseif _pc == 875 then
+                        _pc = 124
+                    elseif _pc == 879 then
+                        v6 = v11
+                        v7 = v13
+                        v5 = R[54](v11, v13)
+                        v10 = v5
+                        if v5 then
+                            _pc = 898
+                        else
+                            _pc = 1149
+                        end
+                    elseif _pc == 896 then
+                        v10 = 32
+                        _pc = 137
+                    elseif _pc == 898 then
+                        v10 = 9
+                        _pc = 744
+                    elseif _pc == 902 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        v5 = v2 + 256046420
+                        v5 = v5 ~= 166028722
+                        if v5 then
+                            _pc = 1102
+                        else
+                            _pc = 1118
+                        end
+                    elseif _pc == 924 then
+                        if v10 <= 17 then
+                            _pc = 902
+                        else
+                            _pc = 1105
+                        end
+                    elseif _pc == 926 then
+                        if v10 <= 11 then
+                            _pc = 1139
+                        else
+                            _pc = 1000
+                        end
+                    elseif _pc == 930 then
+                        v1016 = (nil)[-2034765591]
+                        _pc = 931
+                    elseif _pc == 931 then
+                        v11 = v32[-607900226]
+                        v7 = type(v11)
+                        v5 = R[54](1173808992, v7)
+                        if v5 then
+                            _pc = 976
+                        else
+                            _pc = 930
+                        end
+                    elseif _pc == 939 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v10 = 36
+                        _pc = 1365
+                    elseif _pc == 976 then
+                        v10 = 5
+                        _pc = 744
+                    elseif _pc == 978 then
+                        _pc = 801
+                    elseif _pc == 984 then
+                        if v0 ~= 46 then
+                            _pc = 1
+                        else
+                            _pc = 1102
+                        end
+                    elseif _pc == 990 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 434
+                    elseif _pc == 1000 then
+                        if v10 <= 12 then
+                            _pc = 939
+                        else
+                            _pc = 931
+                        end
+                    elseif _pc == 1007 then
+                        v5 = R[109]
+                        v6 = not v11
+                        v7 = v2 + 404077721
+                        v7 = v7 == 432017493
+                        if v7 then
+                            _pc = 1028
+                        else
+                            _pc = 1018
+                        end
+                    elseif _pc == 1015 then
+                        if v10 <= 21 then
+                            _pc = 1093
+                        else
+                            _pc = 1085
+                        end
+                    elseif _pc == 1018 then
+                        v0 = 0
+                        v1 = nil
+                        if v92 < 113 then
+                            _pc = 1041
+                        else
+                            _pc = 7
+                        end
+                    elseif _pc == 1028 then
+                        v0 = 0
+                        v1 = nil
+                        _pc = 642
+                    elseif _pc == 1041 then
+                        v115 = { v115(table.unpack(v125)) }
+                        v27 = v104(table.unpack(v111))
+                        v86(v36)
+                        if v10 <= 10 then
+                            _pc = 744
+                        else
+                            _pc = 357
+                        end
+                    elseif _pc == 1052 then
+                        v10 = 17
+                        _pc = 357
+                    elseif _pc == 1058 then
+                        if v10 then
+                            _pc = 457
+                        else
+                            _pc = 1059
+                        end
+                    elseif _pc == 1059 then
+                        v10 = 24
+                        _pc = 756
+                    elseif _pc == 1085 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v10 = 5
+                        _pc = 744
+                    elseif _pc == 1093 then
+                        v6 = v33[266920290]
+                        v7 = bit32.bxor(1514470847, -1831633819)
+                        R[52](v6, v7, 266920290)
+                        R[118](v6, v35)
+                        v6(v33)
+                        v5 = v33[713765981]
+                        v5 = not v5
+                        v10 = R[109][v5]
+                        if v10 then
+                            _pc = 1052
+                        else
+                            _pc = 1058
+                        end
+                    elseif _pc == 1100 then
+                        if v11 then
+                            _pc = 896
+                        else
+                            _pc = 1169
+                        end
+                    elseif _pc == 1102 then
+                        v25 = 1124
+                        if v122 < 2 then
+                            _pc = 1105
+                        else
+                            _pc = 70
+                        end
+                    elseif _pc == 1105 then
+                        if v10 <= 18 then
+                            _pc = 1100
+                        else
+                            _pc = 990
+                        end
+                    elseif _pc == 1109 then
+                        v7 = v32[-2010396028]
+                        v6 = v33
+                        v5 = R[54](v33, v7)
+                        v10 = v5
+                        v5 = v31 + 3989674338
+                        v31 = nil
+                        if v10 then
+                            _pc = 1152
+                        else
+                            _pc = 1163
+                        end
+                    elseif _pc == 1116 then
+                        if v10 <= 13 then
+                            _pc = 926
+                        else
+                            _pc = 1147
+                        end
+                    elseif _pc == 1118 then
+                        v5 = bit32.bnot(v0)
+                        v0 = v4 % v0
+                        v3[v24] = 10
+                        if v10 <= 10 then
+                            _pc = 744
+                        else
+                            _pc = 357
+                        end
+                    elseif _pc == 1134 then
+                        if v10 <= 19 then
+                            _pc = 924
+                        else
+                            _pc = 1136
+                        end
+                    elseif _pc == 1136 then
+                        if v10 <= 20 then
+                            _pc = 1007
+                        else
+                            _pc = 1015
+                        end
+                    elseif _pc == 1139 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 422
+                    elseif _pc == 1147 then
+                        if v10 <= 14 then
+                            _pc = 984
+                        else
+                            _pc = 869
+                        end
+                    elseif _pc == 1149 then
+                        if v10 then
+                            _pc = 457
+                        else
+                            _pc = 875
+                        end
+                    elseif _pc == 1152 then
+                        v10 = 3
+                        _pc = 744
+                    elseif _pc == 1163 then
+                        if v10 then
+                            _pc = 457
+                        else
+                            _pc = 1164
+                        end
+                    elseif _pc == 1164 then
+                        v10 = 39
+                        _pc = 1186
+                    elseif _pc == 1169 then
+                        v10 = v11
+                        if v11 then
+                            _pc = 457
+                        else
+                            _pc = 978
+                        end
+                    elseif _pc == 1186 then
+                        v31 = 76
+                        if v10 <= 37 then
+                            _pc = 815
+                        else
+                            _pc = 34
+                        end
+                    elseif _pc == 1190 then
+                        if v10 then
+                            _pc = 457
+                        else
+                            _pc = 409
+                        end
+                    elseif _pc == 1193 then
+                        if v10 then
+                            _pc = 457
+                        else
+                            _pc = 440
+                        end
+                    elseif _pc == 1194 then
+                        v10 = 37
+                        _pc = 1186
+                    elseif _pc == 1204 then
+                        if v10 <= 10 then
+                            _pc = 744
+                        else
+                            _pc = 357
+                        end
+                    elseif _pc == 1208 then
+                        v5(1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v10 = 2
+                        _pc = 744
+                    elseif _pc == 1219 then
+                        v10 = 35
+                        v13 = v9
+                        _pc = 1365
+                    elseif _pc == 1231 then
+                        v10 = 2
+                        _pc = 744
+                    elseif _pc == 1254 then
+                        v7 = #v13
+                        v9 = R[54]
+                        v5 = R[54](#v11, #v13)
+                        if v5 then
+                            _pc = 1231
+                        else
+                            _pc = 1219
+                        end
+                    elseif _pc == 1271 then
+                        v5 = R[106]
+                        v6 = not (not v13)
+                        if v6 then
+                            _pc = 1208
+                        else
+                            _pc = 1275
+                        end
+                    elseif _pc == 1275 then
+                        v0 = 0
+                        v33(-1964272451, v70)
+                        _pc = 371
+                    elseif _pc == 1300 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        v5 = R[108]
+                        R[108]()
+                        v10 = 21
+                        _pc = 357
+                    elseif _pc == 1309 then
+                        v7 = typeof(v32)
+                        v6 = -1623658190
+                        v5 = R[54](-1623658190, v7)
+                        v10 = v5
+                        if v5 then
+                            _pc = 1335
+                        else
+                            _pc = 1326
+                        end
+                    elseif _pc == 1326 then
+                        if v10 then
+                            _pc = 457
+                        else
+                            _pc = 1337
+                        end
+                    elseif _pc == 1335 then
+                        v10 = 29
+                        _pc = 137
+                    elseif _pc == 1337 then
+                        _pc = 624
+                    elseif _pc == 1344 then
+                        if v10 <= 41 then
+                            _pc = 1309
+                        else
+                            _pc = 1300
+                        end
+                    elseif _pc == 1349 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v10 = 37
+                        _pc = 1186
+                    elseif _pc == 1361 then
+                        v10 = 21
+                        _pc = 357
+                    elseif _pc == 1365 then
+                        if v10 <= 35 then
+                            _pc = 1271
+                        else
+                            _pc = 1254
+                        end
+                    elseif _pc == 1372 then
+                        v10 = 30
+                        _pc = 137
+                    else
+                        break
+                    end
+                end
             end
-        elseif _pc == 373 then
-            if (R[9] <= 8) then
-                _pc = 374
-            else
-                _pc = 763
-            end
-        elseif _pc == 374 then
-            _pc = 336
-        elseif _pc == 375 then
-            _pc = 829
-        elseif _pc == 377 then
-            R[9] = R[35]
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 172
-            end
-        elseif _pc == 379 then
-            _pc = 381
-        elseif _pc == 381 then
-            _pc = 169
-        elseif _pc == 383 then
-            if (R[9] <= 8) then
-                _pc = 384
-            else
-                _pc = 763
-            end
-        elseif _pc == 384 then
-            _pc = 379
-        elseif _pc == 385 then
-            if (R[9] <= 29) then
-                _pc = 386
-            else
-                _pc = 592
-            end
-        elseif _pc == 386 then
-            _pc = 669
-        elseif _pc == 387 then
-            _pc = 6
-        elseif _pc == 389 then
-            R[6] = upval_3
-            R[2] = R[6]
-            R[3] = R[12]
-            R[4] = R[13]
-            R[2] = R[2](R[3], R[4])
-            _pc = 393
-        elseif _pc == 393 then
-            R[9] = R[2]
-            _pc = 671
-        elseif _pc == 396 then
-            R[126] = 386647593
-            R[127] = nil
-            if (R[9] <= 8) then
-                _pc = 398
-            else
-                _pc = 763
-            end
-        elseif _pc == 398 then
-            _pc = 520
-        elseif _pc == 399 then
-            _pc = 676
-        elseif _pc == 401 then
-            _pc = 12
-        elseif _pc == 403 then
-            _pc = 416
-        elseif _pc == 405 then
-            R[424] = 196642596
-            R[425] = nil
-            if (R[9] <= 8) then
-                _pc = 407
-            else
-                _pc = 763
-            end
-        elseif _pc == 407 then
-            _pc = 412
-        elseif _pc == 408 then
-            R[35] = (not R[23])
-            R[9] = 26
-            if (R[9] <= 17) then
-                _pc = 411
-            else
-                _pc = 641
-            end
-        elseif _pc == 411 then
-            _pc = 418
-        elseif _pc == 412 then
-            _pc = 425
-        elseif _pc == 414 then
-            R[9] = 34
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 428
-            end
-        elseif _pc == 416 then
-            _pc = 169
-        elseif _pc == 418 then
-            _pc = 422
-        elseif _pc == 420 then
-            _pc = 405
-        elseif _pc == 422 then
-            R[415] = 84723587
-            R[416] = nil
-            if (R[9] <= 8) then
-                _pc = 424
-            else
-                _pc = 763
-            end
-        elseif _pc == 424 then
-            _pc = 403
-        elseif _pc == 425 then
-            _pc = 169
-        elseif _pc == 427 then
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 428
-            end
-        elseif _pc == 428 then
-            R[9] = 28
-            if (R[9] <= 17) then
-                _pc = 430
-            else
-                _pc = 641
-            end
-        elseif _pc == 430 then
-            _pc = 420
-        elseif _pc == 431 then
-            R[6] = upval_3
-            R[2] = R[6]
-            R[3] = R[14]
-            R[4] = R[15]
-            R[2] = R[2](R[3], R[4])
-            _pc = 435
-        elseif _pc == 435 then
-            R[9] = R[2]
-            if R[9] then
-                _pc = 414
-            else
-                _pc = 427
-            end
-        elseif _pc == 437 then
-            _pc = 169
-        elseif _pc == 441 then
-            _pc = 169
-        elseif _pc == 443 then
-            _pc = 453
-        elseif _pc == 445 then
-            R[9] = 16
-            if R[9] then
-                _pc = 481
-            else
-                _pc = 447
-            end
-        elseif _pc == 447 then
-            R[9] = 15
-            _pc = 481
-        elseif _pc == 450 then
-            R[0] = 0
-            R[1] = nil
-            _pc = 175
-        elseif _pc == 453 then
-            if (R[9] <= 8) then
-                _pc = 454
-            else
-                _pc = 763
-            end
-        elseif _pc == 454 then
-            _pc = 441
-        elseif _pc == 456 then
-            if R[9] then
-                _pc = 481
-            else
-                _pc = 447
-            end
-        elseif _pc == 457 then
-            R[0] = 0
-            R[1] = nil
-            _pc = 460
-        elseif _pc == 460 then
-            R[7] = string.gsub
-            R[2] = nil
-            R[2] = bit32.bxor(R[2], 2102321016)
-            R[2] = bit32.bxor(R[28], R[2])
-            R[28] = R[2]
-            R[4] = 1845255153
-            R[6] = 1
-            R[2] = R[7]
-            R[3] = R[35]
-            _pc = 472
-        elseif _pc == 470 then
-            R[107] = 192
-            R[108] = nil
-            if R[2] then
-                _pc = 450
-            else
-                _pc = 457
-            end
-        elseif _pc == 472 then
-            R[2], R[3] = R[2](R[3], R[4], R[5], R[6])
-            R[35] = R[3]
-            R[3] = R[25]
-            R[6] = upval_3
-            R[4] = 1
-            R[2] = R[6]
-            R[2] = R[2](R[3], R[4])
-            _pc = 479
-        elseif _pc == 479 then
-            R[9] = R[2]
-            if R[9] then
-                _pc = 445
-            else
-                _pc = 456
-            end
-        elseif _pc == 481 then
-            if (R[9] <= 17) then
-                _pc = 483
-            else
-                _pc = 641
-            end
-        elseif _pc == 483 then
+            R[55](438361808, game, "DataModel")
+            R[9] = 1751245539
+            R[55](438361808, R[10], 1751245539)
+            R[8] = R[10].Parent
+            R[6] = R[54](R[71], R[8])
+            R[106](96056015, 4)
+            upval_154 = 532181426
+            R[56]()
             _pc = 443
-        elseif _pc == 484 then
-            _pc = 586
-        elseif _pc == 486 then
-            R[489] = 318145225
-            R[490] = nil
-            if (R[9] <= 8) then
-                _pc = 488
+        elseif _pc == 1803 then
+            R[88] = 253
+            R[87] = 251
+            _pc = 353
+        elseif _pc == 1810 then
+            if R[88] <= 240 then
+                _pc = 3626
             else
-                _pc = 763
+                _pc = 1919
             end
-        elseif _pc == 488 then
-            _pc = 490
-        elseif _pc == 490 then
-            _pc = 169
-        elseif _pc == 492 then
-            R[2] = upval_4
-            R[2](nil, nil)
-            upval_5 = nil
-            R[2] = upval_6
-            R[2]()
-            _pc = 497
-        elseif _pc == 497 then
-            R[2] = upval_7
-            _pc = 765
-        elseif _pc == 500 then
-            R[9] = 32
-            if (R[9] <= 17) then
-                _pc = 502
+        elseif _pc == 1812 then
+            if R[88] <= 230 then
+                _pc = 4116
             else
-                _pc = 641
+                _pc = 1568
             end
-        elseif _pc == 502 then
-            _pc = 932
-        elseif _pc == 503 then
-            _pc = 169
-        elseif _pc == 505 then
-            _pc = 437
-        elseif _pc == 507 then
-            if R[9] then
-                _pc = 262
+        elseif _pc == 1817 then
+            R[105](R[87], 18191881)
+            R[88] = 239
+            _pc = 353
+        elseif _pc == 1831 then
+            R[88] = 8
+            _pc = 7111
+        elseif _pc == 1834 then
+            if R[88] <= 252 then
+                _pc = 1842
             else
-                _pc = 816
+                _pc = 1817
             end
-        elseif _pc == 508 then
-            _pc = 92
-        elseif _pc == 510 then
-            R[6] = string.match
-            R[4] = 65803526
-            R[2] = R[6]
-            R[3] = R[35]
-            R[2] = R[2](R[3], R[4])
-            _pc = 514
-        elseif _pc == 514 then
-            R[10] = R[2]
-            _pc = 925
-        elseif _pc == 517 then
-            R[971] = 208617428
-            R[972] = nil
-            if (R[9] <= 8) then
-                _pc = 519
+        elseif _pc == 1836 then
+            R[88] = 252
+            _pc = 353
+        elseif _pc == 1842 then
+            R[7] = true
+            R[0] = 0
+            R[1] = nil
+            if R[88] <= 71 then
+                _pc = 7111
             else
-                _pc = 763
+                _pc = 4871
             end
-        elseif _pc == 519 then
-            _pc = 120
-        elseif _pc == 520 then
-            _pc = 127
-        elseif _pc == 522 then
-            _pc = 295
-        elseif _pc == 523 then
-            if R[9] then
-                _pc = 164
+        elseif _pc == 1876 then
+            R[88] = R[55]
+            if R[55] then
+                _pc = 4843
             else
-                _pc = 577
+                _pc = 1831
             end
-        elseif _pc == 524 then
-            R[526] = 425790410
-            R[527] = nil
-            if (R[9] <= 34) then
-                _pc = 526
+        elseif _pc == 1885 then
+            if R[55] then
+                _pc = 1836
             else
-                _pc = 543
+                _pc = 1876
             end
-        elseif _pc == 526 then
-            _pc = 7
-        elseif _pc == 527 then
-            R[6] = upval_3
-            R[2] = R[6]
-            R[3] = R[15]
-            R[4] = R[16]
-            R[2] = R[2](R[3], R[4])
-            _pc = 531
-        elseif _pc == 531 then
-            R[9] = R[2]
-            if R[9] then
-                _pc = 536
+        elseif _pc == 1896 then
+            if R[88] <= 229 then
+                _pc = 1541
             else
-                _pc = 535
+                _pc = 314
             end
-        elseif _pc == 533 then
-            R[9] = 19
-            if R[9] then
-                _pc = 164
+        elseif _pc == 1905 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 132
+            _pc = 8559
+        elseif _pc == 1913 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 90
+            _pc = 6451
+        elseif _pc == 1919 then
+            return
+        elseif _pc == 1926 then
+            R[0] = 0
+            R[1] = nil
+            R[104] = 339587350
+            R[108]()
+            R[88] = 215
+            _pc = 353
+        elseif _pc == 1941 then
+            if R[88] <= 250 then
+                _pc = 3166
             else
-                _pc = 564
+                _pc = 367
             end
-        elseif _pc == 535 then
-            if R[9] then
-                _pc = 164
+        elseif _pc == 1943 then
+            if R[88] <= 162 then
+                _pc = 842
             else
-                _pc = 539
+                _pc = 4152
             end
-        elseif _pc == 536 then
-            R[9] = 27
-            if R[9] then
-                _pc = 164
+        elseif _pc == 1950 then
+            if R[88] <= 154 then
+                _pc = 224
             else
-                _pc = 539
+                _pc = 4146
             end
-        elseif _pc == 538 then
-            if R[9] then
-                _pc = 164
+        elseif _pc == 1999 then
+            if R[88] <= 281 then
+                _pc = 693
             else
-                _pc = 564
+                _pc = 1905
             end
-        elseif _pc == 539 then
-            R[9] = 12
-            R[551] = 506306580
-            R[552] = nil
-            if (R[9] <= 17) then
-                _pc = 542
+        elseif _pc == 2001 then
+            if R[88] <= 245 then
+                _pc = 3994
             else
-                _pc = 641
+                _pc = 3715
             end
-        elseif _pc == 542 then
-            _pc = 569
-        elseif _pc == 543 then
-            R[6] = upval_3
-            R[2] = R[6]
-            R[3] = R[17]
-            R[4] = R[12]
-            R[2] = R[2](R[3], R[4])
-            _pc = 547
-        elseif _pc == 547 then
-            R[9] = R[2]
-            R[557] = 246933769
-            R[558] = nil
-            R[537] = 33588457
-            R[538] = nil
-            R[532] = 226527796
-            R[533] = nil
-            if R[9] then
-                _pc = 533
+        elseif _pc == 2011 then
+            if R[87] then
+                _pc = 2231
             else
-                _pc = 538
+                _pc = 2239
             end
-        elseif _pc == 552 then
-            if (R[9] <= 8) then
-                _pc = 553
+        elseif _pc == 2020 then
+            R[88] = 100
+            _pc = 8576
+        elseif _pc == 2030 then
+            if R[88] <= 201 then
+                _pc = 2194
             else
-                _pc = 763
+                _pc = 2011
             end
-        elseif _pc == 553 then
-            _pc = 556
-        elseif _pc == 554 then
-            _pc = 169
-        elseif _pc == 556 then
-            _pc = 554
-        elseif _pc == 558 then
-            _pc = 562
-        elseif _pc == 560 then
-            _pc = 567
-        elseif _pc == 562 then
-            _pc = 169
-        elseif _pc == 564 then
-            R[9] = 20
-            if (R[9] <= 17) then
-                _pc = 566
+        elseif _pc == 2056 then
+            if R[88] <= 199 then
+                _pc = 2078
             else
-                _pc = 641
+                _pc = 2071
             end
-        elseif _pc == 566 then
-            _pc = 560
-        elseif _pc == 567 then
-            if (R[9] <= 8) then
-                _pc = 568
+        elseif _pc == 2071 then
+            R[105](R[4], 18191881)
+            R[88] = 277
+            _pc = 353
+        elseif _pc == 2078 then
+            R[105](R[4], 18191881)
+            R[88] = 184
+            _pc = 353
+        elseif _pc == 2082 then
+            R[104] = R[55]
+            if (nil)() then
+                R[12] = nil
+                R[13] = nil
+            end
+            _pc = 2098
+        elseif _pc == 2092 then
+            R[88] = 221
+            _pc = 353
+        elseif _pc == 2094 then
+            if R[88] <= 200 then
+                _pc = 2056
             else
-                _pc = 763
+                _pc = 2030
             end
-        elseif _pc == 568 then
-            _pc = 558
-        elseif _pc == 569 then
-            _pc = 552
-        elseif _pc == 571 then
-            _pc = 86
-        elseif _pc == 573 then
-            if (R[9] <= 8) then
+        elseif _pc == 2096 then
+            if R[88] <= 203 then
+                _pc = 2098
+            else
+                _pc = 2167
+            end
+        elseif _pc == 2098 then
+            R[7] = R[61].WaitForChild
+            R[52](R[7], 397389165, "WaitForChild")
+            R[118](R[7], R[0])
+            R[10] = tostring(1364005574)
+            R[59].Name = R[10]
+            R[9] = R[61]
+            R[8] = R[7](R[61], R[10])
+            R[7] = R[59]
+            R[6] = R[54](R[59], R[8])
+            if R[6] then
+                _pc = 2121
+            else
+                _pc = 2112
+            end
+        elseif _pc == 2107 then
+            R[88] = 124
+            _pc = 8559
+        elseif _pc == 2112 then
+            R[88] = 288
+            _pc = 353
+        elseif _pc == 2115 then
+            if R[88] <= 204 then
+                _pc = 2096
+            else
+                _pc = 2153
+            end
+        elseif _pc == 2117 then
+            R[88] = 241
+            _pc = 353
+        elseif _pc == 2121 then
+            R[88] = 283
+            R[69] = 146
+            _pc = 353
+        elseif _pc == 2143 then
+            if R[88] <= 71 then
+                _pc = 7111
+            else
+                _pc = 4871
+            end
+        elseif _pc == 2145 then
+            R[7] = (nil).b
+            R[7] = R[7][R[55]]
+            R[8] = type(R[7])
+            R[7] = "number"
+            R[6] = R[54]("number", R[8])
+            R[88] = R[6]
+            if R[6] then
+                _pc = 2092
+            else
+                _pc = 2217
+            end
+        elseif _pc == 2153 then
+            if R[88] <= 205 then
+                _pc = 2145
+            else
+                _pc = 2249
+            end
+        elseif _pc == 2167 then
+            R[12] = nil
+            R[13] = R[0]
+            R[14] = R[0]
+            _pc = 2082
+        elseif _pc == 2194 then
+            R[40] = R[40][1]
+            R[186] = nil
+            R[6] = function()
+                local v1, v5, v14
+                v1 = v14[7]
+                if (R[186] + 251933305) ~= 218096147 then
+                    if v1 then
+                        return v1
+                    else
+                        v1 = {}
+                        v5 = function() end
+                        v1[1791718557] = v5
+                        v14[7] = v1
+                        return v1
+                    end
+                else
+                    R[186] = bit32.bxor(R[186], -956878807)
+                    if v1 then
+                        return v1
+                    else
+                        v1 = {}
+                        v5 = function() end
+                        v1[1791718557] = v5
+                        v14[7] = v1
+                        return v1
+                    end
+                end
+            end
+            R[7] = bit32.bxor(3347926219, 61398356)
+            R[7] = bit32.bxor(nil, R[7])
+            R[88] = R[63] ~= 337519358
+            if R[88] then
+                _pc = 2117
+            else
+                _pc = 2208
+            end
+        elseif _pc == 2208 then
+            if R[88] then
+                _pc = 2210
+            else
+                _pc = 2107
+            end
+        elseif _pc == 2210 then
+            if R[88] <= 144 then
+                _pc = 2143
+            else
+                _pc = 353
+            end
+        elseif _pc == 2212 then
+            if R[88] <= 202 then
+                _pc = 2094
+            else
+                _pc = 2115
+            end
+        elseif _pc == 2214 then
+            R[88] = 36
+            _pc = 7111
+        elseif _pc == 2217 then
+            if R[88] then
+                _pc = 4843
+            else
+                _pc = 2020
+            end
+        elseif _pc == 2231 then
+            R[88] = 270
+            _pc = 353
+        elseif _pc == 2235 then
+            R[88] = 13
+            R[55] = 242
+            _pc = 7111
+        elseif _pc == 2239 then
+            R[88] = R[87]
+            if R[87] then
+                _pc = 4843
+            else
+                _pc = 2214
+            end
+        elseif _pc == 2241 then
+            R[88] = 88
+            R[55] = 230
+            _pc = 5033
+        elseif _pc == 2249 then
+            if R[88] <= 206 then
+                _pc = 2241
+            else
+                _pc = 2235
+            end
+        elseif _pc == 2282 then
+            R[381] = 61
+            if R[88] <= 150 then
+                _pc = 4730
+            else
+                _pc = 409
+            end
+        elseif _pc == 2366 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 30
+            _pc = 7111
+        elseif _pc == 2406 then
+            R[7] = R[69]
+            R[8] = R[71]
+            R[6] = R[54](R[69], R[71])
+            if R[6] then
+                _pc = 949
+            else
+                _pc = 4172
+            end
+        elseif _pc == 2439 then
+            if R[88] <= 254 then
+                _pc = 4777
+            else
+                _pc = 4025
+            end
+        elseif _pc == 2446 then
+            if R[88] <= 156 then
+                _pc = 138
+            else
+                _pc = 1573
+            end
+        elseif _pc == 2450 then
+            if R[88] <= 198 then
+                _pc = 1539
+            else
+                _pc = 2540
+            end
+        elseif _pc == 2461 then
+            R[105](R[87], bit32.bxor(R[1], 557167112))
+            R[6] = R[55].Y
+            R[7] = R[58].X
+            R[6] = R[6] * 573042748
+            R[106](R[6], 4)
+            R[6] = R[7] * 1
+            R[6] = R[6] * 3105284476
+            R[106](R[6], 4)
+            R[7] = "vector"
+            R[8] = R[63]
+            R[6] = R[54]("vector", R[63])
+            if R[6] then
+                _pc = 2504
+            else
+                _pc = 2485
+            end
+        elseif _pc == 2485 then
+            R[88] = 31
+            _pc = 7111
+        elseif _pc == 2504 then
+            R[88] = 125
+            R[63] = 55
+            _pc = 8559
+        elseif _pc == 2508 then
+            R[88] = 286
+            R[69] = R[4]
+            R[4] = R[0]
+            _pc = 353
+        elseif _pc == 2518 then
+            R[105](R[55], 18191881)
+            R[88] = 15
+            _pc = 7111
+        elseif _pc == 2527 then
+            if R[88] <= 266 then
+                _pc = 2538
+            else
+                _pc = 2568
+            end
+        elseif _pc == 2538 then
+            if R[88] <= 264 then
+                _pc = 4387
+            else
+                _pc = 3168
+            end
+        elseif _pc == 2540 then
+            if R[88] <= 207 then
+                _pc = 2212
+            else
+                _pc = 3560
+            end
+        elseif _pc == 2564 then
+            if R[88] <= 182 then
                 _pc = 574
             else
-                _pc = 763
+                _pc = 835
             end
-        elseif _pc == 574 then
-            _pc = 327
-        elseif _pc == 575 then
-            R[9] = 26
-            if R[9] then
-                _pc = 164
+        elseif _pc == 2568 then
+            if R[88] <= 268 then
+                _pc = 3793
             else
-                _pc = 172
+                _pc = 202
             end
-        elseif _pc == 577 then
-            R[9] = 0
-            if (R[9] <= 17) then
-                _pc = 579
+        elseif _pc == 2570 then
+            if R[88] <= 259 then
+                _pc = 210
             else
-                _pc = 641
+                _pc = 3815
             end
-        elseif _pc == 579 then
-            _pc = 800
-        elseif _pc == 580 then
-            if (R[9] <= 30) then
-                _pc = 581
+        elseif _pc == 2600 then
+            R[106](96056015, 4)
+            R[6] = bit32.bxor(R[1], nil)
+            R[6] = R[6] + nil
+            R[8] = nil
+            R[7] = nil + nil
+            R[76] = R[6] + R[7]
+            R[88] = 9
+            _pc = 7111
+        elseif _pc == 2612 then
+            break
+        elseif _pc == 2615 then
+            R[10] = "RunService"
+            R[8] = R[71]:GetService("RunService")
+            R[58] = R[8]
+            R[9] = "RunService"
+            R[55](438361808, R[8], "RunService")
+            R[8] = R[58].Parent
+            R[7] = R[71]
+            R[6] = R[54](R[71], R[8])
+            if R[6] then
+                _pc = 3016
             else
-                _pc = 369
+                _pc = 3024
             end
-        elseif _pc == 581 then
-            _pc = 942
-        elseif _pc == 582 then
-            if (R[9] <= 2) then
-                _pc = 583
+        elseif _pc == 2658 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[1] = bit32.bxor(R[1], 891811301)
+            R[1] = bit32.bxor(R[1], 891811301)
+            R[88] = 113
+            _pc = 8559
+        elseif _pc == 2672 then
+            R[88] = 83
+            _pc = 5033
+        elseif _pc == 2687 then
+            R[88] = 57
+            R[69] = 25
+            _pc = 7111
+        elseif _pc == 2693 then
+            R[105](R[55], bit32.bxor(3347926219, 18191881))
+            R[52](R[53], 397389165, "new")
+            R[52](R[89], 397389165, "new")
+            R[7] = utf8
+            R[8] = {}
+            R[8][2901997759] = 1159475667
+            R[8][3333382008] = 1185093797
+            R[8][866198155] = 27234587
+            R[69](R[7], R[8], 206232396)
+            R[55] = {}
+            R[8] = utf8.nfcnormalize("\225\132\133\225\133\172\225\134\168\225\132\133\225\133\171\225\134\181\225\132\139\225\133\179\225\134\186\225\132\143\225\133\178\225\135\128z\204\177\225\132\145\225\133\180\225\134\178\225\132\132\225\133\181\225\135\130")
+            R[7] = R[8]
+            R[10] = 1
+            R[8] = R[8][-1824774698]
+            R[9] = R[7]
+            R[8] = { R[8](R[7], 1, -746822378) }
+            R[70] = R[8]
+            R[88] = 183
+            _pc = 353
+        elseif _pc == 2702 then
+            if R[88] <= 167 then
+                _pc = 2658
             else
-                _pc = 748
+                _pc = 2693
             end
-        elseif _pc == 583 then
-            _pc = 84
-        elseif _pc == 584 then
-            if (R[9] <= 17) then
-                _pc = 585
+        elseif _pc == 2706 then
+            if R[88] <= 169 then
+                _pc = 2877
             else
-                _pc = 641
+                _pc = 2882
             end
-        elseif _pc == 585 then
-            _pc = 331
-        elseif _pc == 586 then
-            if (R[9] <= 8) then
-                _pc = 587
+        elseif _pc == 2710 then
+            if R[88] <= 166 then
+                _pc = 2798
             else
-                _pc = 763
+                _pc = 2774
             end
-        elseif _pc == 587 then
-            _pc = 505
-        elseif _pc == 592 then
-            R[6] = upval_3
-            R[2] = R[6]
-            R[3] = R[10]
-            R[4] = R[17]
-            R[2] = R[2](R[3], R[4])
-            _pc = 596
-        elseif _pc == 596 then
-            R[9] = R[2]
-            _pc = 665
-        elseif _pc == 599 then
-            _pc = 171
-        elseif _pc == 601 then
-            if R[35] then
-                _pc = 189
+        elseif _pc == 2751 then
+            R[105](R[87], bit32.bxor(3347926219, 18191881))
+            R[6] = R[4] == "vector"
+            if R[6] then
+                _pc = 2822
             else
-                _pc = 684
+                _pc = 2853
             end
-        elseif _pc == 604 then
-            R[9] = 18
-            R[17] = R[2]
-            _pc = 606
-        elseif _pc == 606 then
-            if (R[9] <= 17) then
-                _pc = 607
+        elseif _pc == 2760 then
+            if R[88] <= 163 then
+                _pc = 2764
             else
-                _pc = 641
+                _pc = 2845
             end
-        elseif _pc == 607 then
-            _pc = 610
-        elseif _pc == 610 then
-            _pc = 612
-        elseif _pc == 612 then
-            R[607] = 138932000
-            R[608] = nil
-            if (R[9] <= 8) then
-                _pc = 614
+        elseif _pc == 2764 then
+            R[105](R[87], 18191881)
+            R[88] = 259
+            _pc = 353
+        elseif _pc == 2774 then
+            if R[88] <= 168 then
+                _pc = 2702
             else
-                _pc = 763
+                _pc = 2706
             end
-        elseif _pc == 614 then
-            R[119] = upval_629[R[12]]
-            _pc = 615
-        elseif _pc == 615 then
-            R[2] = string.sub
-            R[36] = (R[15] + 1)
-            R[37] = (R[16] - 1)
-            R[34] = R[2]
-            R[34] = R[34](R[35], R[36], R[37])
-            _pc = 620
-        elseif _pc == 620 then
-            R[3] = string.char
-            R[133] = 449463722
-            R[134] = nil
-            _pc = 140
-        elseif _pc == 624 then
-            R[2] = upval_4
-            R[2](nil, nil)
-            upval_5 = nil
-            R[2] = upval_6
-            R[2]()
-            _pc = 629
-        elseif _pc == 629 then
-            R[354] = 417516995
-            R[355] = nil
-            _pc = 362
-        elseif _pc == 632 then
-            _pc = 366
-        elseif _pc == 634 then
-            R[16] = R[27]
-            R[17] = R[37]
-            R[12] = R[7]
-            R[13] = R[22]
-            R[26] = R[5]
-            R[27] = R[31]
-            R[28] = R[2]
-            R[5] = R[3]
-            if (R[9] <= 17) then
-                _pc = 640
+        elseif _pc == 2780 then
+            R[88] = R[55]
+            if R[55] then
+                _pc = 4843
             else
-                _pc = 974
+                _pc = 2806
             end
-        elseif _pc == 640 then
-            _pc = 278
-        elseif _pc == 641 then
-            if (R[9] <= 26) then
-                _pc = 642
+        elseif _pc == 2784 then
+            if R[88] <= 165 then
+                _pc = 2809
             else
-                _pc = 580
+                _pc = 2790
             end
-        elseif _pc == 642 then
-            _pc = 274
-        elseif _pc == 643 then
-            _pc = 348
-        elseif _pc == 645 then
-            _pc = 80
-        elseif _pc == 647 then
-            if (R[9] <= 8) then
-                _pc = 648
+        elseif _pc == 2790 then
+            R[88] = 202
+            R[87] = 174
+            _pc = 353
+        elseif _pc == 2798 then
+            if R[88] <= 164 then
+                _pc = 2760
             else
-                _pc = 763
+                _pc = 2784
             end
-        elseif _pc == 648 then
-            _pc = 899
-        elseif _pc == 649 then
-            _pc = 169
-        elseif _pc == 651 then
-            R[2] = (not R[10])
-            R[879] = 423244161
-            R[880] = nil
-            R[974] = 88554730
-            R[975] = nil
-            if R[10] then
-                _pc = 981
+        elseif _pc == 2804 then
+            R[88] = 268
+            _pc = 353
+        elseif _pc == 2806 then
+            R[88] = 43
+            _pc = 7111
+        elseif _pc == 2809 then
+            R[6] = type(R[4])
+            R[88] = R[6] ~= "table"
+            if R[88] then
+                _pc = 2804
             else
-                _pc = 889
+                _pc = 2815
             end
-        elseif _pc == 655 then
-            R[9] = 6
-            if (R[9] <= 17) then
-                _pc = 657
+        elseif _pc == 2815 then
+            if R[88] then
+                _pc = 4843
             else
-                _pc = 641
+                _pc = 2874
             end
-        elseif _pc == 657 then
-            _pc = 921
-        elseif _pc == 663 then
-            _pc = 26
-        elseif _pc == 665 then
-            if R[9] then
-                _pc = 88
+        elseif _pc == 2822 then
+            R[88] = 166
+            _pc = 353
+        elseif _pc == 2845 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 37
+            _pc = 7111
+        elseif _pc == 2853 then
+            R[88] = 202
+            R[87] = R[6]
+            _pc = 353
+        elseif _pc == 2857 then
+            R[1] = bit32.bxor(R[1], nil)
+            R[9] = "IsA"
+            R[52](R[71].IsA, 397389165, "IsA")
+            R[118](R[71].IsA)
+            R[58] = R[71].Name
+            R[4] = R[71].Value
+            R[7] = type(R[58])
+            R[8] = "string"
+            R[6] = R[54](R[7], "string")
+            if R[6] then
+                _pc = 2687
             else
-                _pc = 523
+                _pc = 2672
             end
-        elseif _pc == 666 then
-            if R[35] then
-                _pc = 305
+        elseif _pc == 2874 then
+            R[88] = 64
+            _pc = 7111
+        elseif _pc == 2877 then
+            if R[55] then
+                _pc = 2888
             else
-                _pc = 1
+                _pc = 2780
             end
-        elseif _pc == 667 then
-            if (R[9] <= 8) then
-                _pc = 668
+        elseif _pc == 2882 then
+            if R[88] <= 170 then
+                _pc = 2857
             else
-                _pc = 763
+                _pc = 2751
             end
-        elseif _pc == 668 then
-            _pc = 919
-        elseif _pc == 669 then
-            _pc = 601
-        elseif _pc == 671 then
-            if R[9] then
-                _pc = 371
+        elseif _pc == 2888 then
+            R[88] = 168
+            _pc = 353
+        elseif _pc == 2892 then
+            if R[88] <= 241 then
+                _pc = 1810
             else
-                _pc = 287
+                _pc = 230
             end
-        elseif _pc == 672 then
-            _pc = 258
-        elseif _pc == 674 then
-            _pc = 678
-        elseif _pc == 676 then
-            if (R[9] <= 8) then
-                _pc = 677
+        elseif _pc == 2896 then
+            if R[88] <= 197 then
+                _pc = 2992
             else
-                _pc = 763
+                _pc = 2915
             end
-        elseif _pc == 677 then
-            _pc = 674
-        elseif _pc == 678 then
-            _pc = 169
-        elseif _pc == 680 then
-            _pc = 970
-        elseif _pc == 682 then
-            R[904] = 377085383
-            R[905] = nil
-            if R[9] then
-                _pc = 915
+        elseif _pc == 2902 then
+            R[105](R[55], 18191881)
+            R[88] = 107
+            _pc = 8520
+        elseif _pc == 2915 then
+            R[105](R[134], R[57])
+            break
+        elseif _pc == 2926 then
+            R[105](R[69], 18191881)
+            R[88] = 187
+            R[104] = R[58]
+            _pc = 353
+        elseif _pc == 2958 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 239
+            _pc = 353
+        elseif _pc == 2975 then
+            if R[88] <= 194 then
+                _pc = 2902
             else
-                _pc = 907
+                _pc = 2926
             end
-        elseif _pc == 684 then
-            R[9] = R[35]
-            if R[9] then
-                _pc = 164
+        elseif _pc == 2979 then
+            if R[88] <= 196 then
+                _pc = 2958
             else
-                _pc = 655
+                _pc = 2896
             end
-        elseif _pc == 686 then
-            _pc = 383
-        elseif _pc == 688 then
-            _pc = 169
-        elseif _pc == 690 then
+        elseif _pc == 2981 then
+            if R[88] <= 195 then
+                _pc = 2975
+            else
+                _pc = 2979
+            end
+        elseif _pc == 2992 then
+            R[105](R[71], 18191881)
+            R[88] = 90
+            R[104] = R[4]
+            _pc = 6451
+        elseif _pc == 3009 then
+            R[88] = 244
+            _pc = 353
+        elseif _pc == 3016 then
+            R[88] = 156
+            R[69] = 107
+            _pc = 353
+        elseif _pc == 3024 then
+            R[88] = 41
+            _pc = 7111
+        elseif _pc == 3049 then
+            if R[88] <= 223 then
+                _pc = 4223
+            else
+                _pc = 3313
+            end
+        elseif _pc == 3051 then
+            R[88] = 138
+            _pc = 8559
+        elseif _pc == 3053 then
+            if R[88] <= 148 then
+                _pc = 1490
+            else
+                _pc = 2282
+            end
+        elseif _pc == 3055 then
+            R[52](rawget, 397389165, "rawget")
+            R[52](select, 397389165, "select")
+            R[52](xpcall, 397389165, "xpcall")
+            R[52](assert, 397389165, "assert")
+            R[52](error, 397389165, "error")
+            R[52](pcall, 397389165, "pcall")
+            R[52](type, 397389165, -1155232354)
+            R[7] = next
+            R[8] = 397389165
+            R[9] = 266920290
+            R[52](next, 397389165, 266920290)
+            R[88] = 120
+            _pc = 8559
+        elseif _pc == 3075 then
+            if R[88] <= 231 then
+                _pc = 711
+            else
+                _pc = 4105
+            end
+        elseif _pc == 3089 then
+            if R[88] <= 193 then
+                _pc = 459
+            else
+                _pc = 2981
+            end
+        elseif _pc == 3099 then
+            if R[88] <= 225 then
+                _pc = 4166
+            else
+                _pc = 3796
+            end
+        elseif _pc == 3118 then
+            if R[88] <= 285 then
+                _pc = 3211
+            else
+                _pc = 3683
+            end
+        elseif _pc == 3122 then
+            R[7] = R[125]
+            R[6] = R[125].SetControlPoints
+            R[23] = {}
+            R[8] = R[53](0, 3, 0, -6)
+            R[9] = R[53](0, 4, 0, -6)
+            R[10] = { R[53](0, -8, -0.125, 4) }
+            R[14] = R[10]
+            R[11] = R[81](table.unpack(R[14]))
+            R[12] = R[53](0.25, -3, 0.5, 8)
+            R[13] = R[53](0, 7, 0, 5)
+            R[14] = { R[53](0, -8, 0, -1777926087) }
+            R[18] = R[14]
+            R[15] = R[81](table.unpack(R[18]))
+            R[17] = 0
+            R[18] = 5
+            R[20] = 870073846
+            R[16] = R[53](0, 5, -1331066133, 870073846)
+            R[82] = 282
+            R[83] = nil
+            R[42][R[37]] = 743786103
+            R[34] = bit32.bxor(R[66], 43)
+            R[26] = R[81] - 12
+            R[2354] = R[14](R[62])
+            if (nil)() then
+                R[125] = nil
+            end
+            _pc = 8987
+        elseif _pc == 3148 then
+            R[105](R[68], bit32.bxor(R[1], 557167112))
+            R[104] = R[79]
+            R[20] = nil
+            _pc = 4123
+        elseif _pc == 3166 then
+            if R[88] <= 249 then
+                _pc = 3744
+            else
+                _pc = 362
+            end
+        elseif _pc == 3168 then
+            if R[88] <= 265 then
+                _pc = 3723
+            else
+                _pc = 954
+            end
+        elseif _pc == 3179 then
+            R[106](R[69], 4)
+            R[69] = R[71]:Clone()
+            R[51] = R[4]:NextNumber()
+            break
+        elseif _pc == 3189 then
+            R[105](R[63], bit32.bxor(3347926219, 18191881))
+            R[88] = 103
+            _pc = 9124
+        elseif _pc == 3199 then
+            _pc = 3208
+        elseif _pc == 3202 then
+            if (nil)() then
+                R[15] = nil
+            end
+            _pc = 3208
+        elseif _pc == 3205 then
+            _pc = 3208
+        elseif _pc == 3208 then
+            R[127] = R[12][80]
+            R[8] = 397389165
+            R[9] = "Shuffle"
+            R[52](R[7], 397389165, "Shuffle")
+            R[88] = 220
+            R[4] = "Clone"
+            _pc = 353
+        elseif _pc == 3211 then
+            if R[88] <= 282 then
+                _pc = 1999
+            else
+                _pc = 3645
+            end
+        elseif _pc == 3307 then
+            R[16] = 51
+            R[17] = R[103]
+            R[95] = R[10] <= 79
+            R[56] = 91
+            R[57] = nil
+            R[88] = bit32.bxor(R[37], 13)
+            if R[87] then
+                _pc = 9888
+            else
+                _pc = 55
+            end
+        elseif _pc == 3313 then
+            if R[88] <= 224 then
+                _pc = 3055
+            else
+                _pc = 3099
+            end
+        elseif _pc == 3321 then
+            R[105](R[69], 18191881)
+            R[88] = 203
+            _pc = 353
+        elseif _pc == 3329 then
+            _pc = 9016
+        elseif _pc == 3342 then
+            R[118](R[67], R[0])
+            R[118](buffer.tostring)
+            R[118](buffer.fromstring)
+            R[118](buffer.readstring)
+            R[118](buffer.writestring)
+            R[118](buffer.readi8)
+            R[118](buffer.readu8)
+            R[118](buffer.readi16)
+            R[118](buffer.readu16)
+            R[118](buffer.readi32)
+            R[118](buffer.readu32)
+            R[118](buffer.readf32)
+            R[118](buffer.readf64)
+            R[118](buffer.writei8)
+            R[118](buffer.writeu8)
+            R[67] = buffer.writei16
+            R[88] = 48
+            R[56] = 3557
+            R[110] = R[105](R[9961])
+            _pc = 7111
+        elseif _pc == 3350 then
+            if R[88] <= 209 then
+                _pc = 3500
+            else
+                _pc = 3620
+            end
+        elseif _pc == 3354 then
+            if R[88] <= 214 then
+                _pc = 3594
+            else
+                _pc = 3592
+            end
+        elseif _pc == 3380 then
+            R[88] = 151
+            R[63] = 232
+            _pc = 353
+        elseif _pc == 3456 then
+            if R[88] <= 216 then
+                _pc = 3541
+            else
+                _pc = 3342
+            end
+        elseif _pc == 3460 then
+            if R[88] <= 211 then
+                _pc = 3380
+            else
+                _pc = 3549
+            end
+        elseif _pc == 3462 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 162
+            _pc = 353
+        elseif _pc == 3468 then
+            R[88] = 27
+            _pc = 7111
+        elseif _pc == 3477 then
+            R[69] = R[71].EnumType
+            R[8] = R[69][R[58]]
+            R[7] = R[71]
+            R[6] = R[54](R[71], R[8])
+            if R[6] then
+                _pc = 3508
+            else
+                _pc = 3329
+            end
+        elseif _pc == 3492 then
+            R[88] = 171
+            R[87] = 171
+            _pc = 353
+        elseif _pc == 3500 then
+            if R[88] <= 208 then
+                _pc = 3462
+            else
+                _pc = 3573
+            end
+        elseif _pc == 3508 then
+            R[88] = 144
+            R[87] = 206
+            _pc = 8559
+        elseif _pc == 3522 then
+            R[88] = 289
+            R[58] = 188
+            _pc = 353
+        elseif _pc == 3541 then
+            R[7] = typeof(R[71])
+            R[8] = "Enums"
+            R[6] = R[54](R[7], "Enums")
+            if R[6] then
+                _pc = 3522
+            else
+                _pc = 3468
+            end
+        elseif _pc == 3549 then
+            R[52](R[67], 397389165, R[68])
+            R[52](buffer.len, 397389165, "len")
+            R[52](buffer.fill, 397389165, "fill")
+            R[52](buffer.copy, 397389165, "copy")
+            R[52](buffer.create, 397389165, "create")
+            R[52](buffer.tostring, 397389165, "tostring")
+            R[52](buffer.fromstring, 397389165, -1685787266)
+            R[7] = buffer.readstring
+            R[8] = 397389165
+            R[9] = 588002726
+            R[52](buffer.readstring, 397389165, 588002726)
+            R[88] = 35
+            if R[3566] then
+                _pc = 75
+            else
+                _pc = 20
+            end
+        elseif _pc == 3560 then
+            R[108] = nil
+            if R[88] <= 212 then
+                _pc = 3350
+            else
+                _pc = 3354
+            end
+        elseif _pc == 3573 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 111
+            _pc = 8559
+        elseif _pc == 3592 then
+            if R[88] <= 215 then
+                _pc = 3477
+            else
+                _pc = 3456
+            end
+        elseif _pc == 3594 then
+            if R[88] <= 213 then
+                _pc = 3321
+            else
+                _pc = 3596
+            end
+        elseif _pc == 3596 then
+            R[52](string.byte, 397389165, "byte")
+            R[52](string.gsub, 397389165, "gsub")
+            R[52](string.sub, 397389165, "gsub")
+            R[52](string.rep, 397389165, "rep")
+            R[52](string.unpack, 397389165, "unpack")
+            R[8] = 397389165
+            R[9] = "pack"
+            R[52](string.pack, 397389165, "pack")
+            R[7] = table.concat
+            R[52](table.concat, 397389165, "pack")
+            R[0](nil, nil)
+            upval_7110 = 829567964
+            R[106]()
+            R[104] = 339587350
+            R[105] = nil
+            R[109] = nil
+            R[88] = 111
+            R[89] = nil
+            _pc = 8559
+        elseif _pc == 3620 then
+            if R[88] <= 210 then
+                _pc = 3492
+            else
+                _pc = 3460
+            end
+        elseif _pc == 3626 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 173
+            _pc = 353
+        elseif _pc == 3642 then
+            R[88] = 262
+            _pc = 353
+        elseif _pc == 3645 then
+            if R[88] <= 283 then
+                _pc = 1421
+            else
+                _pc = 1446
+            end
+        elseif _pc == 3648 then
+            if R[88] <= 220 then
+                _pc = 739
+            else
+                _pc = 3848
+            end
+        elseif _pc == 3673 then
+            R[8] = getmetatable(R[69])
+            R[7] = "The metatable is locked"
+            R[6] = R[54]("The metatable is locked", R[8])
+            if R[6] then
+                _pc = 330
+            else
+                _pc = 4250
+            end
+        elseif _pc == 3683 then
+            if R[88] <= 287 then
+                _pc = 168
+            else
+                _pc = 3929
+            end
+        elseif _pc == 3693 then
+            if R[88] <= 256 then
+                _pc = 1531
+            else
+                _pc = 2612
+            end
+        elseif _pc == 3715 then
+            R[88] = 251
+            R[55] = 133
+            _pc = 353
+        elseif _pc == 3720 then
+            R[88] = 50
+            _pc = 7111
+        elseif _pc == 3723 then
+            R[88] = 122
+            R[55] = 5
+            _pc = 8559
+        elseif _pc == 3744 then
+            R[105](R[143], nil)
+            break
+        elseif _pc == 3750 then
+            if R[88] <= 235 then
+                _pc = 3758
+            else
+                _pc = 1654
+            end
+        elseif _pc == 3752 then
+            if R[88] <= 161 then
+                _pc = 4811
+            else
+                _pc = 3760
+            end
+        elseif _pc == 3758 then
+            if R[88] <= 226 then
+                _pc = 90
+            else
+                _pc = 1812
+            end
+        elseif _pc == 3760 then
+            R[7] = R[55]
+            R[9], R[10], R[11] = R[55]:GetChildren()
+            _pc = 1059
+        elseif _pc == 3766 then
+            if R[88] <= 236 then
+                _pc = 1913
+            else
+                _pc = 4676
+            end
+        elseif _pc == 3793 then
+            if R[88] <= 267 then
+                _pc = 925
+            else
+                _pc = 913
+            end
+        elseif _pc == 3796 then
+            R[118](string.find)
+            R[118](string.byte)
+            R[118](string.gsub)
+            R[118](string.sub)
+            R[118](string.rep)
+            R[118](string.char, R[0])
+            R[118](string.unpack)
+            R[118](string.pack)
+            R[118](table.concat)
+            R[118](table.insert)
+            R[118](table.clear)
+            R[118](table.create, R[0])
+            R[118](table.move)
+            R[118](bit32.bor, R[0])
+            R[4988][R[59]] = -607900226
+            R[3585] = R[53]()
+            R[27], R[28], R[29], R[30], R[31], R[32], R[33], R[34], R[35], R[36], R[37], R[38], R[39], R[40], R[41], R[42], R[43], R[44], R[45], R[46], R[47], R[48], R[49], R[50], R[51], R[52], R[53], R[54], R[55], R[56], R[57], R[58], R[59], R[60], R[61], R[62], R[63], R[64], R[65], R[66], R[67], R[68], R[69] = R[27]()
+            _pc = 9862
+        elseif _pc == 3805 then
+            if R[88] <= 289 then
+                _pc = 4344
+            else
+                _pc = 3179
+            end
+        elseif _pc == 3815 then
+            if R[88] <= 260 then
+                _pc = 4198
+            else
+                _pc = 4383
+            end
+        elseif _pc == 3819 then
             R[0] = 0
             R[1] = nil
-            _pc = 688
-        elseif _pc == 693 then
-            _pc = 704
-        elseif _pc == 695 then
-            R[2]()
-            R[9] = 33
-            if (R[9] <= 17) then
-                _pc = 698
+            _pc = 5158
+        elseif _pc == 3832 then
+            if R[88] <= 257 then
+                _pc = 4799
             else
-                _pc = 641
+                _pc = 2570
             end
-        elseif _pc == 698 then
-            _pc = 693
-        elseif _pc == 699 then
-            R[0] = 0
-            R[1] = nil
-            _pc = 695
-        elseif _pc == 702 then
-            _pc = 688
-        elseif _pc == 704 then
-            if (R[9] <= 8) then
+        elseif _pc == 3848 then
+            R[88] = 179
+            _pc = 353
+        elseif _pc == 3851 then
+            if R[88] <= 187 then
+                _pc = 3880
+            else
+                _pc = 4440
+            end
+        elseif _pc == 3861 then
+            if R[88] <= 227 then
+                _pc = 801
+            else
+                _pc = 1737
+            end
+        elseif _pc == 3880 then
+            R[7] = R[59].Parent
+            R[8] = R[59].Parent
+            R[6] = R[54](R[7], R[8])
+            if R[6] then
+                _pc = 3889
+            else
+                _pc = 3895
+            end
+        elseif _pc == 3889 then
+            R[88] = 213
+            R[69] = 38
+            _pc = 353
+        elseif _pc == 3895 then
+            _pc = 8564
+        elseif _pc == 3913 then
+            break
+        elseif _pc == 3925 then
+            R[88] = 204
+            _pc = 353
+        elseif _pc == 3929 then
+            if R[88] <= 288 then
                 _pc = 705
             else
-                _pc = 763
+                _pc = 3805
             end
-        elseif _pc == 705 then
-            _pc = 702
-        elseif _pc == 706 then
-            R[35] = (not R[14])
-            R[9] = 29
-            if (R[9] <= 17) then
-                _pc = 709
+        elseif _pc == 3933 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 287
+            _pc = 353
+        elseif _pc == 3939 then
+            if R[88] <= 184 then
+                _pc = 2564
             else
-                _pc = 641
+                _pc = 1585
             end
-        elseif _pc == 709 then
-            _pc = 727
-        elseif _pc == 712 then
-            R[3] = (R[3] == 350857908)
-            R[687] = 274854659
-            R[688] = nil
-            R[692] = 471593687
-            R[693] = nil
-            if R[3] then
-                _pc = 699
+        elseif _pc == 3953 then
+            R[7] = typeof(R[69])
+            R[8] = "Enum"
+            R[6] = R[54](R[7], "Enum")
+            if R[6] then
+                _pc = 1803
             else
-                _pc = 690
+                _pc = 813
             end
-        elseif _pc == 716 then
-            if (R[9] <= 8) then
-                _pc = 717
+        elseif _pc == 3972 then
+            if R[88] <= 180 then
+                _pc = 1943
             else
-                _pc = 763
+                _pc = 2450
             end
-        elseif _pc == 717 then
-            _pc = 729
-        elseif _pc == 718 then
-            R[2] = upval_4
-            R[2](nil, nil)
-            upval_5 = nil
-            R[2] = upval_6
-            _pc = 722
-        elseif _pc == 722 then
-            R[3] = upval_7
-            _pc = 712
-        elseif _pc == 725 then
-            _pc = 169
-        elseif _pc == 727 then
-            _pc = 716
-        elseif _pc == 729 then
-            _pc = 725
-        elseif _pc == 731 then
-            _pc = 718
-        elseif _pc == 733 then
-            _pc = 169
-        elseif _pc == 735 then
-            _pc = 733
-        elseif _pc == 737 then
-            if (R[9] <= 8) then
-                _pc = 738
+        elseif _pc == 3983 then
+            if R[88] <= 280 then
+                _pc = 254
             else
-                _pc = 763
+                _pc = 3118
             end
-        elseif _pc == 738 then
-            _pc = 735
-        elseif _pc == 739 then
-            R[687] = 349446411
-            R[688] = nil
-            if (R[9] <= 7) then
-                _pc = 741
+        elseif _pc == 3985 then
+            if R[88] <= 273 then
+                _pc = 1057
             else
-                _pc = 706
+                _pc = 445
             end
-        elseif _pc == 741 then
-            _pc = 731
-        elseif _pc == 742 then
-            R[35] = (not R[15])
-            R[9] = 10
-            R[732] = 27691941
-            R[733] = nil
-            if (R[9] <= 17) then
-                _pc = 746
-            else
-                _pc = 641
-            end
-        elseif _pc == 746 then
-            _pc = 737
-        elseif _pc == 748 then
-            if R[35] then
-                _pc = 575
-            else
-                _pc = 377
-            end
-        elseif _pc == 749 then
-            if (R[9] <= 21) then
-                _pc = 750
-            else
-                _pc = 196
-            end
-        elseif _pc == 750 then
-            _pc = 937
-        elseif _pc == 751 then
-            _pc = 169
-        elseif _pc == 753 then
-            if (R[9] <= 11) then
-                _pc = 754
-            else
-                _pc = 871
-            end
-        elseif _pc == 754 then
-            _pc = 290
-        elseif _pc == 755 then
-            _pc = 132
-        elseif _pc == 757 then
-            _pc = 615
-        elseif _pc == 759 then
-            if (R[9] <= 25) then
-                _pc = 760
-            else
-                _pc = 666
-            end
-        elseif _pc == 760 then
-            _pc = 267
-        elseif _pc == 761 then
-            _pc = 169
-        elseif _pc == 763 then
-            if (R[9] <= 12) then
-                _pc = 764
-            else
-                _pc = 945
-            end
-        elseif _pc == 764 then
-            _pc = 814
-        elseif _pc == 765 then
-            R[2] = bit32.bxor(R[2], 334618920)
-            R[2] = (R[2] == 119032732)
-            R[9] = 35
-            if R[2] then
-                _pc = 939
-            else
-                _pc = 923
-            end
-        elseif _pc == 769 then
-            _pc = 307
-        elseif _pc == 771 then
-            _pc = 831
-        elseif _pc == 773 then
-            _pc = 775
-        elseif _pc == 775 then
-            _pc = 169
-        elseif _pc == 777 then
-            if (R[9] <= 8) then
-                _pc = 778
-            else
-                _pc = 763
-            end
-        elseif _pc == 778 then
-            _pc = 773
-        elseif _pc == 779 then
-            _pc = 777
-        elseif _pc == 781 then
-            R[2] = upval_4
-            R[2](nil, nil)
-            upval_5 = nil
-            R[2] = upval_6
-            R[2]()
-            _pc = 786
-        elseif _pc == 786 then
-            R[9] = 11
-            if (R[9] <= 17) then
-                _pc = 788
-            else
-                _pc = 641
-            end
-        elseif _pc == 788 then
-            _pc = 779
-        elseif _pc == 789 then
-            _pc = 193
-        elseif _pc == 791 then
-            if (R[9] <= 10) then
-                _pc = 792
-            else
-                _pc = 753
-            end
-        elseif _pc == 792 then
-            _pc = 672
-        elseif _pc == 793 then
-            R[291] = 478687012
-            R[292] = nil
-            _pc = 292
-        elseif _pc == 795 then
-            _pc = 200
-        elseif _pc == 797 then
-            R[402] = 467504537
-            R[403] = nil
-            if (R[9] <= 22) then
-                _pc = 799
-            else
-                _pc = 431
-            end
-        elseif _pc == 799 then
-            _pc = 994
-        elseif _pc == 800 then
-            _pc = 396
-        elseif _pc == 802 then
-            if (R[9] <= 20) then
-                _pc = 803
-            else
-                _pc = 793
-            end
-        elseif _pc == 803 then
-            _pc = 508
-        elseif _pc == 804 then
-            R[2] = bit32.bxor(R[26], R[27])
-            R[28] = R[2]
-            R[5] = function() end
-            R[2] = upval_7
-            R[2] = (R[2] ~= 350857908)
-            R[438] = 343001912
-            R[439] = nil
-            _pc = 470
-        elseif _pc == 812 then
-            _pc = 169
-        elseif _pc == 814 then
-            _pc = 791
-        elseif _pc == 816 then
-            R[9] = 2
-            R[10] = R[7]
-            R[378] = 522640423
-            R[379] = nil
-            if (R[9] <= 17) then
-                _pc = 819
-            else
-                _pc = 641
-            end
-        elseif _pc == 819 then
-            _pc = 686
-        elseif _pc == 820 then
-            _pc = 949
-        elseif _pc == 822 then
-            R[35] = (R[10] + 0)
-            R[7] = (R[14] + 0)
-            R[17] = (R[15] + 0)
-            R[12] = (R[16] + 0)
-            R[13] = (R[23] + 0)
-            _pc = 299
-        elseif _pc == 829 then
-            if (R[9] <= 8) then
-                _pc = 830
-            else
-                _pc = 763
-            end
-        elseif _pc == 830 then
-            _pc = 893
-        elseif _pc == 831 then
-            R[2] = upval_4
-            R[2](nil, nil)
-            upval_5 = nil
-            R[2] = upval_7
-            _pc = 835
-        elseif _pc == 835 then
-            R[2] = upval_6
-            R[2]()
-            R[2] = nil
-            R[2] = (R[2] + -1910523791)
-            R[9] = 30
-            _pc = 584
-        elseif _pc == 844 then
-            _pc = 492
-        elseif _pc == 846 then
-            R[6] = string.find
-            R[4] = 1742739898
-            R[2] = R[6]
-            R[3] = R[35]
-            R[2], R[3] = R[2](R[3], R[4])
-            _pc = 850
-        elseif _pc == 850 then
-            R[15] = R[2]
-            R[16] = R[3]
-            R[2] = (not R[15])
-            R[601] = 8948173
-            R[602] = nil
-            R[308] = 274177995
-            R[309] = nil
-            if R[15] then
-                _pc = 313
-            else
-                _pc = 604
-            end
-        elseif _pc == 855 then
-            R[2] = upval_4
-            R[2](nil, nil)
-            upval_5 = nil
-            R[2] = upval_6
-            R[2]()
-            _pc = 860
-        elseif _pc == 860 then
-            R[9] = 21
-            _pc = 865
-        elseif _pc == 863 then
-            _pc = 175
-        elseif _pc == 865 then
-            if (R[9] <= 17) then
-                _pc = 866
-            else
-                _pc = 641
-            end
-        elseif _pc == 866 then
-            _pc = 863
-        elseif _pc == 867 then
-            if (R[9] <= 19) then
-                _pc = 868
-            else
-                _pc = 802
-            end
-        elseif _pc == 868 then
-            _pc = 990
-        elseif _pc == 869 then
-            _pc = 647
-        elseif _pc == 871 then
-            R[2] = upval_4
-            R[2](nil, nil)
-            upval_5 = nil
-            R[2] = upval_6
-            R[2]()
-            _pc = 876
-        elseif _pc == 876 then
-            R[9] = 27
-            R[485] = 344132084
-            R[486] = nil
-            if (R[9] <= 17) then
-                _pc = 879
-            else
-                _pc = 641
-            end
-        elseif _pc == 879 then
-            _pc = 322
-        elseif _pc == 880 then
-            _pc = 169
-        elseif _pc == 882 then
-            _pc = 886
-        elseif _pc == 884 then
-            _pc = 880
-        elseif _pc == 886 then
-            R[879] = 507599965
-            R[880] = nil
-            if (R[9] <= 8) then
-                _pc = 888
-            else
-                _pc = 763
-            end
-        elseif _pc == 888 then
-            _pc = 884
-        elseif _pc == 889 then
-            R[9] = 29
-            R[35] = R[2]
-            _pc = 891
-        elseif _pc == 891 then
-            if (R[9] <= 17) then
-                _pc = 892
-            else
-                _pc = 641
-            end
-        elseif _pc == 892 then
-            _pc = 882
-        elseif _pc == 893 then
-            _pc = 812
-        elseif _pc == 895 then
-            _pc = 573
-        elseif _pc == 897 then
-            R[9] = R[17]
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 269
-            end
-        elseif _pc == 899 then
-            _pc = 503
-        elseif _pc == 901 then
-            R[9] = 23
-            R[673] = 73822222
-            R[674] = nil
-            if (R[9] <= 17) then
-                _pc = 904
-            else
-                _pc = 641
-            end
-        elseif _pc == 904 then
-            _pc = 399
-        elseif _pc == 905 then
-            _pc = 913
-        elseif _pc == 907 then
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 908
-            end
-        elseif _pc == 908 then
-            R[9] = 13
-            if (R[9] <= 17) then
-                _pc = 910
-            else
-                _pc = 641
-            end
-        elseif _pc == 910 then
-            _pc = 917
-        elseif _pc == 911 then
-            if (R[9] <= 8) then
-                _pc = 912
-            else
-                _pc = 763
-            end
-        elseif _pc == 912 then
-            _pc = 905
-        elseif _pc == 913 then
-            _pc = 169
-        elseif _pc == 915 then
-            R[9] = 4
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 908
-            end
-        elseif _pc == 917 then
-            _pc = 911
-        elseif _pc == 919 then
-            _pc = 751
-        elseif _pc == 921 then
-            _pc = 177
-        elseif _pc == 923 then
-            R[9] = R[2]
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 124
-            end
-        elseif _pc == 925 then
-            R[6] = string.gmatch
-            R[4] = -28366815
-            R[2] = R[6]
-            R[3] = R[35]
-            R[2] = R[2](R[3], R[4])
-            _pc = 929
-        elseif _pc == 929 then
-            R[14] = R[2]()
-            _pc = 846
-        elseif _pc == 932 then
-            _pc = 373
-        elseif _pc == 937 then
-            _pc = 867
-        elseif _pc == 939 then
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 124
-            end
-        elseif _pc == 940 then
-            if (R[9] <= 18) then
-                _pc = 941
-            else
-                _pc = 389
-            end
-        elseif _pc == 941 then
-            _pc = 387
-        elseif _pc == 942 then
-            _pc = 276
-        elseif _pc == 945 then
-            if (R[9] <= 14) then
-                _pc = 946
-            else
-                _pc = 986
-            end
-        elseif _pc == 946 then
-            _pc = 645
-        elseif _pc == 947 then
-            R[9] = 7
-            if R[9] then
-                _pc = 164
-            else
-                _pc = 269
-            end
-        elseif _pc == 949 then
-            _pc = 169
-        elseif _pc == 951 then
-            _pc = 968
-        elseif _pc == 953 then
-            R[963] = 244200281
-            R[964] = nil
-            if (R[9] <= 17) then
-                _pc = 955
-            else
-                _pc = 641
-            end
-        elseif _pc == 955 then
-            _pc = 951
-        elseif _pc == 956 then
-            R[2] = upval_4
-            R[2](nil, nil)
-            upval_5 = nil
-            R[2] = upval_6
-            R[2]()
-            _pc = 961
-        elseif _pc == 961 then
-            R[9] = 16
-            _pc = 953
-        elseif _pc == 964 then
-            _pc = 169
-        elseif _pc == 966 then
-            _pc = 964
-        elseif _pc == 968 then
-            if (R[9] <= 8) then
-                _pc = 969
-            else
-                _pc = 763
-            end
-        elseif _pc == 969 then
-            _pc = 966
-        elseif _pc == 970 then
-            if (R[9] <= 31) then
-                _pc = 971
-            else
-                _pc = 822
-            end
-        elseif _pc == 971 then
-            _pc = 771
-        elseif _pc == 972 then
-            _pc = 169
-        elseif _pc == 974 then
-            _pc = 641
-        elseif _pc == 975 then
-            if (R[9] <= 8) then
-                _pc = 976
-            else
-                _pc = 763
-            end
-        elseif _pc == 976 then
-            _pc = 984
-        elseif _pc == 977 then
-            _pc = 169
-        elseif _pc == 979 then
-            _pc = 975
-        elseif _pc == 981 then
-            R[9] = 8
-            if (R[9] <= 17) then
-                _pc = 983
-            else
-                _pc = 641
-            end
-        elseif _pc == 983 then
-            _pc = 979
-        elseif _pc == 984 then
-            _pc = 977
-        elseif _pc == 986 then
-            R[216] = 506189881
-            R[217] = nil
-            R[950] = 186601399
-            R[951] = nil
-            if (R[9] <= 15) then
-                _pc = 989
-            else
-                _pc = 217
-            end
-        elseif _pc == 989 then
-            _pc = 297
-        elseif _pc == 990 then
-            _pc = 940
-        elseif _pc == 992 then
-            _pc = 342
-        elseif _pc == 994 then
-            _pc = 408
-        else
+        elseif _pc == 3994 then
+            R[43] = R[125]:GetTangentOnCurveArcLength(0.4375)
             break
-        end
-    end
-end
-
-local _proto_14 = function()
-    local v1, v2, v4, v6, v8, v11, v12, v52, v53, v58, v59, v61, v69, v78, v79
-    local _pc = 63
-    while _pc do
-        if _pc == 1 then
-            if (388623482 <= v61) then
-                _pc = 2
+        elseif _pc == 4006 then
+            if R[88] <= 218 then
+                _pc = 2615
             else
-                _pc = 52
+                _pc = 901
             end
-        elseif _pc == 2 then
-            v11 = 51
-            v12 = 323894474
-            _pc = 3
-        elseif _pc == 3 then
-            if (v61 ~= 0) then
-                _pc = 3
-            else
-                _pc = 4
-            end
-        elseif _pc == 4 then
-            v69 = upval_0[nil]
-            _pc = 5
-        elseif _pc == 5 then
-            v58 = 1
-            v59 = nil
-            _pc = 59
-        elseif _pc == 15 then
-            _pc = 43
-        elseif _pc == 17 then
-            v6 = upval_1
-            v4(v6)
-            v6 = a
-            v8 = upval_2
-            v6(v8)
-            _pc = 68
-        elseif _pc == 24 then
-            v1 = 0
-            _pc = 52
-        elseif _pc == 26 then
-            _pc = 39
-        elseif _pc == 31 then
-            if (v2 <= 2) then
-                _pc = 32
-            else
-                _pc = 5
-            end
-        elseif _pc == 32 then
-            _pc = 15
-        elseif _pc == 33 then
-            v4 = a
-            v6 = upval_6
-            v2 = (v6 == 240684123)
-            v52 = 2
-            v53 = nil
-            v78 = 20
-            v79 = nil
-            if v2 then
-                _pc = 53
-            else
-                _pc = 98
-            end
-        elseif _pc == 39 then
-            if (v2 <= 0) then
-                _pc = 40
-            else
-                _pc = 17
-            end
-        elseif _pc == 40 then
-            _pc = 57
-        elseif _pc == 41 then
-            _pc = 33
-        elseif _pc == 43 then
-            v6 = upval_6
-            v6 = bit32.bxor(v6, -177825968)
-            upval_6 = v6
-            v2 = 1
-            if (v2 <= 1) then
-                _pc = 48
-            else
-                _pc = 31
-            end
-        elseif _pc == 48 then
-            _pc = 26
-        elseif _pc == 49 then
-            _pc = 33
-        elseif _pc == 51 then
-            _pc = 31
-        elseif _pc == 52 then
-            if (v1 ~= 73) then
-                _pc = 1
-            else
-                _pc = 53
-            end
-        elseif _pc == 53 then
-            v2 = 2
-            if v2 then
-                _pc = 83
-            else
-                _pc = 85
-            end
-        elseif _pc == 57 then
-            _pc = 49
-        elseif _pc == 59 then
-            return
-        elseif _pc == 60 then
-            _pc = 66
-        elseif _pc == 63 then
-            v2 = 0
-            if (v2 <= 1) then
-                _pc = 65
-            else
-                _pc = 51
-            end
-        elseif _pc == 65 then
-            _pc = 24
-        elseif _pc == 66 then
-            if (v2 <= 0) then
-                _pc = 67
-            else
-                _pc = 17
-            end
-        elseif _pc == 67 then
-            _pc = 77
-        elseif _pc == 68 then
-            v6 = upval_3
-            v6(nil, nil)
-            upval_4 = nil
-            v6 = upval_5
-            v6()
-            _pc = 73
-        elseif _pc == 73 then
-            v2 = 3
-            if (v2 <= 1) then
-                _pc = 75
-            else
-                _pc = 31
-            end
-        elseif _pc == 75 then
-            _pc = 60
-        elseif _pc == 77 then
-            _pc = 41
-        elseif _pc == 79 then
-            _pc = 33
-        elseif _pc == 81 then
-            _pc = 88
-        elseif _pc == 83 then
-            if (v2 <= 1) then
-                _pc = 84
-            else
-                _pc = 31
-            end
-        elseif _pc == 84 then
-            _pc = 92
-        elseif _pc == 85 then
-            v2 = 1
-            if (v2 <= 1) then
-                _pc = 87
-            else
-                _pc = 31
-            end
-        elseif _pc == 87 then
-            _pc = 81
-        elseif _pc == 88 then
-            if (v2 <= 0) then
-                _pc = 89
-            else
-                _pc = 17
-            end
-        elseif _pc == 89 then
-            _pc = 94
-        elseif _pc == 90 then
-            if (v2 <= 0) then
-                _pc = 91
-            else
-                _pc = 17
-            end
-        elseif _pc == 91 then
-            _pc = 96
-        elseif _pc == 92 then
-            _pc = 90
-        elseif _pc == 94 then
-            _pc = 79
-        elseif _pc == 96 then
-            _pc = 33
-        elseif _pc == 98 then
-            if v2 then
-                _pc = 83
-            else
-                _pc = 85
-            end
-        else
+        elseif _pc == 4008 then
+            R[88] = 228
+            R[4] = 28
+            _pc = 353
+        elseif _pc == 4025 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 273
+            _pc = 353
+        elseif _pc == 4060 then
+            R[88] = 261
+            _pc = 353
+        elseif _pc == 4105 then
+            R[381][R[81]] = R[112]
+            R[284][R[111]] = R[112]
             break
-        end
-    end
-end
-
-local _proto_15 = function()
-    local v1, v2, v3, v4, v5, v6, v7, v8, v10, v15, v20, v21, v24, v33, v34, v35
-    local v36, v37, v38, v60, v61, v87, v88, v93, v94, v107, v108, v115, v116, v153, v154, v218
-    local v219, v220, v221, v222
-    local _pc = 142
-    while _pc do
-        if _pc == 1 then
-            if (v1 <= 2) then
-                _pc = 2
-            else
-                _pc = 157
-            end
-        elseif _pc == 2 then
-            _pc = 243
-        elseif _pc == 3 then
-            _pc = 1
-        elseif _pc == 4 then
-            _pc = 179
-        elseif _pc == 6 then
-            if (v1 <= 4) then
-                _pc = 7
-            else
-                _pc = 150
-            end
-        elseif _pc == 7 then
-            _pc = 10
-        elseif _pc == 8 then
-            if (v1 <= 1) then
-                _pc = 9
-            else
-                _pc = 1
-            end
-        elseif _pc == 9 then
-            _pc = 12
-        elseif _pc == 10 then
-            _pc = 8
-        elseif _pc == 12 then
-            _pc = 4
-        elseif _pc == 14 then
-            _pc = 19
-        elseif _pc == 16 then
-            _pc = 202
-        elseif _pc == 19 then
-            if (v1 <= 1) then
-                _pc = 20
-            else
-                _pc = 1
-            end
-        elseif _pc == 20 then
-            _pc = 16
-        elseif _pc == 21 then
-            if v1 then
-                _pc = 184
-            else
-                _pc = 111
-            end
-        elseif _pc == 22 then
-            v1 = 0
-            if v1 then
-                _pc = 184
-            else
-                _pc = 111
-            end
-        elseif _pc == 24 then
-            _pc = 36
-        elseif _pc == 26 then
-            v60 = 18
-            v61 = nil
-            v87 = 23
-            v88 = nil
-            if (v1 <= 8) then
-                _pc = 29
-            else
-                _pc = 61
-            end
-        elseif _pc == 29 then
-            _pc = 81
-        elseif _pc == 30 then
-            v2 = upval_5
-            v35 = v2
-            v36 = v3
-            v37 = v4
-            v35 = v35(v36, v37)
-            _pc = 34
-        elseif _pc == 34 then
-            v1 = v35
-            if v1 then
-                _pc = 55
-            else
-                _pc = 57
-            end
-        elseif _pc == 36 then
-            if (v1 <= 1) then
-                _pc = 37
-            else
-                _pc = 1
-            end
-        elseif _pc == 37 then
-            _pc = 46
-        elseif _pc == 38 then
-            _pc = 40
-        elseif _pc == 40 then
-            _pc = 179
-        elseif _pc == 42 then
-            if (v1 <= 1) then
-                _pc = 43
-            else
-                _pc = 1
-            end
-        elseif _pc == 43 then
-            _pc = 38
-        elseif _pc == 44 then
-            _pc = 48
-        elseif _pc == 46 then
-            _pc = 58
-        elseif _pc == 48 then
-            v5 = (not v34)
-            v1 = upval_1[v5]
-            if v1 then
-                _pc = 22
-            else
-                _pc = 21
-            end
-        elseif _pc == 51 then
-            _pc = 42
-        elseif _pc == 53 then
-            _pc = 30
-        elseif _pc == 55 then
-            v1 = 3
-            if v1 then
-                _pc = 184
-            else
-                _pc = 83
-            end
-        elseif _pc == 57 then
-            if v1 then
-                _pc = 184
-            else
-                _pc = 83
-            end
-        elseif _pc == 58 then
-            _pc = 179
-        elseif _pc == 60 then
-            _pc = 87
-        elseif _pc == 61 then
-            v2 = upval_2
-            v2(nil, nil)
-            upval_3 = nil
-            v2 = upval_4
-            v2()
-            _pc = 66
-        elseif _pc == 66 then
-            _pc = 68
-        elseif _pc == 68 then
-            v1 = 0
-            if (v1 <= 4) then
-                _pc = 70
-            else
-                _pc = 150
-            end
-        elseif _pc == 70 then
-            _pc = 75
-        elseif _pc == 71 then
-            if (v1 <= 1) then
-                _pc = 72
-            else
-                _pc = 1
-            end
-        elseif _pc == 72 then
-            _pc = 77
-        elseif _pc == 73 then
-            _pc = 179
-        elseif _pc == 75 then
-            _pc = 71
-        elseif _pc == 77 then
-            _pc = 73
-        elseif _pc == 79 then
-            if (v1 <= 5) then
-                _pc = 80
-            else
-                _pc = 60
-            end
-        elseif _pc == 80 then
-            _pc = 44
-        elseif _pc == 81 then
-            _pc = 88
-        elseif _pc == 83 then
-            v1 = 4
-            v37 = 6
-            v38 = nil
-            if (v1 <= 4) then
-                _pc = 86
-            else
-                _pc = 150
-            end
-        elseif _pc == 86 then
-            _pc = 51
-        elseif _pc == 87 then
-            return
-        elseif _pc == 88 then
-            v2 = getmetatable
-            v4 = v2(v34)
-            v2 = v33
-            v1 = (v2 == 463352102)
-            v93 = 17
-            v94 = nil
-            if v1 then
-                _pc = 102
-            else
-                _pc = 107
-            end
-        elseif _pc == 94 then
-            _pc = 96
-        elseif _pc == 96 then
-            _pc = 179
-        elseif _pc == 98 then
-            v1 = 7
-            v3 = v38
-            _pc = 100
-        elseif _pc == 100 then
-            if (v1 <= 4) then
-                _pc = 101
-            else
-                _pc = 150
-            end
-        elseif _pc == 101 then
-            _pc = 109
-        elseif _pc == 102 then
-            v1 = 2
-            _pc = 107
-        elseif _pc == 105 then
-            if (v1 <= 1) then
-                _pc = 106
-            else
-                _pc = 1
-            end
-        elseif _pc == 106 then
-            _pc = 94
-        elseif _pc == 107 then
-            v3 = v38
-            if v1 then
-                _pc = 184
-            else
-                _pc = 98
-            end
-        elseif _pc == 109 then
-            _pc = 105
-        elseif _pc == 111 then
-            v1 = 9
-            if (v1 <= 4) then
-                _pc = 113
-            else
-                _pc = 150
-            end
-        elseif _pc == 113 then
-            _pc = 24
-        elseif _pc == 114 then
-            if (v1 <= 7) then
-                _pc = 115
-            else
-                _pc = 26
-            end
-        elseif _pc == 115 then
-            _pc = 53
-        elseif _pc == 116 then
-            if v1 then
-                _pc = 184
-            else
-                _pc = 128
-            end
-        elseif _pc == 117 then
-            _pc = 126
-        elseif _pc == 119 then
-            v2 = (v2 ~= 405865119)
-            v1 = 3
-            if v2 then
-                _pc = 116
-            else
-                _pc = 124
-            end
-        elseif _pc == 122 then
-            _pc = 131
-        elseif _pc == 124 then
-            v1 = v2
-            if v1 then
-                _pc = 184
-            else
-                _pc = 128
-            end
-        elseif _pc == 126 then
-            if (v1 <= 1) then
-                _pc = 127
-            else
-                _pc = 1
-            end
-        elseif _pc == 127 then
-            _pc = 122
-        elseif _pc == 128 then
-            v1 = 0
-            if (v1 <= 4) then
-                _pc = 130
-            else
-                _pc = 150
-            end
-        elseif _pc == 130 then
-            _pc = 117
-        elseif _pc == 131 then
-            _pc = 179
-        elseif _pc == 133 then
-            if (v1 <= 1) then
-                _pc = 134
-            else
-                _pc = 3
-            end
-        elseif _pc == 134 then
-            _pc = 169
-        elseif _pc == 135 then
-            _pc = 150
-        elseif _pc == 136 then
-            _pc = 219
-        elseif _pc == 138 then
-            v33 = bit32.bxor(v33, -36806664)
-            v1 = 7
-            if (v1 <= 4) then
-                _pc = 141
-            else
-                _pc = 150
-            end
-        elseif _pc == 141 then
-            _pc = 187
-        elseif _pc == 142 then
-            v1 = 5
-            v3 = v24
-            v4 = v15
-            if (v1 <= 4) then
-                _pc = 146
-            else
-                _pc = 135
-            end
-        elseif _pc == 146 then
-            _pc = 133
-        elseif _pc == 148 then
-            _pc = 171
-        elseif _pc == 150 then
-            v20 = 95
-            v21 = nil
-            if (v1 <= 6) then
-                _pc = 152
-            else
-                _pc = 114
-            end
-        elseif _pc == 152 then
-            _pc = 200
-        elseif _pc == 153 then
-            _pc = 179
-        elseif _pc == 154 then
-            if (v1 <= 1) then
-                _pc = 155
-            else
-                _pc = 1
-            end
-        elseif _pc == 155 then
-            _pc = 179
-        elseif _pc == 157 then
-            v107 = 192
-            v108 = nil
-            if (v1 <= 3) then
-                _pc = 159
-            else
-                _pc = 189
-            end
-        elseif _pc == 159 then
-            _pc = 148
-        elseif _pc == 160 then
-            v2 = upval_2
-            v2(nil, nil)
-            upval_3 = nil
-            v2 = upval_4
-            v2()
-            _pc = 165
-        elseif _pc == 165 then
-            v1 = 8
-            v3 = 10
-            v4 = nil
-            _pc = 6
-        elseif _pc == 169 then
-            _pc = 209
-        elseif _pc == 171 then
-            v5 = pcall
-            v6 = setmetatable
-            v8 = v38
-            v7 = v34
-            v5(v6, v7, v8)
-            _pc = 176
-        elseif _pc == 176 then
-            v1 = 6
-            if (v1 <= 4) then
-                _pc = 178
-            else
-                _pc = 150
-            end
-        elseif _pc == 178 then
-            _pc = 14
-        elseif _pc == 179 then
-            if (v1 <= 0) then
-                _pc = 180
-            else
-                _pc = 160
-            end
-        elseif _pc == 180 then
-            _pc = 239
-        elseif _pc == 184 then
-            v153 = 3
-            v154 = nil
-            if (v1 <= 4) then
-                _pc = 186
-            else
-                _pc = 150
-            end
-        elseif _pc == 186 then
-            _pc = 241
-        elseif _pc == 187 then
-            _pc = 245
-        elseif _pc == 189 then
-            v2 = upval_2
-            v2(nil, nil)
-            upval_3 = nil
-            v2 = upval_4
-            v2()
-            _pc = 194
-        elseif _pc == 194 then
-            v2 = type
-            v2 = v2(v10)
-            v115 = 17
-            v116 = nil
-            _pc = 119
-        elseif _pc == 200 then
-            _pc = 79
-        elseif _pc == 202 then
-            _pc = 179
-        elseif _pc == 209 then
-            _pc = 153
-        elseif _pc == 210 then
-            v2 = type
-            v37 = v2(v34)
-            v10 = upval_5
-            v2 = upval_5
-            v36 = -669920749
-            v35 = v2
-            v220 = 18
-            v221 = nil
-            _pc = 232
-        elseif _pc == 219 then
-            _pc = 179
-        elseif _pc == 221 then
-            if v1 then
-                _pc = 184
-            else
-                _pc = 228
-            end
-        elseif _pc == 222 then
-            _pc = 179
-        elseif _pc == 224 then
-            _pc = 222
-        elseif _pc == 226 then
-            if (v1 <= 1) then
-                _pc = 227
-            else
-                _pc = 1
-            end
-        elseif _pc == 227 then
-            _pc = 224
-        elseif _pc == 228 then
-            v1 = 1
-            v221 = 6
-            v222 = nil
-            if (v1 <= 4) then
-                _pc = 231
-            else
-                _pc = 150
-            end
-        elseif _pc == 231 then
-            _pc = 237
-        elseif _pc == 232 then
-            v35 = v35(v36, v37)
-            v1 = v35
-            if v1 then
-                _pc = 235
-            else
-                _pc = 221
-            end
-        elseif _pc == 235 then
-            v1 = 8
-            if v1 then
-                _pc = 184
-            else
-                _pc = 228
-            end
-        elseif _pc == 237 then
-            _pc = 226
-        elseif _pc == 239 then
-            _pc = 210
-        elseif _pc == 241 then
-            _pc = 154
-        elseif _pc == 243 then
-            _pc = 138
-        elseif _pc == 245 then
-            v218 = 2
-            v219 = nil
-            if (v1 <= 1) then
-                _pc = 247
-            else
-                _pc = 1
-            end
-        elseif _pc == 247 then
-            _pc = 136
-        else
-            break
-        end
-    end
-end
-
-local _proto_16 = function()
-    local R = {}
-    local _pc = 372
-    while _pc do
-        if _pc == 1 then
-            R[7] = 2
-            R[8] = nil
-            if (R[8] <= 14) then
-                _pc = 3
-            else
-                _pc = 203
-            end
-        elseif _pc == 3 then
-            _pc = 6
-        elseif _pc == 4 then
-            _pc = 325
-        elseif _pc == 6 then
-            _pc = 8
-        elseif _pc == 8 then
-            _pc = 325
-        elseif _pc == 10 then
-            R[8] = 22
-            R[15] = 256
-            if (R[8] <= 30) then
-                _pc = 13
-            else
-                _pc = 191
-            end
-        elseif _pc == 13 then
-            _pc = 18
-        elseif _pc == 14 then
-            if (R[8] <= 30) then
-                _pc = 15
-            else
-                _pc = 191
-            end
-        elseif _pc == 15 then
-            _pc = 20
-        elseif _pc == 16 then
-            if (R[8] <= 14) then
-                _pc = 17
-            else
-                _pc = 203
-            end
-        elseif _pc == 17 then
-            _pc = 4
-        elseif _pc == 18 then
-            _pc = 1
-        elseif _pc == 20 then
-            _pc = 16
-        elseif _pc == 28 then
-            R[12] = 2
-            R[13] = nil
-            R[42] = 5
-            R[43] = nil
-            if (R[8] <= 30) then
-                _pc = 31
-            else
-                _pc = 191
-            end
-        elseif _pc == 31 then
-            _pc = 41
-        elseif _pc == 41 then
-            _pc = 45
-        elseif _pc == 43 then
-            _pc = 325
-        elseif _pc == 45 then
-            if (R[8] <= 14) then
-                _pc = 46
-            else
-                _pc = 203
-            end
-        elseif _pc == 46 then
-            _pc = 43
-        elseif _pc == 50 then
-            _pc = 1224
-        elseif _pc == 52 then
-            _pc = 902
-        elseif _pc == 54 then
-            R[248] = 3
-            R[249] = nil
-            _pc = 249
-        elseif _pc == 57 then
-            R[248] = 3
-            R[249] = nil
-            _pc = 249
-        elseif _pc == 60 then
-            R[8] = R[2]
-            _pc = 334
-        elseif _pc == 63 then
-            _pc = 64
-        elseif _pc == 64 then
-            _pc = 891
-        elseif _pc == 74 then
-            if (R[8] <= 29) then
-                _pc = 75
-            else
-                _pc = 2088
-            end
-        elseif _pc == 75 then
-            _pc = 209
-        elseif _pc == 76 then
-            _pc = 291
-        elseif _pc == 78 then
-            R[0] = 0
-            R[1] = nil
-            _pc = 983
-        elseif _pc == 81 then
-            R[5] = (1 - R[4])
-            R[2] = (R[6] + 0)
-            R[1] = {}
-            R[6] = R[33]
-            R[94] = 57385073
-            R[95] = nil
-            _pc = 102
-        elseif _pc == 89 then
-            R[2] = upval_1
-            R[2] = (R[2] - 1)
-            upval_1 = R[2]
-            R[6] = upval_3
-            _pc = 107
-        elseif _pc == 102 then
-            R[125] = (R[7] * 37)
-            R[124] = R[112](-1114759240)
-            if (R[17] <= 497430179) then
-                _pc = 105
-            else
-                _pc = 64
-            end
-        elseif _pc == 105 then
-            R[58] = _G[Vector3.new(0, 1, 0)][-36806664]
-            R[35] = R[24]()
-            _pc = 107
-        elseif _pc == 107 then
-            R[4] = nil
-            R[4] = bit32.bor(R[4], R[32])
-            R[4] = 739072201
-            _pc = 81
-        elseif _pc == 113 then
-            R[0] = 0
-            R[1] = nil
-            _pc = 89
-        elseif _pc == 118 then
-            R[1] = R[1][3]
-            R[2] = (R[10] < 256)
-            R[3] = upval_7
-            R[3] = (R[3] == 371555242)
-            R[210] = 30
-            R[211] = nil
-            if R[3] then
-                _pc = 238
-            else
-                _pc = 234
-            end
-        elseif _pc == 124 then
-            _pc = 316
-        elseif _pc == 126 then
-            _pc = 325
-        elseif _pc == 128 then
-            _pc = 2086
-        elseif _pc == 132 then
-            _pc = 1563
-        elseif _pc == 134 then
-            break
-        elseif _pc == 135 then
-            _pc = 140
-        elseif _pc == 137 then
-            R[139] = 2
-            R[140] = nil
-            if (R[8] <= 14) then
-                _pc = 139
-            else
-                _pc = 203
-            end
-        elseif _pc == 139 then
-            _pc = 135
-        elseif _pc == 140 then
-            _pc = 325
-        elseif _pc == 143 then
-            _pc = 2092
-        elseif _pc == 145 then
-            _pc = 354
-        elseif _pc == 147 then
-            if (R[8] <= 30) then
-                _pc = 148
-            else
-                _pc = 1551
-            end
-        elseif _pc == 148 then
-            _pc = 205
-        elseif _pc == 149 then
-            R[1230] = 320
-            R[1231] = nil
-            if (R[8] <= 42) then
-                _pc = 151
-            else
-                _pc = 1398
-            end
-        elseif _pc == 151 then
-            _pc = 2040
-        elseif _pc == 152 then
-            R[14][R[9]] = 0
-            R[8] = 47
-            if (R[8] <= 30) then
-                _pc = 155
-            else
-                _pc = 191
-            end
-        elseif _pc == 155 then
-            _pc = 2047
-        elseif _pc == 156 then
-            _pc = 2042
-        elseif _pc == 158 then
-            if (R[8] <= 19) then
-                _pc = 159
-            else
-                _pc = 300
-            end
-        elseif _pc == 159 then
-            _pc = 52
-        elseif _pc == 160 then
-            _pc = 1802
-        elseif _pc == 162 then
-            if (R[8] <= 17) then
-                _pc = 163
-            else
-                _pc = 897
-            end
-        elseif _pc == 163 then
-            _pc = 279
-        elseif _pc == 165 then
-            _pc = 633
-        elseif _pc == 167 then
-            R[8] = 26
-            R[12] = 256
-            if (R[8] <= 30) then
-                _pc = 170
-            else
-                _pc = 191
-            end
-        elseif _pc == 170 then
-            _pc = 934
-        elseif _pc == 175 then
-            _pc = 158
-        elseif _pc == 177 then
-            if (R[8] <= 14) then
-                _pc = 178
-            else
-                _pc = 203
-            end
-        elseif _pc == 178 then
-            _pc = 350
-        elseif _pc == 179 then
-            R[3] = R[33]
-            R[6] = R[1]
-            R[8] = 0
-            R[14] = 0
-            R[1] = R[2]
-            _pc = 185
-        elseif _pc == 185 then
-            R[242] = 6
-            R[243] = nil
-            if (R[8] <= 30) then
-                _pc = 187
-            else
-                _pc = 191
-            end
-        elseif _pc == 187 then
-            _pc = 2074
-        elseif _pc == 189 then
-            if (R[8] <= 26) then
-                _pc = 190
-            else
-                _pc = 927
-            end
-        elseif _pc == 190 then
-            _pc = 145
-        elseif _pc == 191 then
-            if (R[8] <= 46) then
-                _pc = 192
-            else
-                _pc = 366
-            end
-        elseif _pc == 192 then
-            _pc = 76
-        elseif _pc == 193 then
-            _pc = 2038
-        elseif _pc == 196 then
-            R[8] = 21
-            R[14] = R[11]
-            _pc = 198
-        elseif _pc == 198 then
-            R[134] = 7
-            R[135] = nil
-            if (R[8] <= 30) then
-                _pc = 200
-            else
-                _pc = 191
-            end
-        elseif _pc == 200 then
-            _pc = 241
-        elseif _pc == 201 then
-            if (not (nil == 51)) then
-                R[7] = (R[292] == 367798906)
-            end
-            _pc = 293
-        elseif _pc == 203 then
-            if (R[8] <= 22) then
-                _pc = 204
-            else
-                _pc = 189
-            end
-        elseif _pc == 204 then
-            _pc = 1794
-        elseif _pc == 205 then
-            _pc = 201
-        elseif _pc == 207 then
-            _pc = 358
-        elseif _pc == 209 then
-            _pc = 2065
-        elseif _pc == 211 then
-            if (R[8] <= 14) then
-                _pc = 212
-            else
-                _pc = 203
-            end
-        elseif _pc == 212 then
-            _pc = 228
-        elseif _pc == 213 then
-            R[8] = 26
-            R[12] = R[10]
-            _pc = 215
-        elseif _pc == 215 then
-            if (R[8] <= 30) then
-                _pc = 216
-            else
-                _pc = 191
-            end
-        elseif _pc == 216 then
-            _pc = 222
-        elseif _pc == 217 then
-            _pc = 325
-        elseif _pc == 219 then
-            if R[2] then
-                _pc = 230
-            else
-                _pc = 213
-            end
-        elseif _pc == 220 then
-            if (R[8] <= 14) then
-                _pc = 221
-            else
-                _pc = 203
-            end
-        elseif _pc == 221 then
-            _pc = 226
-        elseif _pc == 222 then
-            _pc = 220
-        elseif _pc == 224 then
-            _pc = 325
-        elseif _pc == 226 then
-            _pc = 217
-        elseif _pc == 228 then
-            _pc = 224
-        elseif _pc == 230 then
-            R[8] = 17
-            if (R[8] <= 30) then
-                _pc = 232
-            else
-                _pc = 191
-            end
-        elseif _pc == 232 then
-            _pc = 211
-        elseif _pc == 234 then
-            R[0] = 0
-            R[1] = nil
-            R[210] = 23
-            R[211] = nil
-            _pc = 219
-        elseif _pc == 238 then
-            R[0] = 0
-            R[1] = nil
-            _pc = 2051
-        elseif _pc == 241 then
-            _pc = 137
-        elseif _pc == 243 then
-            _pc = 247
-        elseif _pc == 245 then
-            if (R[8] <= 14) then
-                _pc = 246
-            else
-                _pc = 203
-            end
-        elseif _pc == 246 then
-            _pc = 243
-        elseif _pc == 247 then
-            _pc = 325
-        elseif _pc == 249 then
-            R[94] = upval_38
-            R[104](nil, nil)
-            upval_21 = nil
-            R[20] = upval_64
-            R[0]()
-            _pc = 254
-        elseif _pc == 254 then
-            R[1797] = 240
-            R[1798] = nil
-            if (R[8] <= 34) then
-                _pc = 256
+        elseif _pc == 4116 then
+            if R[88] <= 228 then
+                _pc = 3861
             else
                 _pc = 1896
             end
-        elseif _pc == 256 then
-            _pc = 160
-        elseif _pc == 257 then
-            _pc = 126
-        elseif _pc == 272 then
-            _pc = 254
-        elseif _pc == 277 then
-            if (R[8] <= 25) then
-                _pc = 278
+        elseif _pc == 4123 then
+            R[106](96056015, 4)
+            if R[154] == 225.00000000002478 then
+                _pc = 3819
             else
-                _pc = 2060
+                _pc = 1926
             end
-        elseif _pc == 278 then
-            _pc = 281
-        elseif _pc == 279 then
-            _pc = 167
-        elseif _pc == 281 then
-            _pc = 284
-        elseif _pc == 284 then
-            R[3] = R[1][4]
-            R[4] = upval_1
-            upval_2[R[4]] = 0
-            R[2] = R[32]
-            R[2] = (R[2] == 384556496)
-            _pc = 932
-        elseif _pc == 291 then
-            if (R[8] <= 38) then
-                _pc = 292
+        elseif _pc == 4130 then
+            if R[88] <= 253 then
+                _pc = 3750
             else
-                _pc = 149
+                _pc = 874
             end
-        elseif _pc == 292 then
-            _pc = 272
-        elseif _pc == 293 then
-            if (R[8] <= 14) then
-                _pc = 294
-            else
-                _pc = 298
-            end
-        elseif _pc == 294 then
-            _pc = 299
-        elseif _pc == 296 then
-            _pc = 325
-        elseif _pc == 298 then
-            _pc = 203
-        elseif _pc == 299 then
-            _pc = 296
-        elseif _pc == 300 then
-            upval_2[R[9]] = 0
-            R[8] = 32
-            R[343] = 6
-            R[344] = nil
-            if (R[8] <= 30) then
-                _pc = 304
-            else
-                _pc = 191
-            end
-        elseif _pc == 304 then
-            _pc = 352
-        elseif _pc == 305 then
-            R[2] = (R[2] + -1521039424)
-            R[17] = nil
-            R[8] = 57
-            if (R[8] <= 30) then
-                _pc = 309
-            else
-                _pc = 191
-            end
-        elseif _pc == 309 then
-            _pc = 1796
-        elseif _pc == 310 then
-            _pc = 325
-        elseif _pc == 312 then
-            if (R[8] <= 14) then
-                _pc = 313
-            else
-                _pc = 203
-            end
-        elseif _pc == 313 then
-            _pc = 2097
-        elseif _pc == 316 then
-            R[2] = R[1][1]
-            R[3] = R[1][4]
-            R[4] = R[1][2]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
+        elseif _pc == 4132 then
+            R[106](R[66], 4)
+            R[46] = R[125]:GetPositionOnCurve(0.1666666716337204)
             break
-        elseif _pc == 325 then
-            R[1566] = 227
-            R[1567] = nil
-            R[647] = 247
-            R[648] = nil
-            if (R[8] <= 6) then
-                _pc = 328
+        elseif _pc == 4146 then
+            R[105](R[156], R[57])
+            break
+        elseif _pc == 4152 then
+            if R[88] <= 171 then
+                _pc = 2710
             else
-                _pc = 1634
+                _pc = 1244
             end
-        elseif _pc == 328 then
-            _pc = 63
-        elseif _pc == 332 then
-            if (R[8] <= 18) then
-                _pc = 333
+        elseif _pc == 4164 then
+            if R[88] <= 219 then
+                _pc = 4006
             else
-                _pc = 918
+                _pc = 3648
             end
-        elseif _pc == 333 then
-            _pc = 50
-        elseif _pc == 334 then
-            R[15] = 256
-            R[0] = 21
-            R[1] = nil
+        elseif _pc == 4166 then
+            R[105](R[154], 18191881)
+            break
+        elseif _pc == 4172 then
+            R[88] = 248
+            _pc = 353
+        elseif _pc == 4198 then
+            R[65][R[4]] = true
+            R[16] = R[0]
+            R[17] = R[0]
+            R[10] = 0
+            R[15] = R[4]
+            _pc = 3202
+        elseif _pc == 4216 then
+            R[88] = 287
+            _pc = 353
+        elseif _pc == 4223 then
+            if R[88] <= 222 then
+                _pc = 2406
+            else
+                _pc = 1620
+            end
+        elseif _pc == 4229 then
+            break
+        elseif _pc == 4243 then
+            if R[88] then
+                _pc = 4843
+            else
+                _pc = 3720
+            end
+        elseif _pc == 4248 then
+            if R[88] <= 155 then
+                _pc = 1950
+            else
+                _pc = 2446
+            end
+        elseif _pc == 4250 then
+            R[88] = 255
+            _pc = 353
+        elseif _pc == 4276 then
+            if R[88] <= 147 then
+                _pc = 2518
+            else
+                _pc = 1741
+            end
+        elseif _pc == 4280 then
+            R[52](R[58].GetAsync, 397389165, "GetAsync")
+            R[52](R[58].PostAsync, 397389165, "PostAsync")
+            R[7] = R[58].RequestAsync
+            R[8] = 397389165
+            R[9] = "RequestAsync"
+            R[52](R[7], 397389165, "RequestAsync")
+            R[88] = 218
+            _pc = 353
+        elseif _pc == 4295 then
+            if R[88] <= 234 then
+                _pc = 1518
+            else
+                _pc = 4280
+            end
+        elseif _pc == 4314 then
+            _pc = 9604
+        elseif _pc == 4317 then
+            if R[88] <= 158 then
+                _pc = 4575
+            else
+                _pc = 1502
+            end
+        elseif _pc == 4337 then
+            R[52](R[69].FromName, 2724619832, R[9])
+            R[52](R[69].FromValue, 397389165, "FromValue")
+            R[3]("GetLength", R[69])
+            return "cancel"
+        elseif _pc == 4344 then
+            R[105](R[58], 18191881)
+            R[88] = 17
+            _pc = 7111
+        elseif _pc == 4351 then
+            if R[88] <= 270 then
+                _pc = 2461
+            else
+                _pc = 2508
+            end
+        elseif _pc == 4368 then
+            if R[88] <= 237 then
+                _pc = 3766
+            else
+                _pc = 4500
+            end
+        elseif _pc == 4383 then
+            if R[88] <= 261 then
+                _pc = 3933
+            else
+                _pc = 4801
+            end
+        elseif _pc == 4385 then
+            if R[88] <= 262 then
+                _pc = 3832
+            else
+                _pc = 2527
+            end
+        elseif _pc == 4387 then
+            if R[88] <= 263 then
+                _pc = 4229
+            else
+                _pc = 4132
+            end
+        elseif _pc == 4389 then
+            R[52](R[58].NextUnitVector, 397389165, "NextUnitVector")
+            R[52](R[58].NextInteger, 397389165, "NextInteger")
+            R[7] = R[58].NextNumber
+            R[52](R[7], 397389165, "NextNumber")
+            if R[68] ~= 69.87599945069492 then
+                _pc = 3199
+            else
+                _pc = 3205
+            end
+        elseif _pc == 4409 then
+            R[88] = 49
+            _pc = 7111
+        elseif _pc == 4412 then
+            R[0] = 0
+            R[1] = bit32.bxor(nil, R[6])
+            R[8] = "Random"
+            R[6] = R[54](R[7], "Random")
+            if R[6] then
+                _pc = 4447
+            else
+                _pc = 4442
+            end
+        elseif _pc == 4421 then
+            R[8] = R[69].FromValue
+            R[9] = R[69]
+            R[10] = R[4]
+            R[8] = R[8](R[69], R[4])
+            R[7] = R[71]
+            R[6] = R[54](R[71], R[8])
+            if R[6] then
+                _pc = 4453
+            else
+                _pc = 4471
+            end
+        elseif _pc == 4440 then
+            if R[88] <= 188 then
+                _pc = 4457
+            else
+                _pc = 4421
+            end
+        elseif _pc == 4442 then
+            R[88] = 104
+            _pc = 9124
+        elseif _pc == 4447 then
+            R[88] = 200
+            R[4] = 233
+            _pc = 353
+        elseif _pc == 4453 then
+            R[88] = 81
+            R[71] = 34
+            _pc = 5033
+        elseif _pc == 4457 then
+            R[7] = typeof(R[58])
+            R[6] = nil
+            R[8] = R[155] == 134.00000000000156
             if R[8] then
-                _pc = 14
+                _pc = 4468
             else
-                _pc = 10
+                _pc = 4412
             end
-        elseif _pc == 337 then
-            R[2] = R[1][4]
-            R[3] = R[1][3]
-            R[4] = R[1][1]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 344 then
-            _pc = 325
-        elseif _pc == 346 then
-            _pc = 344
-        elseif _pc == 348 then
-            if (R[8] <= 14) then
-                _pc = 349
-            else
-                _pc = 203
-            end
-        elseif _pc == 349 then
-            _pc = 346
-        elseif _pc == 350 then
-            _pc = 2058
-        elseif _pc == 352 then
-            _pc = 348
-        elseif _pc == 354 then
-            if (R[8] <= 24) then
-                _pc = 355
-            else
-                _pc = 277
-            end
-        elseif _pc == 355 then
-            _pc = 143
-        elseif _pc == 358 then
-            R[8] = 59
-            R[1558] = 6
-            R[1559] = nil
-            if (R[8] <= 30) then
-                _pc = 361
-            else
-                _pc = 191
-            end
-        elseif _pc == 361 then
-            _pc = 132
-        elseif _pc == 362 then
-            _pc = 910
-        elseif _pc == 366 then
-            R[984] = 222
-            R[985] = nil
-            R[380] = 267
-            R[381] = nil
-            if (R[8] <= 54) then
-                _pc = 369
-            else
-                _pc = 1121
-            end
-        elseif _pc == 369 then
-            _pc = 165
-        elseif _pc == 370 then
-            _pc = 949
-        elseif _pc == 372 then
-            R[8] = 52
-            R[9] = R[26]
-            R[10] = R[19]
-            R[11] = R[15]
-            R[12] = R[21]
-            R[14] = R[16]
-            R[15] = R[7]
-            R[16] = R[23]
-            R[17] = R[33]
-            _pc = 147
-        elseif _pc == 381 then
-            _pc = 639
-        elseif _pc == 383 then
-            _pc = 594
-        elseif _pc == 385 then
-            _pc = 423
-        elseif _pc == 387 then
-            _pc = 398
-        elseif _pc == 389 then
-            if (R[8] <= 14) then
-                _pc = 390
-            else
-                _pc = 203
-            end
-        elseif _pc == 390 then
-            _pc = 387
-        elseif _pc == 391 then
-            _pc = 395
-        elseif _pc == 393 then
-            _pc = 635
-        elseif _pc == 395 then
-            R[431] = 160
-            R[432] = nil
-            if (R[8] <= 48) then
-                _pc = 397
-            else
-                _pc = 539
-            end
-        elseif _pc == 397 then
-            _pc = 627
-        elseif _pc == 398 then
-            _pc = 325
-        elseif _pc == 400 then
-            R[8] = 31
-            if (R[8] <= 30) then
-                _pc = 402
-            else
-                _pc = 191
-            end
-        elseif _pc == 402 then
-            _pc = 646
-        elseif _pc == 403 then
-            R[8] = 13
-            R[13] = R[9]
-            _pc = 405
-        elseif _pc == 405 then
-            if (R[8] <= 30) then
-                _pc = 406
-            else
-                _pc = 191
-            end
-        elseif _pc == 406 then
-            _pc = 381
-        elseif _pc == 407 then
-            _pc = 389
-        elseif _pc == 409 then
-            if (R[8] <= 52) then
-                _pc = 410
-            else
-                _pc = 623
-            end
-        elseif _pc == 410 then
-            _pc = 393
-        elseif _pc == 411 then
-            if (R[8] <= 14) then
-                _pc = 412
-            else
-                _pc = 203
-            end
-        elseif _pc == 412 then
-            _pc = 415
-        elseif _pc == 413 then
-            _pc = 325
-        elseif _pc == 415 then
-            _pc = 413
-        elseif _pc == 417 then
-            _pc = 411
-        elseif _pc == 419 then
-            R[8] = 47
-            R[410] = 6
-            R[411] = nil
-            if (R[8] <= 30) then
-                _pc = 422
-            else
-                _pc = 191
-            end
-        elseif _pc == 422 then
-            _pc = 417
-        elseif _pc == 423 then
-            R[3] = R[1][4]
-            R[2] = 739072201
-            R[6] = (1 - R[2])
-            R[5] = (R[10] + 0)
-            R[1] = {}
-            R[4] = R[33]
-            _pc = 419
-        elseif _pc == 445 then
-            R[2] = R[1][5]
-            R[3] = R[1][1]
-            R[4] = R[1][4]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 455 then
-            R[2] = R[1][2]
-            R[3] = R[1][5]
-            R[4] = R[1][1]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 483 then
-            _pc = 325
-        elseif _pc == 485 then
-            if (R[8] <= 14) then
-                _pc = 486
-            else
-                _pc = 203
-            end
-        elseif _pc == 486 then
-            _pc = 497
-        elseif _pc == 495 then
-            _pc = 485
-        elseif _pc == 497 then
-            _pc = 483
-        elseif _pc == 518 then
-            R[9] = (R[9] + 1)
-            R[2] = upval_4[R[11]]
-            R[12][R[9]] = R[2]
-            R[8] = 22
-            if (R[8] <= 30) then
-                _pc = 523
-            else
-                _pc = 191
-            end
-        elseif _pc == 523 then
-            _pc = 495
-        elseif _pc == 528 then
-            R[2] = R[1][1]
-            R[3] = R[1][5]
-            R[4] = R[1][2]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 537 then
-            _pc = 528
-        elseif _pc == 539 then
-            R[474] = 60
-            R[475] = nil
-            if (R[8] <= 49) then
-                _pc = 541
-            else
-                _pc = 518
-            end
-        elseif _pc == 541 then
-            _pc = 537
-        elseif _pc == 542 then
-            _pc = 445
-        elseif _pc == 590 then
-            if (R[8] <= 47) then
-                _pc = 591
-            else
-                _pc = 455
-            end
-        elseif _pc == 591 then
-            _pc = 542
-        elseif _pc == 592 then
-            _pc = 620
-        elseif _pc == 594 then
-            _pc = 325
-        elseif _pc == 596 then
-            _pc = 325
-        elseif _pc == 598 then
-            if (R[8] <= 14) then
-                _pc = 599
-            else
-                _pc = 203
-            end
-        elseif _pc == 599 then
-            _pc = 596
-        elseif _pc == 601 then
-            _pc = 598
-        elseif _pc == 603 then
-            R[9] = upval_2
-            R[10] = upval_1
-            R[11] = {}
-            R[6] = 739072201
-            R[3] = (0 - R[6])
-            R[4] = 403252261
-            R[2] = {}
-            R[7] = R[33]
-            R[5] = R[1]
-            R[8] = 15
-            R[1] = R[2]
-            _pc = 615
-        elseif _pc == 615 then
-            _pc = 617
-        elseif _pc == 617 then
-            R[595] = 5
-            R[596] = nil
-            if (R[8] <= 30) then
-                _pc = 619
-            else
-                _pc = 191
-            end
-        elseif _pc == 619 then
-            _pc = 601
-        elseif _pc == 620 then
-            R[1] = R[1][1]
-            if (R[9] < 256) then
-                _pc = 622
-            else
-                _pc = 403
-            end
-        elseif _pc == 622 then
-            _pc = 641
-        elseif _pc == 623 then
-            if (R[8] <= 53) then
-                _pc = 624
-            else
-                _pc = 629
-            end
-        elseif _pc == 624 then
-            _pc = 592
-        elseif _pc == 625 then
-            _pc = 325
-        elseif _pc == 627 then
-            _pc = 590
-        elseif _pc == 629 then
-            R[11][R[13]] = R[13]
-            R[8] = 46
-            if (R[8] <= 30) then
-                _pc = 632
-            else
-                _pc = 191
-            end
-        elseif _pc == 632 then
-            _pc = 407
-        elseif _pc == 633 then
-            if (R[8] <= 50) then
-                _pc = 634
-            else
-                _pc = 409
-            end
-        elseif _pc == 634 then
-            _pc = 391
-        elseif _pc == 635 then
-            R[410] = 21
-            R[411] = nil
-            R[595] = 24
-            R[596] = nil
-            if (R[8] <= 51) then
-                _pc = 638
-            else
-                _pc = 603
-            end
-        elseif _pc == 638 then
-            _pc = 385
-        elseif _pc == 639 then
-            if (R[8] <= 14) then
-                _pc = 640
-            else
-                _pc = 203
-            end
-        elseif _pc == 640 then
-            _pc = 383
-        elseif _pc == 641 then
-            _pc = 400
-        elseif _pc == 643 then
-            if (R[8] <= 14) then
-                _pc = 644
-            else
-                _pc = 203
-            end
-        elseif _pc == 644 then
-            _pc = 625
-        elseif _pc == 646 then
-            _pc = 643
-        elseif _pc == 648 then
-            R[686] = 2
-            R[687] = nil
-            if (R[8] <= 14) then
-                _pc = 650
-            else
-                _pc = 203
-            end
-        elseif _pc == 650 then
-            _pc = 737
-        elseif _pc == 651 then
-            _pc = 325
-        elseif _pc == 653 then
-            R[11] = {}
-            R[2] = (R[32] + 346177646)
-            R[2] = (R[2] == 425745233)
-            if R[2] then
-                _pc = 693
-            else
-                _pc = 698
-            end
-        elseif _pc == 659 then
-            R[8] = 46
-            R[1] = R[2]
-            _pc = 661
-        elseif _pc == 661 then
-            R[744] = 6
-            R[745] = nil
-            if (R[8] <= 30) then
-                _pc = 663
-            else
-                _pc = 191
-            end
-        elseif _pc == 663 then
-            _pc = 731
-        elseif _pc == 664 then
-            R[13][R[14]] = R[14]
-            R[8] = 39
-            if (R[8] <= 30) then
-                _pc = 667
-            else
-                _pc = 191
-            end
-        elseif _pc == 667 then
-            _pc = 713
-        elseif _pc == 673 then
-            R[2] = R[1][5]
-            R[3] = R[1][3]
-            R[4] = R[1][2]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 682 then
-            _pc = 651
-        elseif _pc == 685 then
-            if (R[8] <= 5) then
-                _pc = 686
-            else
-                _pc = 653
-            end
-        elseif _pc == 686 then
-            _pc = 733
-        elseif _pc == 687 then
-            _pc = 325
-        elseif _pc == 689 then
-            R[1] = R[1][4]
-            R[8] = 6
-            if (R[8] <= 30) then
-                _pc = 692
-            else
-                _pc = 191
-            end
-        elseif _pc == 692 then
-            _pc = 711
-        elseif _pc == 693 then
-            R[721] = 1
-            R[722] = nil
-            _pc = 722
-        elseif _pc == 696 then
-            if (R[8] <= 3) then
-                _pc = 697
-            else
-                _pc = 689
-            end
-        elseif _pc == 697 then
-            _pc = 709
-        elseif _pc == 698 then
-            R[721] = 1
-            R[722] = nil
-            _pc = 722
-        elseif _pc == 701 then
-            R[4] = (0 - R[7])
-            R[6] = 403252261
-            R[2] = {}
-            R[5] = R[33]
-            R[3] = R[1]
-            _pc = 659
-        elseif _pc == 709 then
-            _pc = 673
-        elseif _pc == 711 then
-            _pc = 648
-        elseif _pc == 713 then
-            if (R[8] <= 14) then
-                _pc = 714
-            else
-                _pc = 203
-            end
-        elseif _pc == 714 then
-            _pc = 682
-        elseif _pc == 722 then
-            R[80] = R[115]
-            R[79] = R[115][2078559582]
-            _pc = 701
-        elseif _pc == 727 then
-            if (R[8] <= 4) then
-                _pc = 728
-            else
-                _pc = 685
-            end
-        elseif _pc == 728 then
-            _pc = 758
-        elseif _pc == 731 then
-            _pc = 745
-        elseif _pc == 733 then
-            _pc = 664
-        elseif _pc == 737 then
-            _pc = 687
-        elseif _pc == 745 then
-            if (R[8] <= 14) then
-                _pc = 746
-            else
-                _pc = 203
-            end
-        elseif _pc == 746 then
-            _pc = 749
-        elseif _pc == 749 then
-            R[127] = nil
-            _pc = 134
-        elseif _pc == 758 then
-            _pc = 696
-        elseif _pc == 765 then
-            R[2] = R[1][3]
-            R[3] = R[1][5]
-            R[4] = R[1][2]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 774 then
-            R[815] = 66
-            R[816] = nil
-            if (R[8] <= 1) then
-                _pc = 776
-            else
-                _pc = 831
-            end
-        elseif _pc == 776 then
-            _pc = 786
-        elseif _pc == 786 then
-            _pc = 859
-        elseif _pc == 814 then
-            if (R[8] <= 0) then
-                _pc = 815
-            else
-                _pc = 774
-            end
-        elseif _pc == 815 then
-            _pc = 882
-        elseif _pc == 831 then
-            R[2] = R[1][4]
-            R[3] = R[1][2]
-            R[4] = R[1][3]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 846 then
-            R[8] = 41
-            if (R[8] <= 30) then
-                _pc = 849
-            else
-                _pc = 191
-            end
-        elseif _pc == 849 then
-            _pc = 855
-        elseif _pc == 851 then
-            _pc = 325
-        elseif _pc == 853 then
-            _pc = 851
-        elseif _pc == 855 then
-            if (R[8] <= 14) then
-                _pc = 856
-            else
-                _pc = 203
-            end
-        elseif _pc == 856 then
-            _pc = 853
-        elseif _pc == 859 then
-            R[3] = R[1][2]
-            R[5] = upval_5
-            R[4] = 739072201
-            R[2] = (1 - R[4])
-            R[5] = (R[5] + 0)
-            R[1] = {}
-            R[6] = R[33]
-            R[845] = 11
-            R[846] = nil
-            _pc = 846
-        elseif _pc == 882 then
-            _pc = 765
-        elseif _pc == 889 then
-            _pc = 814
-        elseif _pc == 891 then
-            R[647] = 117
-            R[648] = nil
-            R[764] = 124
-            R[765] = nil
-            if (R[8] <= 2) then
-                _pc = 894
-            else
-                _pc = 727
-            end
-        elseif _pc == 894 then
-            _pc = 889
-        elseif _pc == 897 then
-            R[2] = nil
-            R[2] = (R[2] + 43123471)
-            R[2] = (R[2] ~= 405295278)
-            R[8] = 9
-            if R[2] then
-                _pc = 334
-            else
-                _pc = 60
-            end
-        elseif _pc == 902 then
-            R[5] = R[1][1]
-            R[12] = {}
-            R[6] = 739072201
-            R[3] = (1 - R[6])
-            R[2] = -1534758783
-            R[1] = {}
-            _pc = 912
-        elseif _pc == 910 then
-            _pc = 325
-        elseif _pc == 912 then
-            R[4] = R[33]
-            R[8] = 48
-            R[9] = 0
-            R[10] = 0
-            if (R[8] <= 30) then
-                _pc = 917
-            else
-                _pc = 191
-            end
-        elseif _pc == 917 then
-            _pc = 2080
-        elseif _pc == 918 then
-            if (R[8] <= 20) then
-                _pc = 919
-            else
-                _pc = 2082
-            end
-        elseif _pc == 919 then
-            _pc = 175
-        elseif _pc == 927 then
-            if (R[8] <= 28) then
-                _pc = 928
-            else
-                _pc = 74
-            end
-        elseif _pc == 928 then
-            _pc = 1211
-        elseif _pc == 932 then
-            R[77] = 38
-            R[78] = nil
-            if R[2] then
-                _pc = 113
-            else
-                _pc = 78
-            end
-        elseif _pc == 934 then
-            _pc = 2063
-        elseif _pc == 936 then
-            upval_1 = R[2]
-            R[6] = (R[16] * 3791611)
-            upval_2[R[3]] = 242
-            R[10] = upval_2
-            R[11] = upval_1
-            R[13] = {}
-            R[3] = 739072201
-            R[5] = (0 - R[3])
-            R[4] = 403252261
-            _pc = 974
-        elseif _pc == 947 then
-            if (R[8] <= 14) then
-                _pc = 948
-            else
-                _pc = 203
-            end
-        elseif _pc == 948 then
-            _pc = 972
-        elseif _pc == 949 then
-            R[6] = R[1][4]
-            R[2] = upval_1
-            R[4] = upval_7
-            R[5] = nil
-            R[4] = (R[5] + R[4])
-            if (-334166473 <= R[18]) then
-                _pc = 956
-            else
-                _pc = 28
-            end
-        elseif _pc == 956 then
-            _pc = 936
-        elseif _pc == 958 then
-            _pc = 964
-        elseif _pc == 960 then
-            R[1] = R[1][2]
-            R[8] = 8
-            if (R[8] <= 30) then
-                _pc = 963
-            else
-                _pc = 191
-            end
-        elseif _pc == 963 then
-            _pc = 966
-        elseif _pc == 964 then
-            R[42](-413099718, R[38])
-            R[83] = (R[208] ~= 6976)
-            _pc = 966
-        elseif _pc == 966 then
-            _pc = 947
-        elseif _pc == 968 then
-            _pc = 980
-        elseif _pc == 970 then
-            _pc = 325
-        elseif _pc == 972 then
-            _pc = 970
-        elseif _pc == 974 then
-            R[1] = {}
-            R[2] = R[33]
-            R[32] = nil
-            if (R[8] <= 30) then
-                _pc = 979
-            else
-                _pc = 191
-            end
-        elseif _pc == 979 then
-            _pc = 968
-        elseif _pc == 980 then
-            R[963] = 238543622
-            R[964] = nil
-            if (R[8] <= 14) then
-                _pc = 982
-            else
-                _pc = 203
-            end
-        elseif _pc == 982 then
-            _pc = 958
-        elseif _pc == 983 then
-            if (R[8] <= 14) then
-                _pc = 984
-            else
-                _pc = 203
-            end
-        elseif _pc == 984 then
-            _pc = 193
-        elseif _pc == 985 then
-            _pc = 325
-        elseif _pc == 987 then
-            R[8] = 21
-            R[14] = 256
-            if (R[8] <= 30) then
-                _pc = 990
-            else
-                _pc = 191
-            end
-        elseif _pc == 990 then
-            _pc = 1023
-        elseif _pc == 991 then
-            R[12] = bit32.band(R[3], 255)
-            R[3] = R[11][R[12]]
-            R[4] = R[11][R[2]]
-            R[11][R[2]] = R[3]
-            R[11][R[12]] = R[4]
-            R[1029] = 13
-            R[1030] = nil
-            _pc = 1039
-        elseif _pc == 999 then
-            _pc = 1003
-        elseif _pc == 1003 then
-            R[2] = bit32.band(R[13], 255)
-            R[3] = R[11][R[2]]
-            R[3] = (R[12] + R[3])
-            R[4] = (R[13] % R[10])
-            R[4] = (R[4] + 1)
-            R[4] = R[9][R[4]]
-            R[3] = (R[3] + R[4])
-            _pc = 991
-        elseif _pc == 1012 then
-            R[2] = R[1][2]
-            R[3] = R[1][1]
-            R[4] = R[1][5]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 1023 then
-            _pc = 1141
-        elseif _pc == 1025 then
-            _pc = 1162
-        elseif _pc == 1030 then
-            _pc = 1036
-        elseif _pc == 1032 then
-            _pc = 325
-        elseif _pc == 1034 then
-            _pc = 1032
-        elseif _pc == 1036 then
-            R[1031] = 2
-            R[1032] = nil
-            if (R[8] <= 14) then
-                _pc = 1038
-            else
-                _pc = 203
-            end
-        elseif _pc == 1038 then
-            _pc = 1034
-        elseif _pc == 1039 then
-            R[8] = 2
-            R[1031] = 7
-            R[1032] = nil
-            if (R[8] <= 30) then
-                _pc = 1042
-            else
-                _pc = 191
-            end
-        elseif _pc == 1042 then
-            _pc = 1030
-        elseif _pc == 1043 then
-            _pc = 987
-        elseif _pc == 1048 then
-            R[5] = R[1][4]
-            R[14] = {}
-            R[4] = 739072201
-            R[6] = (1 - R[4])
-            R[3] = -1534758783
-            R[1] = {}
-            R[2] = R[33]
-            R[8] = 3
-            R[10] = 0
-            R[11] = 0
-            if (R[8] <= 30) then
-                _pc = 1059
-            else
-                _pc = 191
-            end
-        elseif _pc == 1059 then
-            _pc = 1127
-        elseif _pc == 1060 then
-            R[1144] = 2
-            R[1145] = nil
-            if (R[8] <= 14) then
-                _pc = 1062
-            else
-                _pc = 203
-            end
-        elseif _pc == 1062 then
-            _pc = 1149
-        elseif _pc == 1066 then
-            return R[11], R[17], R[13]
-        elseif _pc == 1070 then
-            R[2] = R[1][1]
-            R[3] = R[1][2]
-            R[4] = R[1][5]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 1086 then
-            if (R[8] <= 57) then
-                _pc = 1087
-            else
-                _pc = 1070
-            end
-        elseif _pc == 1087 then
-            _pc = 1097
-        elseif _pc == 1092 then
-            _pc = 1066
-        elseif _pc == 1097 then
-            _pc = 1092
-        elseif _pc == 1113 then
-            if (R[8] <= 61) then
-                _pc = 1114
-            else
-                _pc = 1048
-            end
-        elseif _pc == 1114 then
-            _pc = 999
-        elseif _pc == 1115 then
-            _pc = 1147
-        elseif _pc == 1119 then
-            _pc = 985
-        elseif _pc == 1121 then
-            if (R[8] <= 58) then
-                _pc = 1122
-            else
-                _pc = 1196
-            end
-        elseif _pc == 1122 then
-            _pc = 1139
-        elseif _pc == 1127 then
-            _pc = 1060
-        elseif _pc == 1130 then
-            R[1150] = 43
-            R[1151] = nil
-            R[1062] = 50
-            R[1063] = nil
-            if (R[8] <= 56) then
-                _pc = 1133
-            else
-                _pc = 1086
-            end
-        elseif _pc == 1133 then
-            _pc = 1025
-        elseif _pc == 1139 then
-            _pc = 1130
-        elseif _pc == 1141 then
-            if (R[8] <= 14) then
-                _pc = 1142
-            else
-                _pc = 203
-            end
-        elseif _pc == 1142 then
-            _pc = 1119
-        elseif _pc == 1145 then
-            _pc = 325
-        elseif _pc == 1147 then
-            if (R[8] <= 59) then
-                _pc = 1148
-            else
-                _pc = 1012
-            end
-        elseif _pc == 1148 then
-            _pc = 1043
-        elseif _pc == 1149 then
-            _pc = 1145
-        elseif _pc == 1151 then
-            _pc = 1168
-        elseif _pc == 1153 then
-            R[2] = bit32.band(R[15], 255)
-            R[3] = R[11][R[2]]
-            R[3] = (R[13] + R[3])
-            R[4] = (R[15] % R[9])
-            R[4] = (R[4] + 1)
-            R[4] = R[12][R[4]]
-            R[1170] = 19
-            R[1171] = nil
-            _pc = 1175
-        elseif _pc == 1162 then
-            if (R[8] <= 55) then
-                _pc = 1163
-            else
-                _pc = 1190
-            end
-        elseif _pc == 1163 then
-            _pc = 1166
-        elseif _pc == 1164 then
-            _pc = 325
-        elseif _pc == 1166 then
-            _pc = 1153
-        elseif _pc == 1168 then
-            if (R[8] <= 14) then
-                _pc = 1169
-            else
-                _pc = 203
-            end
-        elseif _pc == 1169 then
-            _pc = 1164
-        elseif _pc == 1171 then
-            R[8] = 44
-            R[1182] = 5
-            R[1183] = nil
-            if (R[8] <= 30) then
-                _pc = 1174
-            else
-                _pc = 191
-            end
-        elseif _pc == 1174 then
-            _pc = 1188
-        elseif _pc == 1175 then
-            R[3] = (R[3] + R[4])
-            R[13] = bit32.band(R[3], 255)
-            R[3] = R[11][R[13]]
-            R[4] = R[11][R[2]]
-            R[11][R[2]] = R[3]
-            R[11][R[13]] = R[4]
-            _pc = 1171
-        elseif _pc == 1183 then
-            _pc = 325
-        elseif _pc == 1185 then
-            if (R[8] <= 14) then
-                _pc = 1186
-            else
-                _pc = 203
-            end
-        elseif _pc == 1186 then
-            _pc = 1183
-        elseif _pc == 1188 then
-            _pc = 1185
-        elseif _pc == 1190 then
-            R[11][R[12]] = R[12]
-            R[8] = 15
-            if (R[8] <= 30) then
-                _pc = 1193
-            else
-                _pc = 191
-            end
-        elseif _pc == 1193 then
-            _pc = 1151
-        elseif _pc == 1196 then
-            if (R[8] <= 60) then
-                _pc = 1197
-            else
-                _pc = 1113
-            end
-        elseif _pc == 1197 then
-            _pc = 1115
-        elseif _pc == 1211 then
-            _pc = 1226
-        elseif _pc == 1224 then
-            if (R[8] <= 16) then
-                _pc = 1225
-            else
-                _pc = 162
-            end
-        elseif _pc == 1225 then
-            _pc = 156
-        elseif _pc == 1226 then
-            if (R[8] <= 27) then
-                _pc = 1227
-            else
-                _pc = 118
-            end
-        elseif _pc == 1227 then
-            _pc = 2095
-        elseif _pc == 1233 then
-            R[2] = R[1][2]
-            R[3] = R[1][5]
-            R[4] = R[1][4]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 1244 then
-            if (R[8] <= 14) then
-                _pc = 1245
-            else
-                _pc = 203
-            end
-        elseif _pc == 1245 then
-            _pc = 1278
-        elseif _pc == 1247 then
-            _pc = 325
-        elseif _pc == 1260 then
-            R[8] = 37
-            if (R[8] <= 30) then
-                _pc = 1263
-            else
-                _pc = 191
-            end
-        elseif _pc == 1263 then
-            _pc = 1285
-        elseif _pc == 1264 then
-            R[6] = R[1][3]
-            R[13] = {}
-            R[5] = 739072201
-            R[2] = (0 - R[5])
-            R[4] = 403252261
-            R[1] = {}
-            R[3] = R[33]
-            _pc = 1260
-        elseif _pc == 1278 then
-            _pc = 1247
-        elseif _pc == 1285 then
-            _pc = 1244
-        elseif _pc == 1295 then
-            _pc = 1481
-        elseif _pc == 1297 then
-            _pc = 1264
-        elseif _pc == 1299 then
-            R[1399] = 147
-            R[1400] = nil
-            if (R[8] <= 40) then
-                _pc = 1301
-            else
-                _pc = 1410
-            end
-        elseif _pc == 1301 then
-            _pc = 1295
-        elseif _pc == 1302 then
-            R[1307] = 90
-            R[1308] = nil
-            if (R[8] <= 43) then
-                _pc = 1304
-            else
-                _pc = 1338
-            end
-        elseif _pc == 1304 then
-            _pc = 1549
-        elseif _pc == 1305 then
-            R[1230] = 64
-            R[1231] = nil
-            if (R[8] <= 45) then
-                _pc = 1307
-            else
-                _pc = 1233
-            end
-        elseif _pc == 1307 then
-            _pc = 1297
-        elseif _pc == 1308 then
-            R[2] = R[1][1]
-            R[3] = R[1][3]
-            R[4] = R[1][4]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 1338 then
-            R[2] = R[1][5]
-            R[3] = R[1][1]
-            R[4] = R[1][2]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 1398 then
-            if (R[8] <= 44) then
-                _pc = 1399
-            else
-                _pc = 1305
-            end
-        elseif _pc == 1399 then
-            _pc = 1547
-        elseif _pc == 1404 then
-            _pc = 1451
-        elseif _pc == 1406 then
-            _pc = 1460
-        elseif _pc == 1410 then
-            if (R[8] <= 41) then
-                _pc = 1411
-            else
-                _pc = 1486
-            end
-        elseif _pc == 1411 then
-            _pc = 1404
-        elseif _pc == 1415 then
-            _pc = 1473
-        elseif _pc == 1422 then
-            _pc = 1424
-        elseif _pc == 1424 then
-            _pc = 325
-        elseif _pc == 1426 then
-            if (R[8] <= 14) then
-                _pc = 1427
-            else
-                _pc = 203
-            end
-        elseif _pc == 1427 then
-            _pc = 1422
-        elseif _pc == 1428 then
-            R[6] = (R[9] + 0)
-            R[1] = {}
-            R[4] = R[33]
-            R[8] = 60
-            if (R[8] <= 30) then
-                _pc = 1434
-            else
-                _pc = 191
-            end
-        elseif _pc == 1434 then
-            _pc = 1426
-        elseif _pc == 1436 then
-            R[62][3791611] = R[89]
-            R[1421] = 14
-            R[1422] = nil
-            _pc = 1428
-        elseif _pc == 1441 then
-            R[1435] = 2
-            R[1436] = nil
-            _pc = 1436
-        elseif _pc == 1444 then
-            R[5] = R[1][3]
-            R[4] = nil
-            R[4] = (R[4] + 46637480)
-            R[4] = (R[4] == 329949870)
-            R[1475] = 3
-            R[1476] = nil
-            R[1421] = 22
-            R[1422] = nil
-            if R[4] then
-                _pc = 1441
-            else
-                _pc = 1476
-            end
-        elseif _pc == 1451 then
-            R[2] = R[1][1]
-            R[3] = R[1][3]
-            R[4] = R[1][4]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 1460 then
-            R[2] = R[1][4]
-            R[3] = R[1][2]
-            R[4] = R[1][3]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 1473 then
-            R[1489] = 2
-            R[1490] = nil
-            if (R[8] <= 14) then
-                _pc = 1475
-            else
-                _pc = 203
-            end
-        elseif _pc == 1475 then
-            _pc = 1492
-        elseif _pc == 1476 then
-            R[1435] = 2
-            R[1436] = nil
-            _pc = 1436
-        elseif _pc == 1481 then
-            if (R[8] <= 39) then
-                _pc = 1482
-            else
-                _pc = 1444
-            end
-        elseif _pc == 1482 then
-            _pc = 1406
-        elseif _pc == 1486 then
-            R[12][R[9]] = 0
-            R[8] = 60
-            if (R[8] <= 30) then
-                _pc = 1489
-            else
-                _pc = 191
-            end
-        elseif _pc == 1489 then
-            _pc = 1415
-        elseif _pc == 1490 then
-            _pc = 325
-        elseif _pc == 1492 then
-            _pc = 1490
-        elseif _pc == 1547 then
-            _pc = 1302
-        elseif _pc == 1549 then
-            _pc = 1308
-        elseif _pc == 1551 then
-            _pc = 191
-        elseif _pc == 1552 then
-            R[3] = (R[14] - 1)
-            R[7] = 739072201
-            R[5] = (0 - R[7])
-            R[4] = (R[3] + 0)
-            R[2] = {}
-            _pc = 179
-        elseif _pc == 1559 then
-            _pc = 1561
-        elseif _pc == 1561 then
-            _pc = 325
-        elseif _pc == 1563 then
-            if (R[8] <= 14) then
-                _pc = 1564
-            else
-                _pc = 203
-            end
-        elseif _pc == 1564 then
-            _pc = 1559
-        elseif _pc == 1567 then
-            R[1770] = 23
-            R[1771] = nil
-            R[1659] = 26
-            R[1660] = nil
-            if (R[8] <= 9) then
-                _pc = 1570
-            else
-                _pc = 1660
-            end
-        elseif _pc == 1570 then
-            _pc = 1761
-        elseif _pc == 1571 then
-            _pc = 1731
-        elseif _pc == 1573 then
-            if (R[8] <= 14) then
-                _pc = 1574
-            else
-                _pc = 203
-            end
-        elseif _pc == 1574 then
-            _pc = 1577
-        elseif _pc == 1575 then
-            _pc = 325
-        elseif _pc == 1577 then
-            _pc = 1575
-        elseif _pc == 1579 then
-            _pc = 1573
-        elseif _pc == 1581 then
-            R[1] = {}
-            R[4] = R[33]
-            R[8] = 32
-            R[1572] = 6
-            R[1573] = nil
-            if (R[8] <= 30) then
-                _pc = 1587
-            else
-                _pc = 191
-            end
-        elseif _pc == 1587 then
-            _pc = 1579
-        elseif _pc == 1588 then
-            _pc = 1694
-        elseif _pc == 1590 then
-            R[3] = R[1][1]
-            R[5] = upval_3
-            R[4] = 739072201
-            R[2] = (1 - R[4])
-            R[5] = (R[5] + 0)
-            _pc = 1605
-        elseif _pc == 1597 then
-            _pc = 1603
-        elseif _pc == 1599 then
-            _pc = 325
-        elseif _pc == 1601 then
-            _pc = 1599
-        elseif _pc == 1603 then
-            if (R[8] <= 14) then
-                _pc = 1604
-            else
-                _pc = 203
-            end
-        elseif _pc == 1604 then
-            _pc = 1601
-        elseif _pc == 1605 then
-            R[1] = {}
-            R[6] = R[33]
-            R[8] = 43
-            if (R[8] <= 30) then
-                _pc = 1610
-            else
-                _pc = 191
-            end
-        elseif _pc == 1610 then
-            _pc = 1597
-        elseif _pc == 1611 then
-            R[5] = R[1]
-            R[8] = 44
-            R[13] = 0
-            R[1] = R[2]
-            _pc = 1616
-        elseif _pc == 1616 then
-            R[1619] = 6
-            R[1620] = nil
-            if (R[8] <= 30) then
-                _pc = 1618
-            else
-                _pc = 191
-            end
-        elseif _pc == 1618 then
-            _pc = 1620
-        elseif _pc == 1620 then
-            if (R[8] <= 14) then
-                _pc = 1621
-            else
-                _pc = 203
-            end
-        elseif _pc == 1621 then
-            _pc = 1624
-        elseif _pc == 1622 then
-            _pc = 325
-        elseif _pc == 1624 then
-            _pc = 1622
-        elseif _pc == 1626 then
-            R[4] = (R[13] - 1)
-            R[3] = 739072201
-            R[7] = (0 - R[3])
-            R[4] = (R[4] + 0)
-            R[2] = {}
-            R[6] = R[33]
-            _pc = 1611
-        elseif _pc == 1634 then
-            if (R[8] <= 10) then
-                _pc = 1635
-            else
-                _pc = 1729
-            end
-        elseif _pc == 1635 then
-            _pc = 1740
-        elseif _pc == 1636 then
-            _pc = 1738
-        elseif _pc == 1638 then
-            R[8] = 49
-            R[1] = R[2]
-            _pc = 1641
-        elseif _pc == 1641 then
-            if (R[8] <= 30) then
-                _pc = 1642
-            else
-                _pc = 191
-            end
-        elseif _pc == 1642 then
-            _pc = 1759
-        elseif _pc == 1643 then
-            R[8] = 0
-            R[1646] = 5
-            R[1647] = nil
-            if (R[8] <= 30) then
-                _pc = 1646
-            else
-                _pc = 191
-            end
-        elseif _pc == 1646 then
-            _pc = 1736
-        elseif _pc == 1647 then
-            if (R[8] <= 14) then
-                _pc = 1648
-            else
-                _pc = 203
-            end
-        elseif _pc == 1648 then
-            _pc = 1650
-        elseif _pc == 1650 then
-            _pc = 325
-        elseif _pc == 1652 then
-            R[2] = R[1][2]
-            R[6] = upval_1
-            R[3] = 739072201
-            R[5] = (1 - R[3])
-            R[6] = (R[6] + 0)
-            R[1572] = 15
-            R[1573] = nil
-            _pc = 1581
-        elseif _pc == 1660 then
-            R[2] = bit32.band(R[16], 255)
-            R[3] = R[13][R[2]]
-            R[3] = (R[15] + R[3])
-            R[4] = (R[16] % R[10])
-            R[4] = (R[4] + 1)
-            R[4] = R[14][R[4]]
-            R[3] = (R[3] + R[4])
-            R[15] = bit32.band(R[3], 255)
-            R[3] = R[13][R[15]]
-            _pc = 1675
-        elseif _pc == 1671 then
-            _pc = 325
-        elseif _pc == 1673 then
-            _pc = 1671
-        elseif _pc == 1675 then
-            R[4] = R[13][R[2]]
-            R[13][R[2]] = R[3]
-            R[13][R[15]] = R[4]
-            R[8] = 58
-            if (R[8] <= 30) then
-                _pc = 1680
-            else
-                _pc = 191
-            end
-        elseif _pc == 1680 then
-            _pc = 1684
-        elseif _pc == 1681 then
-            R[1670] = 2
-            R[1671] = nil
-            if (R[8] <= 14) then
-                _pc = 1683
-            else
-                _pc = 203
-            end
-        elseif _pc == 1683 then
-            _pc = 1673
-        elseif _pc == 1684 then
-            _pc = 1681
-        elseif _pc == 1686 then
-            _pc = 1626
-        elseif _pc == 1688 then
-            _pc = 1757
-        elseif _pc == 1690 then
-            if (R[8] <= 8) then
-                _pc = 1691
-            else
-                _pc = 1567
-            end
-        elseif _pc == 1691 then
-            _pc = 1688
-        elseif _pc == 1692 then
-            _pc = 1652
-        elseif _pc == 1694 then
-            R[3] = math.floor(R[15] / 64)
-            R[3] = bit32.band(R[3], 16383)
-            R[2] = (R[10] + 1)
-            R[10] = bit32.band(R[2], 255)
-            R[2] = 1741
-            R[4] = 2102
-            _pc = 1733
-        elseif _pc == 1702 then
-            if (R[8] <= 14) then
-                _pc = 1703
-            else
-                _pc = 203
-            end
-        elseif _pc == 1703 then
-            _pc = 1571
-        elseif _pc == 1704 then
-            R[2] = bit32.band(R[15], 255)
-            R[3] = R[13][R[2]]
-            R[3] = (R[14] + R[3])
-            R[4] = (R[15] % R[11])
-            R[4] = (R[4] + 1)
-            R[4] = R[10][R[4]]
-            R[3] = (R[3] + R[4])
-            R[14] = bit32.band(R[3], 255)
-            R[3] = R[13][R[14]]
-            R[4] = R[13][R[2]]
-            R[13][R[2]] = R[3]
-            R[13][R[14]] = R[4]
-            _pc = 1643
-        elseif _pc == 1729 then
-            if (R[8] <= 12) then
-                _pc = 1730
-            else
-                _pc = 1753
-            end
-        elseif _pc == 1730 then
-            _pc = 1636
-        elseif _pc == 1731 then
-            _pc = 325
-        elseif _pc == 1733 then
-            R[2] = (R[2] + R[3])
-            R[2] = (R[2] % R[4])
-            break
-        elseif _pc == 1736 then
-            _pc = 1647
-        elseif _pc == 1738 then
-            if (R[8] <= 11) then
-                _pc = 1739
-            else
-                _pc = 1704
-            end
-        elseif _pc == 1739 then
-            _pc = 1588
-        elseif _pc == 1740 then
-            _pc = 1690
-        elseif _pc == 1753 then
-            R[1610] = 23
-            R[1611] = nil
-            R[1589] = 21
-            R[1590] = nil
-            if (R[8] <= 13) then
-                _pc = 1756
-            else
-                _pc = 1590
-            end
-        elseif _pc == 1756 then
-            _pc = 1686
-        elseif _pc == 1757 then
-            if (R[8] <= 7) then
-                _pc = 1758
-            else
-                _pc = 1763
-            end
-        elseif _pc == 1758 then
-            _pc = 1692
-        elseif _pc == 1759 then
-            _pc = 1702
-        elseif _pc == 1761 then
-            _pc = 1771
-        elseif _pc == 1763 then
-            R[4] = upval_5
-            R[7] = 739072201
-            R[3] = (1 - R[7])
-            R[4] = (R[4] + 0)
-            R[2] = {}
-            R[5] = R[33]
-            R[6] = R[1]
-            _pc = 1638
-        elseif _pc == 1771 then
-            R[5] = (R[15] - 1)
-            R[4] = 739072201
-            R[3] = (0 - R[4])
-            R[7] = (R[5] + 0)
-            R[2] = {}
-            R[6] = R[33]
-            _pc = 1787
-        elseif _pc == 1779 then
-            _pc = 1781
-        elseif _pc == 1781 then
-            _pc = 325
-        elseif _pc == 1783 then
-            _pc = 1785
-        elseif _pc == 1785 then
-            if (R[8] <= 14) then
-                _pc = 1786
-            else
-                _pc = 203
-            end
-        elseif _pc == 1786 then
-            _pc = 1779
-        elseif _pc == 1787 then
-            R[5] = R[1]
-            R[8] = 58
-            R[15] = 0
-            R[1] = R[2]
-            _pc = 1792
-        elseif _pc == 1792 then
-            if (R[8] <= 30) then
-                _pc = 1793
-            else
-                _pc = 191
-            end
-        elseif _pc == 1793 then
-            _pc = 1783
-        elseif _pc == 1794 then
-            _pc = 332
-        elseif _pc == 1796 then
-            _pc = 312
-        elseif _pc == 1798 then
-            if (R[8] <= 35) then
-                _pc = 1799
-            else
-                _pc = 1932
-            end
-        elseif _pc == 1799 then
-            _pc = 1928
-        elseif _pc == 1800 then
-            _pc = 1924
-        elseif _pc == 1802 then
-            R[1947] = 90
-            R[1948] = nil
-            if (R[8] <= 32) then
-                _pc = 1804
-            else
-                _pc = 2014
-            end
-        elseif _pc == 1804 then
-            _pc = 1905
-        elseif _pc == 1828 then
-            R[2] = R[1][1]
-            R[3] = R[1][4]
-            R[4] = R[1][3]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 1852 then
-            R[4] = 2102
-            R[2] = (R[2] + R[3])
-            R[2] = (R[2] % R[4])
-            break
-        elseif _pc == 1886 then
-            _pc = 1892
-        elseif _pc == 1888 then
-            R[1909] = 14
-            R[1910] = nil
-            R[1804] = 47
-            R[1805] = nil
-            if (R[8] <= 37) then
-                _pc = 1891
-            else
-                _pc = 1918
-            end
-        elseif _pc == 1891 then
-            _pc = 1944
-        elseif _pc == 1892 then
-            R[8] = 18
-            R[1898] = 6
-            R[1899] = nil
-            if (R[8] <= 30) then
-                _pc = 1895
-            else
-                _pc = 191
-            end
-        elseif _pc == 1895 then
-            _pc = 1930
-        elseif _pc == 1896 then
-            if (R[8] <= 36) then
-                _pc = 1897
-            else
-                _pc = 1888
-            end
-        elseif _pc == 1897 then
-            _pc = 1798
-        elseif _pc == 1899 then
-            _pc = 1901
-        elseif _pc == 1901 then
-            _pc = 325
-        elseif _pc == 1903 then
-            if (R[8] <= 14) then
-                _pc = 1904
-            else
-                _pc = 203
-            end
-        elseif _pc == 1904 then
-            _pc = 1899
-        elseif _pc == 1905 then
-            _pc = 2030
-        elseif _pc == 1907 then
-            R[1] = R[1][5]
-            if (R[10] < 256) then
-                _pc = 1909
-            else
-                _pc = 1940
-            end
-        elseif _pc == 1909 then
-            _pc = 1886
-        elseif _pc == 1910 then
-            _pc = 1914
-        elseif _pc == 1912 then
-            _pc = 1916
-        elseif _pc == 1914 then
-            _pc = 325
-        elseif _pc == 1916 then
-            if (R[8] <= 14) then
-                _pc = 1917
-            else
-                _pc = 203
-            end
-        elseif _pc == 1917 then
-            _pc = 1910
-        elseif _pc == 1918 then
-            R[10] = (R[10] + 1)
-            R[2] = upval_6[R[11]]
-            R[14][R[10]] = R[2]
-            R[8] = 49
-            if (R[8] <= 30) then
-                _pc = 1923
-            else
-                _pc = 191
-            end
-        elseif _pc == 1923 then
-            _pc = 1912
-        elseif _pc == 1924 then
-            _pc = 325
-        elseif _pc == 1926 then
-            if (R[8] <= 14) then
-                _pc = 1927
-            else
-                _pc = 203
-            end
-        elseif _pc == 1927 then
-            _pc = 1800
-        elseif _pc == 1928 then
-            _pc = 1907
-        elseif _pc == 1930 then
-            _pc = 1903
-        elseif _pc == 1932 then
-            R[3] = math.floor(R[13] / 256)
-            R[3] = bit32.band(R[3], 16383)
-            R[2] = (R[9] + 1)
-            R[9] = bit32.band(R[2], 255)
-            R[2] = 1855
-            R[1851] = 34
-            R[1852] = nil
-            _pc = 1852
-        elseif _pc == 1940 then
-            R[8] = 9
-            R[15] = R[10]
-            _pc = 1942
-        elseif _pc == 1942 then
-            if (R[8] <= 30) then
-                _pc = 1943
-            else
-                _pc = 191
-            end
-        elseif _pc == 1943 then
-            _pc = 1946
-        elseif _pc == 1944 then
-            _pc = 1828
-        elseif _pc == 1946 then
-            _pc = 1926
-        elseif _pc == 1948 then
-            _pc = 2016
-        elseif _pc == 1951 then
-            R[8] = 13
-            R[13] = 256
-            if (R[8] <= 30) then
-                _pc = 1954
-            else
-                _pc = 191
-            end
-        elseif _pc == 1954 then
-            _pc = 1969
-        elseif _pc == 1958 then
-            R[2] = R[1][4]
-            R[3] = R[1][2]
-            R[4] = R[1][5]
-            R[2] = (R[2] + R[3])
-            R[3] = (R[3] <= 0)
-            break
-        elseif _pc == 1969 then
-            _pc = 1987
-        elseif _pc == 1971 then
-            _pc = 1993
-        elseif _pc == 1977 then
-            if (R[8] <= 14) then
-                _pc = 1978
-            else
-                _pc = 203
-            end
-        elseif _pc == 1978 then
-            _pc = 2032
-        elseif _pc == 1979 then
-            _pc = 1977
-        elseif _pc == 1987 then
-            if (R[8] <= 14) then
-                _pc = 1988
-            else
-                _pc = 203
-            end
-        elseif _pc == 1988 then
-            _pc = 2028
-        elseif _pc == 1993 then
-            upval_4[R[9]] = 0
-            R[8] = 43
-            if (R[8] <= 30) then
-                _pc = 1996
-            else
-                _pc = 191
-            end
-        elseif _pc == 1996 then
-            _pc = 1979
-        elseif _pc == 2002 then
-            _pc = 325
-        elseif _pc == 2005 then
-            upval_6[R[9]] = 0
-            R[8] = 41
-            R[2015] = 5
-            R[2016] = nil
-            if (R[8] <= 30) then
-                _pc = 2009
-            else
-                _pc = 191
-            end
-        elseif _pc == 2009 then
-            _pc = 1948
-        elseif _pc == 2014 then
-            if (R[8] <= 33) then
-                _pc = 2015
-            else
-                _pc = 2005
-            end
-        elseif _pc == 2015 then
-            _pc = 1971
-        elseif _pc == 2016 then
-            if (R[8] <= 14) then
-                _pc = 2017
-            else
-                _pc = 203
-            end
-        elseif _pc == 2017 then
-            _pc = 2019
-        elseif _pc == 2019 then
-            _pc = 325
-        elseif _pc == 2021 then
-            _pc = 1951
-        elseif _pc == 2028 then
-            _pc = 2036
-        elseif _pc == 2030 then
-            if (R[8] <= 31) then
-                _pc = 2031
-            else
-                _pc = 1958
-            end
-        elseif _pc == 2031 then
-            _pc = 2021
-        elseif _pc == 2032 then
-            _pc = 2002
-        elseif _pc == 2036 then
-            _pc = 325
-        elseif _pc == 2038 then
-            _pc = 325
-        elseif _pc == 2040 then
-            _pc = 1299
-        elseif _pc == 2042 then
-            if (R[8] <= 15) then
-                _pc = 2043
-            else
-                _pc = 2044
-            end
-        elseif _pc == 2043 then
-            _pc = 124
-        elseif _pc == 2044 then
-            R[1] = R[1][5]
-            if (R[11] < 256) then
-                _pc = 2046
-            else
-                _pc = 196
-            end
-        elseif _pc == 2046 then
-            _pc = 207
-        elseif _pc == 2047 then
-            _pc = 2051
-        elseif _pc == 2049 then
-            _pc = 177
-        elseif _pc == 2051 then
-            R[909] = 2
-            R[910] = nil
-            if (R[8] <= 14) then
-                _pc = 2053
-            else
-                _pc = 203
-            end
-        elseif _pc == 2053 then
-            _pc = 362
-        elseif _pc == 2058 then
-            _pc = 325
-        elseif _pc == 2060 then
-            R[4] = R[32]
-            R[4] = (R[4] ~= 384556496)
-            if R[4] then
-                _pc = 57
-            else
-                _pc = 54
-            end
-        elseif _pc == 2063 then
-            if (R[8] <= 14) then
-                _pc = 2064
-            else
-                _pc = 203
-            end
-        elseif _pc == 2064 then
-            _pc = 128
-        elseif _pc == 2065 then
-            R[1] = R[1][2]
-            upval_1 = -334166473
-            upval_3 = -334166473
-            upval_5 = -334166473
-            R[2] = nil
-            _pc = 305
-        elseif _pc == 2072 then
-            _pc = 1552
-        elseif _pc == 2074 then
-            _pc = 245
-        elseif _pc == 2080 then
-            _pc = 2084
-        elseif _pc == 2082 then
-            if (R[8] <= 21) then
-                _pc = 2083
-            else
-                _pc = 337
-            end
-        elseif _pc == 2083 then
-            _pc = 2072
-        elseif _pc == 2084 then
-            if (R[8] <= 14) then
-                _pc = 2085
-            else
-                _pc = 203
-            end
-        elseif _pc == 2085 then
-            _pc = 257
-        elseif _pc == 2086 then
-            _pc = 325
-        elseif _pc == 2088 then
-            R[13][R[15]] = R[15]
-            R[8] = 37
-            if (R[8] <= 30) then
-                _pc = 2091
-            else
-                _pc = 191
-            end
-        elseif _pc == 2091 then
-            _pc = 2049
-        elseif _pc == 2092 then
-            R[935] = 47
-            R[936] = nil
-            if (R[8] <= 23) then
-                _pc = 2094
-            else
-                _pc = 960
-            end
-        elseif _pc == 2094 then
-            _pc = 370
-        elseif _pc == 2095 then
-            _pc = 152
-        elseif _pc == 2097 then
-            _pc = 310
-        else
-            break
-        end
-    end
-end
-
-local _proto_17 = function()
-    local v1, v2, v3, v4, v6, v7, v8, v9, v10, v11, v12, v13, v14, v16, v17, v18
-    local v19, v21, v22, v23, v46, v47, v76, v94, v140, v141
-    local _pc = 25
-    while _pc do
-        if _pc == 1 then
-            v1 = (v22 * 16777619)
-            v22 = (v1 % 930113866)
-            v14 = 1
-            if (v14 <= 3) then
-                _pc = 5
-            else
-                _pc = 200
-            end
-        elseif _pc == 5 then
-            _pc = 13
-        elseif _pc == 6 then
-            _pc = 18
-        elseif _pc == 8 then
-            return v18, v22
-        elseif _pc == 9 then
-            _pc = 8
-        elseif _pc == 10 then
-            if (v14 <= 2) then
-                _pc = 11
-            else
-                _pc = 1
-            end
-        elseif _pc == 11 then
-            _pc = 9
-        elseif _pc == 13 then
-            _pc = 15
-        elseif _pc == 15 then
-            v17 = 2
-            v18 = nil
-            if (v14 <= 1) then
-                _pc = 17
-            else
-                _pc = 10
-            end
-        elseif _pc == 17 then
-            _pc = 6
-        elseif _pc == 18 then
-            _pc = 99
-        elseif _pc == 25 then
-            v14 = 6
-            if (not (nil == 51)) then
-                v240359832 = (v94 == 119)
-            end
-            if (not (nil == 51)) then
-                v137 = (v46 == 45)
-            end
-            if (not (nil == 51)) then
-                v516003357 = (v1 == 117)
-            end
-            if (not (nil == 51)) then
-                v187938976 = (v7 == 213)
-            end
-            if (not (nil == 51)) then
-                v269958656 = (v19 == 0)
-            end
-            if (not (nil == 51)) then
-                v78506074 = (v76 == 34)
-            end
-            if (v14 <= 3) then
-                _pc = 34
-            else
-                _pc = 118
-            end
-        elseif _pc == 34 then
-            _pc = 111
-        elseif _pc == 35 then
-            _pc = 51
-        elseif _pc == 37 then
-            v3 = (v22 % 65536)
-            v4 = (v22 - v3)
-            v4 = (v4 / 65536)
-            v8 = (v3 * 403)
-            v1 = (v4 * 403)
-            v2 = (v3 * 256)
-            v1 = (v1 + v2)
-            v1 = (v1 * 65536)
-            _pc = 93
-        elseif _pc == 47 then
-            _pc = 49
-        elseif _pc == 49 then
-            _pc = 99
-        elseif _pc == 51 then
-            if (v14 <= 1) then
-                _pc = 52
-            else
-                _pc = 10
-            end
-        elseif _pc == 52 then
-            _pc = 47
-        elseif _pc == 93 then
-            v1 = (v1 + v8)
-            v22 = (v1 % 930113866)
-            v14 = 1
-            v46 = 6
-            v47 = nil
-            if (v14 <= 3) then
-                _pc = 98
-            else
-                _pc = 200
-            end
-        elseif _pc == 98 then
-            _pc = 35
-        elseif _pc == 99 then
-            if (v14 <= 0) then
-                _pc = 100
-            else
-                _pc = 101
-            end
-        elseif _pc == 100 then
-            _pc = 109
-        elseif _pc == 101 then
-            v1 = v10[4]
-            v2 = v10[1]
-            v3 = v10[3]
-            v1 = (v1 + v2)
-            v2 = (v2 <= 0)
-            break
-        elseif _pc == 109 then
-            _pc = 37
-        elseif _pc == 111 then
-            _pc = 216
-        elseif _pc == 118 then
-            _pc = 200
-        elseif _pc == 120 then
-            if (v14 <= 4) then
-                _pc = 121
-            else
-                _pc = 130
-            end
-        elseif _pc == 121 then
-            _pc = 210
-        elseif _pc == 122 then
-            _pc = 124
-        elseif _pc == 124 then
-            if (v14 <= 1) then
-                _pc = 125
-            else
-                _pc = 10
-            end
-        elseif _pc == 125 then
-            _pc = 208
-        elseif _pc == 126 then
-            v10 = v10[2]
-            v14 = 5
-            if (v14 <= 3) then
-                _pc = 129
-            else
-                _pc = 200
-            end
-        elseif _pc == 129 then
-            _pc = 122
-        elseif _pc == 130 then
-            v22 = bit32.bxor(v22, -1964272451)
-            v18 = bit32.bxor(v21, 303846508)
-            v14 = 2
-            if (v14 <= 3) then
-                _pc = 134
-            else
-                _pc = 200
-            end
-        elseif _pc == 134 then
-            _pc = 206
-        elseif _pc == 135 then
-            if (v14 <= 1) then
-                _pc = 136
-            else
-                _pc = 10
-            end
-        elseif _pc == 136 then
-            _pc = 202
-        elseif _pc == 137 then
-            _pc = 99
-        elseif _pc == 139 then
-            _pc = 120
-        elseif _pc == 141 then
-            _pc = 145
-        elseif _pc == 143 then
-            if (v14 <= 1) then
-                _pc = 144
-            else
-                _pc = 10
-            end
-        elseif _pc == 144 then
-            _pc = 141
-        elseif _pc == 145 then
-            _pc = 99
-        elseif _pc == 147 then
-            v2 = v6[-337485405]
-            v9 = 739072201
-            v12 = (1 - v9)
-            v11 = (v2 + 0)
-            v8 = {}
-            v13 = v23
-            _pc = 169
-        elseif _pc == 155 then
-            _pc = 99
-        elseif _pc == 157 then
-            v8 = string.byte
-            v3 = 1
-            v4 = -285239087
-            v1 = v8
-            v2 = v22
-            v1 = { v1(v2, v3, v4) }
-            v6 = v1
-            _pc = 147
-        elseif _pc == 164 then
-            v14 = 3
-            if v14 then
-                _pc = 182
-            else
-                _pc = 184
-            end
-        elseif _pc == 166 then
-            if v14 then
-                _pc = 182
-            else
-                _pc = 184
-            end
-        elseif _pc == 167 then
-            _pc = 143
-        elseif _pc == 169 then
-            v14 = 1
-            v22 = -107300060
-            v10 = v8
-            v140 = 6
-            v141 = nil
-            if (v14 <= 3) then
-                _pc = 175
-            else
-                _pc = 200
-            end
-        elseif _pc == 175 then
-            _pc = 167
-        elseif _pc == 176 then
-            v1 = v6[v16]
-            v22 = bit32.bxor(v22, v1)
-            v14 = (v22 < 134217728)
-            if v14 then
-                _pc = 164
-            else
-                _pc = 166
-            end
-        elseif _pc == 180 then
-            _pc = 99
-        elseif _pc == 182 then
-            if (v14 <= 3) then
-                _pc = 183
-            else
-                _pc = 200
-            end
-        elseif _pc == 183 then
-            _pc = 193
-        elseif _pc == 184 then
-            v14 = 0
-            if (v14 <= 3) then
-                _pc = 186
-            else
-                _pc = 200
-            end
-        elseif _pc == 186 then
-            _pc = 189
-        elseif _pc == 187 then
-            if (v14 <= 1) then
-                _pc = 188
-            else
-                _pc = 10
-            end
-        elseif _pc == 188 then
-            _pc = 191
-        elseif _pc == 189 then
-            _pc = 187
-        elseif _pc == 191 then
-            _pc = 180
-        elseif _pc == 193 then
-            _pc = 195
-        elseif _pc == 195 then
-            if (v14 <= 1) then
-                _pc = 196
-            else
-                _pc = 10
-            end
-        elseif _pc == 196 then
-            _pc = 155
-        elseif _pc == 197 then
-            v140 = 56
-            v141 = nil
-            if (v14 <= 6) then
-                _pc = 199
-            else
-                _pc = 176
-            end
-        elseif _pc == 199 then
-            _pc = 212
-        elseif _pc == 200 then
-            if (v14 <= 5) then
-                _pc = 201
-            else
-                _pc = 197
-            end
-        elseif _pc == 201 then
-            _pc = 139
-        elseif _pc == 202 then
-            _pc = 137
-        elseif _pc == 204 then
-            _pc = 99
-        elseif _pc == 206 then
-            _pc = 135
-        elseif _pc == 208 then
-            _pc = 204
-        elseif _pc == 210 then
-            _pc = 126
-        elseif _pc == 212 then
-            _pc = 157
-        elseif _pc == 214 then
-            _pc = 220
-        elseif _pc == 216 then
-            if (v14 <= 1) then
-                _pc = 217
-            else
-                _pc = 218
-            end
-        elseif _pc == 217 then
-            _pc = 214
-        elseif _pc == 218 then
-            _pc = 10
-        elseif _pc == 219 then
-            _pc = 99
-        elseif _pc == 220 then
-            _pc = 219
-        else
-            break
-        end
-    end
-end
-
-local _proto_18 = function()
-    local v0, v2, v3, v10, v12, v22, v24, v180
-    local _pc = 1
-    while _pc do
-        if _pc == 1 then
-            v12 = 0
-            if (v12 <= 0) then
-                _pc = 4
-            else
-                _pc = 57
-            end
-        elseif _pc == 4 then
-            _pc = 55
-        elseif _pc == 24 then
-            upval_0[v180] = -770458459
-            _pc = 25
-        elseif _pc == 25 then
-            upval_0 = v0
-            _pc = 26
-        elseif _pc == 26 then
-            v3 = bit32.bxor(v2, nil)
-            _pc = 36
-        elseif _pc == 36 then
-            v22[v10] = v24
-            if (nil)() then
-                v5 = nil
-            end
-            _pc = 26
-        elseif _pc == 55 then
-            _pc = 24
-        elseif _pc == 57 then
-            _pc = 25
-        else
-            break
-        end
-    end
-end
-
-local _proto_19 = function()
-    local v2, v5, v7, v18785379, v473355591
-    local _pc = 4
-    while _pc do
-        if _pc == 1 then
-            _pc = 31
-        elseif _pc == 3 then
-            _pc = 7
-        elseif _pc == 4 then
-            v2 = 0
-            if (v2 <= 0) then
-                _pc = 6
-            else
-                _pc = 3
-            end
-        elseif _pc == 6 then
-            _pc = 43
-        elseif _pc == 7 then
-            return
-        elseif _pc == 8 then
-            upval_1 = v5
-            v7 = upval_2
-            v5 = (551265 * v7)
-            v5 = (v5 + 152161235)
-            v5 = (v5 % 268435456)
-            if (not (nil ~= 45)) then
-                return v473355591
-            end
-            _pc = 22
-        elseif _pc == 16 then
-            v2 = 1
-            if (v2 <= 0) then
-                _pc = 18
-            else
-                _pc = 30
-            end
-        elseif _pc == 18 then
-            _pc = 20
-        elseif _pc == 20 then
-            _pc = 31
-        elseif _pc == 22 then
-            upval_2 = v5
-            v7 = upval_2
-            v5 = (423661 * v7)
-            v5 = (v5 + 171693035)
-            v5 = (v5 % 268435456)
-            upval_2 = v5
-            _pc = 16
-        elseif _pc == 30 then
-            _pc = 7
-        elseif _pc == 31 then
-            v5 = upval_1
-            v7 = upval_1
-            v7 = (v7 % 2)
-            v5 = (v5 - v7)
-            v5 = (v5 + 1)
-            if (not (nil ~= 45)) then
-                return v18785379
-            end
-            _pc = 8
-        elseif _pc == 43 then
-            _pc = 1
-        else
-            break
-        end
-    end
-end
-
-local _proto_20 = function()
-    local v0, v5, v6, v10, v15, v25, v27, v29, v31, v36, v48, v55, v68, v69, v87, v90
-    local v92, v97, v108, v123, v130, v176, v180, v228, v458, v9467, v297113067
-    local _pc = 5
-    while _pc do
-        if _pc == 1 then
-            v228 = nil
-            v108 = bit32.bxor(v123, nil)
-            upval_0 = v25
-            upval_21 = v0
-            _pc = 5
-        elseif _pc == 5 then
-            _pc = 6
-        elseif _pc == 6 then
-            v31 = (3 * v0)
-            if v0 then
-                _pc = 11
-            else
-                _pc = 32
-            end
-        elseif _pc == 11 then
-            if v0 then
-                _pc = 26
-            else
-                _pc = 13
-            end
-        elseif _pc == 13 then
-            if (20 < v6) then
-                _pc = 19
-            else
-                _pc = 6
-            end
-        elseif _pc == 19 then
-            upval_0[v180] = nil
-            _pc = 21
-        elseif _pc == 21 then
-            break
-        elseif _pc == 26 then
-            _pc = 21
-        elseif _pc == 27 then
-            v48 = (v55 - v29)
-            _pc = 28
-        elseif _pc == 28 then
-            v176(nil, nil)
-            _pc = 141
-        elseif _pc == 30 then
-            if v0 then
-                _pc = 26
-            else
-                _pc = 27
-            end
-        elseif _pc == 32 then
-            v27[v25] = v0
-            upval_21 = v0
-            v297113067 = v130[v36]
-            v36(v10)
-            upval_31 = v0
-            v92 = nil
-            v9467 = nil
-            v0 = nil
-            upval_0 = v5
-            v69[v97] = v15
-            v27[v25] = v0
-            upval_21 = v0
-            v10 = bit32.lshift(v68, 54)
-            v27[v25] = v0
-            upval_21 = v0
-            if (v10 < 0) then
-                _pc = 49
-            else
-                _pc = 28
-            end
-        elseif _pc == 49 then
-            v458 = (v90 == 10)
-            upval_79 = v0
-            if v27 then
-                _pc = 26
-            else
-                _pc = 1
-            end
-        elseif _pc == 141 then
-            break
-        else
-            break
-        end
-    end
-end
-
-local _proto_21 = function()
-    local R = {}
-    local _pc = 1149
-    while _pc do
-        if _pc == 11 then
-            if (not (nil ~= 45)) then
-                return R[75]
-            end
-            R[14] = R[39]
-            R[15] = R[32]
-            if (not (nil ~= 45)) then
-                return R[75]
-            end
-            R[16] = R[19]
-            R[17] = R[49]
-            R[18] = R[39]
-            if (not (nil ~= 45)) then
-                return R[75]
-            end
-            if (R[55] <= 11) then
-                _pc = 18
-            else
-                _pc = 321
-            end
-        elseif _pc == 18 then
-            _pc = 326
-        elseif _pc == 19 then
-            R[107] = 192
-            R[108] = nil
-            R[107] = 192
-            R[108] = nil
-            if (R[55] <= 20) then
-                _pc = 22
-            else
-                _pc = 295
-            end
-        elseif _pc == 22 then
-            _pc = 1127
-        elseif _pc == 23 then
-            R[21](R[22], R[23], R[24])
-            R[3] = upval_3[{ __t = "buffer_ref", len = 426960331 }]
-            R[4] = R[34][854825989]
-            R[3](R[4], R[22])
-            R[38] = upval_3[{ __t = "buffer_ref", len = 426960331 }]
-            R[55] = 24
-            _pc = 151
-        elseif _pc == 31 then
-            _pc = 37
-        elseif _pc == 33 then
-            _pc = 503
-        elseif _pc == 35 then
-            _pc = 137
-        elseif _pc == 37 then
-            R[19] = 0
-            R[20] = 1
-            R[11] = R[1]
-            R[8](R[9], R[10], R[11], R[12], R[13], R[14], R[15], R[16], R[17], R[18], R[19], R[20])
-            _pc = 40
-        elseif _pc == 40 then
-            R[36] = upval_3[1252742269]
-            R[37] = R[6]
-            R[39] = R[44]
-            R[36](R[37], R[38], R[39])
-            _pc = 44
-        elseif _pc == 44 then
-            R[41] = upval_3[-2034765591]
-            R[42] = R[6]
-            R[43] = R[34]
-            _pc = 129
-        elseif _pc == 48 then
-            R[30] = -223126331
-            R[27] = R[3]
-            R[28] = R[4]
-            R[29] = R[37]
-            R[27](R[28], R[29], R[30])
-            _pc = 52
-        elseif _pc == 52 then
-            R[3] = R[6][-841076984]
-            _pc = 55
-        elseif _pc == 55 then
-            R[3] = R[6][-122555725]
-            R[3] = R[6][-778906756]
-            R[3] = R[6][-1301078907]
-            R[3] = (R[6] + R[37])
-            R[3] = (R[6] - R[37])
-            _pc = 76
-        elseif _pc == 62 then
-            _pc = 503
-        elseif _pc == 64 then
-            _pc = 74
-        elseif _pc == 66 then
-            _pc = 62
-        elseif _pc == 68 then
-            R[34] = R[6].EnumType
-            R[4] = R[34]
-            R[3] = R[34][2086999687]
-            R[3](R[4])
-            R[55] = 15
-            if (R[55] <= 11) then
-                _pc = 73
-            else
-                _pc = 777
-            end
-        elseif _pc == 73 then
-            _pc = 64
-        elseif _pc == 74 then
-            if (R[55] <= 5) then
-                _pc = 75
-            else
-                _pc = 242
-            end
-        elseif _pc == 75 then
-            _pc = 66
-        elseif _pc == 76 then
-            R[3] = _G[-513645748][104296553]
-            R[28] = R[3]
-            R[27] = R[3][3791611]
-            R[3] = R[27]
-            R[29] = 0
-            R[27] = R[3]
-            R[27] = R[27](R[28], R[29])
-            _pc = 82
-        elseif _pc == 82 then
-            R[3] = R[27].EnumType
-            R[6] = R[3][1298050952]
-            R[61] = 14
-            R[62] = nil
-            _pc = 68
-        elseif _pc == 87 then
-            R[39] = R[34][R[38]]
-            R[36] = R[3]
-            R[37] = R[4]
-            R[36](R[37], R[38], R[39])
-            _pc = 90
-        elseif _pc == 90 then
-            R[11] = upval_9
-            R[4] = R[11]
-            R[3] = R[11][-272088766]
-            R[94] = 32
-            R[95] = nil
-            _pc = 95
-        elseif _pc == 95 then
-            R[5] = R[35]
-            R[3](R[4], R[5], R[6])
-            _pc = 97
-        elseif _pc == 97 then
-            R[11] = upval_9
-            R[4] = R[11]
-            R[3] = R[11][-1685787266]
-            R[3](R[4], R[35])
-            R[3] = _G[-28366815][1978013648]
-            R[28] = 47
-            R[29] = 980
-            _pc = 117
-        elseif _pc == 105 then
-            _pc = 503
-        elseif _pc == 107 then
-            _pc = 125
-        elseif _pc == 109 then
-            R[29] = 1
-            R[28] = R[6]
-            R[27](R[28], R[29], R[30])
-            _pc = 112
-        elseif _pc == 112 then
-            R[55] = 4
-            if (R[55] <= 11) then
-                _pc = 114
-            else
-                _pc = 777
-            end
-        elseif _pc == 114 then
-            _pc = 107
-        elseif _pc == 115 then
-            _pc = 105
-        elseif _pc == 117 then
-            R[30] = 921939
-            R[27] = R[3]
-            R[27] = R[27](R[28], R[29], R[30])
-            _pc = 120
-        elseif _pc == 120 then
-            R[6] = R[27]
-            R[27] = _G[-28366815][2433.370257420476]
-            R[30] = (#R[6])
-            _pc = 109
-        elseif _pc == 125 then
-            if (R[55] <= 5) then
-                _pc = 126
-            else
-                _pc = 242
-            end
-        elseif _pc == 126 then
-            _pc = 115
-        elseif _pc == 127 then
-            _pc = 33
-        elseif _pc == 129 then
-            R[41](R[42], R[43], R[44])
-            R[21] = upval_3[-1393578276]
-            R[21](R[22], R[23], R[24])
-            R[21] = upval_3[287882135]
-            R[21](R[22], R[23], R[24])
-            R[21] = upval_3[1000607006]
-            _pc = 23
-        elseif _pc == 137 then
-            R[32] = 2
-            R[33] = nil
-            if (R[55] <= 5) then
-                _pc = 139
-            else
-                _pc = 242
-            end
-        elseif _pc == 139 then
-            _pc = 127
-        elseif _pc == 140 then
-            R[41] = 58
-            R[37] = R[34]
-            _pc = 142
-        elseif _pc == 142 then
-            R[39] = R[35]
-            R[40] = R[44]
-            R[37] = R[37](R[38], R[39], R[40], R[41])
-            _pc = 144
-        elseif _pc == 144 then
-            R[4] = R[6]
-            R[3] = R[6][564306828]
-            R[47] = 39
-            R[48] = nil
-            _pc = 48
-        elseif _pc == 148 then
-            if (R[55] <= 10) then
-                _pc = 149
-            else
-                _pc = 140
-            end
-        elseif _pc == 149 then
-            _pc = 155
-        elseif _pc == 151 then
-            if (R[55] <= 11) then
-                _pc = 152
-            else
-                _pc = 777
-            end
-        elseif _pc == 152 then
-            _pc = 35
-        elseif _pc == 153 then
-            if (R[55] <= 9) then
-                _pc = 154
-            else
-                _pc = 148
-            end
-        elseif _pc == 154 then
-            _pc = 31
-        elseif _pc == 155 then
-            R[11] = upval_9
-            R[4] = R[11]
-            R[3] = R[11][-1035785131]
-            R[3](R[4], 1695975296)
-            R[11] = upval_9
-            R[4] = R[11]
-            R[3] = R[11][-746822378]
-            R[86] = 40
-            R[87] = nil
-            _pc = 87
-        elseif _pc == 163 then
-            if (R[55] <= 13) then
-                _pc = 164
-            else
-                _pc = 516
-            end
-        elseif _pc == 164 then
-            _pc = 371
-        elseif _pc == 165 then
-            if (R[55] <= 5) then
-                _pc = 166
-            else
-                _pc = 242
-            end
-        elseif _pc == 166 then
-            _pc = 170
-        elseif _pc == 168 then
-            _pc = 165
-        elseif _pc == 170 then
-            _pc = 503
-        elseif _pc == 172 then
-            if (R[55] <= 11) then
-                _pc = 173
-            else
-                _pc = 777
-            end
-        elseif _pc == 173 then
-            _pc = 168
-        elseif _pc == 174 then
-            R[4] = R[56]
-            R[3] = R[56][970652516]
-            R[3](R[4], R[6])
-            R[4] = R[56]
-            R[3] = R[56].PointToObjectSpace
-            R[3](R[4], R[6])
-            R[4] = R[56]
-            R[3] = R[56][1611748873]
-            _pc = 181
-        elseif _pc == 181 then
-            R[107] = 192
-            R[108] = nil
-            R[3](R[4], R[34])
-            R[4] = R[56]
-            R[3] = R[56][-389305836]
-            R[3](R[4], R[34])
-            R[4] = R[56]
-            R[3] = R[56][816930325]
-            R[3](R[4], R[25])
-            _pc = 198
-        elseif _pc == 189 then
-            R[3](R[4], R[31])
-            R[4] = R[56]
-            R[3] = R[56][nil]
-            R[3](R[4], R[31])
-            R[3] = R[56].Position
-            R[55] = 0
-            R[6] = nil
-            R[164] = 9
-            R[165] = nil
-            _pc = 172
-        elseif _pc == 198 then
-            R[4] = R[56]
-            R[3] = R[56][nil]
-            R[3](R[4])
-            R[4] = R[56]
-            R[3] = R[56][854825989]
-            R[3](R[4])
-            R[4] = R[56]
-            R[3] = R[56][nil]
-            R[3](R[4])
-            R[4] = R[56]
-            R[3] = R[56][{ __t = "buffer", len = 12363, hex = "606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060" }]
-            _pc = 189
-        elseif _pc == 207 then
-            _pc = 174
-        elseif _pc == 209 then
-            return
-        elseif _pc == 210 then
-            _pc = 209
-        elseif _pc == 211 then
-            R[164] = 42
-            R[165] = nil
-            R[208] = 2
-            R[209] = nil
-            R[107] = 192
-            R[108] = nil
-            R[107] = 192
-            R[108] = nil
-            if (R[55] <= 21) then
-                _pc = 216
-            else
-                _pc = 210
-            end
-        elseif _pc == 216 then
-            _pc = 207
-        elseif _pc == 217 then
-            R[29] = 10
-            R[30] = 1071124946
-            R[28] = R[6]
-            R[27](R[28], R[29], R[30])
-            _pc = 220
-        elseif _pc == 220 then
-            R[27] = buffer.writef32
-            R[29] = 4
-            R[30] = 7915
-            R[28] = R[6]
-            R[27](R[28], R[29], R[30])
-            _pc = 224
-        elseif _pc == 224 then
-            R[34] = buffer.writef64
-            _pc = 929
-        elseif _pc == 227 then
-            if (R[55] <= 5) then
-                _pc = 228
-            else
-                _pc = 242
-            end
-        elseif _pc == 228 then
-            _pc = 233
-        elseif _pc == 229 then
-            _pc = 227
-        elseif _pc == 231 then
-            _pc = 503
-        elseif _pc == 233 then
-            _pc = 231
-        elseif _pc == 235 then
-            R[55] = 7
-            if (R[55] <= 11) then
-                _pc = 237
-            else
-                _pc = 777
-            end
-        elseif _pc == 237 then
-            _pc = 229
-        elseif _pc == 238 then
-            _pc = 573
-        elseif _pc == 240 then
-            _pc = 976
-        elseif _pc == 242 then
-            R[964] = 145
-            R[965] = nil
-            R[22] = 140
-            R[23] = nil
-            if (R[55] <= 8) then
-                _pc = 245
-            else
-                _pc = 153
-            end
-        elseif _pc == 245 then
-            _pc = 240
-        elseif _pc == 246 then
-            _pc = 248
-        elseif _pc == 248 then
-            _pc = 503
-        elseif _pc == 250 then
-            R[39] = R[39](R[40], R[41], R[42], R[43])
-            R[6] = R[39]
-            R[3] = upval_6
-            R[40] = -2013199741
-            R[41] = 15
-            R[42] = -567342975
-            R[43] = 8
-            R[39] = R[3]
-            R[39] = R[39](R[40], R[41], R[42], R[43])
-            _pc = 257
-        elseif _pc == 257 then
-            R[34] = R[39]
-            R[3] = upval_6
-            R[40] = 0.5008759387203161
-            R[41] = 138
-            R[42] = nil
-            R[43] = 169
-            _pc = 263
-        elseif _pc == 263 then
-            R[39] = R[3]
-            R[39] = R[39](R[40], R[41], R[42], R[43])
-            _pc = 265
-        elseif _pc == 265 then
-            R[38] = R[39]
-            R[55] = 6
-            R[35] = upval_7
-            if (R[55] <= 11) then
-                _pc = 269
-            else
-                _pc = 777
-            end
-        elseif _pc == 269 then
-            _pc = 272
-        elseif _pc == 270 then
-            if (R[55] <= 5) then
-                _pc = 271
-            else
-                _pc = 242
-            end
-        elseif _pc == 271 then
-            _pc = 246
-        elseif _pc == 272 then
-            _pc = 270
-        elseif _pc == 274 then
-            R[3] = R[6].EnumType
-            R[3] = upval_6
-            R[40] = -1910523791
-            R[41] = 10
-            R[42] = 478492199
-            R[43] = 52
-            R[39] = R[3]
-            R[245] = 28
-            R[246] = nil
-            _pc = 250
-        elseif _pc == 282 then
-            _pc = 369
-        elseif _pc == 284 then
-            _pc = 722
-        elseif _pc == 286 then
-            _pc = 309
-        elseif _pc == 288 then
-            R[27](R[28], R[29], R[30])
-            R[27] = buffer.writeu16
-            R[29] = 25
-            R[30] = 29549
-            R[28] = R[6]
-            R[27](R[28], R[29], R[30])
-            _pc = 293
-        elseif _pc == 293 then
-            _pc = 544
-        elseif _pc == 295 then
-            R[388] = 84
-            R[389] = nil
-            R[164] = 52
-            R[165] = nil
-            if (R[55] <= 22) then
-                _pc = 298
-            else
-                _pc = 442
-            end
-        elseif _pc == 298 then
-            _pc = 506
-        elseif _pc == 299 then
-            _pc = 503
-        elseif _pc == 301 then
-            R[4] = R[6]
-            R[3] = R[6][407966291]
-            R[3](R[4], R[34])
-            R[4] = R[6]
-            R[3] = R[6][480222796]
-            R[3](R[4], R[34])
-            R[4] = R[6]
-            R[3] = R[6][{ __t = "buffer", len = 12363, hex = "606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060" }]
-            R[3](R[4], R[34])
-            _pc = 381
-        elseif _pc == 309 then
-            R[3] = R[56][R[6]]
-            R[3] = R[56][-841076984]
-            R[3] = R[56][-122555725]
-            R[3] = R[56][735378894]
-            R[3] = R[56].LookVector
-            R[3] = R[56][-253113813]
-            R[3] = R[56][807996011]
-            R[3] = (R[56] * R[31])
-            R[3] = (R[56] + R[35])
-            R[740] = 21
-            R[741] = nil
-            _pc = 753
-        elseif _pc == 321 then
-            _pc = 777
-        elseif _pc == 322 then
-            _pc = 508
-        elseif _pc == 324 then
-            if (R[55] <= 12) then
-                _pc = 325
-            else
-                _pc = 163
-            end
-        elseif _pc == 325 then
-            _pc = 284
-        elseif _pc == 326 then
-            _pc = 553
-        elseif _pc == 328 then
-            _pc = 764
-        elseif _pc == 330 then
-            _pc = 503
-        elseif _pc == 332 then
-            R[4] = R[44]
-            R[3] = R[44][-145712718]
-            R[3](R[4], 166349812)
-            R[11] = upval_9
-            R[4] = R[11]
-            R[3] = R[11][0]
-            R[3](R[4])
-            R[11] = upval_9
-            _pc = 565
-        elseif _pc == 340 then
-            _pc = 342
-        elseif _pc == 342 then
-            _pc = 503
-        elseif _pc == 344 then
-            if (R[55] <= 5) then
-                _pc = 345
-            else
-                _pc = 242
-            end
-        elseif _pc == 345 then
-            _pc = 340
-        elseif _pc == 346 then
-            R[3](R[6], nil)
-            R[3] = buffer.readf32
-            R[3](R[6], nil)
-            R[55] = 1
-            R[339] = 6
-            R[340] = nil
-            if (R[55] <= 11) then
-                _pc = 352
-            else
-                _pc = 777
-            end
-        elseif _pc == 352 then
-            _pc = 344
-        elseif _pc == 354 then
-            R[786] = 76
-            R[787] = nil
-            R[895] = 33
-            R[896] = nil
-            if (R[55] <= 3) then
-                _pc = 357
-            else
-                _pc = 832
-            end
-        elseif _pc == 357 then
-            _pc = 1129
-        elseif _pc == 358 then
-            _pc = 735
-        elseif _pc == 360 then
-            R[4] = R[34]
-            R[3] = R[34][204842711]
-            R[5] = R[6][-607900226]
-            R[3](R[4], R[5])
-            R[4] = R[34]
-            R[3] = R[34][3791611]
-            R[5] = R[6][42167445]
-            R[3](R[4], R[5])
-            R[245] = 36
-            R[246] = nil
-            _pc = 274
-        elseif _pc == 369 then
-            if (R[55] <= 5) then
-                _pc = 370
-            else
-                _pc = 242
-            end
-        elseif _pc == 370 then
-            _pc = 771
-        elseif _pc == 371 then
-            _pc = 554
-        elseif _pc == 373 then
-            R[27](R[28], R[29], R[30])
-            R[4] = R[5]
-            R[3] = R[5][-1628452799]
-            R[3](R[4])
-            R[4] = R[5]
-            R[3] = R[5][-1260540225]
-            R[3](R[4])
-            R[942] = 22
-            R[943] = nil
-            _pc = 950
-        elseif _pc == 381 then
-            R[4] = R[6]
-            R[3] = R[6][nil]
-            R[30] = nil
-            R[27] = R[3]
-            R[28] = R[4]
-            R[29] = R[34]
-            R[27](R[28], R[29], R[30])
-            _pc = 386
-        elseif _pc == 386 then
-            R[226] = 11
-            R[227] = nil
-            _pc = 235
-        elseif _pc == 389 then
-            R[4] = R[56]
-            R[3] = R[56][-1236705202]
-            R[3](R[4])
-            R[30] = R[56]
-            R[29] = R[56][564306828]
-            R[32] = 0.2619975075914177
-            R[29](R[30], R[31], R[32])
-            _pc = 398
-        elseif _pc == 396 then
-            _pc = 470
-        elseif _pc == 398 then
-            R[4] = R[56]
-            R[3] = R[56][1742739898]
-            R[3](R[4], R[31])
-            R[4] = R[56]
-            R[3] = R[56][-1200508301]
-            R[3](R[4], R[31])
-            R[4] = R[56]
-            R[3] = R[56][2086999687]
-            R[3](R[4])
-            R[4] = R[56]
-            R[3] = R[56][1665955302]
-            R[3](R[4])
-            _pc = 445
-        elseif _pc == 408 then
-            R[3] = tonumber
-            R[3](1642259404)
-            R[3] = tostring
-            R[3](2132300050)
-            R[3] = _G[-1155232354]
-            _pc = 417
-        elseif _pc == 415 then
-            _pc = 426
-        elseif _pc == 417 then
-            R[4] = scratch
-            R[5] = scratch
-            R[3](R[4], R[5])
-            R[6] = {}
-            R[34] = next
-            _pc = 430
-        elseif _pc == 424 then
-            if (R[55] <= 5) then
-                _pc = 425
-            else
-                _pc = 242
-            end
-        elseif _pc == 425 then
-            _pc = 415
-        elseif _pc == 426 then
-            _pc = 503
-        elseif _pc == 428 then
-            _pc = 424
-        elseif _pc == 430 then
-            R[55] = 19
-            if (R[55] <= 11) then
-                _pc = 432
-            else
-                _pc = 777
-            end
-        elseif _pc == 432 then
-            _pc = 428
-        elseif _pc == 433 then
-            R[3] = typeof
-            R[3](-52062713)
-            R[39] = select
-            R[40] = -1003635185
-            R[41] = 564306828
-            R[42] = 774349989
-            R[43] = 1509563140
-            R[39](R[40], R[41], R[42], R[43])
-            R[407] = 25
-            R[408] = nil
-            _pc = 408
-        elseif _pc == 442 then
-            if (R[55] <= 23) then
-                _pc = 443
-            else
-                _pc = 459
-            end
-        elseif _pc == 443 then
-            _pc = 450
-        elseif _pc == 445 then
-            R[55] = 21
-            if (R[55] <= 11) then
-                _pc = 447
-            else
-                _pc = 777
-            end
-        elseif _pc == 447 then
-            _pc = 396
-        elseif _pc == 448 then
-            _pc = 503
-        elseif _pc == 450 then
-            R[3] = (R[6] == 10469)
-            R[3] = assert
-            R[3](1220657731)
-            R[3] = getfenv
-            R[3](-678426134)
-            R[3] = type
-            R[3](0.07201588946245951)
-            _pc = 433
-        elseif _pc == 459 then
-            R[38](R[35], R[44])
-            R[41] = upval_3[1691213359]
-            R[42] = R[6]
-            R[43] = R[35]
-            R[45] = R[54]
-            R[41](R[42], R[43], R[44], R[45])
-            _pc = 464
-        elseif _pc == 464 then
-            R[21] = upval_3[-607900226]
-            R[21](R[22], R[23], R[24], R[25])
-            R[4] = R[56]
-            R[3] = R[56][1684359797]
-            R[3](R[4])
-            _pc = 389
-        elseif _pc == 470 then
-            if (R[55] <= 5) then
-                _pc = 471
-            else
-                _pc = 242
-            end
-        elseif _pc == 471 then
-            _pc = 448
-        elseif _pc == 473 then
-            if (R[55] <= 5) then
-                _pc = 474
-            else
-                _pc = 242
-            end
-        elseif _pc == 474 then
-            _pc = 492
-        elseif _pc == 476 then
-            R[11] = upval_9
-            R[4] = R[11]
-            R[3] = R[11][nil]
-            R[3](R[4], 0.28236655411154843)
-            R[55] = 10
-            if (R[55] <= 11) then
-                _pc = 481
-            else
-                _pc = 777
-            end
-        elseif _pc == 481 then
-            _pc = 490
-        elseif _pc == 482 then
-            R[11] = upval_9
-            R[4] = R[11]
-            R[3] = R[11][-107300060]
-            R[3](R[4], 95856416)
-            R[11] = upval_9
-            R[4] = R[11]
-            R[3] = R[11][1518068813]
-            R[3](R[4], 0)
-            _pc = 476
-        elseif _pc == 490 then
-            _pc = 473
-        elseif _pc == 492 then
-            _pc = 503
-        elseif _pc == 494 then
-            if (R[55] <= 5) then
-                _pc = 495
-            else
-                _pc = 242
-            end
-        elseif _pc == 495 then
-            _pc = 737
-        elseif _pc == 496 then
-            R[4] = upval_5
-            R[20] = 502202264
-            R[21] = 10
-            R[19] = R[4]
-            R[19] = R[19](R[20], R[21])
-            _pc = 500
-        elseif _pc == 500 then
-            R[4] = R[3][298980284]
-            _pc = 1110
-        elseif _pc == 503 then
-            R[107] = 192
-            R[108] = nil
-            if (R[55] <= 2) then
-                _pc = 505
-            else
-                _pc = 354
-            end
-        elseif _pc == 505 then
-            _pc = 238
-        elseif _pc == 506 then
-            _pc = 211
-        elseif _pc == 508 then
-            R[3] = R[35][453275134]
-            R[38](R[3])
-            R[4] = R[6]
-            R[3] = R[6][-1521192191]
-            R[3](R[4])
-            R[4] = R[6]
-            R[3] = R[6][-2034765591]
-            R[3](R[4])
-            _pc = 526
-        elseif _pc == 516 then
-            R[6](R[34])
-            R[3] = buffer.create
-            R[6] = R[3](1518068813)
-            R[3] = buffer.len
-            R[3](R[6])
-            R[3] = buffer.fromstring
-            _pc = 779
-        elseif _pc == 524 then
-            if (R[55] <= 16) then
-                _pc = 525
-            else
-                _pc = 875
-            end
-        elseif _pc == 525 then
-            _pc = 322
-        elseif _pc == 526 then
-            R[4] = R[6]
-            R[3] = R[6][-1824774698]
-            R[3](R[4])
-            R[4] = R[6]
-            R[3] = R[6][-1350041342]
-            R[3](R[4])
-            R[4] = R[6]
-            R[3] = R[6][970652516]
-            R[3](R[4], R[34])
-            _pc = 301
-        elseif _pc == 534 then
-            R[45](R[46], R[47], R[48], R[49], R[50], R[51], R[52])
-            R[8] = upval_3[-1596360037]
-            R[9] = R[6][-841076984]
-            R[10] = R[6][-122555725]
-            R[1] = R[6][735378894]
-            R[55] = 9
-            R[12] = 1
-            R[13] = 0
-            R[14] = 0
-            R[15] = 0
-            _pc = 773
-        elseif _pc == 544 then
-            R[27] = buffer.writei32
-            R[29] = 25
-            R[30] = nil
-            R[28] = R[6]
-            R[27](R[28], R[29], R[30])
-            _pc = 548
-        elseif _pc == 548 then
-            R[27] = buffer.writeu32
-            _pc = 217
-        elseif _pc == 551 then
-            if (R[55] <= 1) then
-                _pc = 552
-            else
-                _pc = 332
-            end
-        elseif _pc == 552 then
-            _pc = 328
-        elseif _pc == 553 then
-            _pc = 580
-        elseif _pc == 554 then
-            R[3] = R[6][-1596360037]
-            R[5] = R[3]()
-            R[28] = R[5]
-            R[27] = R[5][955331315]
-            R[29] = 58
-            R[30] = 315
-            R[27](R[28], R[29], R[30])
-            R[28] = R[5]
-            R[27] = R[5][-1260540225]
-            R[29] = 52
-            R[30] = 800
-            _pc = 373
-        elseif _pc == 563 then
-            if (R[55] <= 15) then
-                _pc = 564
-            else
-                _pc = 524
-            end
-        elseif _pc == 564 then
-            _pc = 1125
-        elseif _pc == 565 then
-            R[4] = R[11]
-            R[3] = R[11][1009112647]
-            R[3](R[4])
-            R[11] = upval_9
-            R[4] = R[11]
-            R[3] = R[11].GetMaxControlPoints
-            R[3](R[4])
-            R[472] = 21
-            R[473] = nil
-            _pc = 482
-        elseif _pc == 573 then
-            R[107] = 192
-            R[108] = nil
-            if (R[55] <= 0) then
-                _pc = 575
-            else
-                _pc = 551
-            end
-        elseif _pc == 575 then
-            _pc = 286
-        elseif _pc == 576 then
-            R[632] = 89
-            R[633] = nil
-            R[581] = 51
-            R[582] = nil
-            if (R[55] <= 18) then
-                _pc = 579
-            else
-                _pc = 712
-            end
-        elseif _pc == 579 then
-            _pc = 762
-        elseif _pc == 580 then
-            if (R[55] <= 5) then
-                _pc = 581
-            else
-                _pc = 242
-            end
-        elseif _pc == 581 then
-            _pc = 299
-        elseif _pc == 582 then
-            R[45](R[46], R[47], R[48], R[49], R[50])
-            R[39] = buffer.fill
-            R[41] = 0
-            R[42] = 139
-            R[43] = 27
-            R[40] = R[6]
-            R[39](R[40], R[41], R[42], R[43])
-            _pc = 588
-        elseif _pc == 588 then
-            R[55] = 13
-            R[6] = upval_2
-            if (R[55] <= 11) then
-                _pc = 591
-            else
-                _pc = 777
-            end
-        elseif _pc == 591 then
-            _pc = 606
-        elseif _pc == 592 then
-            if (R[55] <= 5) then
-                _pc = 593
-            else
-                _pc = 242
-            end
-        elseif _pc == 593 then
-            _pc = 631
-        elseif _pc == 595 then
-            R[27] = buffer.readbits
-            R[29] = 135
-            R[30] = 18
-            R[28] = R[6]
-            R[27](R[28], R[29], R[30])
-            _pc = 599
-        elseif _pc == 599 then
-            R[39] = buffer.writebits
-            R[41] = 21
-            R[42] = 16
-            R[43] = -1114759240
-            R[40] = R[6]
-            R[39](R[40], R[41], R[42], R[43])
-            _pc = 604
-        elseif _pc == 604 then
-            _pc = 608
-        elseif _pc == 606 then
-            _pc = 592
-        elseif _pc == 608 then
-            R[45] = buffer.copy
-            R[47] = 32
-            R[49] = 0
-            R[50] = 16
-            R[46] = R[6]
-            R[48] = R[6]
-            _pc = 582
-        elseif _pc == 615 then
-            R[29] = 8
-            R[30] = 61571
-            R[27] = R[34]
-            R[28] = R[6]
-            R[27](R[28], R[29], R[30])
-            _pc = 618
-        elseif _pc == 618 then
-            R[27] = buffer.readstring
-            R[29] = 29
-            R[30] = 20
-            R[28] = R[6]
-            R[27](R[28], R[29], R[30])
-            _pc = 622
-        elseif _pc == 622 then
-            _pc = 624
-        elseif _pc == 624 then
-            R[39] = buffer.writestring
-            R[41] = 20
-            R[42] = 1867039170
-            R[43] = 5
-            R[40] = R[6]
-            R[39](R[40], R[41], R[42], R[43])
-            _pc = 629
-        elseif _pc == 629 then
-            _pc = 595
-        elseif _pc == 631 then
-            _pc = 503
-        elseif _pc == 633 then
-            _pc = 696
-        elseif _pc == 635 then
-            if (R[55] <= 5) then
-                _pc = 636
-            else
-                _pc = 242
-            end
-        elseif _pc == 636 then
-            _pc = 644
-        elseif _pc == 637 then
-            R[3](R[4], R[34])
-            R[3] = R[6][-841076984]
-            R[3] = R[6][nil]
-            R[3] = R[6][854825989]
-            R[55] = 12
-            if (R[55] <= 11) then
-                _pc = 643
-            else
-                _pc = 777
-            end
-        elseif _pc == 643 then
-            _pc = 703
-        elseif _pc == 644 then
-            _pc = 694
-        elseif _pc == 646 then
-            R[3](R[4], R[34])
-            R[4] = R[6]
-            R[3] = R[6][480222796]
-            R[3](R[4], R[34])
-            R[4] = R[6]
-            R[3] = R[6][1128974691]
-            R[3](R[4], R[34])
-            R[4] = R[6]
-            R[3] = R[6][564306828]
-            R[30] = -152608615
-            R[27] = R[3]
-            R[28] = R[4]
-            R[29] = R[34]
-            R[27](R[28], R[29], R[30])
-            _pc = 656
-        elseif _pc == 656 then
-            R[4] = R[6]
-            R[3] = R[6][-699973511]
-            R[3](R[4], R[34])
-            R[4] = R[6]
-            R[3] = R[6][-2021607078]
-            _pc = 637
-        elseif _pc == 661 then
-            R[3](R[6], 930113866)
-            R[27] = rawset
-            R[29] = { __t = "buffer_ref", len = 426960331 }
-            R[30] = { __t = "buffer_ref", len = 426960331 }
-            R[28] = R[6]
-            R[27](R[28], R[29], R[30])
-            _pc = 666
-        elseif _pc == 666 then
-            R[668] = 25
-            R[669] = nil
-            _pc = 678
-        elseif _pc == 669 then
-            R[3](R[6], R[57])
-            R[3] = upval_1
-            R[3](nil, nil)
-            R[3] = bit32.bor
-            R[3](nil, nil)
-            R[55] = 5
-            R[684] = 7
-            R[685] = nil
-            if (R[55] <= 11) then
-                _pc = 677
-            else
-                _pc = 777
-            end
-        elseif _pc == 677 then
-            _pc = 692
-        elseif _pc == 678 then
-            R[3] = getmetatable
-            R[3](R[6])
-            R[3] = setmetatable
-            R[3](R[6], R[6])
-            R[3] = setmetatable
-            _pc = 669
-        elseif _pc == 685 then
-            _pc = 687
-        elseif _pc == 687 then
-            _pc = 503
-        elseif _pc == 689 then
-            R[686] = 2
-            R[687] = nil
-            if (R[55] <= 5) then
-                _pc = 691
-            else
-                _pc = 242
-            end
-        elseif _pc == 691 then
-            _pc = 685
-        elseif _pc == 692 then
-            _pc = 689
-        elseif _pc == 694 then
-            _pc = 503
-        elseif _pc == 696 then
-            R[34](R[6])
-            R[3] = pairs
-            R[3] = R[3](R[6])
-            R[3](R[6])
-            R[3] = ipairs
-            _pc = 714
-        elseif _pc == 703 then
-            _pc = 635
-        elseif _pc == 705 then
-            R[4] = R[6]
-            R[3] = R[6][-1350041342]
-            R[3](R[4])
-            R[4] = R[6]
-            R[3] = R[6][970652516]
-            R[3](R[4], R[34])
-            R[4] = R[6]
-            R[3] = R[6][407966291]
-            _pc = 646
-        elseif _pc == 712 then
-            if (R[55] <= 19) then
-                _pc = 713
-            else
-                _pc = 705
-            end
-        elseif _pc == 713 then
-            _pc = 633
-        elseif _pc == 714 then
-            R[3] = R[3](R[6])
-            R[3](R[6], 1417498335)
-            R[3] = _G[1455931641]
-            R[3](R[6])
-            R[3] = rawget
-            R[660] = 33
-            R[661] = nil
-            _pc = 661
-        elseif _pc == 722 then
-            R[3] = R[6][-949456554]
-            R[3] = (R[6] + R[34])
-            R[3] = (R[6] - R[34])
-            R[3] = (R[6] * R[34])
-            R[3] = (R[6] / R[34])
-            R[3] = math.floor(R[6] / R[34])
-            R[3] = (-R[6])
-            R[11] = upval_5
-            R[4] = 142705155
-            R[5] = 2127538337
-            R[3] = R[11]
-            R[3] = R[3](R[4], R[5])
-            _pc = 733
-        elseif _pc == 733 then
-            _pc = 496
-        elseif _pc == 735 then
-            if (R[55] <= 14) then
-                _pc = 736
-            else
-                _pc = 563
-            end
-        elseif _pc == 736 then
-            _pc = 1131
-        elseif _pc == 737 then
-            _pc = 330
-        elseif _pc == 739 then
-            _pc = 494
-        elseif _pc == 741 then
-            R[55] = 16
-            R[6] = nil
-            R[34] = Vector3.new(0.18723800778388977, 0.9128009676933289, 0.95595383644104)
-            R[747] = 5
-            R[748] = nil
-            if (R[55] <= 11) then
-                _pc = 746
-            else
-                _pc = 777
-            end
-        elseif _pc == 746 then
-            _pc = 748
-        elseif _pc == 748 then
-            if (R[55] <= 5) then
-                _pc = 749
-            else
-                _pc = 242
-            end
-        elseif _pc == 749 then
-            _pc = 751
-        elseif _pc == 751 then
-            _pc = 503
-        elseif _pc == 753 then
-            R[3] = (R[56] - R[35])
-            R[3] = upval_4[2132300050]
-            R[4] = _G[nil][nil]
-            R[4] = R[4][-841076984]
-            R[3](R[4])
-            R[38] = upval_4[nil]
-            R[35] = _G[nil][377979065]
-            _pc = 741
-        elseif _pc == 762 then
-            _pc = 615
-        elseif _pc == 764 then
-            R[3] = buffer.readf64
-            R[3](R[6], -1677347161)
-            R[27] = buffer.writei8
-            R[29] = 29
-            R[30] = 65803526
-            R[28] = R[6]
-            _pc = 863
-        elseif _pc == 771 then
-            _pc = 873
-        elseif _pc == 773 then
-            R[16] = 1
-            R[17] = 0
-            R[18] = 0
-            if (R[55] <= 11) then
-                _pc = 776
-            else
-                _pc = 777
-            end
-        elseif _pc == 776 then
-            _pc = 282
-        elseif _pc == 777 then
-            if (R[55] <= 17) then
-                _pc = 778
-            else
-                _pc = 19
-            end
-        elseif _pc == 778 then
-            _pc = 358
-        elseif _pc == 779 then
-            R[3](-464691537)
-            R[3] = buffer.tostring
-            R[3](R[6])
-            R[3] = buffer.readi8
-            R[3](R[6], 1509563140)
-            R[3] = buffer.readu8
-            _pc = 885
-        elseif _pc == 787 then
-            _pc = 503
-        elseif _pc == 789 then
-            if (R[55] <= 5) then
-                _pc = 790
-            else
-                _pc = 242
-            end
-        elseif _pc == 790 then
-            _pc = 787
-        elseif _pc == 792 then
-            R[3](R[6], -746822378)
-            R[11] = _G[-28366815][277441227]
-            R[3] = R[11]
-            R[4] = R[6]
-            R[3], R[4], R[5] = R[3](R[4])
-            _pc = 796
-        elseif _pc == 796 then
-            R[3](R[4], R[5])
-            _pc = 808
-        elseif _pc == 799 then
-            _pc = 503
-        elseif _pc == 801 then
-            _pc = 799
-        elseif _pc == 803 then
-            R[798] = 2
-            R[799] = nil
-            if (R[55] <= 5) then
-                _pc = 805
-            else
-                _pc = 242
-            end
-        elseif _pc == 805 then
-            _pc = 801
-        elseif _pc == 806 then
-            _pc = 803
-        elseif _pc == 808 then
-            R[5] = _G[-28366815][-207878730]
-            R[21] = 2
-            R[19] = R[5]
-            R[20] = R[6]
-            R[19] = { R[19](R[20], R[21]) }
-            R[3](R[4], table.unpack(R[19]))
-            R[11] = _G[-28366815][1978013648]
-            R[4] = 107
-            R[5] = 879
-            _pc = 817
-        elseif _pc == 817 then
-            R[3] = R[11]
-            R[3] = R[3](R[4], R[5])
-            _pc = 819
-        elseif _pc == 819 then
-            R[34] = R[3]
-            R[55] = 8
-            R[798] = 7
-            R[799] = nil
-            if (R[55] <= 11) then
-                _pc = 823
-            else
-                _pc = 777
-            end
-        elseif _pc == 823 then
-            _pc = 806
-        elseif _pc == 824 then
-            R[3] = bit32.rshift
-            R[3](453275134, 2016506419)
-            R[3] = bit32.lrotate
-            R[3](-1551059674, -387882397)
-            R[3] = bit32.rrotate
-            R[3](870073846, -77279778)
-            _pc = 854
-        elseif _pc == 832 then
-            if (R[55] <= 4) then
-                _pc = 833
-            else
-                _pc = 844
-            end
-        elseif _pc == 833 then
-            _pc = 861
-        elseif _pc == 834 then
-            R[3] = _G[-28366815][220098376]
-            R[3](R[6])
-            R[3] = _G[-28366815][-207878730]
-            R[3](R[6], -1044233428)
-            R[3] = _G[-28366815][-207878730]
-            R[791] = 32
-            R[792] = nil
-            _pc = 792
-        elseif _pc == 842 then
-            _pc = 789
-        elseif _pc == 844 then
-            R[3] = bit32.bxor
-            R[3](-223126331, -2122185748)
-            R[3] = bit32.band
-            R[3](1695975296, 1742739898)
-            R[3] = bit32.bnot
-            R[3](-1724228796)
-            R[3] = bit32.lshift
-            R[3](-935247165, -1044233428)
-            _pc = 824
-        elseif _pc == 854 then
-            R[3] = bit32.countlz
-            R[3](-207878730)
-            R[6] = bit32.countrz
-            R[55] = 14
-            R[34] = 217
-            if (R[55] <= 11) then
-                _pc = 860
-            else
-                _pc = 777
-            end
-        elseif _pc == 860 then
-            _pc = 842
-        elseif _pc == 861 then
-            _pc = 834
-        elseif _pc == 863 then
-            R[27](R[28], R[29], R[30])
-            R[27] = buffer.writeu8
-            R[29] = 19
-            R[30] = 117
-            R[28] = R[6]
-            R[27](R[28], R[29], R[30])
-            _pc = 868
-        elseif _pc == 868 then
-            R[27] = buffer.writei16
-            R[29] = 19
-            R[30] = { __t = "buffer_ref", len = 426960331 }
-            R[28] = R[6]
-            _pc = 288
-        elseif _pc == 873 then
-            _pc = 503
-        elseif _pc == 875 then
-            R[11] = R[6][R[1]]
-            R[8](R[9], R[10], R[11])
-            R[45] = upval_3[-1596360037]
-            R[46] = R[6][-841076984]
-            R[47] = R[6][-122555725]
-            R[48] = R[6][735378894]
-            R[49] = 0
-            R[50] = 0
-            R[51] = 0
-            R[52] = 1
-            _pc = 534
-        elseif _pc == 885 then
-            R[3](R[6], 440116237)
-            R[3] = buffer.readi16
-            R[3](R[6], 789086594)
-            R[3] = buffer.readu16
-            R[3](R[6], { __t = "buffer_ref", len = 426960331 })
-            R[3] = buffer.readi32
-            R[3](R[6], { __t = "buffer_ref", len = 426960331 })
-            R[3] = buffer.readu32
-            R[339] = 14
-            R[340] = nil
-            _pc = 346
-        elseif _pc == 896 then
-            R[3] = upval_3[-1596360037]
-            R[56] = R[3]()
-            R[3] = upval_3[-1596360037]
-            R[31] = R[3](R[6])
-            R[27] = upval_3[1485918867]
-            R[28] = -678426134
-            R[29] = 95856416
-            R[30] = 0.16582928257219076
-            R[27](R[28], R[29], R[30])
-            _pc = 919
-        elseif _pc == 906 then
-            if (R[55] <= 5) then
-                _pc = 907
-            else
-                _pc = 242
-            end
-        elseif _pc == 907 then
-            _pc = 917
-        elseif _pc == 909 then
-            R[10] = R[6][nil]
-            R[55] = 17
-            R[22] = nil
-            R[23] = 95856416
-            R[24] = 0.16582928257219076
+        elseif _pc == 4468 then
+            R[0] = 0
             R[1] = nil
-            if (R[55] <= 11) then
-                _pc = 915
+            _pc = 7111
+        elseif _pc == 4471 then
+            R[88] = 258
+            _pc = 353
+        elseif _pc == 4493 then
+            if R[88] <= 157 then
+                _pc = 4248
             else
-                _pc = 777
+                _pc = 806
             end
-        elseif _pc == 915 then
-            _pc = 906
-        elseif _pc == 917 then
-            _pc = 503
-        elseif _pc == 919 then
-            R[107] = 192
-            R[108] = nil
-            R[3] = _G[-513645748][1386439753]
-            R[25] = R[3][-1878398389]
-            R[3] = upval_3[-1596360037]
-            R[3](R[6], R[38])
-            R[8] = upval_3[-1596360037]
-            R[9] = R[6][-841076984]
-            R[905] = 13
-            R[906] = nil
-            _pc = 909
-        elseif _pc == 929 then
-            R[55] = 18
-            if (R[55] <= 11) then
-                _pc = 931
+        elseif _pc == 4497 then
+            _pc = 3307
+        elseif _pc == 4500 then
+            if R[88] <= 238 then
+                _pc = 4008
             else
-                _pc = 777
+                _pc = 3673
             end
-        elseif _pc == 931 then
-            _pc = 739
-        elseif _pc == 932 then
-            R[35] = 101
-            R[44] = -0.5150962006035729
-            if (R[55] <= 11) then
-                _pc = 935
+        elseif _pc == 4575 then
+            R[105](R[4], 18191881)
+            R[88] = 188
+            R[104] = R[55]
+            _pc = 353
+        elseif _pc == 4676 then
+            R[9] = pcall
+            R[10] = assert
+            R[8] = false
+            R[6], R[7] = pcall(assert, false)
+            R[71] = R[7]
+            if R[6] then
+                _pc = 889
             else
-                _pc = 777
+                _pc = 3009
             end
-        elseif _pc == 935 then
-            _pc = 941
-        elseif _pc == 936 then
-            _pc = 503
-        elseif _pc == 938 then
-            if (R[55] <= 5) then
-                _pc = 939
+        elseif _pc == 4725 then
+            R[105](R[58], 18191881)
+            R[88] = 37
+            R[104] = R[79]
+            _pc = 7111
+        elseif _pc == 4730 then
+            if R[88] <= 149 then
+                _pc = 4767
             else
-                _pc = 242
+                _pc = 4725
             end
-        elseif _pc == 939 then
-            _pc = 936
-        elseif _pc == 941 then
-            _pc = 938
-        elseif _pc == 943 then
-            _pc = 503
-        elseif _pc == 945 then
-            _pc = 947
-        elseif _pc == 947 then
-            R[942] = 2
-            R[943] = nil
-            if (R[55] <= 5) then
-                _pc = 949
-            else
-                _pc = 242
-            end
-        elseif _pc == 949 then
-            _pc = 963
-        elseif _pc == 950 then
-            R[4] = R[5]
-            R[3] = R[5][{ __t = "buffer_ref", len = 426960331 }]
-            R[11] = {}
-            R[3](R[4], R[11])
-            R[4] = R[5]
-            R[3] = R[5].Clone
-            R[3](R[4])
-            R[38] = (nil + -1160002515)
-            R[55] = 3
-            R[6] = nil
-            R[34] = -1160002515
-            R[35] = nil
-            R[44] = Vector3.new(0, 1, 0)
-            R[54] = nil
-            if (R[55] <= 11) then
-                _pc = 962
-            else
-                _pc = 777
-            end
-        elseif _pc == 962 then
-            _pc = 945
-        elseif _pc == 963 then
-            _pc = 943
-        elseif _pc == 965 then
-            R[30] = (#R[34])
-            R[29] = 1
-            R[27] = R[3]
-            R[28] = R[34]
-            R[27] = R[27](R[28], R[29], R[30])
-            _pc = 969
-        elseif _pc == 969 then
-            R[27]()
-            R[4] = upval_10
-            R[3] = (649811 * R[4])
-            R[3] = (R[3] + 103901539)
-            R[1064] = 21
-            R[1065] = nil
-            _pc = 1065
-        elseif _pc == 976 then
-            if (R[55] <= 6) then
-                _pc = 977
-            else
-                _pc = 1057
-            end
-        elseif _pc == 977 then
-            _pc = 994
-        elseif _pc == 978 then
-            R[40] = 0
-            R[41] = 342
-            R[42] = 0
-            R[43] = 439
-            R[39] = R[3]
-            R[39] = R[39](R[40], R[41], R[42], R[43])
-            _pc = 982
-        elseif _pc == 982 then
-            R[4][-1731095853] = R[39]
-            _pc = 985
-        elseif _pc == 985 then
-            R[11] = upval_9
-            R[4] = R[11]
-            R[3] = R[11].GetControlPoints
-            R[3](R[4])
-            R[11] = upval_9
-            R[4] = R[11]
-            R[3] = R[11][nil]
-            R[3](R[4], R[34])
-            R[55] = 2
-            _pc = 1059
-        elseif _pc == 994 then
-            _pc = 1005
-        elseif _pc == 996 then
-            _pc = 998
-        elseif _pc == 998 then
-            _pc = 503
-        elseif _pc == 1000 then
-            R[997] = 2
-            R[998] = nil
-            if (R[55] <= 5) then
-                _pc = 1002
-            else
-                _pc = 242
-            end
-        elseif _pc == 1002 then
-            _pc = 996
-        elseif _pc == 1003 then
-            _pc = 1088
-        elseif _pc == 1005 then
-            R[27] = R[35]
-            R[28] = R[6]
-            R[29] = R[34]
-            R[30] = R[34]
-            R[27] = R[27](R[28], R[29], R[30])
-            _pc = 1008
-        elseif _pc == 1008 then
-            R[5] = upval_7
-            R[4] = R[6]
-            R[3] = R[6][564306828]
-            _pc = 1049
-        elseif _pc == 1012 then
-            R[3] = _G[-28366815][-199364865]
-            R[3](R[34])
-            R[3] = _G[-28366815][1417498335]
-            R[3](R[6])
-            R[3] = _G[-28366815][-98892691]
-            _pc = 965
-        elseif _pc == 1019 then
-            R[3] = (R[6] / R[34])
-            R[3] = math.floor(R[6] / R[34])
-            R[3] = (-R[6])
-            R[11] = nil
-            R[4] = R[11]
-            R[3] = R[11][-1521192191]
-            _pc = 1038
-        elseif _pc == 1026 then
-            if (R[55] <= 5) then
-                _pc = 1027
-            else
-                _pc = 242
-            end
-        elseif _pc == 1027 then
-            _pc = 1032
-        elseif _pc == 1028 then
-            _pc = 503
-        elseif _pc == 1030 then
-            _pc = 1026
-        elseif _pc == 1032 then
-            _pc = 1028
-        elseif _pc == 1034 then
-            R[6] = nil
-            R[34] = nil
-            if (R[55] <= 11) then
-                _pc = 1037
-            else
-                _pc = 777
-            end
-        elseif _pc == 1037 then
-            _pc = 1030
-        elseif _pc == 1038 then
-            R[3](R[4])
-            R[11] = nil
-            R[4] = R[11]
-            R[3] = R[11][-2034765591]
-            R[3](R[4])
-            R[11] = nil
-            R[4] = R[11]
-            R[3] = R[11][-1824774698]
-            R[3](R[4])
-            R[55] = 20
-            R[1025] = 12
-            R[1026] = nil
-            _pc = 1034
-        elseif _pc == 1049 then
-            R[39] = { __t = "buffer_ref", len = 433301326 }
-            R[36] = R[3]
-            R[37] = R[4]
-            R[36] = { R[36](R[37], R[38], R[39]) }
-            R[6] = R[5](table.unpack(R[36]))
-            R[34] = {}
-            R[3] = upval_7
-            _pc = 1103
-        elseif _pc == 1057 then
-            if (R[55] <= 7) then
-                _pc = 1058
-            else
-                _pc = 1012
-            end
-        elseif _pc == 1058 then
-            _pc = 1003
-        elseif _pc == 1059 then
-            R[38] = 2
-            R[35] = 3
-            R[44] = upval_9
-            R[995] = 7
-            R[996] = nil
-            if (R[55] <= 11) then
-                _pc = 1064
-            else
-                _pc = 777
-            end
-        elseif _pc == 1064 then
-            _pc = 1086
-        elseif _pc == 1065 then
-            R[3] = (R[3] % 268435456)
-            upval_10 = R[3]
-            R[4] = upval_11
-            R[3] = (1 * R[4])
-            R[3] = (R[3] + 31099020)
-            R[3] = (R[3] % 268435456)
-            upval_11 = R[3]
-            R[1074] = 11
-            R[1075] = nil
-            _pc = 1081
-        elseif _pc == 1075 then
-            _pc = 1077
-        elseif _pc == 1077 then
-            if (R[55] <= 5) then
-                _pc = 1078
-            else
-                _pc = 242
-            end
-        elseif _pc == 1078 then
-            _pc = 1084
-        elseif _pc == 1079 then
-            _pc = 503
-        elseif _pc == 1081 then
-            R[55] = 22
-            if (R[55] <= 11) then
-                _pc = 1083
-            else
-                _pc = 777
-            end
-        elseif _pc == 1083 then
-            _pc = 1075
-        elseif _pc == 1084 then
-            _pc = 1079
-        elseif _pc == 1086 then
-            _pc = 1000
-        elseif _pc == 1088 then
-            R[4] = R[6]
-            R[3] = R[6][-699973511]
-            R[3](R[4], R[34])
-            R[4] = R[6]
-            R[3] = R[6][-2021607078]
-            R[3](R[4], R[34])
-            R[3] = R[6][-841076984]
-            R[3] = R[6][-122555725]
-            R[3] = R[6][735378894]
-            R[3] = R[6][854825989]
-            R[3] = R[6][-949456554]
-            R[3] = (R[6] + R[34])
-            R[3] = (R[6] - R[34])
-            R[3] = (R[6] * R[34])
-            R[1018] = 30
-            R[1019] = nil
-            _pc = 1019
-        elseif _pc == 1103 then
-            R[5] = R[3](R[38])
-            R[3] = R[34]
-            R[4] = R[27]
-            R[4] = upval_8
-            R[3] = upval_6
-            _pc = 978
-        elseif _pc == 1110 then
-            R[4] = R[3][{ __t = "buffer_ref", len = 426960331 }]
-            R[4] = (R[3] + R[19])
-            R[3] = (R[3] - R[19])
-            R[3] = upval_6
-            R[40] = 0.8484585057337344
-            R[41] = 34
-            R[42] = 1853823057
-            R[43] = 92
-            R[39] = R[3]
-            R[39] = R[39](R[40], R[41], R[42], R[43])
-            _pc = 1118
-        elseif _pc == 1118 then
-            R[6] = R[39]
-            R[55] = 11
-            R[34] = upval_6
-            R[38] = -77279778
-            R[931] = 11
-            R[932] = nil
-            _pc = 932
-        elseif _pc == 1125 then
-            _pc = 360
-        elseif _pc == 1127 then
-            _pc = 576
-        elseif _pc == 1129 then
-            _pc = 896
-        elseif _pc == 1131 then
-            _pc = 324
-        elseif _pc == 1138 then
-            if (not (nil == 51)) then
-                v137 = (R[46] == 45)
-            end
-            R[31] = R[17]
-            R[25] = R[1]
-            R[8] = R[46]
-            R[9] = R[41]
-            R[10] = R[14]
-            R[1] = R[43]
-            R[12] = R[20]
-            R[13] = R[36]
-            if (not (nil == 51)) then
-                v137 = (R[46] == 45)
-            end
-            if (not (nil == 51)) then
-                v6840097 = (R[1122] == 10)
-            end
-            _pc = 11
-        elseif _pc == 1149 then
-            if (not (nil == 51)) then
-                v137 = (R[46] == 45)
-            end
-            R[55] = 23
-            if (not (nil == 51)) then
-                v137 = (R[46] == 45)
-            end
-            R[23] = R[18]
-            R[24] = R[57]
-            R[56] = R[57]
-            if (not (nil == 51)) then
-                v137 = (R[46] == 45)
-            end
-            _pc = 1138
-        else
+        elseif _pc == 4767 then
+            R[106](R[66], R[27])
+            R[33] = R[125]:GetTangentOnCurve(0.3333333432674408)
             break
-        end
-    end
-end
-
-local _proto_22 = function()
-    local v2, v4, v6, v302176539, v386727906, v386903786, v444020298
-    local _pc = 62
-    while _pc do
-        if _pc == 1 then
-            _pc = 4
-        elseif _pc == 3 then
-            _pc = 70
-        elseif _pc == 4 then
+        elseif _pc == 4777 then
+            R[52](R[67], R[76], R[68])
+            R[7] = buffer.readf64
+            R[8] = 397389165
+            R[9] = "readf64"
+            _pc = 753
+        elseif _pc == 4799 then
+            if R[88] <= 255 then
+                _pc = 2439
+            else
+                _pc = 3693
+            end
+        elseif _pc == 4801 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 15
+            _pc = 7111
+        elseif _pc == 4811 then
+            R[118](R[67], R[68])
+            R[118](getmetatable)
+            R[118](setmetatable)
+            R[118](tonumber)
+            R[118](tostring)
+            R[118](rawset)
+            R[118](rawget)
+            R[118](assert)
+            R[118](type)
+            R[118](next)
+            R[118](typeof)
+            if R[1] == 99911545 then
+                _pc = 4497
+            else
+                _pc = 690
+            end
+        elseif _pc == 4818 then
+            R[105](R[4], 18191881)
+            R[88] = 106
+            _pc = 8520
+        elseif _pc == 4827 then
+            if R[88] <= 71 then
+                _pc = 7111
+            else
+                _pc = 4871
+            end
+        elseif _pc == 4841 then
+            if R[88] <= 71 then
+                _pc = 7111
+            else
+                _pc = 4871
+            end
+        elseif _pc == 4843 then
+            if R[88] <= 144 then
+                _pc = 4841
+            else
+                _pc = 353
+            end
+        elseif _pc == 4847 then
+            if R[88] <= 102 then
+                _pc = 8541
+            else
+                _pc = 7114
+            end
+        elseif _pc == 4849 then
+            if R[88] <= 136 then
+                _pc = 4906
+            else
+                _pc = 6278
+            end
+        elseif _pc == 4863 then
+            if R[88] <= 94 then
+                _pc = 8998
+            else
+                _pc = 6459
+            end
+        elseif _pc == 4869 then
+            if R[88] <= 143 then
+                _pc = 8395
+            else
+                _pc = 6871
+            end
+        elseif _pc == 4871 then
+            if R[88] <= 107 then
+                _pc = 4929
+            else
+                _pc = 8559
+            end
+        elseif _pc == 4877 then
+            if R[88] <= 130 then
+                _pc = 6615
+            else
+                _pc = 5469
+            end
+        elseif _pc == 4893 then
+            R[88] = 69
+            _pc = 7111
+        elseif _pc == 4906 then
+            if R[88] <= 135 then
+                _pc = 8530
+            else
+                _pc = 8850
+            end
+        elseif _pc == 4908 then
+            if R[88] <= 66 then
+                _pc = 9086
+            else
+                _pc = 6430
+            end
+        elseif _pc == 4910 then
+            if R[88] <= 40 then
+                _pc = 6479
+            else
+                _pc = 6865
+            end
+        elseif _pc == 4917 then
+            _pc = 5129
+        elseif _pc == 4920 then
+            if R[88] <= 38 then
+                _pc = 8866
+            else
+                _pc = 5463
+            end
+        elseif _pc == 4924 then
+            R[88] = R[71]
+            if R[71] then
+                _pc = 4843
+            else
+                _pc = 4893
+            end
+        elseif _pc == 4926 then
+            _pc = 5129
+        elseif _pc == 4929 then
+            if R[88] <= 89 then
+                _pc = 5988
+            else
+                _pc = 8414
+            end
+        elseif _pc == 4949 then
+            R[7] = (nil).b
+            R[7] = R[7][9]
+            R[6] = bit32.countlz(R[7])
+            R[7] = (nil).b
+            R[7] = R[7][4]
+            R[6] = R[6] + R[7]
+            R[7] = (nil).b
+            R[7] = R[7][8]
+            R[6] = R[6] - R[7]
+            R[7] = (nil).b
+            R[7] = R[7][1]
+            R[6] = R[6] < R[7]
+            if R[6] then
+                _pc = 9088
+            else
+                _pc = 5837
+            end
+        elseif _pc == 5017 then
+            R[88] = 117
+            _pc = 8559
+        elseif _pc == 5031 then
+            if R[88] <= 91 then
+                _pc = 7154
+            else
+                _pc = 9031
+            end
+        elseif _pc == 5033 then
+            if R[88] <= 84 then
+                _pc = 6560
+            else
+                _pc = 5231
+            end
+        elseif _pc == 5087 then
+            R[88] = 139
+            R[63] = 211
+            _pc = 8559
+        elseif _pc == 5129 then
+            R[47]()
+            R[29] = R[7](table.unpack(R[28]))
             return
-        elseif _pc == 5 then
-            v4 = upval_2
-            v4()
-            v6 = upval_3
-            v4 = (978969 * v6)
-            v4 = (v4 + 228205143)
-            v4 = (v4 % 268435456)
-            upval_3 = v4
-            _pc = 14
-        elseif _pc == 14 then
-            v6 = upval_4
-            v4 = (1 * v6)
-            v4 = (v4 + 139035506)
-            v4 = (v4 % 268435456)
-            upval_4 = v4
-            return
-        elseif _pc == 20 then
-            _pc = 5
-        elseif _pc == 27 then
-            v4 = upval_1
-            if (not (nil ~= 45)) then
-                return v386727906
-            end
-            if (v4 ~= 2498) then
-                _pc = 35
+        elseif _pc == 5158 then
+            R[88] = 252
+            _pc = 353
+        elseif _pc == 5171 then
+            R[88] = R[65][R[4]]
+            if R[88] then
+                _pc = 6329
             else
-                _pc = 30
+                _pc = 6235
             end
-        elseif _pc == 30 then
-            _pc = 57
-        elseif _pc == 31 then
-            _pc = 33
-        elseif _pc == 33 then
-            if (not (nil ~= 45)) then
-                return v444020298
-            end
-            _pc = 52
-        elseif _pc == 35 then
-            v6 = upval_3
-            v4 = (61167 * v6)
-            v4 = (v4 + 112479269)
-            v4 = (v4 % 268435456)
-            upval_3 = v4
-            _pc = 42
-        elseif _pc == 42 then
-            v6 = upval_4
-            v4 = (1 * v6)
-            v4 = (v4 + 14429774)
-            v4 = (v4 % 268435456)
-            upval_4 = v4
-            v4 = upval_6
-            v4()
-            v2 = 0
-            if (v2 <= 0) then
-                _pc = 51
+        elseif _pc == 5176 then
+            R[88] = 1
+            _pc = 7111
+        elseif _pc == 5181 then
+            R[52](table.insert, 397389165, "insert")
+            R[52](table.pack, 397389165, "pack")
+            R[52](table.clear, 397389165, "clear")
+            R[52](table.create, 397389165, "create")
+            R[52](table.move, 397389165, "move")
+            R[52](bit32.bor, 397389165, "bor")
+            R[52](bit32.bnot, 397389165, 478492199)
+            R[7] = bit32.bxor
+            R[8] = 397389165
+            R[9] = 2127538337
+            R[52](bit32.bxor, 397389165, 2127538337)
+            R[88] = 24
+            _pc = 7111
+        elseif _pc == 5191 then
+            R[105](R[58], 18191881)
+            R[88] = 189
+            _pc = 353
+        elseif _pc == 5200 then
+            if R[3] then
+                _pc = 90
             else
-                _pc = 70
+                _pc = 9828
             end
-        elseif _pc == 51 then
-            _pc = 31
-        elseif _pc == 52 then
-            return
-        elseif _pc == 53 then
-            v4 = upval_5
-            v4()
-            _pc = 35
-        elseif _pc == 57 then
-            _pc = 53
-        elseif _pc == 62 then
-            v2 = 1
-            if (v2 <= 0) then
-                _pc = 64
+        elseif _pc == 5205 then
+            if R[88] <= 49 then
+                _pc = 5503
             else
-                _pc = 3
+                _pc = 6691
             end
-        elseif _pc == 64 then
-            _pc = 1
-        elseif _pc == 68 then
-            _pc = 20
-        elseif _pc == 70 then
-            v4 = upval_1
-            v4 = (v4 + 1)
-            upval_1 = v4
-            v4 = upval_1
-            if (not (nil ~= 45)) then
-                return v302176539
-            end
-            if (not (nil ~= 45)) then
-                return v386903786
-            end
-            if (v4 ~= 2499) then
-                _pc = 27
+        elseif _pc == 5225 then
+            if R[88] <= 48 then
+                _pc = 5984
             else
-                _pc = 77
+                _pc = 6323
             end
-        elseif _pc == 77 then
-            _pc = 68
-        else
+        elseif _pc == 5231 then
+            if R[88] <= 86 then
+                _pc = 5418
+            else
+                _pc = 5301
+            end
+        elseif _pc == 5233 then
+            if R[88] <= 88 then
+                _pc = 5235
+            else
+                _pc = 5356
+            end
+        elseif _pc == 5235 then
+            R[105](R[55], bit32.bxor(R[1], 557167112))
+            R[6] = R[58].Y
+            R[6] = R[6] == 0
+            R[7] = math.floor(2724619832 / R[1])
+            if R[6] then
+                _pc = 5281
+            else
+                _pc = 5395
+            end
+        elseif _pc == 5281 then
+            R[115] = R[342] ~= 1586440162
+            if R[88] <= 144 then
+                _pc = 5446
+            else
+                _pc = 353
+            end
+        elseif _pc == 5284 then
+            R[88] = 61
+            R[58] = R[6]
+            _pc = 7111
+        elseif _pc == 5301 then
+            if R[88] <= 87 then
+                _pc = 5401
+            else
+                _pc = 5233
+            end
+        elseif _pc == 5309 then
+            R[88] = 152
+            R[55] = R[6]
+            _pc = 353
+        elseif _pc == 5356 then
             break
-        end
-    end
-end
-
-local _proto_23 = function()
-    local v3, v4, v5, v7, v9, v11, v19, v21, v23, v40, v45, v123, v145, v294986109
-    local _pc = 176
-    while _pc do
-        if _pc == 1 then
-            _pc = 98
-        elseif _pc == 3 then
-            if (not (nil == 51)) then
-                v191026014 = (v23 == 49)
-            end
-            v45 = (v145 % v40)
+        elseif _pc == 5395 then
+            R[88] = 122
+            R[55] = R[6]
+            R[75] = {}
+            _pc = 7111
+        elseif _pc == 5401 then
+            R[105](R[68], 18191881)
             break
-        elseif _pc == 10 then
-            _pc = 12
-        elseif _pc == 12 then
-            v3 = upval_4
-            v3(v9)
-            _pc = 127
-        elseif _pc == 21 then
-            _pc = 118
-        elseif _pc == 23 then
-            v3 = upval_12
-            v3()
-            v3 = upval_13
-            if v3 then
-                _pc = 3
+        elseif _pc == 5418 then
+            if R[88] <= 85 then
+                _pc = 5442
             else
-                _pc = 82
+                _pc = 5448
             end
-        elseif _pc == 27 then
-            _pc = 145
-        elseif _pc == 29 then
-            v4 = upval_2
-            v3 = (24259 * v4)
-            v3 = (v3 + 28577467)
-            v3 = (v3 % 268435456)
-            upval_2 = v3
-            _pc = 49
-        elseif _pc == 36 then
-            if v3 then
-                _pc = 208
+        elseif _pc == 5442 then
+            R[6] = (nil).b
+            R[6] = R[6][R[55]]
+            if R[55] ~= 1 then
+                _pc = 5284
             else
-                _pc = 23
+                _pc = 5309
             end
-        elseif _pc == 37 then
-            v3 = upval_3
-            v4 = upval_3
-            v4 = (v4 % 2)
-            v3 = nil
-            v3 = (v3 + 1)
-            upval_3 = v3
-            _pc = 29
-        elseif _pc == 49 then
-            return
-        elseif _pc == 73 then
-            v3 = upval_8
-            v3()
-            v3 = upval_9
-            v4 = upval_1
-            v3 = v3(v4)
-            if v3 then
-                _pc = 147
+        elseif _pc == 5446 then
+            R[75] = {}
+            R[56] = 7110
+            R[95] = R[9915] ~= 43
+            _pc = 7111
+        elseif _pc == 5448 then
+            R[118](bit32.bxor, R[0])
+            R[118](bit32.band, R[0])
+            R[118](bit32.bnot)
+            R[118](bit32.lshift)
+            R[7] = bit32.lshift(3347926219, 23)
+            R[118](bit32.rshift)
+            R[118](bit32.rrotate)
+            R[118](bit32.lrotate)
+            R[118](bit32.countlz)
+            R[118](bit32.countrz)
+            R[118](buffer.len)
+            R[118](buffer.fill)
+            R[118](buffer.copy)
+            R[67] = buffer.create
+            R[88] = 217
+            _pc = 353
+        elseif _pc == 5457 then
+            if R[88] <= 111 then
+                _pc = 5822
             else
-                _pc = 116
+                _pc = 5657
             end
-        elseif _pc == 82 then
-            v4 = upval_2
-            v3 = (569227 * v4)
-            v3 = (v3 + 217662791)
-            v3 = (v3 % 268435456)
-            upval_2 = v3
-            v4 = upval_3
-            v3 = (1 * v4)
-            v3 = (v3 + 17124288)
-            v3 = (v3 % 268435456)
-            upval_3 = v3
-            _pc = 132
-        elseif _pc == 94 then
-            _pc = 182
-        elseif _pc == 96 then
-            if (v9 ~= 10469) then
-                _pc = 127
-            else
-                _pc = 97
+        elseif _pc == 5463 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 7
+            _pc = 7111
+        elseif _pc == 5469 then
+            R[105](R[68], nil)
+            R[88] = 160
+            _pc = 353
+        elseif _pc == 5476 then
+            R[88] = 223
+            _pc = 353
+        elseif _pc == 5503 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 59
+            _pc = 7111
+        elseif _pc == 5564 then
+            R[6] = coroutine.close
+            R[182] = 3848216847
+            R[7] = function()
+                local v2, v4
+                local _pc = 20
+                while _pc do
+                    if _pc == 4 then
+                        R[104] = v4
+                        R[108]()
+                        _pc = 76
+                    elseif _pc == 20 then
+                        _pc = 77
+                    elseif _pc == 40 then
+                        v4 = 339587350
+                        if v2 then
+                            _pc = 65
+                        else
+                            _pc = 51
+                        end
+                    elseif _pc == 46 then
+                        v2 = 1
+                        _pc = 40
+                    elseif _pc == 51 then
+                        v4 = 339587350
+                        _pc = 4
+                    elseif _pc == 65 then
+                        if v2 <= 1 then
+                            _pc = 67
+                        else
+                            _pc = 96
+                        end
+                    elseif _pc == 67 then
+                        if v2 <= 0 then
+                            _pc = 77
+                        else
+                            _pc = 69
+                        end
+                    elseif _pc == 69 then
+                        R[182] = bit32.bxor(R[182], -1331066133)
+                        _pc = 4
+                    elseif _pc == 76 then
+                        return
+                    elseif _pc == 77 then
+                        a()
+                        R[106](1867039170, 1430681520)
+                        v2 = bit32.bxor(R[182], 351123233) == 317955568
+                        if v2 then
+                            _pc = 46
+                        else
+                            _pc = 40
+                        end
+                    elseif _pc == 96 then
+                        if v2 <= 2 then
+                            _pc = 4
+                        else
+                            _pc = 76
+                        end
+                    else
+                        break
+                    end
+                end
             end
-        elseif _pc == 97 then
-            _pc = 94
-        elseif _pc == 98 then
-            v7 = upval_6
-            v4 = upval_1
-            v5 = upval_7
-            v3 = v7
-            v3 = v3(v4, v5)
-            if v3 then
-                _pc = 73
-            else
-                _pc = 174
-            end
-        elseif _pc == 104 then
-            if (v9 ~= 19997) then
-                _pc = 96
-            else
-                _pc = 105
-            end
-        elseif _pc == 105 then
-            _pc = 10
-        elseif _pc == 106 then
-            _pc = 180
-        elseif _pc == 108 then
-            v4 = upval_3
-            v3 = (1 * v4)
-            v3 = (v3 + 50976324)
-            v3 = (v3 % 268435456)
-            upval_3 = v3
-            return
-        elseif _pc == 114 then
-            if (v9 ~= 19998) then
-                _pc = 104
-            else
-                _pc = 115
-            end
-        elseif _pc == 115 then
-            _pc = 21
-        elseif _pc == 116 then
-            if (not (nil == 51)) then
-                v259055278 = (v21 == 186)
-            end
-            _pc = 187
-        elseif _pc == 118 then
-            v3 = upval_1
-            v3()
-            v4 = upval_2
-            v3 = (183621 * v4)
-            v3 = (v3 + 64837723)
-            v3 = (v3 % 268435456)
-            upval_2 = v3
-            _pc = 108
-        elseif _pc == 127 then
-            v3 = upval_5
-            v4 = (v9 + 1)
-            v3(v4)
-            if (v9 ~= 19997) then
-                _pc = 132
-            else
-                _pc = 131
-            end
-        elseif _pc == 131 then
-            _pc = 1
-        elseif _pc == 132 then
-            v4 = upval_2
-            v3 = (621599 * v4)
-            v3 = (v3 + 245032975)
-            v3 = (v3 % 268435456)
-            upval_2 = v3
-            v4 = upval_3
-            v3 = (1 * v4)
-            v3 = (v3 + 140540400)
-            v3 = (v3 % 268435456)
-            upval_3 = v3
-            v11 = 0
-            if (v11 <= 0) then
-                _pc = 144
-            else
-                _pc = 114
-            end
-        elseif _pc == 144 then
-            _pc = 27
-        elseif _pc == 145 then
-            _pc = 209
-        elseif _pc == 147 then
-            v7 = upval_6
-            v4 = upval_10
-            v5 = upval_11
-            v3 = v7
-            v3 = v3(v4, v5)
-            _pc = 36
-        elseif _pc == 155 then
-            v3 = upval_3
-            v4 = upval_3
-            v4 = (v4 % 2)
-            v3 = (v3 - v4)
-            v3 = (v3 + 1)
-            upval_3 = v3
-            v4 = upval_2
-            v3 = (419069 * v4)
-            v3 = (v3 + 202290425)
-            _pc = 166
-        elseif _pc == 166 then
-            v3 = (v3 % 268435456)
-            upval_2 = v3
-            v4 = upval_2
-            v3 = (83061 * v4)
-            v3 = (v3 + 28393089)
-            v3 = (v3 % 268435456)
-            upval_2 = v3
-            return
-        elseif _pc == 174 then
-            if (not (nil == 51)) then
-                v441396013 = (v19 == 154)
-            end
-            _pc = 155
-        elseif _pc == 176 then
-            v11 = 1
-            if (v11 <= 0) then
-                _pc = 179
-            else
-                _pc = 114
-            end
-        elseif _pc == 179 then
-            _pc = 106
-        elseif _pc == 180 then
-            return
-        elseif _pc == 182 then
-            v3 = upval_4
-            v3(v9)
-            _pc = 127
-        elseif _pc == 187 then
-            v3 = upval_3
-            v4 = upval_3
-            v4 = (v4 % 2)
-            v3 = (v3 - v4)
-            v3 = (v3 + 1)
-            upval_3 = v3
-            v4 = upval_2
-            if (not (nil ~= 45)) then
-                return v294986109
-            end
-            _pc = 199
-        elseif _pc == 197 then
-            upval_2 = v3
-            return
-        elseif _pc == 199 then
-            v3 = (489607 * v4)
-            v3 = (v3 + 113352581)
-            v3 = (v3 % 268435456)
-            upval_2 = v3
-            v4 = upval_2
-            v3 = (184903 * v4)
-            v3 = (v3 + 18867299)
-            v3 = (v3 % 268435456)
-            _pc = 197
-        elseif _pc == 208 then
-            _pc = 37
-        elseif _pc == 209 then
-            return
-        else
+            R[7] = R[58](R[7])
+            R[6](R[7])
+            R[6] = coroutine.close
+            R[7] = R[63](R[80])
+            R[6](R[7])
+            R[9] = coroutine.close
+            R[6] = R[4](102, R[80])
+            R[9](R[6])
+            R[183] = function() end
+            R[118] = function() end
+            R[118](getfenv, 2102321016)
+            R[4](220098376, -1699011443)
+            upval_708 = 1482184792
+            R[114]()
             break
-        end
-    end
-end
-
-return (function(...)
-    local R = {}
-    local _pc = 2
-    while _pc do
-        if _pc == 2 then
-            if (5 <= R[0]) then
-                _pc = 3
+        elseif _pc == 5608 then
+            R[105](R[4], 18191881)
+            R[88] = 76
+            R[104] = R[69]
+            R[4] = R[69]
+            _pc = 9060
+        elseif _pc == 5635 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 280
+            _pc = 353
+        elseif _pc == 5642 then
+            if R[88] <= 115 then
+                _pc = 5690
             else
-                _pc = 87
+                _pc = 5635
             end
-        elseif _pc == 3 then
-            if (R[77] <= 72) then
-                _pc = 4
+        elseif _pc == 5644 then
+            if R[88] <= 114 then
+                _pc = 5713
             else
-                _pc = 28
+                _pc = 5642
             end
-        elseif _pc == 4 then
-            if (R[40] ~= 47) then
-                _pc = 93
+        elseif _pc == 5657 then
+            if R[88] <= 113 then
+                _pc = 5723
             else
-                _pc = 5
+                _pc = 5644
             end
-        elseif _pc == 5 then
-            R[176] = R[51][R[66]]
-            if (R[18] ~= 47) then
-                _pc = 78
-            else
-                _pc = 7
-            end
-        elseif _pc == 7 then
-            R[176] = R[51][R[66]]
-            R[32] = R[72]
-            R[63], R[64], R[65], R[66], R[67], R[68], R[69], R[70], R[71], R[72], R[73], R[74], R[75], R[76], R[77], R[78], R[79], R[80], R[81], R[82], R[83], R[84], R[85], R[86], R[87], R[88], R[89] = R[63](R[64], R[65], R[66], R[67], R[68], R[69], R[70], R[71], R[72], R[73], R[74], R[75], R[76], R[77], R[78], R[79], R[80], R[81], R[82], R[83], R[84], R[85], R[86], R[87], R[88], R[89], R[90], R[91], R[92], R[93], R[94], R[95], R[96], R[97], R[98], R[99], R[100], R[101], R[102], R[103], R[104], R[105], R[106], R[107], R[108], R[109], R[110], R[111], R[112], R[113], R[114], R[115], R[116], R[117], R[118], R[119], R[120], R[121], R[122], R[123], R[124], R[125], R[126], R[127], R[128], R[129], R[130], R[131], R[132], R[133], R[134], R[135])
-            _pc = 10
-        elseif _pc == 10 then
-            R[74] = { R[74](table.unpack(R[141])) }
-            if (R[50] ~= 47) then
-                _pc = 83
-            else
-                _pc = 12
-            end
-        elseif _pc == 12 then
-            R[176] = R[51][R[66]]
-            R[51] = R[9880](nil)
-            R[215] = upval_51
-            R[11](nil, nil)
-            upval_11 = nil
-            R[242] = upval_6
-            R[35]()
-            _pc = 19
-        elseif _pc == 19 then
-            R[121](nil, R[121])
-            R[35](nil, nil)
-            R[56] = (R[68] == nil)
+        elseif _pc == 5690 then
+            R[105](R[125], bit32.bxor(R[1], 557167112))
             break
-        elseif _pc == 28 then
-            R[55] = (nil + R[82])
-            R[14970297](R[75], table.unpack(R[9838]))
-            R[100] = 99
-            R[101] = nil
-            R[105] = (R[123] + R[50])
-            R[99] = nil
-            R[100] = 62
-            R[43] = (nil + nil)
-            R[26] = bit32.bxor(R[106], nil)
-            R[0] = (R[30] == nil)
-            R[41](nil, R[119])
-            R[42] = nil
-            if R[103] then
-                _pc = 59
+        elseif _pc == 5713 then
+            R[35] = R[125]:GetLength()
+            break
+        elseif _pc == 5723 then
+            if R[88] <= 112 then
+                _pc = 5608
             else
-                _pc = 3
+                _pc = 5564
             end
-        elseif _pc == 42 then
-            R[9736] = nil
-            R[101] = 90
-            R[102] = nil
-            R[52] = nil
-            R[114] = 6
-            R[115] = nil
-            R[100] = R[198](table.unpack(R[23]))
-            R[117] = (R[101] < R[58])
-            R[5] = R[30](table.unpack(R[108]))
-            R[97] = 10
-            R[98] = nil
-            R[73] = 36
-            R[74] = "NormalId"
-            R[9827] = 15
-            R[9828] = nil
-            R[9829] = 88
-            R[9830] = nil
-            R[189] = 56
-            R[190] = nil
-            R[117] = (R[40] * nil)
-            R[89] = upval_59[R[109]]
-            R[49] = {}
-            _pc = 57
-        elseif _pc == 57 then
-            R[254] = 62
-            R[255] = nil
-            _pc = 59
-        elseif _pc == 59 then
-            R[54][54] = R[102]
-            R[30] = (R[115] <= R[75])
-            R[43] = (nil + R[26])
-            R[61] = (9851 * R[80])
-            R[101] = R[60][67]
-            R[50] = R[220][217]
-            R[79] = R[96][80]
-            R[41] = (R[20] + R[28])
-            R[1] = (R[41] <= 12)
-            R[217] = 50
-            R[218] = nil
-            R[79] = (R[96] * 4)
-            R[28] = (R[20] + nil)
-            if R[12] then
-                _pc = 42
+        elseif _pc == 5756 then
+            if R[88] <= 110 then
+                _pc = 5766
             else
-                _pc = 2
+                _pc = 5776
             end
-        elseif _pc == 78 then
-            R[18] = (not R[25])
-            R[96] = 52
-            R[97] = nil
-            R[158] = 10
-            R[159] = nil
-            R[42] = 94
-            R[43] = "IsA"
-            R[14] = R[73][49]
-            R[64] = R[76][94]
-            R[51] = R[85][83]
-            R[32] = (R[52] + R[107])
-            R[116] = (R[172] <= 147)
-            _pc = 83
-        elseif _pc == 83 then
-            return R[64]
-        elseif _pc == 87 then
-            R[79]["function"] = R[70]
-            R[40] = bit32.band(R[9806], R[121])
-            R[90](nil, nil)
-            R[3068] = 189
-            R[97]()
-            R[64] = 65
-            _pc = 93
-        elseif _pc == 93 then
-            R[683][39] = 75
-            R[16] = 239
-            R[17] = nil
-            R[77] = 201
+        elseif _pc == 5760 then
+            R[88] = R[63]
+            if R[63] then
+                _pc = 4843
+            else
+                _pc = 5795
+            end
+        elseif _pc == 5764 then
+            R[88] = 139
+            _pc = 8559
+        elseif _pc == 5766 then
+            R[105](R[58], 18191881)
+            _pc = 9250
+        elseif _pc == 5776 then
+            R[9] = pcall
+            R[7] = coroutine.close
+            R[8] = R[119]
+            R[6] = pcall(coroutine.close, R[119])
+            R[6] = not R[6]
+            R[88] = R[109][R[6]]
+            if R[88] then
+                _pc = 5792
+            else
+                _pc = 5821
+            end
+        elseif _pc == 5792 then
+            R[88] = 113
+            _pc = 8559
+        elseif _pc == 5794 then
+            if R[63] then
+                _pc = 5764
+            else
+                _pc = 5760
+            end
+        elseif _pc == 5795 then
+            R[88] = 67
+            _pc = 7111
+        elseif _pc == 5800 then
+            R[88] = 167
+            _pc = 353
+        elseif _pc == 5807 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            _pc = 6591
+        elseif _pc == 5817 then
+            if R[88] <= 108 then
+                _pc = 5807
+            else
+                _pc = 5794
+            end
+        elseif _pc == 5821 then
+            if R[88] then
+                _pc = 4843
+            else
+                _pc = 5800
+            end
+        elseif _pc == 5822 then
+            if R[88] <= 109 then
+                _pc = 5817
+            else
+                _pc = 5756
+            end
+        elseif _pc == 5828 then
+            _pc = 7158
+        elseif _pc == 5837 then
+            R[76](nil, nil)
+            upval_67 = nil
+            break
+        elseif _pc == 5848 then
+            if R[88] <= 67 then
+                _pc = 5087
+            else
+                _pc = 8543
+            end
+        elseif _pc == 5852 then
+            if R[88] <= 55 then
+                _pc = 8971
+            else
+                _pc = 5899
+            end
+        elseif _pc == 5872 then
+            break
+        elseif _pc == 5892 then
+            _pc = 5200
+        elseif _pc == 5899 then
+            if R[88] <= 56 then
+                _pc = 8840
+            else
+                _pc = 7136
+            end
+        elseif _pc == 5904 then
+            R[88] = 116
+            _pc = 8559
+        elseif _pc == 5907 then
+            if R[71] then
+                _pc = 6122
+            else
+                _pc = 4924
+            end
+        elseif _pc == 5913 then
+            R[88] = 33
+            R[58] = 240
+            _pc = 7111
+        elseif _pc == 5921 then
+            if R[88] <= 132 then
+                _pc = 6437
+            else
+                _pc = 6627
+            end
+        elseif _pc == 5946 then
+            R[88] = 175
+            _pc = 353
+        elseif _pc == 5949 then
+            R[88] = 109
+            R[63] = R[6]
+            _pc = 8559
+        elseif _pc == 5953 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 277
+            _pc = 353
+        elseif _pc == 5961 then
+            R[6] = R[55].X
+            R[6] = R[6] == 0
+            if R[6] then
+                _pc = 5946
+            else
+                _pc = 5949
+            end
+        elseif _pc == 5984 then
+            if R[88] <= 46 then
+                _pc = 6295
+            else
+                _pc = 9558
+            end
+        elseif _pc == 5986 then
+            if R[88] <= 127 then
+                _pc = 6705
+            else
+                _pc = 6807
+            end
+        elseif _pc == 5988 then
+            if R[88] <= 80 then
+                _pc = 8537
+            else
+                _pc = 5033
+            end
+        elseif _pc == 6004 then
+            R[88] = not R[96]
+            R[6106]("cancel", "Scale")
+            upval_0 = nil
+            R[56] = upval_6056
+            R[0]()
+            _pc = 7111
+        elseif _pc == 6008 then
+            if R[88] <= 79 then
+                _pc = 6103
+            else
+                _pc = 6107
+            end
+        elseif _pc == 6022 then
+            R[88] = 233
+            R[63] = 81
+            _pc = 353
+        elseif _pc == 6032 then
+            if R[88] <= 78 then
+                _pc = 6089
+            else
+                _pc = 6008
+            end
+        elseif _pc == 6036 then
+            if R[88] <= 76 then
+                _pc = 6004
+            else
+                _pc = 6068
+            end
+        elseif _pc == 6061 then
+            R[88] = 16
+            _pc = 7111
+        elseif _pc == 6068 then
+            R[88] = 266
+            R[55] = 2023406814
+            _pc = 353
+        elseif _pc == 6089 then
+            break
+        elseif _pc == 6103 then
+            R[105](R[87], 18191881)
+            R[88] = 273
+            _pc = 353
+        elseif _pc == 6107 then
+            R[7] = "vector"
+            R[8] = R[4]
+            R[6] = R[54]("vector", R[4])
+            if R[6] then
+                _pc = 6022
+            else
+                _pc = 6061
+            end
+        elseif _pc == 6122 then
+            R[88] = 62
+            _pc = 7111
+        elseif _pc == 6155 then
+            if R[88] <= 141 then
+                _pc = 9035
+            else
+                _pc = 6455
+            end
+        elseif _pc == 6167 then
+            break
+        elseif _pc == 6204 then
+            R[106](96056015, 4)
+            R[73](R[106], nil)
+            R[90](R[127], "NextNumber")
+            return
+        elseif _pc == 6210 then
+            R[18] = R[125]:GetPositionOnCurveArcLength(0.5)
+            break
+        elseif _pc == 6225 then
+            if R[88] <= 41 then
+                _pc = 4910
+            else
+                _pc = 8593
+            end
+        elseif _pc == 6229 then
+            R[88] = 260
+            _pc = 353
+        elseif _pc == 6235 then
+            if R[88] then
+                _pc = 4843
+            else
+                _pc = 6229
+            end
+        elseif _pc == 6248 then
+            R[34](nil, table.unpack(R[43]))
+            break
+        elseif _pc == 6259 then
+            R[118](R[67])
+            R[118](buffer.writeu16)
+            R[118](buffer.writei32)
+            R[118](buffer.writeu32)
+            R[118](buffer.writef32)
+            R[118](buffer.writef64)
+            R[118](buffer.readbits)
+            R[118](buffer.writebits)
+            R[118](coroutine.create)
+            R[83][65] = R[120]
+            _pc = 8971
+        elseif _pc == 6269 then
+            _pc = 6248
+        elseif _pc == 6278 then
+            if R[88] <= 137 then
+                _pc = 5872
+            else
+                _pc = 7134
+            end
+        elseif _pc == 6280 then
+            if R[88] then
+                _pc = 4843
+            else
+                _pc = 6727
+            end
+        elseif _pc == 6281 then
+            R[88] = 272
+            _pc = 353
+        elseif _pc == 6283 then
+            if R[88] <= 72 then
+                _pc = 6732
+            else
+                _pc = 9604
+            end
+        elseif _pc == 6295 then
+            if R[88] <= 45 then
+                _pc = 9041
+            else
+                _pc = 8512
+            end
+        elseif _pc == 6313 then
+            R[88] = 151
+            R[63] = R[6]
+            _pc = 353
+        elseif _pc == 6319 then
+            R[88] = 168
+            R[55] = 134
+            _pc = 353
+        elseif _pc == 6323 then
+            if R[88] <= 50 then
+                _pc = 5205
+            else
+                _pc = 7100
+            end
+        elseif _pc == 6329 then
+            R[88] = 268
+            _pc = 353
+        elseif _pc == 6332 then
+            _pc = 7158
+        elseif _pc == 6352 then
+            if R[87] then
+                _pc = 6370
+            else
+                _pc = 6379
+            end
+        elseif _pc == 6370 then
+            R[88] = 171
+            _pc = 353
+        elseif _pc == 6379 then
+            R[88] = R[87]
+            if R[87] then
+                _pc = 4843
+            else
+                _pc = 6390
+            end
+        elseif _pc == 6390 then
+            R[88] = 210
+            _pc = 353
+        elseif _pc == 6397 then
+            R[105](R[4], R[57])
+            break
+        elseif _pc == 6430 then
+            if R[88] <= 68 then
+                _pc = 5848
+            else
+                _pc = 9058
+            end
+        elseif _pc == 6432 then
+            if R[88] <= 73 then
+                _pc = 6283
+            else
+                _pc = 8595
+            end
+        elseif _pc == 6437 then
+            R[6] = pcall
+            R[8] = R[152] ~= 225
+            if R[8] then
+                _pc = 7067
+            else
+                _pc = 9225
+            end
+        elseif _pc == 6451 then
+            R[71] = Enum
+            if R[153] == 225.00000000000645 then
+                _pc = 9578
+            else
+                _pc = 9595
+            end
+        elseif _pc == 6455 then
+            if R[88] <= 142 then
+                _pc = 6167
+            else
+                _pc = 4869
+            end
+        elseif _pc == 6459 then
+            if R[68] ~= 169 then
+                _pc = 6269
+            else
+                _pc = 9164
+            end
+        elseif _pc == 6461 then
+            R[71] = R[95].new
+            R[9] = "new"
+            R[52](R[71], 397389165, "new")
+            R[118](R[71], {})
+            R[58] = R[71](1470032781)
+            R[7] = type(R[58])
+            R[8] = "userdata"
+            R[6] = R[54](R[7], "userdata")
+            if R[6] then
+                _pc = 7083
+            else
+                _pc = 5017
+            end
+        elseif _pc == 6479 then
+            R[52](R[67], 397389165, R[68])
+            R[52](a, 397389165, "yield")
+            R[7] = coroutine.close
+            R[8] = 397389165
+            R[9] = "close"
+            R[85] = R[69](R[109])
+            R[92] = nil
+            R[32] = 397389157
+            R[33] = nil
+            if (nil)() then
+                R[38] = nil
+            end
+            R[77] = 60
             R[78] = nil
-            if (R[7] ~= 188) then
-                _pc = 57
+            R[122] = 106
+            R[123] = nil
+            R[73][nil] = 403
+            _pc = 7111
+        elseif _pc == 6503 then
+            R[88] = 169
+            R[55] = 242
+            _pc = 353
+        elseif _pc == 6511 then
+            if R[88] <= 83 then
+                _pc = 6513
             else
-                _pc = 97
+                _pc = 6520
             end
-        elseif _pc == 97 then
-            if (R[77] < R[112]) then
-                _pc = 98
+        elseif _pc == 6513 then
+            R[7] = 3347926219
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 133
+            _pc = 8559
+        elseif _pc == 6520 then
+            R[6] = (nil).b
+            R[85] = R[6][9]
+            R[88] = 153
+            _pc = 353
+        elseif _pc == 6536 then
+            R[105](R[71], 18191881)
+            R[88] = 71
+            _pc = 7111
+        elseif _pc == 6560 then
+            if R[88] <= 82 then
+                _pc = 6566
             else
-                _pc = 253
+                _pc = 6511
             end
-        elseif _pc == 98 then
-            R[117] = bit32.bor(nil, R[23])
-            R[436] = (R[72] < R[111])
-            R[77] = 193
-            R[78] = nil
-            R[4] = 182
-            R[5] = nil
-            R[12] = { R[12](table.unpack(R[138])) }
+        elseif _pc == 6566 then
+            if R[88] <= 81 then
+                _pc = 6536
+            else
+                _pc = 6503
+            end
+        elseif _pc == 6573 then
+            R[88] = 182
+            R[68] = 159
+            _pc = 353
+        elseif _pc == 6577 then
+            if R[88] <= 63 then
+                _pc = 9237
+            else
+                _pc = 5171
+            end
+        elseif _pc == 6581 then
+            R[118](R[77], {})
+            R[118](unpack)
+            R[118](R[78])
+            R[118](R[87])
+            R[52](R[60], 397389165, "new")
+            R[118](R[60], R[0])
+            R[52](R[72], 397389165, "new")
             break
-        elseif _pc == 116 then
-            R[47] = {}
-            R[50] = 94
-            R[51] = nil
-            R[115] = 152
-            R[116] = nil
-            R[105] = 168
+        elseif _pc == 6591 then
+            pcall(coroutine.close, R[67])
+            R[119] = R[0]
+            R[180] = false
+            R[181] = 3202859831
+            R[6] = function()
+                local v2, v5
+                local _pc = 55
+                while _pc do
+                    if _pc == 2 then
+                        return
+                    elseif _pc == 3 then
+                        if v2 <= 1 then
+                            _pc = 96
+                        else
+                            _pc = 43
+                        end
+                    elseif _pc == 5 then
+                        _pc = 33
+                    elseif _pc == 21 then
+                        R[181] = bit32.bxor(R[181], 440116237)
+                        _pc = 33
+                    elseif _pc == 31 then
+                        if v2 then
+                            _pc = 3
+                        else
+                            _pc = 5
+                        end
+                    elseif _pc == 33 then
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 2
+                    elseif _pc == 43 then
+                        if v2 <= 2 then
+                            _pc = 76
+                        else
+                            _pc = 33
+                        end
+                    elseif _pc == 55 then
+                        _pc = 76
+                    elseif _pc == 76 then
+                        v5 = coroutine.running()
+                        R[119] = v5
+                        R[77](-334166473)
+                        R[180] = -2013199741
+                        R[106](1867039170, 1430681520)
+                        v2 = bit32.bxor(R[181], 442843218) == 60588061
+                        if v2 then
+                            _pc = 87
+                        else
+                            _pc = 31
+                        end
+                    elseif _pc == 87 then
+                        _pc = 5
+                    elseif _pc == 96 then
+                        if v2 <= 0 then
+                            _pc = 21
+                        else
+                            _pc = 2
+                        end
+                    else
+                        break
+                    end
+                end
+            end
+            R[7] = 3197886898
+            _pc = 8987
+        elseif _pc == 6611 then
+            R[88] = 97
+            _pc = 9053
+        elseif _pc == 6615 then
+            R[106](R[113], 4)
+            R[106](R[114], 4)
+            R[79] = R[104]
+            R[86] = 1966488855
+            R[64] = 1611391605
+            R[179] = bit32.bxor(R[1], 1022874566)
+            R[7] = function()
+                local v2, v4
+                local _pc = 63
+                while _pc do
+                    if _pc == 5 then
+                        return
+                    elseif _pc == 17 then
+                        v4(R[86])
+                        a(R[64])
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 5
+                    elseif _pc == 31 then
+                        if v2 <= 2 then
+                            _pc = 43
+                        else
+                            _pc = 5
+                        end
+                    elseif _pc == 33 then
+                        v4 = a
+                        v2 = R[179] == 240684123
+                        if v2 then
+                            _pc = 53
+                        else
+                            _pc = 98
+                        end
+                    elseif _pc == 43 then
+                        R[179] = bit32.bxor(R[179], -177825968)
+                        _pc = 17
+                    elseif _pc == 53 then
+                        _pc = 43
+                    elseif _pc == 63 then
+                        _pc = 33
+                    elseif _pc == 83 then
+                        if v2 <= 1 then
+                            _pc = 90
+                        else
+                            _pc = 31
+                        end
+                    elseif _pc == 85 then
+                        _pc = 17
+                    elseif _pc == 90 then
+                        if v2 <= 0 then
+                            _pc = 33
+                        else
+                            _pc = 17
+                        end
+                    elseif _pc == 98 then
+                        if v2 then
+                            _pc = 83
+                        else
+                            _pc = 85
+                        end
+                    else
+                        break
+                    end
+                end
+            end
+            R[67] = coroutine.wrap(R[7])
+            R[7] = R[67]()
+            R[8] = 1966488855
+            R[6] = R[54](R[7], 1966488855)
+            if R[6] then
+                _pc = 6573
+            else
+                _pc = 5176
+            end
+        elseif _pc == 6627 then
+            if R[88] <= 133 then
+                _pc = 8899
+            else
+                _pc = 9082
+            end
+        elseif _pc == 6638 then
+            R[58] = R[60]("Folder")
+            R[9] = "Folder"
+            R[55](438361808, R[58], "Folder")
+            R[7] = pcall
+            R[8] = R[58].IsAncestorOf
+            R[18] = -406
+            R[20] = 438
+            R[16] = UDim2.new(-1.6358191967010498, -406, -1.0159623622894287, 438)
+            R[17] = -911602764
+            R[14], R[15] = R[7](R[8], R[16], -911602764)
+            R[69] = not R[14]
+            if R[109][not R[14]] then
+                _pc = 6666
+            else
+                _pc = 6687
+            end
+        elseif _pc == 6666 then
+            R[88] = 192
+            _pc = 353
+        elseif _pc == 6681 then
+            R[88] = 270
+            R[87] = 97
+            _pc = 353
+        elseif _pc == 6687 then
+            R[88] = 12
+            R[63] = R[15]
+            R[80] = R[36] / R[6644]
+            R[32] = upval_9
+            (12)(-811032286, -1106253599)
+            upval_144 = -943654502
+            R[0] = upval_0
+            R[56]()
+            _pc = 7111
+        elseif _pc == 6691 then
+            R[6] = R[58] ~= 120.00000000001441
+            R[88] = 77
+            if R[6] then
+                _pc = 9060
+            else
+                _pc = 8883
+            end
+        elseif _pc == 6698 then
+            if R[88] <= 59 then
+                _pc = 7006
+            else
+                _pc = 7020
+            end
+        elseif _pc == 6705 then
+            if R[88] <= 126 then
+                _pc = 8407
+            else
+                _pc = 9073
+            end
+        elseif _pc == 6727 then
+            R[88] = 237
+            _pc = 353
+        elseif _pc == 6732 then
+            R[105](R[55], 18191881)
+            R[88] = 193
+            _pc = 353
+        elseif _pc == 6740 then
+            if R[88] <= 65 then
+                _pc = 9532
+            else
+                _pc = 9519
+            end
+        elseif _pc == 6786 then
+            if R[88] <= 37 then
+                _pc = 9228
+            else
+                _pc = 4920
+            end
+        elseif _pc == 6802 then
+            R[105](R[63], bit32.bxor(R[1], 557167112))
+            R[6] = R[55].Y
+            R[6] = R[6] == 1
+            if R[6] then
+                _pc = 8874
+            else
+                _pc = 6313
+            end
+        elseif _pc == 6807 then
+            if R[88] <= 128 then
+                _pc = 6352
+            else
+                _pc = 6397
+            end
+        elseif _pc == 6810 then
+            R[88] = 96
+            _pc = 9053
+        elseif _pc == 6831 then
+            R[6] = (nil).b
+            R[8] = #R[6]
+            R[7] = 9
+            R[6] = R[54](9, #R[6])
+            if R[6] then
+                _pc = 6840
+            else
+                _pc = 6837
+            end
+        elseif _pc == 6837 then
+            R[88] = 157
+            _pc = 353
+        elseif _pc == 6840 then
+            R[55] = 204
+            _pc = 6732
+        elseif _pc == 6850 then
+            R[30] = R[125]:GetPositionOnCurve(0.25)
+            break
+        elseif _pc == 6865 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 0
+            _pc = 7111
+        elseif _pc == 6871 then
+            if R[124] == 134.00000000002646 then
+                _pc = 9161
+            else
+                _pc = 5892
+            end
+        elseif _pc == 6887 then
+            R[88] = 263
+            _pc = 353
+        elseif _pc == 6903 then
+            R[169] = function() end
+            R[170] = false
+            R[171] = function() end
+            R[172] = function() end
+            R[173] = function()
+                local v6
+                v6 = 1 * R[114]
+                v6 = v6 + 189556788
+                v6 = v6 % 268435456
+                R[114] = v6
+                v6 = 214193 * R[113]
+                v6 = v6 + 252678501
+                v6 = v6 % 268435456
+                R[113] = v6
+                return
+            end
+            _pc = 6920
+        elseif _pc == 6911 then
+            R[61]:Destroy()
+            R[59]:Destroy()
+            R[6] = R[59].Parent
+            R[8] = 2724619832
+            R[7] = 2724619832 + nil
+            R[6] = not R[6]
+            R[6] = R[109][R[6]]
+            if R[6] then
+                _pc = 6936
+            else
+                _pc = 7024
+            end
+        elseif _pc == 6920 then
+            R[174] = function() end
+            R[175] = function()
+                local v5
+                v5 = R[114] - (R[114] % 2)
+                v5 = v5 + 1
+                R[114] = v5
+                v5 = 551265 * R[113]
+                v5 = v5 + 152161235
+                v5 = v5 % 268435456
+                R[113] = v5
+                v5 = 423661 * R[113]
+                v5 = v5 + 171693035
+                v5 = v5 % 268435456
+                R[113] = v5
+                return
+            end
+            R[176] = 0
+            R[177] = function()
+                local v4
+                R[176] = R[176] + 1
+                if R[176] ~= 2499 then
+                    if R[176] == 2498 then
+                        R[173]()
+                    end
+                    v4 = 61167 * R[113]
+                    v4 = v4 + 112479269
+                    v4 = v4 % 268435456
+                    R[113] = v4
+                    v4 = 1 * R[114]
+                    v4 = v4 + 14429774
+                    v4 = v4 % 268435456
+                    R[114] = v4
+                    R[177]()
+                    return
+                else
+                    R[169]()
+                    v4 = 978969 * R[113]
+                    v4 = v4 + 228205143
+                    v4 = v4 % 268435456
+                    R[113] = v4
+                    v4 = 1 * R[114]
+                    v4 = v4 + 139035506
+                    v4 = v4 % 268435456
+                    R[114] = v4
+                    return
+                end
+            end
+            R[178] = function()
+                local v0, v2, v3, v9, v27, v120, v123, v153
+                local _pc = 177
+                while _pc do
+                    if _pc == 4 then
+                        break
+                    elseif _pc == 12 then
+                        R[117](v9)
+                        _pc = 127
+                    elseif _pc == 23 then
+                        R[172]()
+                        if R[170] then
+                            _pc = 4
+                        else
+                            _pc = 82
+                        end
+                    elseif _pc == 37 then
+                        v2(-4.709122964547619e-191, -4.709122964547619e-191)
+                        if v0 ~= 3 then
+                            _pc = 4
+                        else
+                            _pc = 43
+                        end
+                    elseif _pc == 43 then
+                        v0 = v27({ __t = "buffer", len = 495, hex = "0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f" })
+                        if v153 <= 28 then
+                            _pc = 49
+                        else
+                            _pc = 98
+                        end
+                    elseif _pc == 49 then
+                        v0 = v0(v0)
+                        if v120 then _pc = 4 else break end
+                    elseif _pc == 73 then
+                        R[173]()
+                        v3 = R[111](R[169])
+                        if v3 then
+                            _pc = 147
+                        else
+                            _pc = 187
+                        end
+                    elseif _pc == 82 then
+                        v3 = 569227 * R[113]
+                        v3 = v3 + 217662791
+                        v3 = v3 % 268435456
+                        R[113] = v3
+                        v3 = 1 * R[114]
+                        v3 = v3 + 17124288
+                        v3 = v3 % 268435456
+                        R[114] = v3
+                        _pc = 132
+                    elseif _pc == 96 then
+                        if v9 ~= 10469 then
+                            _pc = 127
+                        else
+                            _pc = 182
+                        end
+                    elseif _pc == 98 then
+                        v3 = R[112](R[169], R[174])
+                        if v3 then
+                            _pc = 73
+                        else
+                            _pc = 155
+                        end
+                    elseif _pc == 104 then
+                        if v9 ~= 19997 then
+                            _pc = 96
+                        else
+                            _pc = 12
+                        end
+                    elseif _pc == 118 then
+                        R[169]()
+                        v3 = 183621 * R[113]
+                        v3 = v3 + 64837723
+                        v3 = v3 % 268435456
+                        R[113] = v3
+                        v3 = 1 * R[114]
+                        v3 = v3 + 50976324
+                        v3 = v3 % 268435456
+                        R[114] = v3
+                        return
+                    elseif _pc == 127 then
+                        R[178](v9 + 1)
+                        if v9 ~= 19997 then
+                            _pc = 132
+                        else
+                            _pc = 98
+                        end
+                    elseif _pc == 132 then
+                        v3 = 621599 * R[113]
+                        v3 = v3 + 245032975
+                        v3 = v3 % 268435456
+                        R[113] = v3
+                        v3 = 1 * R[114]
+                        v3 = v3 + 140540400
+                        v3 = v3 % 268435456
+                        R[114] = v3
+                        return
+                    elseif _pc == 147 then
+                        v3 = R[112](R[175], R[177])
+                        if v3 then
+                            _pc = 37
+                        else
+                            _pc = 23
+                        end
+                    elseif _pc == 155 then
+                        v3 = R[114] - (R[114] % 2)
+                        v3 = v3 + 1
+                        R[114] = v3
+                        v3 = 419069 * R[113]
+                        v3 = v3 + 202290425
+                        v3 = v3 % 268435456
+                        R[113] = v3
+                        v3 = 83061 * R[113]
+                        v3 = v3 + 28393089
+                        v3 = v3 % 268435456
+                        R[113] = v3
+                        return
+                    elseif _pc == 177 then
+                        if v9 ~= 19998 then
+                            _pc = 104
+                        else
+                            _pc = 118
+                        end
+                    elseif _pc == 182 then
+                        R[117](v9)
+                        _pc = 127
+                    elseif _pc == 187 then
+                        v3 = R[114] - (R[114] % 2)
+                        v3 = v3 + 1
+                        R[114] = v3
+                        v3 = 489607 * R[113]
+                        v3 = v3 + 113352581
+                        v3 = v3 % 268435456
+                        R[113] = v3
+                        v3 = 184903 * R[113]
+                        v3 = v3 + 18867299
+                        v3 = v3 % 268435456
+                        R[113] = v3
+                        return
+                    else
+                        break
+                    end
+                end
+            end
+            R[6] = coroutine.resume
+            R[7] = coroutine.create(R[178])
+            R[6](R[7], 1417498335)
+            R[79][-1285765770](R[79])
+            R[94] = function() end
+            _pc = 6903
+        elseif _pc == 6928 then
+            R[88] = R[55] == 2
+            if R[88] then
+                _pc = 6887
+            else
+                _pc = 6976
+            end
+        elseif _pc == 6931 then
+            R[105](R[126], R[57])
+            break
+        elseif _pc == 6936 then
+            R[88] = 242
+            _pc = 353
+        elseif _pc == 6941 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 69
+            _pc = 7111
+        elseif _pc == 6974 then
+            if R[88] <= 61 then
+                _pc = 6928
+            else
+                _pc = 6941
+            end
+        elseif _pc == 6976 then
+            if R[88] then
+                _pc = 4843
+            else
+                _pc = 7041
+            end
+        elseif _pc == 7006 then
+            if R[88] <= 58 then
+                _pc = 6931
+            else
+                _pc = 6903
+            end
+        elseif _pc == 7020 then
+            if R[88] <= 60 then
+                _pc = 6911
+            else
+                _pc = 6974
+            end
+        elseif _pc == 7024 then
+            R[114] = R[193] ~= 1586440162
+            R[4] = 218
+            if R[88] <= 144 then
+                _pc = 7028
+            else
+                _pc = 353
+            end
+        elseif _pc == 7028 then
+            _pc = 6920
+        elseif _pc == 7041 then
+            R[88] = 136
+            _pc = 8559
+        elseif _pc == 7067 then
+            R[0] = 0
+            R[1] = nil
+            _pc = 9763
+        elseif _pc == 7070 then
+            if R[88] <= 101 then
+                _pc = 8550
+            else
+                _pc = 6591
+            end
+        elseif _pc == 7072 then
+            R[1] = bit32.bxor(R[1], nil)
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[1] = bit32.bxor(R[1], 235)
+            R[88] = 187
+            _pc = 353
+        elseif _pc == 7083 then
+            R[88] = 158
+            R[4] = 161
+            _pc = 353
+        elseif _pc == 7100 then
+            if R[88] <= 51 then
+                _pc = 5181
+            else
+                _pc = 9609
+            end
+        elseif _pc == 7111 then
+            if R[88] <= 35 then
+                _pc = 8294
+            else
+                _pc = 8523
+            end
+        elseif _pc == 7114 then
+            if R[88] <= 104 then
+                _pc = 9124
+            else
+                _pc = 8973
+            end
+        elseif _pc == 7116 then
+            if R[88] <= 70 then
+                _pc = 7168
+            else
+                _pc = 6461
+            end
+        elseif _pc == 7122 then
+            if R[88] <= 43 then
+                _pc = 6319
+            else
+                _pc = 4949
+            end
+        elseif _pc == 7127 then
+            R[88] = 279
+            R[87] = 67
+            _pc = 353
+        elseif _pc == 7134 then
+            if R[88] <= 138 then
+                _pc = 8893
+            else
+                _pc = 6802
+            end
+        elseif _pc == 7136 then
+            R[105](R[69], 18191881)
+            R[6] = R[87] ~= 133.00000000002237
+            R[88] = 133
+            if R[6] then
+                _pc = 8559
+            else
+                _pc = 8493
+            end
+        elseif _pc == 7152 then
+            R[88] = R[85]
+            if R[85] then
+                _pc = 4843
+            else
+                _pc = 8579
+            end
+        elseif _pc == 7154 then
+            if R[88] <= 90 then
+                _pc = 6451
+            else
+                _pc = 5907
+            end
+        elseif _pc == 7158 then
+            R[97] = R[13] % 206232376
+            R[62] = R[69] - 32
+            R[71] = 59
+            R[72] = nil
+            R[18] = 6 + R[50]
+            if (nil)() then
+                v686 = nil
+            end
+            R[105] = 371
             R[106] = nil
-            R[81] = R[0]()
-            R[172] = (R[97] == nil)
-            R[123] = (0 - R[91])
+            R[170] = R[26](table.unpack(R[746]))
+            R[28] = 230
+            R[88] = 275
+            R[58] = 1409082774
+            _pc = 353
+        elseif _pc == 7168 then
+            R[105](R[153], 18191881)
             break
-        elseif _pc == 253 then
-            if (nil <= R[1984]) then
-                _pc = 254
+        elseif _pc == 7175 then
+            R[88] = 68
+            _pc = 7111
+        elseif _pc == 7229 then
+            if R[88] <= 1 then
+                _pc = 7667
             else
-                _pc = 116
+                _pc = 8290
             end
-        elseif _pc == 254 then
-            R[79] = 157
-            R[80] = nil
-            R[356], R[357], R[358], R[359], R[360], R[361], R[362], R[363], R[364], R[365], R[366], R[367], R[368], R[369], R[370], R[371], R[372], R[373], R[374], R[375], R[376], R[377], R[378], R[379], R[380], R[381], R[382], R[383], R[384], R[385], R[386], R[387], R[388], R[389], R[390], R[391], R[392], R[393], R[394], R[395], R[396], R[397], R[398], R[399], R[400], R[401], R[402], R[403], R[404], R[405], R[406], R[407], R[408], R[409], R[410], R[411], R[412], R[413], R[414], R[415], R[416], R[417], R[418], R[419], R[420], R[421], R[422], R[423], R[424], R[425], R[426], R[427], R[428], R[429], R[430], R[431], R[432], R[433], R[434], R[435], R[436], R[437], R[438], R[439], R[440], R[441], R[442], R[443], R[444], R[445] = R[356](table.unpack(R[634]))
+        elseif _pc == 7231 then
+            R[88] = 21
+            R[67] = 137
+            _pc = 7111
+        elseif _pc == 7235 then
+            if R[88] <= 19 then
+                _pc = 7964
+            else
+                _pc = 7465
+            end
+        elseif _pc == 7239 then
+            if R[88] <= 34 then
+                _pc = 7991
+            else
+                _pc = 7947
+            end
+        elseif _pc == 7241 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 80
+            _pc = 9060
+        elseif _pc == 7271 then
+            if R[71] then
+                _pc = 7758
+            else
+                _pc = 7708
+            end
+        elseif _pc == 7283 then
+            if R[88] <= 3 then
+                _pc = 7229
+            else
+                _pc = 7714
+            end
+        elseif _pc == 7285 then
+            if R[88] <= 10 then
+                _pc = 7689
+            else
+                _pc = 7575
+            end
+        elseif _pc == 7306 then
+            if R[88] <= 6 then
+                _pc = 7780
+            else
+                _pc = 8232
+            end
+        elseif _pc == 7322 then
+            R[88] = 126
+            _pc = 8559
+        elseif _pc == 7325 then
+            R[52](R[58].IsStudio, 397389165, "IsStudio")
+            R[52](R[58].IsClient, 397389165, "IsClient")
+            R[7] = R[58][-881549970]
+            R[8] = 397389165
+            R[9] = -881549970
+            R[52](R[7], 397389165, -881549970)
+            R[118](R[58][572722229])
+            R[118](R[58].IsClient)
+            R[49] = math.floor(R[21] / R[17])
+            R[75](R[92])
+            R[99] = bit32.bor(-1699011443, R[100])
+            _pc = 7111
+        elseif _pc == 7362 then
+            R[88] = 163
+            R[87] = 223
+            _pc = 353
+        elseif _pc == 7372 then
+            R[88] = 240
+            _pc = 353
+        elseif _pc == 7395 then
+            R[52](bit32.band, 397389165, "band")
+            R[52](bit32.lshift, 397389165, "lshift")
+            R[52](bit32.rshift, 397389165, "rshift")
+            R[52](bit32.rrotate, 397389165, 1821738679)
+            R[52](bit32.lrotate, 397389165, 1152204431)
             break
+        elseif _pc == 7405 then
+            R[88] = 252
+            R[55] = 26
+            _pc = 353
+        elseif _pc == 7420 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 19
+            _pc = 7111
+        elseif _pc == 7442 then
+            R[104] = 339587350
+            R[108]()
+            R[7] = 3347926219
+            R[1] = bit32.bxor(nil, 133)
+            R[88] = 237
+            _pc = 353
+        elseif _pc == 7465 then
+            if R[88] <= 20 then
+                _pc = 8140
+            else
+                _pc = 8074
+            end
+        elseif _pc == 7470 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 17
+            _pc = 7111
+        elseif _pc == 7500 then
+            R[7] = function()
+                R[59].Parent = R[61]
+                return
+            end
+            R[6] = pcall(R[7])
+            R[6] = not R[6]
+            R[6] = R[109][R[6]]
+            if R[6] then
+                _pc = 7633
+            else
+                _pc = 8286
+            end
+        elseif _pc == 7523 then
+            if R[88] <= 29 then
+                _pc = 7897
+            else
+                _pc = 7500
+            end
+        elseif _pc == 7551 then
+            if R[88] <= 30 then
+                _pc = 8138
+            else
+                _pc = 7613
+            end
+        elseif _pc == 7573 then
+            if R[88] <= 26 then
+                _pc = 7627
+            else
+                _pc = 7551
+            end
+        elseif _pc == 7575 then
+            if R[88] <= 11 then
+                _pc = 8034
+            else
+                _pc = 8245
+            end
+        elseif _pc == 7595 then
+            R[7] = R[67]()
+            R[8] = R[64]
+            R[6] = R[54](R[7], R[64])
+            if R[6] then
+                _pc = 7231
+            else
+                _pc = 7372
+            end
+        elseif _pc == 7600 then
+            R[105](R[55], 18191881)
+            R[88] = 216
+            R[104] = R[58]
+            R[55] = R[58]
+            _pc = 353
+        elseif _pc == 7606 then
+            if R[88] <= 8 then
+                _pc = 7283
+            else
+                _pc = 8144
+            end
+        elseif _pc == 7608 then
+            if (nil)() then
+                R[6] = nil
+            end
+            if R[88] <= 71 then
+                _pc = 7111
+            else
+                _pc = 4871
+            end
+        elseif _pc == 7613 then
+            if R[88] <= 32 then
+                _pc = 7968
+            else
+                _pc = 7623
+            end
+        elseif _pc == 7615 then
+            if R[88] <= 14 then
+                _pc = 8292
+            else
+                _pc = 7693
+            end
+        elseif _pc == 7617 then
+            R[105](R[58], 18191881)
+            R[88] = 170
+            _pc = 353
+        elseif _pc == 7623 then
+            if R[88] <= 33 then
+                _pc = 7617
+            else
+                _pc = 7239
+            end
+        elseif _pc == 7627 then
+            if R[88] <= 21 then
+                _pc = 7235
+            else
+                _pc = 7804
+            end
+        elseif _pc == 7633 then
+            R[88] = 267
+            _pc = 353
+        elseif _pc == 7636 then
+            R[75] = Rect.new
+            R[53] = UDim2.new
+            R[89] = UDim.new
+            R[81] = Path2DControlPoint.new
+            R[110] = {}
+            R[67] = {}
+            R[67].source = "=[C]"
+            R[67].short_src = "[C]"
+            R[67].nparams = 0
+            R[67].namewhat = ""
+            R[67].what = "C"
+            R[8] = 1290913758
+            R[67][1049585761] = -285239087
+            R[88] = 247
+            R[68] = -1786333200
+            R[124] = -285239087
+            _pc = 353
+        elseif _pc == 7653 then
+            R[7] = (nil).b
+            R[8] = type(R[7])
+            R[7] = "table"
+            R[6] = R[54]("table", R[8])
+            if R[6] then
+                _pc = 8066
+            else
+                _pc = 8133
+            end
+        elseif _pc == 7667 then
+            if R[88] <= 0 then
+                _pc = 7325
+            else
+                _pc = 7420
+            end
+        elseif _pc == 7675 then
+            R[88] = 251
+            R[55] = R[6]
+            _pc = 353
+        elseif _pc == 7689 then
+            if R[88] <= 9 then
+                _pc = 7442
+            else
+                _pc = 8000
+            end
+        elseif _pc == 7691 then
+            if R[88] <= 25 then
+                _pc = 7699
+            else
+                _pc = 7933
+            end
+        elseif _pc == 7693 then
+            if R[88] <= 15 then
+                _pc = 7653
+            else
+                _pc = 7956
+            end
+        elseif _pc == 7699 then
+            R[105] = function()
+                local v2, v3, v5, v6, v8
+                local _pc = 50
+                while _pc do
+                    if _pc == 3 then
+                        if v5 <= 1 then
+                            _pc = 24
+                        else
+                            _pc = 40
+                        end
+                    elseif _pc == 6 then
+                        _pc = 57
+                    elseif _pc == 17 then
+                        v5 = 2
+                        _pc = 3
+                    elseif _pc == 23 then
+                        if v5 then
+                            _pc = 3
+                        else
+                            _pc = 6
+                        end
+                    elseif _pc == 24 then
+                        if v5 <= 0 then
+                            _pc = 57
+                        else
+                            _pc = 56
+                        end
+                    elseif _pc == 28 then
+                        R[103] = R[103] + 1
+                        v6 = R[102]
+                        v8 = R[103]
+                        v5 = bit32.bxor(v3, 484999293) ~= 503125620
+                        if v5 then
+                            _pc = 17
+                        else
+                            _pc = 23
+                        end
+                    elseif _pc == 40 then
+                        if v5 <= 2 then
+                            _pc = 66
+                        else
+                            _pc = 28
+                        end
+                    elseif _pc == 50 then
+                        _pc = 28
+                    elseif _pc == 56 then
+                        return
+                    elseif _pc == 57 then
+                        v6[v8] = v2 % 256
+                        _pc = 56
+                    elseif _pc == 66 then
+                        _pc = 57
+                    else
+                        break
+                    end
+                end
+            end
+            R[106] = function()
+                local v2, v16
+                local _pc = 114
+                while _pc do
+                    if _pc == 33 then
+                        if v2 <= 2 then
+                            _pc = 44
+                        else
+                            _pc = 80
+                        end
+                    elseif _pc == 44 then
+                        return
+                    elseif _pc == 71 then
+                        break
+                    elseif _pc == 80 then
+                        if v2 <= 3 then
+                            _pc = 92
+                        else
+                            _pc = 71
+                        end
+                    elseif _pc == 92 then
+                        v16 = v16[4]
+                        v2 = 2
+                        _pc = 33
+                    elseif _pc == 114 then
+                        v2 = 4
+                        v16 = {}
+                        _pc = 33
+                    else
+                        break
+                    end
+                end
+            end
+            R[162] = bit32.bxor(2724619832, 1136179369)
+            R[163] = function()
+                local v1, v2, v3, v4, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17
+                local v19, v21, v23, v26, v32, v33, v62, v89
+                local _pc = 373
+                while _pc do
+                    if _pc == 149 then
+                        if v8 <= 42 then
+                            _pc = 1299
+                        else
+                            _pc = 1398
+                        end
+                    elseif _pc == 254 then
+                        if v8 <= 34 then
+                            _pc = 1802
+                        else
+                            _pc = 1896
+                        end
+                    elseif _pc == 316 then
+                        break
+                    elseif _pc == 325 then
+                        if v8 <= 6 then
+                            _pc = 891
+                        else
+                            _pc = 1634
+                        end
+                    elseif _pc == 366 then
+                        if v8 <= 54 then
+                            _pc = 633
+                        else
+                            _pc = 1121
+                        end
+                    elseif _pc == 373 then
+                        v8 = 52
+                        v9 = v26
+                        v10 = v19
+                        v11 = v15
+                        v12 = v21
+                        v14 = v16
+                        v15 = v7
+                        v16 = v23
+                        v17 = v33
+                        _pc = 366
+                    elseif _pc == 395 then
+                        if v8 <= 48 then
+                            _pc = 590
+                        else
+                            _pc = 539
+                        end
+                    elseif _pc == 400 then
+                        v8 = 31
+                        _pc = 254
+                    elseif _pc == 403 then
+                        v8 = 13
+                        v13 = v9
+                        _pc = 325
+                    elseif _pc == 409 then
+                        if v8 <= 52 then
+                            _pc = 635
+                        else
+                            _pc = 623
+                        end
+                    elseif _pc == 423 then
+                        v6 = -739072200
+                        v1 = {}
+                        v8 = 47
+                        _pc = 366
+                    elseif _pc == 445 then
+                        break
+                    elseif _pc == 455 then
+                        break
+                    elseif _pc == 518 then
+                        v9 = v9 + 1
+                        v12[v9] = R[82][v11]
+                        break
+                    elseif _pc == 528 then
+                        break
+                    elseif _pc == 539 then
+                        if v8 <= 49 then
+                            _pc = 528
+                        else
+                            _pc = 518
+                        end
+                    elseif _pc == 590 then
+                        if v8 <= 47 then
+                            _pc = 445
+                        else
+                            _pc = 455
+                        end
+                    elseif _pc == 603 then
+                        _pc = 316
+                    elseif _pc == 620 then
+                        v1 = v1[1]
+                        if v9 < 256 then
+                            _pc = 400
+                        else
+                            _pc = 403
+                        end
+                    elseif _pc == 623 then
+                        if v8 <= 53 then
+                            _pc = 620
+                        else
+                            _pc = 629
+                        end
+                    elseif _pc == 629 then
+                        v11[v13] = v13
+                        v8 = 46
+                        _pc = 149
+                    elseif _pc == 633 then
+                        if v8 <= 50 then
+                            _pc = 395
+                        else
+                            _pc = 409
+                        end
+                    elseif _pc == 635 then
+                        if v8 <= 51 then
+                            _pc = 423
+                        else
+                            _pc = 603
+                        end
+                    elseif _pc == 653 then
+                        v11 = {}
+                        v2 = v32 + 346177646
+                        v2 = v2 == 425745233
+                        if v2 then
+                            _pc = 693
+                        else
+                            _pc = 698
+                        end
+                    elseif _pc == 664 then
+                        v13[v14] = v14
+                        v8 = 39
+                        _pc = 149
+                    elseif _pc == 673 then
+                        break
+                    elseif _pc == 685 then
+                        if v8 <= 5 then
+                            _pc = 664
+                        else
+                            _pc = 653
+                        end
+                    elseif _pc == 689 then
+                        v1 = v1[4]
+                        v8 = 6
+                        _pc = 325
+                    elseif _pc == 693 then
+                        _pc = 722
+                    elseif _pc == 696 then
+                        if v8 <= 3 then
+                            _pc = 673
+                        else
+                            _pc = 689
+                        end
+                    elseif _pc == 698 then
+                        _pc = 722
+                    elseif _pc == 722 then
+                        v6 = 403252261
+                        v8 = 46
+                        v1 = {}
+                        _pc = 149
+                    elseif _pc == 727 then
+                        if v8 <= 4 then
+                            _pc = 696
+                        else
+                            _pc = 685
+                        end
+                    elseif _pc == 765 then
+                        break
+                    elseif _pc == 774 then
+                        if v8 <= 1 then
+                            _pc = 859
+                        else
+                            _pc = 831
+                        end
+                    elseif _pc == 814 then
+                        if v8 <= 0 then
+                            _pc = 765
+                        else
+                            _pc = 774
+                        end
+                    elseif _pc == 831 then
+                        break
+                    elseif _pc == 859 then
+                        return 2078559582
+                    elseif _pc == 891 then
+                        if v8 <= 2 then
+                            _pc = 814
+                        else
+                            _pc = 727
+                        end
+                    elseif _pc == 987 then
+                        v6 = v1
+                        v8 = 0
+                        v14 = 0
+                        v1 = {}
+                        _pc = 325
+                    elseif _pc == 1003 then
+                        v2 = bit32.band(v13, 255)
+                        v3 = v11[v2]
+                        v3 = v12 + v3
+                        v4 = v13 % v10
+                        v4 = v4 + 1
+                        v4 = v9[v4]
+                        v3 = v3 + v4
+                        v12 = bit32.band(v3, 255)
+                        v4 = v11[v2]
+                        v11[v2] = v11[v12]
+                        v11[v12] = v4
+                        v1[1] = v2
+                        if v6 then
+                            _pc = 1108
+                        else
+                            _pc = 1083
+                        end
+                    elseif _pc == 1012 then
+                        break
+                    elseif _pc == 1048 then
+                        v14 = {}
+                        v6 = -739072200
+                        v1 = {}
+                        v8 = 3
+                        v10 = 0
+                        v11 = 0
+                        _pc = 325
+                    elseif _pc == 1066 then
+                        return v11, v17, v13
+                    elseif _pc == 1070 then
+                        break
+                    elseif _pc == 1083 then
+                        v8 = 40
+                        _pc = 149
+                    elseif _pc == 1086 then
+                        if v8 <= 57 then
+                            _pc = 1066
+                        else
+                            _pc = 1070
+                        end
+                    elseif _pc == 1108 then
+                        v8 = 10
+                        v16 = v2
+                        _pc = 325
+                    elseif _pc == 1113 then
+                        if v8 <= 61 then
+                            _pc = 1003
+                        else
+                            _pc = 1048
+                        end
+                    elseif _pc == 1121 then
+                        if v8 <= 58 then
+                            _pc = 1130
+                        else
+                            _pc = 1196
+                        end
+                    elseif _pc == 1130 then
+                        if v8 <= 56 then
+                            _pc = 1162
+                        else
+                            _pc = 1086
+                        end
+                    elseif _pc == 1147 then
+                        if v8 <= 59 then
+                            _pc = 987
+                        else
+                            _pc = 1012
+                        end
+                    elseif _pc == 1153 then
+                        v3 = v11[bit32.band(v15, 255)]
+                        v3 = v13 + v3
+                        v4 = v15 % v9
+                        v4 = v4 + 1
+                        v4 = v12[v4]
+                        v3 = v3 + v4
+                        v13 = bit32.band(v3, 255)
+                        v4 = v11[bit32.band(v15, 255)]
+                        v11[bit32.band(v15, 255)] = v11[v13]
+                        v11[v13] = v4
+                        v8 = 44
+                        _pc = 149
+                    elseif _pc == 1162 then
+                        if v8 <= 55 then
+                            _pc = 1153
+                        else
+                            _pc = 1190
+                        end
+                    elseif _pc == 1190 then
+                        v11[v12] = v12
+                        _pc = 316
+                    elseif _pc == 1196 then
+                        if v8 <= 60 then
+                            _pc = 1147
+                        else
+                            _pc = 1113
+                        end
+                    elseif _pc == 1233 then
+                        break
+                    elseif _pc == 1264 then
+                        v6 = v1[3]
+                        v13 = {}
+                        v1 = {}
+                        v8 = 37
+                        _pc = 254
+                    elseif _pc == 1299 then
+                        if v8 <= 40 then
+                            _pc = 1481
+                        else
+                            _pc = 1410
+                        end
+                    elseif _pc == 1302 then
+                        if v8 <= 43 then
+                            _pc = 1308
+                        else
+                            _pc = 1338
+                        end
+                    elseif _pc == 1305 then
+                        if v8 <= 45 then
+                            _pc = 1264
+                        else
+                            _pc = 1233
+                        end
+                    elseif _pc == 1308 then
+                        break
+                    elseif _pc == 1338 then
+                        break
+                    elseif _pc == 1398 then
+                        if v8 <= 44 then
+                            _pc = 1302
+                        else
+                            _pc = 1305
+                        end
+                    elseif _pc == 1410 then
+                        if v8 <= 41 then
+                            _pc = 1451
+                        else
+                            _pc = 1486
+                        end
+                    elseif _pc == 1444 then
+                        v62[3791611] = v89
+                        v6 = v9 + 0
+                        v1 = {}
+                        v8 = 60
+                        _pc = 366
+                    elseif _pc == 1451 then
+                        break
+                    elseif _pc == 1460 then
+                        break
+                    elseif _pc == 1481 then
+                        if v8 <= 39 then
+                            _pc = 1460
+                        else
+                            _pc = 1444
+                        end
+                    elseif _pc == 1486 then
+                        v12[v9] = 0
+                        v8 = 60
+                        _pc = 366
+                    elseif _pc == 1567 then
+                        if v8 <= 9 then
+                            _pc = 1771
+                        else
+                            _pc = 1660
+                        end
+                    elseif _pc == 1590 then
+                        v1 = {}
+                        v6 = v33
+                        v8 = 43
+                        _pc = 149
+                    elseif _pc == 1626 then
+                        v6 = v33
+                        v8 = 44
+                        v13 = 0
+                        v1 = {}
+                        _pc = 149
+                    elseif _pc == 1634 then
+                        if v8 <= 10 then
+                            _pc = 1690
+                        else
+                            _pc = 1729
+                        end
+                    elseif _pc == 1652 then
+                        v6 = R[103] + 0
+                        v1 = {}
+                        v8 = 32
+                        _pc = 254
+                    elseif _pc == 1660 then
+                        v3 = v13[bit32.band(v16, 255)]
+                        v3 = v15 + v3
+                        v4 = v16 % v10
+                        v4 = v4 + 1
+                        v4 = v14[v4]
+                        v3 = v3 + v4
+                        v15 = bit32.band(v3, 255)
+                        v4 = v13[bit32.band(v16, 255)]
+                        v13[bit32.band(v16, 255)] = v13[v15]
+                        v13[v15] = v4
+                        v8 = 58
+                        _pc = 366
+                    elseif _pc == 1690 then
+                        if v8 <= 8 then
+                            _pc = 1757
+                        else
+                            _pc = 1567
+                        end
+                    elseif _pc == 1694 then
+                        break
+                    elseif _pc == 1704 then
+                        v3 = v13[bit32.band(v15, 255)]
+                        v3 = v14 + v3
+                        v4 = v15 % v11
+                        v4 = v4 + 1
+                        v4 = v10[v4]
+                        v3 = v3 + v4
+                        v14 = bit32.band(v3, 255)
+                        v4 = v13[bit32.band(v15, 255)]
+                        v13[bit32.band(v15, 255)] = v13[v14]
+                        v13[v14] = v4
+                        v8 = 0
+                        _pc = 325
+                    elseif _pc == 1729 then
+                        if v8 <= 12 then
+                            _pc = 1738
+                        else
+                            _pc = 1753
+                        end
+                    elseif _pc == 1738 then
+                        if v8 <= 11 then
+                            _pc = 1694
+                        else
+                            _pc = 1704
+                        end
+                    elseif _pc == 1753 then
+                        if v8 <= 13 then
+                            _pc = 1626
+                        else
+                            _pc = 1590
+                        end
+                    elseif _pc == 1757 then
+                        if v8 <= 7 then
+                            _pc = 1652
+                        else
+                            _pc = 1763
+                        end
+                    elseif _pc == 1763 then
+                        v6 = v1
+                        v8 = 49
+                        v1 = {}
+                        _pc = 366
+                    elseif _pc == 1771 then
+                        v6 = v33
+                        v8 = 58
+                        v15 = 0
+                        v1 = {}
+                        _pc = 366
+                    elseif _pc == 1798 then
+                        if v8 <= 35 then
+                            _pc = 1907
+                        else
+                            _pc = 1932
+                        end
+                    elseif _pc == 1802 then
+                        if v8 <= 32 then
+                            _pc = 2030
+                        else
+                            _pc = 2014
+                        end
+                    elseif _pc == 1828 then
+                        break
+                    elseif _pc == 1888 then
+                        if v8 <= 37 then
+                            _pc = 1828
+                        else
+                            _pc = 1918
+                        end
+                    elseif _pc == 1892 then
+                        v8 = 9
+                        v15 = 256
+                        v1 = nil
+                        _pc = 325
+                    elseif _pc == 1896 then
+                        if v8 <= 36 then
+                            _pc = 1798
+                        else
+                            _pc = 1888
+                        end
+                    elseif _pc == 1907 then
+                        v1 = v1[5]
+                        if v10 < 256 then
+                            _pc = 1892
+                        else
+                            _pc = 1940
+                        end
+                    elseif _pc == 1918 then
+                        v10 = v10 + 1
+                        v14[v10] = R[84][v11]
+                        v8 = 49
+                        _pc = 366
+                    elseif _pc == 1932 then
+                        break
+                    elseif _pc == 1940 then
+                        v8 = 9
+                        v15 = v10
+                        _pc = 325
+                    elseif _pc == 1951 then
+                        v8 = 13
+                        v13 = 256
+                        _pc = 325
+                    elseif _pc == 1958 then
+                        break
+                    elseif _pc == 1993 then
+                        R[82][v9] = 0
+                        v8 = 43
+                        _pc = 149
+                    elseif _pc == 2005 then
+                        R[84][v9] = 0
+                        v8 = 41
+                        _pc = 149
+                    elseif _pc == 2014 then
+                        if v8 <= 33 then
+                            _pc = 1993
+                        else
+                            _pc = 2005
+                        end
+                    elseif _pc == 2030 then
+                        if v8 <= 31 then
+                            _pc = 1951
+                        else
+                            _pc = 1958
+                        end
+                    else
+                        break
+                    end
+                end
+            end
+            R[83] = function() end
+            R[6] = assert(_G[1071124946], 664852858)
+            return 908566745
+        elseif _pc == 7708 then
+            R[71] = R[87]
+            _pc = 5907
+        elseif _pc == 7712 then
+            if R[88] <= 22 then
+                _pc = 7636
+            else
+                _pc = 7745
+            end
+        elseif _pc == 7714 then
+            if R[88] <= 5 then
+                _pc = 8305
+            else
+                _pc = 7306
+            end
+        elseif _pc == 7730 then
+            R[6] = R[71] * R[4]
+            R[6] = R[6] + R[55]
+            R[6] = R[6] % 256
+            R[7] = R[71] * R[6]
+            R[7] = R[7] + R[55]
+            R[7] = R[7] % 256
+            R[8] = R[71] * R[7]
+            R[8] = R[8] + R[55]
+            R[8] = R[8] % 256
+            R[9] = R[71] * R[8]
+            R[9] = R[9] + R[55]
+            R[9] = R[9] % 256
+            R[7] = R[7] * 256
+            R[6] = R[6] + R[7]
+            R[6] = R[6] + (R[8] * 65536)
+            R[7] = R[9] * 16777216
+            R[6] = R[6] + R[7]
+            R[120][R[4]] = R[6]
+            R[121][R[4]] = R[9]
+            R[88] = 137
+            _pc = 8559
+        elseif _pc == 7737 then
+            R[88] = 23
+            _pc = 7111
+        elseif _pc == 7745 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            _pc = 9250
+        elseif _pc == 7755 then
+            if R[55] then
+                _pc = 7987
+            else
+                _pc = 7960
+            end
+        elseif _pc == 7758 then
+            _pc = 5907
+        elseif _pc == 7780 then
+            R[105](R[131], bit32.bxor(R[1], R[57]))
+            break
+        elseif _pc == 7799 then
+            R[88] = 206
+            _pc = 353
+        elseif _pc == 7804 then
+            if R[88] <= 23 then
+                _pc = 7712
+            else
+                _pc = 8355
+            end
+        elseif _pc == 7808 then
+            R[88] = 143
+            _pc = 8559
+        elseif _pc == 7813 then
+            R[88] = 281
+            R[58] = 162
+            _pc = 353
+        elseif _pc == 7824 then
+            R[105](R[4], 18191881)
+            R[88] = 222
+            _pc = 353
+        elseif _pc == 7855 then
+            R[88] = 246
+            _pc = 353
+        elseif _pc == 7869 then
+            R[105](R[69], 18191881)
+            R[88] = 215
+            _pc = 353
+        elseif _pc == 7897 then
+            R[106](R[66], R[27])
+            R[15] = R[125]:GetTangentOnCurve(0.1818181872367859)
+            break
+        elseif _pc == 7920 then
+            R[8] = R[57]
+            R[9] = R[58]
+            R[52](R[55], R[57], R[58])
+            R[118](R[55], R[0])
+            R[6] = Enum.Axis
+            R[6] = R[6].Y
+            R[55] = R[55](R[6])
+            R[0] = 0
+            R[1] = nil
+            R[7] = _G[-513645748][377979065]
+            R[7] = R[7][-1724228796]
+            R[58] = R[93][1796488462](R[7])
+            R[63] = type(R[55])
+            R[4] = type(R[58])
+            R[82] = math.floor(R[42] / R[89])
+            R[8003](nil, -223126331)
+            R[56] = 7110
+            (0)()
+            _pc = 7111
+        elseif _pc == 7933 then
+            R[7] = typeof(R[71])
+            R[8] = "EnumItem"
+            R[6] = R[54](R[7], "EnumItem")
+            if R[6] then
+                _pc = 8062
+            else
+                _pc = 7737
+            end
+        elseif _pc == 7947 then
+            R[52](R[67], 397389165, R[68])
+            R[52](buffer.readi8, 397389165, "readi8")
+            R[52](buffer.readu8, 397389165, "readu8")
+            R[52](buffer.readi16, 397389165, "readi16")
+            R[52](buffer.readu16, 397389165, "readu16")
+            R[52](buffer.readi32, 397389165, 1455931641)
+            R[7] = buffer.readu32
+            R[8] = 397389165
+            R[9] = 1691213359
+            R[52](buffer.readu32, 397389165, 1691213359)
+            R[67] = buffer.readf32
+            R[56] = 7837
+            _pc = 8000
+        elseif _pc == 7956 then
+            if R[88] <= 16 then
+                _pc = 8150
+            else
+                _pc = 8345
+            end
+        elseif _pc == 7960 then
+            R[88] = R[55]
+            if R[55] then
+                _pc = 4843
+            else
+                _pc = 7799
+            end
+        elseif _pc == 7964 then
+            if R[88] <= 18 then
+                _pc = 7824
+            else
+                _pc = 7595
+            end
+        elseif _pc == 7968 then
+            if R[88] <= 31 then
+                _pc = 7241
+            else
+                _pc = 7271
+            end
+        elseif _pc == 7987 then
+            R[88] = 88
+            _pc = 5033
+        elseif _pc == 7991 then
+            R[105](R[137], R[57] - 2582150644)
+            break
+        elseif _pc == 8000 then
+            R[105](R[63], 2742811713)
+            R[6] = R[55].Z
+            R[6] = R[6] == 0
+            if R[6] then
+                _pc = 7855
+            else
+                _pc = 7675
+            end
+        elseif _pc == 8013 then
+            if R[88] <= 27 then
+                _pc = 7470
+            else
+                _pc = 7869
+            end
+        elseif _pc == 8034 then
+            R[105](R[67], nil)
+            R[88] = 59
+            _pc = 7111
+        elseif _pc == 8062 then
+            R[88] = 110
+            R[58] = 77
+            _pc = 8559
+        elseif _pc == 8066 then
+            R[88] = 194
+            R[55] = 192
+            _pc = 353
+        elseif _pc == 8074 then
+            R[105](R[67], 2742811713)
+            R[88] = 173
+            _pc = 353
+        elseif _pc == 8098 then
+            R[11] = R[60]("Frame")
+            R[6] = R[53](0, 0, 0, 0)
+            R[11].Position = R[6]
+            R[7] = 0
+            R[8] = 258
+            R[9] = 0
+            R[10] = 210
+            R[6] = R[53](0, 258, 0, 210)
+            R[11][-1731095853] = R[6]
+            R[11].Parent = R[58]
+            R[125] = R[60]("Path2D")
+            R[125].Parent = R[11]
+            R[88] = 243
+            _pc = 353
+        elseif _pc == 8133 then
+            R[88] = 256
+            _pc = 353
+        elseif _pc == 8138 then
+            if R[88] <= 28 then
+                _pc = 8013
+            else
+                _pc = 7523
+            end
+        elseif _pc == 8140 then
+            R[88] = 128
+            R[87] = 53
+            _pc = 8559
+        elseif _pc == 8144 then
+            if R[88] <= 12 then
+                _pc = 7285
+            else
+                _pc = 7615
+            end
+        elseif _pc == 8150 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 103
+            _pc = 9124
+        elseif _pc == 8186 then
+            R[9] = R[58].GetChildren
+            R[10] = R[58]
+            R[6], R[7], R[8] = R[9](R[58])
+            _pc = 7608
+        elseif _pc == 8232 then
+            if R[88] <= 7 then
+                _pc = 8186
+            else
+                _pc = 7405
+            end
+        elseif _pc == 8245 then
+            R[9] = 321734894
+            R[8] = R[63]
+            R[6], R[7] = R[62](321734894, R[63])
+            R[106](R[7], 4)
+            R[88] = 192
+            _pc = 353
+        elseif _pc == 8286 then
+            R[88] = 269
+            R[4] = 73
+            _pc = 353
+        elseif _pc == 8290 then
+            if R[88] <= 2 then
+                _pc = 8098
+            else
+                _pc = 8296
+            end
+        elseif _pc == 8292 then
+            if R[88] <= 13 then
+                _pc = 7755
+            else
+                _pc = 7730
+            end
+        elseif _pc == 8294 then
+            if R[88] <= 17 then
+                _pc = 7606
+            else
+                _pc = 7573
+            end
+        elseif _pc == 8296 then
+            R[7] = type(R[69])
+            R[8] = "userdata"
+            R[6] = R[54](R[7], "userdata")
+            if R[6] then
+                _pc = 7362
+            else
+                _pc = 7808
+            end
+        elseif _pc == 8305 then
+            if R[88] <= 4 then
+                _pc = 7920
+            else
+                _pc = 7600
+            end
+        elseif _pc == 8345 then
+            R[8] = getmetatable(R[71])
+            R[7] = "The metatable is locked"
+            R[6] = R[54]("The metatable is locked", R[8])
+            if R[6] then
+                _pc = 7813
+            else
+                _pc = 7322
+            end
+        elseif _pc == 8355 then
+            R[108] = nil
+            if R[88] <= 24 then
+                _pc = 7395
+            else
+                _pc = 7691
+            end
+        elseif _pc == 8395 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 259
+            _pc = 353
+        elseif _pc == 8407 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 219
+            _pc = 353
+        elseif _pc == 8414 then
+            if R[88] <= 98 then
+                _pc = 8430
+            else
+                _pc = 4847
+            end
+        elseif _pc == 8424 then
+            if R[88] <= 129 then
+                _pc = 5986
+            else
+                _pc = 8534
+            end
+        elseif _pc == 8430 then
+            if R[88] <= 93 then
+                _pc = 5031
+            else
+                _pc = 9053
+            end
+        elseif _pc == 8458 then
+            R[23] = function()
+                local v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v14, v16, v17, v18, v21
+                local v22, v23, v24, v27, v32, v35, v59, v105, v125, v382, v415, v417, v418, v419, v420, v421
+                local v422, v423, v424, v425, v426, v427, v428, v429, v430, v431, v432, v433, v434, v435, v436, v437
+                local v438, v439, v440, v441, v442, v443, v444, v445, v446
+                local _pc = 818
+                while _pc do
+                    if _pc == 1 then
+                        v11 = 6
+                        _pc = 124
+                    elseif _pc == 13 then
+                        if v11 then
+                            _pc = 831
+                        else
+                            _pc = 14
+                        end
+                    elseif _pc == 14 then
+                        v11 = 21
+                        _pc = 274
+                    elseif _pc == 17 then
+                        v27 = nil
+                        if v11 <= 7 then
+                            _pc = 113
+                        else
+                            _pc = 44
+                        end
+                    elseif _pc == 19 then
+                        if v11 <= 7 then
+                            _pc = 113
+                        else
+                            _pc = 44
+                        end
+                    elseif _pc == 21 then
+                        if v11 <= 2 then
+                            _pc = 747
+                        else
+                            _pc = 249
+                        end
+                    elseif _pc == 27 then
+                        v4(v18 + 0, 2078559582)
+                        v8 = string.gmatch(v23, 1984945175)
+                        v4 = v8()
+                        v9 = v8()
+                        v8 = R[54](v9, v35)
+                        v11 = v8
+                        if v8 then
+                            _pc = 118
+                        else
+                            _pc = 55
+                        end
+                    elseif _pc == 36 then
+                        v11 = 17
+                        _pc = 253
+                    elseif _pc == 44 then
+                        if v11 <= 8 then
+                            _pc = 56
+                        else
+                            _pc = 27
+                        end
+                    elseif _pc == 55 then
+                        if v11 then
+                            _pc = 831
+                        else
+                            _pc = 36
+                        end
+                    elseif _pc == 56 then
+                        v8, v9, v10 = string.find(v23, -903097091)
+                        v17 = v8
+                        v7 = v9
+                        v4 = v10
+                        v2 = not v8
+                        if v8 then
+                            _pc = 89
+                        else
+                            _pc = 92
+                        end
+                    elseif _pc == 89 then
+                        v11 = 18
+                        _pc = 253
+                    elseif _pc == 92 then
+                        v11 = 23
+                        v5 = v2
+                        _pc = 274
+                    elseif _pc == 102 then
+                        v11 = 27
+                        _pc = 274
+                    elseif _pc == 105 then
+                        v11 = v18
+                        if v18 then
+                            _pc = 831
+                        else
+                            _pc = 102
+                        end
+                    elseif _pc == 109 then
+                        v11 = 9
+                        _pc = 17
+                    elseif _pc == 113 then
+                        v5(v4 + 0, 2078559582)
+                        v4 = R[106]
+                        if v18 then
+                            _pc = 109
+                        else
+                            _pc = 105
+                        end
+                    elseif _pc == 118 then
+                        v11 = 1
+                        _pc = 747
+                    elseif _pc == 124 then
+                        if v11 <= 5 then
+                            _pc = 366
+                        else
+                            _pc = 385
+                        end
+                    elseif _pc == 147 then
+                        v11 = 9
+                        v18 = 0
+                        _pc = 17
+                    elseif _pc == 161 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v11 = 22
+                        _pc = 274
+                    elseif _pc == 173 then
+                        if v11 <= 26 then
+                            _pc = 161
+                        else
+                            _pc = 147
+                        end
+                    elseif _pc == 184 then
+                        if v11 <= 24 then
+                            _pc = 210
+                        else
+                            _pc = 194
+                        end
+                    elseif _pc == 194 then
+                        break
+                    elseif _pc == 210 then
+                        return
+                    elseif _pc == 226 then
+                        if v11 <= 25 then
+                            _pc = 184
+                        else
+                            _pc = 173
+                        end
+                    elseif _pc == 232 then
+                        v5(v4 + 0, 2078559582)
+                        v3 = 3432239544 + v22
+                        v12 = string.sub(v23, v17 + 1, v7 - 1)
+                        v4 = v12
+                        v59[1] = 99
+                        v14 = v17 + 1
+                        v12 = { string.byte(v23, v14, v7 - 1) }
+                        v5 = v3(table.unpack(v12))
+                        v12 = string.byte(v23, v14, v17 + 1)
+                        v18 = v12
+                        v11 = 19
+                        _pc = 253
+                    elseif _pc == 249 then
+                        if v11 <= 4 then
+                            _pc = 256
+                        else
+                            _pc = 124
+                        end
+                    elseif _pc == 253 then
+                        if v11 <= 18 then
+                            _pc = 665
+                        else
+                            _pc = 644
+                        end
+                    elseif _pc == 256 then
+                        if v11 <= 3 then
+                            _pc = 799
+                        else
+                            _pc = 768
+                        end
+                    elseif _pc == 260 then
+                        if v11 <= 14 then
+                            _pc = 620
+                        else
+                            _pc = 272
+                        end
+                    elseif _pc == 266 then
+                        v7 = 0
+                        _pc = 620
+                    elseif _pc == 272 then
+                        if v11 <= 15 then
+                            _pc = 232
+                        else
+                            _pc = 266
+                        end
+                    elseif _pc == 274 then
+                        if v11 <= 23 then
+                            _pc = 617
+                        else
+                            _pc = 226
+                        end
+                    elseif _pc == 287 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v2 = not (not v17)
+                        v11 = 13
+                        if v17 then
+                            _pc = 812
+                        else
+                            _pc = 356
+                        end
+                    elseif _pc == 294 then
+                        if v11 <= 12 then
+                            _pc = 314
+                        else
+                            _pc = 304
+                        end
+                    elseif _pc == 304 then
+                        v6 = R[54](v7, 1)
+                        v11 = v6
+                        if v6 then
+                            _pc = 331
+                        else
+                            _pc = 333
+                        end
+                    elseif _pc == 314 then
+                        v11 = 7
+                        v18 = v4
+                        v4 = 0
+                        _pc = 17
+                    elseif _pc == 322 then
+                        v11 = 26
+                        _pc = 274
+                    elseif _pc == 331 then
+                        v11 = 22
+                        _pc = 274
+                    elseif _pc == 333 then
+                        if v11 then
+                            _pc = 831
+                        else
+                            _pc = 322
+                        end
+                    elseif _pc == 334 then
+                        v27 = v27[2]
+                        v11 = 0
+                        _pc = 747
+                    elseif _pc == 341 then
+                        v11 = 0
+                        _pc = 747
+                    elseif _pc == 347 then
+                        if v11 <= 10 then
+                            _pc = 334
+                        else
+                            _pc = 287
+                        end
+                    elseif _pc == 356 then
+                        v11 = v2
+                        if v2 then
+                            _pc = 831
+                        else
+                            _pc = 341
+                        end
+                    elseif _pc == 366 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v11 = 3
+                        _pc = 256
+                    elseif _pc == 385 then
+                        v3 = R[105]
+                        v12 = string.byte(v23, 2, 2)
+                        v3(v12, -1551059674)
+                        v11 = 24
+                        _pc = 274
+                    elseif _pc == 399 then
+                        if v11 <= 20 then
+                            _pc = 543
+                        else
+                            _pc = 274
+                        end
+                    elseif _pc == 407 then
+                        if v11 <= 1 then
+                            _pc = 451
+                        else
+                            _pc = 417
+                        end
+                    elseif _pc == 417 then
+                        v2, v3 = v7(v23, v4, v5, 1)
+                        v8 = R[54](v32, 1)
+                        v11 = v8
+                        v415 = v105(nil)
+                        if v8 <= 6 then
+                            _pc = 21
+                        else
+                            _pc = 545
+                        end
+                    elseif _pc == 451 then
+                        v417, v418, v419, v420, v421, v422, v423, v424, v425, v426, v427, v428, v429, v430, v431, v432, v433, v434, v435, v436, v437, v438, v439, v440, v441, v442, v443, v444, v445, v446 = v417()
+                        v382 = function() end
+                        return 1796488462
+                    elseif _pc == 525 then
+                        v2 = R[106]
+                        R[106](v17, 2078559582)
+                        v21 = v35
+                        v32 = 0
+                        v7 = string.gsub
+                        v5 = function() end
+                        v11 = 2
+                        v4 = 643240073
+                        v17 = v2
+                        _pc = 747
+                    elseif _pc == 534 then
+                        if v11 <= 6 then
+                            _pc = 21
+                        else
+                            _pc = 545
+                        end
+                    elseif _pc == 543 then
+                        if v11 <= 16 then
+                            _pc = 260
+                        else
+                            _pc = 253
+                        end
+                    elseif _pc == 545 then
+                        if v11 <= 9 then
+                            _pc = 17
+                        else
+                            _pc = 812
+                        end
+                    elseif _pc == 554 then
+                        v11 = 5
+                        _pc = 124
+                    elseif _pc == 556 then
+                        v11 = v5
+                        if v5 then
+                            _pc = 831
+                        else
+                            _pc = 568
+                        end
+                    elseif _pc == 568 then
+                        v11 = 3
+                        _pc = 256
+                    elseif _pc == 574 then
+                        if v5 then
+                            _pc = 554
+                        else
+                            _pc = 556
+                        end
+                    elseif _pc == 577 then
+                        if v11 <= 22 then
+                            _pc = 606
+                        else
+                            _pc = 574
+                        end
+                    elseif _pc == 587 then
+                        _pc = 266
+                    elseif _pc == 594 then
+                        v7 = v21
+                        _pc = 620
+                    elseif _pc == 606 then
+                        v17 = R[106]
+                        if v21 then
+                            _pc = 594
+                        else
+                            _pc = 587
+                        end
+                    elseif _pc == 609 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v11 = 6
+                        _pc = 124
+                    elseif _pc == 617 then
+                        if v11 <= 21 then
+                            _pc = 609
+                        else
+                            _pc = 577
+                        end
+                    elseif _pc == 620 then
+                        v17(v7 + 0, 2078559582)
+                        v12 = string.sub(v23, 2, 2)
+                        v8 = R[54](v12, v24)
+                        v11 = v8
+                        if v8 then
+                            _pc = 1
+                        else
+                            _pc = 13
+                        end
+                    elseif _pc == 644 then
+                        if v11 <= 19 then
+                            _pc = 703
+                        else
+                            _pc = 656
+                        end
+                    elseif _pc == 648 then
+                        v5 = not v7
+                        v11 = 23
+                        _pc = 274
+                    elseif _pc == 656 then
+                        v5 = v4
+                        v4 = 0
+                        _pc = 232
+                    elseif _pc == 665 then
+                        if v11 <= 17 then
+                            _pc = 715
+                        else
+                            _pc = 648
+                        end
+                    elseif _pc == 703 then
+                        R[106](v4 + 0, 2078559582)
+                        R[106](v5 + 0, 2078559582)
+                        R[105](v18, -1551059674)
+                        if 31 < v125 then
+                            _pc = 712
+                        else
+                            _pc = 19
+                        end
+                    elseif _pc == 712 then
+                        v16()
+                        break
+                    elseif _pc == 715 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v11 = 1
+                        _pc = 747
+                    elseif _pc == 747 then
+                        if v11 <= 0 then
+                            _pc = 525
+                        else
+                            _pc = 407
+                        end
+                    elseif _pc == 763 then
+                        v11 = 12
+                        v4 = v8
+                        _pc = 812
+                    elseif _pc == 768 then
+                        v3 = v17 * 10
+                        v12 = string.byte(v23, v7, v7)
+                        v17 = (v3 + v12) - 48
+                        v11 = 25
+                        _pc = 274
+                    elseif _pc == 782 then
+                        v11 = 7
+                        v18 = v8
+                        _pc = 17
+                    elseif _pc == 799 then
+                        R[106](v17, 2078559582)
+                        R[106](v7, 2078559582)
+                        v8 = string.match(v23, -1395276041)
+                        v5 = R[106]
+                        if v4 then
+                            _pc = 782
+                        else
+                            _pc = 763
+                        end
+                    elseif _pc == 812 then
+                        if v11 <= 11 then
+                            _pc = 347
+                        else
+                            _pc = 294
+                        end
+                    elseif _pc == 818 then
+                        v11 = 8
+                        v4 = v9
+                        v5 = v9
+                        v18 = v35
+                        _pc = 17
+                    elseif _pc == 831 then
+                        if v11 <= 13 then
+                            _pc = 534
+                        else
+                            _pc = 399
+                        end
+                    else
+                        break
+                    end
+                end
+            end
+            R[23](293783831, "LocalScript:199: attempt to index nil with thread", "o")
+            R[24] = 293783831
+            R[25] = "Script:26: attempt to call a nil value"
+            R[26] = "c"
+            R[23](293783831, "Script:26: attempt to call a nil value", "c")
+            R[184] = bit32.bxor(3347926219, 373052312)
+            R[185] = function()
+                local v2, v3, v5, v7, v9, v10, v12, v13, v14, v15, v16, v17, v19, v22, v23, v25
+                local v34, v35, v37, v38, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53
+                local v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69
+                local v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85
+                local v86, v87, v88, v89, v111, v114, v539, v644
+                local _pc = 181
+                while _pc do
+                    if _pc == 1 then
+                        v9 = v35
+                        if v35 then
+                            _pc = 164
+                        else
+                            _pc = 500
+                        end
+                    elseif _pc == 2 then
+                        if v9 then
+                            _pc = 164
+                        else
+                            _pc = 500
+                        end
+                    elseif _pc == 4 then
+                        if v9 <= 33 then
+                            _pc = 615
+                        else
+                            _pc = 524
+                        end
+                    elseif _pc == 6 then
+                        if v17 then
+                            _pc = 947
+                        else
+                            _pc = 897
+                        end
+                    elseif _pc == 20 then
+                        v69 = 527717471
+                        v70 = nil
+                        _pc = 70
+                    elseif _pc == 26 then
+                        v2 = R[54](v35, v10)
+                        v9 = v2
+                        if v2 then
+                            _pc = 74
+                        else
+                            _pc = 51
+                        end
+                    elseif _pc == 51 then
+                        if v9 then
+                            _pc = 164
+                        else
+                            _pc = 60
+                        end
+                    elseif _pc == 52 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        if R[184] == 350857908 then
+                            _pc = 64
+                        else
+                            _pc = 20
+                        end
+                    elseif _pc == 60 then
+                        v13 = 137226558
+                        v14 = nil
+                        _pc = 831
+                    elseif _pc == 64 then
+                        v69 = 527717598
+                        v70 = nil
+                        _pc = 70
+                    elseif _pc == 70 then
+                        v88 = nil
+                        v53 = _G[nil]
+                        if v111 < 31 then
+                            _pc = 73
+                        else
+                            _pc = 2
+                        end
+                    elseif _pc == 73 then
+                        v7(743786103, 16941932)
+                        _pc = 74
+                    elseif _pc == 74 then
+                        _pc = 102
+                    elseif _pc == 78 then
+                        v9 = 23
+                        _pc = 262
+                    elseif _pc == 80 then
+                        if v9 <= 13 then
+                            _pc = 200
+                        else
+                            _pc = 781
+                        end
+                    elseif _pc == 88 then
+                        v9 = 35
+                        _pc = 524
+                    elseif _pc == 92 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 389
+                    elseif _pc == 99 then
+                        if v35 then
+                            _pc = 105
+                        else
+                            _pc = 103
+                        end
+                    elseif _pc == 102 then
+                        if v35 then
+                            _pc = 105
+                        else
+                            _pc = 103
+                        end
+                    elseif _pc == 103 then
+                        v9 = v35
+                        if v35 then
+                            _pc = 164
+                        else
+                            _pc = 109
+                        end
+                    elseif _pc == 105 then
+                        if v9 then
+                            _pc = 164
+                        else
+                            _pc = 109
+                        end
+                    elseif _pc == 109 then
+                        _pc = 342
+                    elseif _pc == 124 then
+                        _pc = 822
+                    elseif _pc == 129 then
+                        v9 = 9
+                        _pc = 258
+                    elseif _pc == 164 then
+                        if v9 <= 17 then
+                            _pc = 573
+                        else
+                            _pc = 641
+                        end
+                    elseif _pc == 169 then
+                        if v9 <= 3 then
+                            _pc = 324
+                        else
+                            _pc = 191
+                        end
+                    elseif _pc == 172 then
+                        v9 = 22
+                        _pc = 797
+                    elseif _pc == 181 then
+                        v17 = v37
+                        v12 = v7
+                        v13 = v22
+                        _pc = 510
+                    elseif _pc == 187 then
+                        if v9 <= 27 then
+                            _pc = 348
+                        else
+                            _pc = 624
+                        end
+                    elseif _pc == 189 then
+                        v9 = 10
+                        _pc = 258
+                    elseif _pc == 191 then
+                        if v9 <= 5 then
+                            _pc = 193
+                        else
+                            _pc = 333
+                        end
+                    elseif _pc == 193 then
+                        v13 = 418123835
+                        v14 = nil
+                        if v9 <= 4 then
+                            _pc = 26
+                        else
+                            _pc = 52
+                        end
+                    elseif _pc == 196 then
+                        if v9 <= 23 then
+                            _pc = 797
+                        else
+                            _pc = 329
+                        end
+                    elseif _pc == 200 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v9 = 4
+                        _pc = 193
+                    elseif _pc == 217 then
+                        if v9 <= 16 then
+                            _pc = 249
+                        else
+                            _pc = 229
+                        end
+                    elseif _pc == 229 then
+                        v17 = not v16
+                        _pc = 6
+                    elseif _pc == 235 then
+                        _pc = 651
+                    elseif _pc == 237 then
+                        v9 = 14
+                        _pc = 80
+                    elseif _pc == 248 then
+                        if v9 then
+                            _pc = 164
+                        else
+                            _pc = 237
+                        end
+                    elseif _pc == 249 then
+                        v2 = R[54](v35, 1)
+                        v9 = v2
+                        if v2 then
+                            _pc = 235
+                        else
+                            _pc = 248
+                        end
+                    elseif _pc == 258 then
+                        if v9 <= 9 then
+                            _pc = 855
+                        else
+                            _pc = 99
+                        end
+                    elseif _pc == 262 then
+                        v10 = v7
+                        if v9 <= 17 then
+                            _pc = 829
+                        else
+                            _pc = 641
+                        end
+                    elseif _pc == 269 then
+                        _pc = 615
+                    elseif _pc == 276 then
+                        if v9 <= 28 then
+                            _pc = 187
+                        else
+                            _pc = 385
+                        end
+                    elseif _pc == 280 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v9 = 23
+                        _pc = 797
+                    elseif _pc == 287 then
+                        if v9 then
+                            _pc = 164
+                        else
+                            _pc = 129
+                        end
+                    elseif _pc == 305 then
+                        v9 = 5
+                        _pc = 193
+                    elseif _pc == 307 then
+                        if v9 <= 0 then
+                            _pc = 492
+                        else
+                            _pc = 804
+                        end
+                    elseif _pc == 313 then
+                        v9 = 17
+                        _pc = 986
+                    elseif _pc == 324 then
+                        if v9 <= 1 then
+                            _pc = 307
+                        else
+                            _pc = 582
+                        end
+                    elseif _pc == 329 then
+                        if v9 <= 24 then
+                            _pc = 342
+                        else
+                            _pc = 759
+                        end
+                    elseif _pc == 333 then
+                        if v9 <= 6 then
+                            _pc = 742
+                        else
+                            _pc = 739
+                        end
+                    elseif _pc == 342 then
+                        v35 = not v16
+                        v9 = 3
+                        _pc = 324
+                    elseif _pc == 348 then
+                        v2 = R[54](v16, v23)
+                        v9 = v2
+                        if v2 then
+                            _pc = 915
+                        else
+                            _pc = 907
+                        end
+                    elseif _pc == 369 then
+                        if v9 <= 32 then
+                            _pc = 970
+                        else
+                            _pc = 4
+                        end
+                    elseif _pc == 371 then
+                        _pc = 793
+                    elseif _pc == 377 then
+                        v9 = v35
+                        if v35 then
+                            _pc = 164
+                        else
+                            _pc = 172
+                        end
+                    elseif _pc == 385 then
+                        if v9 <= 29 then
+                            _pc = 601
+                        else
+                            _pc = 592
+                        end
+                    elseif _pc == 389 then
+                        v2 = R[54](v12, v13)
+                        v9 = v2
+                        if v2 then
+                            _pc = 371
+                        else
+                            _pc = 287
+                        end
+                    elseif _pc == 408 then
+                        v35 = not v23
+                        _pc = 666
+                    elseif _pc == 414 then
+                        v9 = 34
+                        _pc = 524
+                    elseif _pc == 427 then
+                        if v9 then
+                            _pc = 164
+                        else
+                            _pc = 428
+                        end
+                    elseif _pc == 428 then
+                        _pc = 624
+                    elseif _pc == 431 then
+                        v2 = R[54](v14, v15)
+                        v9 = v2
+                        if v2 then
+                            _pc = 414
+                        else
+                            _pc = 427
+                        end
+                    elseif _pc == 445 then
+                        v9 = 16
+                        _pc = 986
+                    elseif _pc == 447 then
+                        v9 = 15
+                        _pc = 986
+                    elseif _pc == 450 then
+                        if v9 <= 8 then
+                            _pc = 169
+                        else
+                            _pc = 763
+                        end
+                    elseif _pc == 453 then
+                        if v9 <= 8 then
+                            _pc = 169
+                        else
+                            _pc = 763
+                        end
+                    elseif _pc == 456 then
+                        if v9 then
+                            _pc = 482
+                        else
+                            _pc = 447
+                        end
+                    elseif _pc == 457 then
+                        v7 = string.gsub
+                        v2, v3 = string.gsub(v35, 1845255153, v5, 1)
+                        v35 = v3
+                        v2 = R[54](v25, 1)
+                        v9 = v2
+                        if v2 then
+                            _pc = 445
+                        else
+                            _pc = 456
+                        end
+                    elseif _pc == 482 then
+                        if v9 <= 17 then
+                            _pc = 453
+                        else
+                            _pc = 641
+                        end
+                    elseif _pc == 492 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v2 = bit32.bxor(R[184], 334618920)
+                        v2 = v2 == 119032732
+                        v9 = 35
+                        if v2 then
+                            _pc = 524
+                        else
+                            _pc = 923
+                        end
+                    elseif _pc == 500 then
+                        _pc = 822
+                    elseif _pc == 507 then
+                        if v9 then
+                            _pc = 262
+                        else
+                            _pc = 816
+                        end
+                    elseif _pc == 510 then
+                        v2 = string.match(v35, 65803526)
+                        v10 = v2
+                        v2 = string.gmatch(v35, -28366815)
+                        v14 = v2()
+                        v2, v3 = string.find(v35, 1742739898)
+                        v15 = v2
+                        v16 = v3
+                        if v2 then
+                            _pc = 313
+                        else
+                            _pc = 604
+                        end
+                    elseif _pc == 523 then
+                        if v9 then
+                            _pc = 164
+                        else
+                            _pc = 577
+                        end
+                    elseif _pc == 524 then
+                        if v9 <= 34 then
+                            _pc = 527
+                        else
+                            _pc = 543
+                        end
+                    elseif _pc == 527 then
+                        v2 = R[54](v15, v16)
+                        v9 = v2
+                        if v2 then
+                            _pc = 536
+                        else
+                            _pc = 535
+                        end
+                    elseif _pc == 533 then
+                        _pc = 389
+                    elseif _pc == 535 then
+                        if v9 then
+                            _pc = 164
+                        else
+                            _pc = 539
+                        end
+                    elseif _pc == 536 then
+                        _pc = 348
+                    elseif _pc == 538 then
+                        if v9 then
+                            _pc = 164
+                        else
+                            _pc = 564
+                        end
+                    elseif _pc == 539 then
+                        v77 = v644()
+                        v9 = v539
+                        _pc = 169
+                    elseif _pc == 543 then
+                        v2 = R[54](v17, v12)
+                        v9 = v2
+                        if v2 then
+                            _pc = 533
+                        else
+                            _pc = 538
+                        end
+                    elseif _pc == 564 then
+                        _pc = 92
+                    elseif _pc == 573 then
+                        if v9 <= 8 then
+                            _pc = 169
+                        else
+                            _pc = 763
+                        end
+                    elseif _pc == 575 then
+                        _pc = 666
+                    elseif _pc == 577 then
+                        v9 = 0
+                        _pc = 324
+                    elseif _pc == 580 then
+                        if v9 <= 30 then
+                            _pc = 276
+                        else
+                            _pc = 369
+                        end
+                    elseif _pc == 582 then
+                        if v9 <= 2 then
+                            _pc = 280
+                        else
+                            _pc = 748
+                        end
+                    elseif _pc == 592 then
+                        v2 = R[54](v10, v17)
+                        v9 = v2
+                        if v2 then
+                            _pc = 88
+                        else
+                            _pc = 523
+                        end
+                    elseif _pc == 601 then
+                        if v35 then
+                            _pc = 189
+                        else
+                            _pc = 684
+                        end
+                    elseif _pc == 604 then
+                        v42 = { v42(v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85, v86, v87, v88, v89) }
+                        break
+                    elseif _pc == 615 then
+                        v34 = string.sub(v35, v15 + 1, v16 - 1)
+                        v3 = string.char
+                        v19 = { string.byte(v35, v15 + 1, v16 - 1) }
+                        v16 = v3(table.unpack(v19))
+                        v23 = v38
+                        v25 = 0
+                        v9 = 1
+                        v15 = v34
+                        _pc = 324
+                    elseif _pc == 624 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v9 = 34
+                        _pc = 524
+                    elseif _pc == 641 then
+                        if v9 <= 26 then
+                            _pc = 749
+                        else
+                            _pc = 580
+                        end
+                    elseif _pc == 651 then
+                        v2 = not v10
+                        if v10 then
+                            _pc = 981
+                        else
+                            _pc = 889
+                        end
+                    elseif _pc == 655 then
+                        v9 = 6
+                        _pc = 333
+                    elseif _pc == 666 then
+                        if v35 then
+                            _pc = 305
+                        else
+                            _pc = 1
+                        end
+                    elseif _pc == 684 then
+                        v9 = v35
+                        if v35 then
+                            _pc = 164
+                        else
+                            _pc = 655
+                        end
+                    elseif _pc == 690 then
+                        _pc = 169
+                    elseif _pc == 699 then
+                        v2()
+                        _pc = 615
+                    elseif _pc == 706 then
+                        v35 = not v14
+                        _pc = 601
+                    elseif _pc == 718 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        v2 = R[108]
+                        if R[184] == 350857908 then
+                            _pc = 699
+                        else
+                            _pc = 690
+                        end
+                    elseif _pc == 739 then
+                        if v9 <= 7 then
+                            _pc = 718
+                        else
+                            _pc = 706
+                        end
+                    elseif _pc == 742 then
+                        v35 = not v15
+                        v9 = 10
+                        _pc = 258
+                    elseif _pc == 748 then
+                        if v35 then
+                            _pc = 575
+                        else
+                            _pc = 377
+                        end
+                    elseif _pc == 749 then
+                        if v9 <= 21 then
+                            _pc = 867
+                        else
+                            _pc = 196
+                        end
+                    elseif _pc == 753 then
+                        if v9 <= 11 then
+                            _pc = 651
+                        else
+                            _pc = 871
+                        end
+                    elseif _pc == 759 then
+                        if v9 <= 25 then
+                            _pc = 510
+                        else
+                            _pc = 666
+                        end
+                    elseif _pc == 763 then
+                        if v9 <= 12 then
+                            _pc = 791
+                        else
+                            _pc = 945
+                        end
+                    elseif _pc == 781 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 651
+                    elseif _pc == 791 then
+                        if v9 <= 10 then
+                            _pc = 258
+                        else
+                            _pc = 753
+                        end
+                    elseif _pc == 793 then
+                        return v35
+                    elseif _pc == 797 then
+                        if v9 <= 22 then
+                            _pc = 408
+                        else
+                            _pc = 431
+                        end
+                    elseif _pc == 802 then
+                        if v9 <= 20 then
+                            _pc = 92
+                        else
+                            _pc = 793
+                        end
+                    elseif _pc == 804 then
+                        v5 = function() end
+                        if R[184] ~= 350857908 then
+                            _pc = 450
+                        else
+                            _pc = 457
+                        end
+                    elseif _pc == 816 then
+                        v10 = v7
+                        v58 = 287 * v114
+                        _pc = 601
+                    elseif _pc == 822 then
+                        v35 = v10 + 0
+                        v7 = v14 + 0
+                        v17 = v15 + 0
+                        v12 = v16 + 0
+                        v13 = v23 + 0
+                        v2 = R[54](v10, v14)
+                        v9 = v2
+                        if v2 then
+                            _pc = 78
+                        else
+                            _pc = 507
+                        end
+                    elseif _pc == 829 then
+                        if v9 <= 8 then
+                            _pc = 169
+                        else
+                            _pc = 763
+                        end
+                    elseif _pc == 831 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 592
+                    elseif _pc == 855 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 793
+                    elseif _pc == 867 then
+                        if v9 <= 19 then
+                            _pc = 940
+                        else
+                            _pc = 802
+                        end
+                    elseif _pc == 871 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 348
+                    elseif _pc == 889 then
+                        v35 = v2
+                        _pc = 601
+                    elseif _pc == 897 then
+                        v9 = v17
+                        if v17 then
+                            _pc = 164
+                        else
+                            _pc = 269
+                        end
+                    elseif _pc == 907 then
+                        if v9 then
+                            _pc = 164
+                        else
+                            _pc = 908
+                        end
+                    elseif _pc == 908 then
+                        v9 = 13
+                        _pc = 80
+                    elseif _pc == 915 then
+                        v9 = 4
+                        _pc = 193
+                    elseif _pc == 923 then
+                        v9 = v2
+                        if v2 then
+                            _pc = 164
+                        else
+                            _pc = 124
+                        end
+                    elseif _pc == 940 then
+                        if v9 <= 18 then
+                            _pc = 6
+                        else
+                            _pc = 389
+                        end
+                    elseif _pc == 945 then
+                        if v9 <= 14 then
+                            _pc = 80
+                        else
+                            _pc = 986
+                        end
+                    elseif _pc == 947 then
+                        v9 = 7
+                        _pc = 333
+                    elseif _pc == 956 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v9 = 16
+                        _pc = 986
+                    elseif _pc == 970 then
+                        if v9 <= 31 then
+                            _pc = 831
+                        else
+                            _pc = 822
+                        end
+                    elseif _pc == 981 then
+                        v9 = 8
+                        _pc = 333
+                    elseif _pc == 986 then
+                        if v9 <= 15 then
+                            _pc = 956
+                        else
+                            _pc = 217
+                        end
+                    else
+                        break
+                    end
+                end
+            end
+            R[71] = R[185](R[4])
+            R[4] = R[185](R[69])
+            R[69] = R[185](R[65])
+            R[7] = R[71]
+            R[8] = R[4]
+            R[6] = R[54](R[71], R[4])
+            if R[6] then
+                _pc = 7127
+            else
+                _pc = 5904
+            end
+        elseif _pc == 8493 then
+            R[88] = R[6]
+            if R[6] then
+                _pc = 4843
+            else
+                _pc = 6611
+            end
+        elseif _pc == 8495 then
+            R[88] = 153
+            _pc = 353
+        elseif _pc == 8512 then
+            break
+        elseif _pc == 8520 then
+            if R[88] <= 106 then
+                _pc = 6810
+            else
+                _pc = 6831
+            end
+        elseif _pc == 8523 then
+            R[108] = nil
+            if R[88] <= 53 then
+                _pc = 8716
+            else
+                _pc = 8557
+            end
+        elseif _pc == 8530 then
+            R[88] = 231
+            R[55] = 1515870810
+            _pc = 353
+        elseif _pc == 8534 then
+            R[108] = nil
+            if R[88] <= 131 then
+                _pc = 4877
+            else
+                _pc = 5921
+            end
+        elseif _pc == 8537 then
+            if R[88] <= 75 then
+                _pc = 6432
+            else
+                _pc = 9060
+            end
+        elseif _pc == 8541 then
+            if R[88] <= 100 then
+                _pc = 8576
+            else
+                _pc = 7070
+            end
+        elseif _pc == 8543 then
+            R[7] = nil
+            R[6] = type(R[71])
+            R[4] = R[6] ~= "string"
+            R[94] = #R[21]
+            R[88] = 223
+            R[75] = {}
+            _pc = 8559
+        elseif _pc == 8550 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 160
+            _pc = 353
+        elseif _pc == 8557 then
+            if R[88] <= 62 then
+                _pc = 8856
+            else
+                _pc = 4908
+            end
+        elseif _pc == 8559 then
+            R[108] = nil
+            if R[88] <= 125 then
+                _pc = 9037
+            else
+                _pc = 9063
+            end
+        elseif _pc == 8564 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 203
+            _pc = 353
+        elseif _pc == 8570 then
+            R[88] = R[4]
+            if R[4] then
+                _pc = 4843
+            else
+                _pc = 7175
+            end
+        elseif _pc == 8576 then
+            if R[88] <= 99 then
+                _pc = 8907
+            else
+                _pc = 8928
+            end
+        elseif _pc == 8579 then
+            R[88] = 84
+            _pc = 5033
+        elseif _pc == 8588 then
+            R[88] = 285
+            _pc = 353
+        elseif _pc == 8593 then
+            if R[88] <= 42 then
+                _pc = 9702
+            else
+                _pc = 7122
+            end
+        elseif _pc == 8595 then
+            if R[88] <= 74 then
+                _pc = 9016
+            else
+                _pc = 8564
+            end
+        elseif _pc == 8607 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 189
+            _pc = 353
+        elseif _pc == 8630 then
+            if R[88] <= 118 then
+                _pc = 8691
+            else
+                _pc = 8687
+            end
+        elseif _pc == 8654 then
+            R[52](getfenv, 397389165, "getfenv")
+            R[52](setfenv, 397389165, "setfenv")
+            R[52](typeof, 397389165, "typeof")
+            R[52](string.gmatch, 397389165, "gmatch")
+            R[52](string.format, 397389165, "format")
+            R[52](string.match, 397389165, "match")
+            R[52](string.find, 397389165, 377979065)
+            R[7] = string.char
+            R[8] = 397389165
+            R[9] = 1978013648
+            R[52](string.char, 397389165, 1978013648)
+            R[88] = 214
+            _pc = 353
+        elseif _pc == 8661 then
+            R[88] = 231
+            R[55] = 0
+            _pc = 353
+        elseif _pc == 8668 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 188
+            _pc = 353
+        elseif _pc == 8687 then
+            if R[88] <= 119 then
+                _pc = 8661
+            else
+                _pc = 8654
+            end
+        elseif _pc == 8691 then
+            if R[88] <= 117 then
+                _pc = 8668
+            else
+                _pc = 8607
+            end
+        elseif _pc == 8716 then
+            if R[88] <= 44 then
+                _pc = 9707
+            else
+                _pc = 5225
+            end
+        elseif _pc == 8755 then
+            R[108] = nil
+            R[91] = bit32.bxor(R[1], R[76])
+            R[80] = function()
+                local v3, v5
+                local _pc = 19
+                while _pc do
+                    if _pc == 6 then
+                        if v3 <= 0 then
+                            _pc = 85
+                        else
+                            _pc = 30
+                        end
+                    elseif _pc == 9 then
+                        v5 = R[106]
+                        v3 = R[91] == 189365799
+                        if v3 then
+                            _pc = 42
+                        else
+                            _pc = 58
+                        end
+                    elseif _pc == 19 then
+                        _pc = 9
+                    elseif _pc == 30 then
+                        return
+                    elseif _pc == 42 then
+                        v3 = 3
+                        _pc = 55
+                    elseif _pc == 48 then
+                        if v3 <= 2 then
+                            _pc = 9
+                        else
+                            _pc = 59
+                        end
+                    elseif _pc == 55 then
+                        if v3 <= 1 then
+                            _pc = 70
+                        else
+                            _pc = 48
+                        end
+                    elseif _pc == 58 then
+                        if v3 then
+                            _pc = 55
+                        else
+                            _pc = 74
+                        end
+                    elseif _pc == 59 then
+                        R[91] = bit32.bxor(R[91], 117455322)
+                        v3 = nil
+                        if nil <= 1 then
+                            _pc = 6
+                        else
+                            _pc = 48
+                        end
+                    elseif _pc == 70 then
+                        if v3 <= 0 then
+                            _pc = 85
+                        else
+                            _pc = 30
+                        end
+                    elseif _pc == 74 then
+                        _pc = 85
+                    elseif _pc == 85 then
+                        v5(1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 30
+                    else
+                        break
+                    end
+                end
+            end
+            R[109] = {}
+            R[109][false] = true
+            R[109][true] = false
+            R[164] = {}
+            R[54] = function()
+                local v2, v3, v5, v7, v11, v12, v13
+                local _pc = 12
+                while _pc do
+                    if _pc == 12 then
+                        _pc = 27
+                    elseif _pc == 19 then
+                        return v2
+                    elseif _pc == 20 then
+                        return 643240073
+                    elseif _pc == 24 then
+                        if v5 <= 3 then
+                            _pc = 90
+                        else
+                            _pc = 87
+                        end
+                    elseif _pc == 27 then
+                        v5 = R[109][not v2]
+                        if v5 then
+                            _pc = 32
+                        else
+                            _pc = 47
+                        end
+                    elseif _pc == 30 then
+                        if v5 then
+                            _pc = 24
+                        else
+                            _pc = 103
+                        end
+                    elseif _pc == 32 then
+                        _pc = 113
+                    elseif _pc == 35 then
+                        if v5 <= 2 then
+                            _pc = 51
+                        else
+                            _pc = 61
+                        end
+                    elseif _pc == 45 then
+                        if v5 <= 0 then
+                            _pc = 123
+                        else
+                            _pc = 113
+                        end
+                    elseif _pc == 47 then
+                        if v5 then
+                            _pc = 24
+                        else
+                            _pc = 136
+                        end
+                    elseif _pc == 48 then
+                        if v5 then
+                            _pc = 24
+                        else
+                            _pc = 54
+                        end
+                    elseif _pc == 51 then
+                        v5 = v2 == v13
+                        if v5 then
+                            _pc = 67
+                        else
+                            _pc = 78
+                        end
+                    elseif _pc == 54 then
+                        v5 = 8
+                        _pc = 146
+                    elseif _pc == 61 then
+                        v5 = v3 == v11
+                        if v5 then
+                            _pc = 79
+                        else
+                            _pc = 48
+                        end
+                    elseif _pc == 67 then
+                        _pc = 73
+                    elseif _pc == 73 then
+                        _pc = 113
+                    elseif _pc == 78 then
+                        if v5 then
+                            _pc = 24
+                        else
+                            _pc = 73
+                        end
+                    elseif _pc == 79 then
+                        _pc = 81
+                    elseif _pc == 81 then
+                        return -2013199741
+                    elseif _pc == 84 then
+                        if v5 <= 6 then
+                            _pc = 27
+                        else
+                            _pc = 146
+                        end
+                    elseif _pc == 87 then
+                        if v5 <= 5 then
+                            _pc = 101
+                        else
+                            _pc = 84
+                        end
+                    elseif _pc == 90 then
+                        if v5 <= 1 then
+                            _pc = 45
+                        else
+                            _pc = 35
+                        end
+                    elseif _pc == 101 then
+                        if v5 <= 4 then
+                            _pc = 81
+                        else
+                            _pc = 120
+                        end
+                    elseif _pc == 103 then
+                        _pc = 61
+                    elseif _pc == 113 then
+                        R[164][v2] = -2013199741
+                        v7 = R[164][v3]
+                        R[164][v2] = v12
+                        v5 = 7
+                        v2 = v7
+                        _pc = 146
+                    elseif _pc == 120 then
+                        return 643240073
+                    elseif _pc == 123 then
+                        v5 = R[109][not v3]
+                        if v5 then
+                            _pc = 128
+                        else
+                            _pc = 30
+                        end
+                    elseif _pc == 128 then
+                        _pc = 120
+                    elseif _pc == 136 then
+                        _pc = 51
+                    elseif _pc == 146 then
+                        if v5 <= 7 then
+                            _pc = 19
+                        else
+                            _pc = 20
+                        end
+                    else
+                        break
+                    end
+                end
+            end
+            R[6] = function()
+                local v1, v2, v3, v4, v10, v15, v16, v24, v33, v34, v35, v37, v38, v194
+                local _pc = 143
+                while _pc do
+                    if _pc == 1 then
+                        if v1 <= 2 then
+                            _pc = 138
+                        else
+                            _pc = 157
+                        end
+                    elseif _pc == 21 then
+                        if v1 then
+                            _pc = 184
+                        else
+                            _pc = 111
+                        end
+                    elseif _pc == 22 then
+                        _pc = 111
+                    elseif _pc == 26 then
+                        if v1 <= 8 then
+                            _pc = 88
+                        else
+                            _pc = 61
+                        end
+                    elseif _pc == 30 then
+                        v35 = R[54](v3, v4)
+                        v1 = v35
+                        if v35 then
+                            _pc = 55
+                        else
+                            _pc = 57
+                        end
+                    elseif _pc == 48 then
+                        v1 = R[109][not v34]
+                        if v1 then
+                            _pc = 22
+                        else
+                            _pc = 21
+                        end
+                    elseif _pc == 55 then
+                        v1 = 3
+                        _pc = 184
+                    elseif _pc == 57 then
+                        if v1 then
+                            _pc = 184
+                        else
+                            _pc = 83
+                        end
+                    elseif _pc == 61 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        _pc = 210
+                    elseif _pc == 79 then
+                        if v1 <= 5 then
+                            _pc = 48
+                        else
+                            _pc = 87
+                        end
+                    elseif _pc == 83 then
+                        v1 = 4
+                        v38 = nil
+                        _pc = 157
+                    elseif _pc == 87 then
+                        return
+                    elseif _pc == 88 then
+                        v4 = getmetatable(v34)
+                        v1 = v33 == 463352102
+                        if v1 then
+                            _pc = 102
+                        else
+                            _pc = 107
+                        end
+                    elseif _pc == 98 then
+                        v1 = 7
+                        v3 = v38
+                        _pc = 150
+                    elseif _pc == 102 then
+                        v1 = 2
+                        _pc = 107
+                    elseif _pc == 107 then
+                        v3 = v38
+                        if v1 then
+                            _pc = 184
+                        else
+                            _pc = 98
+                        end
+                    elseif _pc == 111 then
+                        v1 = 9
+                        _pc = 150
+                    elseif _pc == 114 then
+                        if v1 <= 7 then
+                            _pc = 30
+                        else
+                            _pc = 26
+                        end
+                    elseif _pc == 124 then
+                        v1 = v2
+                        if v2 then
+                            _pc = 184
+                        else
+                            _pc = 128
+                        end
+                    elseif _pc == 128 then
+                        _pc = 210
+                    elseif _pc == 138 then
+                        v33 = bit32.bxor(v33, -36806664)
+                        v1 = 7
+                        _pc = 150
+                    elseif _pc == 143 then
+                        v1 = 5
+                        v3 = v24
+                        v4 = v15
+                        _pc = 150
+                    elseif _pc == 150 then
+                        if v1 <= 6 then
+                            _pc = 79
+                        else
+                            _pc = 114
+                        end
+                    elseif _pc == 154 then
+                        if v1 <= 1 then
+                            _pc = 179
+                        else
+                            _pc = 1
+                        end
+                    elseif _pc == 157 then
+                        if v1 <= 3 then
+                            _pc = 171
+                        else
+                            _pc = 189
+                        end
+                    elseif _pc == 160 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v1 = 8
+                        v3 = 10
+                        v4 = nil
+                        _pc = 150
+                    elseif _pc == 171 then
+                        pcall(setmetatable, v34, v38)
+                        v1 = 6
+                        _pc = 150
+                    elseif _pc == 179 then
+                        if v1 <= 0 then
+                            _pc = 210
+                        else
+                            _pc = 160
+                        end
+                    elseif _pc == 184 then
+                        if v1 <= 4 then
+                            _pc = 154
+                        else
+                            _pc = 150
+                        end
+                    elseif _pc == 189 then
+                        R[106](1867039170, 1430681520)
+                        R[104] = -199364865
+                        R[108]()
+                        v2 = type(v10)
+                        v2 = v2 ~= 405865119
+                        v1 = 3
+                        if v2 then
+                            _pc = 184
+                        else
+                            _pc = 124
+                        end
+                    elseif _pc == 210 then
+                        v37 = type(v34)
+                        v10 = R[54]
+                        v35 = R[54](-669920749, v37)
+                        v1 = v35
+                        if v35 then
+                            _pc = 235
+                        else
+                            _pc = 221
+                        end
+                    elseif _pc == 221 then
+                        if v1 then
+                            _pc = 184
+                        else
+                            _pc = 228
+                        end
+                    elseif _pc == 228 then
+                        v194[41] = -310456408
+                        break
+                    elseif _pc == 235 then
+                        v1 = 8
+                        _pc = 184
+                    else
+                        break
+                    end
+                end
+            end
+            R[62] = function()
+                local v1, v6, v14, v16, v18, v21, v22, v31, v49
+                local _pc = 26
+                while _pc do
+                    if _pc == 1 then
+                        _pc = 101
+                    elseif _pc == 8 then
+                        return v18, v22
+                    elseif _pc == 10 then
+                        if v14 <= 2 then
+                            _pc = 8
+                        else
+                            _pc = 1
+                        end
+                    elseif _pc == 26 then
+                        v14 = 6
+                        _pc = 197
+                    elseif _pc == 37 then
+                        _pc = 101
+                    elseif _pc == 99 then
+                        if v14 <= 0 then
+                            _pc = 37
+                        else
+                            _pc = 101
+                        end
+                    elseif _pc == 101 then
+                        break
+                    elseif _pc == 120 then
+                        if v14 <= 4 then
+                            _pc = 126
+                        else
+                            _pc = 130
+                        end
+                    elseif _pc == 126 then
+                        _pc = 130
+                    elseif _pc == 130 then
+                        v22 = bit32.bxor(v22, -1964272451)
+                        v18 = bit32.bxor(v21, 303846508)
+                        _pc = 8
+                    elseif _pc == 147 then
+                        v49 = (nil)[-1255778544]
+                        v31()
+                        _pc = 147
+                    elseif _pc == 157 then
+                        v1 = { string.byte(v22, 1, -285239087) }
+                        _pc = 147
+                    elseif _pc == 164 then
+                        _pc = 1
+                    elseif _pc == 166 then
+                        if v14 then
+                            _pc = 182
+                        else
+                            _pc = 184
+                        end
+                    elseif _pc == 176 then
+                        v22 = bit32.bxor(v22, v6[v16])
+                        v14 = v22 < 134217728
+                        if v14 then
+                            _pc = 164
+                        else
+                            _pc = 166
+                        end
+                    elseif _pc == 182 then
+                        if v14 <= 3 then
+                            _pc = 195
+                        else
+                            _pc = 200
+                        end
+                    elseif _pc == 184 then
+                        _pc = 37
+                    elseif _pc == 195 then
+                        if v14 <= 1 then
+                            _pc = 99
+                        else
+                            _pc = 10
+                        end
+                    elseif _pc == 197 then
+                        if v14 <= 6 then
+                            _pc = 157
+                        else
+                            _pc = 176
+                        end
+                    elseif _pc == 200 then
+                        if v14 <= 5 then
+                            _pc = 120
+                        else
+                            _pc = 197
+                        end
+                    else
+                        break
+                    end
+                end
+            end
+            R[7] = function()
+                local v5, v6, v7, v8, v21, v24
+                v6 = v24
+                v7 = v24
+                v5 = v21
+            end
+            R[6](148924084, R[85])
+            R[6](148924084, R[93])
+            R[6](148924084, R[69])
+            R[6](148924084, R[94])
+            R[6](148924084, R[95])
+            R[60] = R[85].new
+            R[72] = R[93][-1596360037]
+            R[73] = R[69][-1596360037]
+            R[74] = M[z+1]
+            R[88] = 22
+            R[85] = R[6]
+            R[69] = R[7]
+            _pc = 7111
+        elseif _pc == 8768 then
+            if R[88] <= 97 then
+                _pc = 8755
+            else
+                _pc = 8782
+            end
+        elseif _pc == 8778 then
+            R[88] = 227
+            R[4] = R[7]
+            _pc = 353
+        elseif _pc == 8782 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 222
+            _pc = 353
+        elseif _pc == 8788 then
+            R[104] = R[58]
+            R[10] = "HttpService"
+            R[8] = R[71]:GetService("HttpService")
+            R[58] = R[8]
+            R[9] = "HttpService"
+            R[55](438361808, R[8], "HttpService")
+            R[8] = R[58].Parent
+            R[6] = R[54](R[71], R[8])
+            R[7] = R[104]
+            if R[6] then
+                _pc = 8823
+            else
+                _pc = 8778
+            end
+        elseif _pc == 8816 then
+            R[108] = nil
+            if R[88] <= 96 then
+                _pc = 8788
+            else
+                _pc = 8768
+            end
+        elseif _pc == 8823 then
+            R[88] = 112
+            R[4] = 157
+            R[69] = R[7]
+            _pc = 8559
+        elseif _pc == 8840 then
+            R[52](R[67], 397389165, R[68])
+            R[52](buffer.writef64, 397389165, "writef64")
+            R[52](buffer.readbits, 397389165, "readbits")
+            R[52](buffer.writebits, 397389165, "writebits")
+            R[52](coroutine.isyieldable, 397389165, 688548628)
+            R[52](coroutine.running, 397389165, 829567964)
+            R[9954](R[42], -770458459)
+            R[11] = nil
+            break
+        elseif _pc == 8850 then
+            R[106](R[58], 4)
+            R[88] = 78
+            _pc = 9060
+        elseif _pc == 8856 then
+            if R[88] <= 57 then
+                _pc = 5852
+            else
+                _pc = 6698
+            end
+        elseif _pc == 8866 then
+            R[105](R[58], 18191881)
+            R[88] = 26
+            R[37] = upval_22
+            R[73](4294967295, "vector")
+            upval_14 = 3147127037
+            R[80] = upval_58
+            R[118] = bit32.bnot(R[45])
+            R[93][26] = "Unit"
+            R[114] = R[30] / 73
+            R[65] = nil
+            R[127] = 12
+            R[87][1885948587] = nil
+            _pc = 7111
+        elseif _pc == 8874 then
+            R[88] = 211
+            _pc = 353
+        elseif _pc == 8883 then
+            R[88] = R[6]
+            if R[6] then
+                _pc = 4843
+            else
+                _pc = 5158
+            end
+        elseif _pc == 8893 then
+            R[88] = 266
+            R[55] = 0
+            _pc = 353
+        elseif _pc == 8899 then
+            R[7] = type(R[4])
+            R[6] = R[54](R[7], "number")
+            R[7] = R[1] == 412242971
+            if R[7] then
+                _pc = 4917
+            else
+                _pc = 4926
+            end
+        elseif _pc == 8907 then
+            R[52](R[4], R[76], R[67])
+            R[52](R[77], 397389165, "wait")
+            R[52](unpack, 397389165, "unpack")
+            R[6] = R[52](R[78], 397389165, "info")
+            R[76] = R[6]
+            R[52](R[79], 397389165, "traceback")
+            R[52](R[87], 397389165)
+            R[111] = pcall
+            R[112] = xpcall
+            R[113] = 192397693
+            R[114] = 150211586
+            R[7] = -2064810289
+            R[8] = 767430632
+            R[9] = -778906756
+            R[73](-2064810289, 767430632, -778906756)
+            R[60](1509563140)
+            R[79] = R[60](266920290)
+            R[115] = R[60](-1465834973)
+            R[88] = 185
+            R[67] = "Path2D"
+            _pc = 353
+        elseif _pc == 8928 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 221
+            _pc = 353
+        elseif _pc == 8971 then
+            if R[88] <= 54 then
+                _pc = 6204
+            else
+                _pc = 6210
+            end
+        elseif _pc == 8973 then
+            if R[88] <= 105 then
+                _pc = 6850
+            else
+                _pc = 8520
+            end
+        elseif _pc == 8979 then
+            R[4952] = math.floor(R[121] / 88)
+            R[122][1] = R[8998]
+            if 9884 <= R[26] then
+                _pc = 8982
+            else
+                _pc = 21
+            end
+        elseif _pc == 8982 then
+            R[88] = R[180]
+            if R[180] then
+                _pc = 8985
+            else
+                _pc = 8995
+            end
+        elseif _pc == 8985 then
+            if R[88] <= 144 then
+                _pc = 8979
+            else
+                _pc = 353
+            end
+        elseif _pc == 8987 then
+            R[7] = bit32.bxor(R[181], R[7])
+            R[181] = R[7]
+            R[58](R[6])
+            if R[180] then
+                _pc = 8991
+            else
+                _pc = 8982
+            end
+        elseif _pc == 8991 then
+            R[88] = 209
+            _pc = 353
+        elseif _pc == 8995 then
+            _pc = 8979
+        elseif _pc == 8998 then
+            R[40] = R[40][5]
+            R[88] = 44
+            _pc = 7111
+        elseif _pc == 9016 then
+            R[106](96056015, 4)
+            R[104] = 339587350
+            R[108]()
+            R[88] = 3
+            _pc = 7111
+        elseif _pc == 9026 then
+            R[105](R[4], 18191881)
+            R[88] = R[69] >= R[71]
+            if R[88] then
+                _pc = 6281
+            else
+                _pc = 6280
+            end
+        elseif _pc == 9031 then
+            if R[88] <= 92 then
+                _pc = 6581
+            else
+                _pc = 9250
+            end
+        elseif _pc == 9035 then
+            if R[88] <= 140 then
+                _pc = 9611
+            else
+                _pc = 9026
+            end
+        elseif _pc == 9037 then
+            if R[88] <= 116 then
+                _pc = 5457
+            else
+                _pc = 9698
+            end
+        elseif _pc == 9041 then
+            if R[85] then
+                _pc = 8495
+            else
+                _pc = 7152
+            end
+        elseif _pc == 9053 then
+            if R[88] <= 95 then
+                _pc = 4863
+            else
+                _pc = 8816
+            end
+        elseif _pc == 9058 then
+            if R[88] <= 69 then
+                _pc = 8458
+            else
+                _pc = 7116
+            end
+        elseif _pc == 9060 then
+            if R[88] <= 77 then
+                _pc = 6036
+            else
+                _pc = 6032
+            end
+        elseif _pc == 9063 then
+            if R[88] <= 134 then
+                _pc = 8424
+            else
+                _pc = 9159
+            end
+        elseif _pc == 9073 then
+            R[105](R[152], R[57])
+            break
+        elseif _pc == 9082 then
+            break
+        elseif _pc == 9086 then
+            if R[88] <= 64 then
+                _pc = 6577
+            else
+                _pc = 6740
+            end
+        elseif _pc == 9088 then
+            R[28](R[4912])
+            break
+        elseif _pc == 9101 then
+            R[7] = math
+            R[8] = {}
+            R[8][142437454] = 35239998
+            R[8][147054816] = 323702456
+            R[8][2674048508] = 2030386870
+            if R[55] ~= 132.00000000000728 then
+                _pc = 6332
+            else
+                _pc = 5828
+            end
+        elseif _pc == 9124 then
+            if R[88] <= 103 then
+                _pc = 5961
+            else
+                _pc = 5953
+            end
+        elseif _pc == 9159 then
+            if R[88] <= 139 then
+                _pc = 4849
+            else
+                _pc = 6155
+            end
+        elseif _pc == 9161 then
+            _pc = 5200
+        elseif _pc == 9164 then
+            _pc = 6248
+        elseif _pc == 9225 then
+            R[0] = 0
+            R[1] = nil
+            R[7] = R[71].GetChildren
+            R[6] = R[6](R[7])
+            R[6] = not R[6]
+            R[6] = R[109][R[6]]
+            if R[6] then
+                _pc = 9684
+            else
+                _pc = 9689
+            end
+        elseif _pc == 9228 then
+            if R[88] <= 36 then
+                _pc = 6681
+            else
+                _pc = 6638
+            end
+        elseif _pc == 9237 then
+            if R[4] then
+                _pc = 5476
+            else
+                _pc = 8570
+            end
+        elseif _pc == 9250 then
+            R[8] = getmetatable(R[71])
+            R[7] = "The metatable is locked"
+            R[6] = R[54]("The metatable is locked", R[8])
+            if R[6] then
+                _pc = 5913
+            else
+                _pc = 8588
+            end
+        elseif _pc == 9319 then
+            R[105](R[63], bit32.bxor(2724619832, 18191881))
+            R[88] = 80
+            R[104] = R[79]
+            _pc = 9060
+        elseif _pc == 9328 then
+            if R[88] <= 121 then
+                _pc = 9382
+            else
+                _pc = 9346
+            end
+        elseif _pc == 9346 then
+            if R[55] then
+                _pc = 9378
+            else
+                _pc = 9424
+            end
+        elseif _pc == 9378 then
+            R[88] = 191
+            _pc = 353
+        elseif _pc == 9382 then
+            R[105](R[55], R[57])
+            break
+        elseif _pc == 9391 then
+            if R[88] <= 123 then
+                _pc = 9433
+            else
+                _pc = 9456
+            end
+        elseif _pc == 9393 then
+            break
+        elseif _pc == 9422 then
+            if R[88] <= 122 then
+                _pc = 9328
+            else
+                _pc = 9391
+            end
+        elseif _pc == 9424 then
+            R[88] = R[55]
+            if R[55] then
+                _pc = 4843
+            else
+                _pc = 9440
+            end
+        elseif _pc == 9433 then
+            R[99] = 12
+            R[84] = {}
+            R[1] = bit32.bxor(R[1], 3347926219)
+            R[7] = 53
+            R[8] = 29
+            R[9] = 196
+            R[10] = 120
+            R[12] = 0
+            R[13] = 202
+            R[14] = 134
+            R[16] = 149
+            R[17] = 177
+            R[18] = 189
+            R[100] = 12
+            R[102] = {}
+            R[103] = 0
+            R[88] = 25
+            _pc = 7111
+        elseif _pc == 9440 then
+            R[88] = 146
+            _pc = 353
+        elseif _pc == 9456 then
+            if R[88] <= 124 then
+                _pc = 9393
+            else
+                _pc = 9319
+            end
+        elseif _pc == 9500 then
+            R[88] = 238
+            _pc = 353
+        elseif _pc == 9519 then
+            R[6] = R[69] < R[71]
+            if R[6] then
+                _pc = 9500
+            else
+                _pc = 9552
+            end
+        elseif _pc == 9532 then
+            R[106](R[68], R[66])
+            R[21] = R[125]:GetPositionOnCurveArcLength(0.5555555820465088)
+            break
+        elseif _pc == 9552 then
+            R[88] = 228
+            R[4] = R[6]
+            _pc = 353
+        elseif _pc == 9558 then
+            if R[88] <= 47 then
+                _pc = 5191
+            else
+                _pc = 6259
+            end
+        elseif _pc == 9578 then
+            R[0] = 0
+            R[1] = nil
+            _pc = 7111
+        elseif _pc == 9581 then
+            R[88] = 5
+            R[55] = 144
+            R[58] = R[7]
+            _pc = 7111
+        elseif _pc == 9595 then
+            R[0] = 0
+            R[1] = nil
+            R[7] = type(R[71])
+            R[8] = "userdata"
+            R[6] = R[54](R[7], "userdata")
+            R[7] = R[104]
+            if R[6] then
+                _pc = 9581
+            else
+                _pc = 9600
+            end
+        elseif _pc == 9600 then
+            R[88] = 54
+            R[55] = R[7]
+            _pc = 7111
+        elseif _pc == 9604 then
+            R[88] = 141
+            R[4] = 29
+            _pc = 8559
+        elseif _pc == 9609 then
+            if R[88] <= 52 then
+                _pc = 7072
+            else
+                _pc = 9101
+            end
+        elseif _pc == 9611 then
+            break
+        elseif _pc == 9684 then
+            R[88] = 236
+            _pc = 353
+        elseif _pc == 9689 then
+            R[88] = 197
+            R[71] = 249
+            _pc = 353
+        elseif _pc == 9698 then
+            if R[88] <= 120 then
+                _pc = 8630
+            else
+                _pc = 9422
+            end
+        elseif _pc == 9702 then
+            R[6] = (nil).b
+            R[85] = R[6][4]
+            R[88] = 45
+            _pc = 7111
+        elseif _pc == 9707 then
+            if R[88] <= 39 then
+                _pc = 6786
+            else
+                _pc = 6225
+            end
+        elseif _pc == 9727 then
+            R[4919], R[4920], R[4921], R[4922], R[4923], R[4924], R[4925], R[4926], R[4927], R[4928], R[4929], R[4930], R[4931], R[4932], R[4933], R[4934], R[4935], R[4936], R[4937], R[4938], R[4939], R[4940], R[4941], R[4942], R[4943], R[4944], R[4945], R[4946], R[4947], R[4948], R[4949], R[4950], R[4951], R[4952], R[4953], R[4954], R[4955], R[4956], R[4957], R[4958], R[4959], R[4960], R[4961], R[4962], R[4963], R[4964], R[4965], R[4966], R[4967], R[4968], R[4969], R[4970], R[4971], R[4972], R[4973], R[4974], R[4975] = R[4919](R[4920], R[4921], R[4922], R[4923], R[4924], R[4925], R[4926], R[4927], R[4928], R[4929], R[4930], R[4931], R[4932], R[4933], R[4934], R[4935], R[4936], R[4937], R[4938], R[4939], R[4940], R[4941], R[4942], R[4943], R[4944], R[4945], R[4946], R[4947], R[4948], R[4949], R[4950], R[4951], R[4952], R[4953], R[4954], R[4955], R[4956], R[4957], R[4958], R[4959], R[4960], R[4961], R[4962], R[4963], R[4964], R[4965], R[4966], R[4967], R[4968], R[4969], R[4970], R[4971], R[4972], R[4973], R[4974], R[4975], R[4976], R[4977], R[4978], R[4979], R[4980], R[4981], R[4982], R[4983], R[4984], R[4985], R[4986], R[4987], R[4988], R[4989], R[4990], R[4991], R[4992], R[4993], R[4994], R[4995], R[4996], R[4997], R[4998], R[4999], R[5000], R[5001], R[5002], R[5003], R[5004], R[5005], R[5006], R[5007], R[5008], R[5009], R[5010], R[5011], R[5012], R[5013], R[5014], R[5015], R[5016], R[5017], R[5018], R[5019], R[5020], R[5021], R[5022], R[5023], R[5024], R[5025], R[5026])
+            return
+        elseif _pc == 9763 then
+            R[165] = R[60](R[67])
+            R[115].Parent = R[79]
+            R[165].Parent = R[115]
+            R[8] = 0.8977609890572384
+            vector.create(0.061213154158309524, 0.8977609890572384, 0.5234339846013127)
+            R[117] = function()
+                local v1, v3, v4, v5, v6, v8, v9, v10, v12, v13, v14, v15, v16, v17, v18, v19
+                local v20, v22, v23, v24, v25, v27, v31, v32, v34, v35, v36, v37, v38, v39, v41, v43
+                local v44, v46, v49, v54, v55, v56, v57
+                local _pc = 1151
+                while _pc do
+                    if _pc == 19 then
+                        if v55 <= 20 then
+                            _pc = 576
+                        else
+                            _pc = 295
+                        end
+                    elseif _pc == 37 then
+                        v8(v9, v10, v1, v12, v13, v14, v15, v16, v17, v18, 0, 1)
+                        R[94][1252742269](v6, v38, v44)
+                        R[94][-2034765591](v6, v34, v44)
+                        R[94][-1393578276](v22, v23, v24)
+                        R[94][287882135](v22, v23, v24)
+                        R[94][1000607006](v22, v23, v24)
+                        R[94][{ __t = "buffer_ref", len = 426960331 }](v34[854825989], v22)
+                        v38 = R[94][{ __t = "buffer_ref", len = 426960331 }]
+                        v55 = 24
+                        _pc = 19
+                    elseif _pc == 140 then
+                        v37 = v34(v38, v35, v44, 58)
+                        v6[564306828](v6, v37, -223126331)
+                        v27 = _G[-513645748][104296553][3791611]
+                        v27 = v27(_G[-513645748][104296553], 0)
+                        v6 = v27.EnumType[1298050952]
+                        v34 = v6.EnumType
+                        v34[2086999687](v34)
+                        v34[204842711](v34, v6[-607900226])
+                        v34[3791611](v34, v6[42167445])
+                        v39 = R[53](-1910523791, 10, 478492199, 52)
+                        v6 = v39
+                        v39 = R[53](-2013199741, 15, -567342975, 8)
+                        v34 = v39
+                        v39 = R[53](0.5008759387203161, 138, { nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil }, 169)
+                        v38 = v39
+                        v55 = 6
+                        v35 = R[81]
+                        _pc = 242
+                    elseif _pc == 148 then
+                        if v55 <= 10 then
+                            _pc = 155
+                        else
+                            _pc = 140
+                        end
+                    elseif _pc == 153 then
+                        if v55 <= 9 then
+                            _pc = 37
+                        else
+                            _pc = 148
+                        end
+                    elseif _pc == 155 then
+                        R[165][-1035785131](R[165], 1695975296)
+                        R[165][-746822378](R[165], v38, v34[v38])
+                        R[165][-272088766](R[165], v35, v6)
+                        R[165][-1685787266](R[165], v35)
+                        v27 = _G[-28366815][1978013648]
+                        v27 = v27(47, 980, 921939)
+                        v6 = v27
+                        _G[-28366815][2433.370257420476](v27, 1, #v27)
+                        v55 = 4
+                        _pc = 503
+                    elseif _pc == 174 then
+                        v56[970652516](v56, v6)
+                        v56:PointToObjectSpace(v6)
+                        v56[1611748873](v56, v34)
+                        v56[-389305836](v56, v34)
+                        v56[816930325](v56, v25)
+                        v56[Vector3.new(-8.962656465882901e-07, -9223372036854775808, 829760743552319488)](v56)
+                        v56[854825989](v56)
+                        v56[{ nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil }](v56)
+                        v56[{ __t = "buffer", len = 12363, hex = "606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060" }](v56, v31)
+                        v56[Vector3.new(7253714.5, -1960897664, -1.2441643218802623e-27)](v56, v31)
+                        v55 = 0
+                        v6 = { nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil }
+                        _pc = 503
+                    elseif _pc == 209 then
+                        return
+                    elseif _pc == 211 then
+                        if v55 <= 21 then
+                            _pc = 174
+                        else
+                            _pc = 209
+                        end
+                    elseif _pc == 242 then
+                        v22 = 140
+                        v23 = nil
+                        if v55 <= 8 then
+                            _pc = 976
+                        else
+                            _pc = 153
+                        end
+                    elseif _pc == 295 then
+                        if v55 <= 22 then
+                            _pc = 211
+                        else
+                            _pc = 442
+                        end
+                    elseif _pc == 309 then
+                        v4 = _G[Vector3.new(30.53247833251953, 1.78879145096289e-06, -4611686018427387904)][Vector3.new(7758435520564166656, -28650938302464, 1.8873112815428774e-33)]
+                        v4 = v4[-841076984]
+                        R[93][2132300050](v4)
+                        v38 = R[93][Vector3.new(-0.00665340106934309, -9.80992428789467e-30, -8.805024946355435e-18)]
+                        v35 = _G[Vector3.new(30.53247833251953, 1.78879145096289e-06, -4611686018427387904)][377979065]
+                        v6 = Vector3.new(-4.511774254981754e-13, 6.247397738023963e-11, 0)
+                        v34 = Vector3.new(0.18723800778388977, 0.9128009676933289, 0.95595383644104)
+                        v38(v35[453275134])
+                        v6[-1521192191](v6)
+                        v6[-2034765591](v6)
+                        v6[-1824774698](v6)
+                        v6[-1350041342](v6)
+                        v6[970652516](v6, v34)
+                        v6[407966291](v6, v34)
+                        v6[480222796](v6, v34)
+                        v6[{ __t = "buffer", len = 12363, hex = "606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060" }](v6, v34)
+                        v6[{ __t = "buffer", len = 495, hex = "0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f" }](v6, v34, { nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil })
+                        v55 = 7
+                        _pc = 242
+                    elseif _pc == 332 then
+                        v44[-145712718](v44, 166349812)
+                        R[165][0](R[165])
+                        R[165][1009112647](R[165])
+                        R[165]:GetMaxControlPoints()
+                        R[165][-107300060](R[165], 95856416)
+                        R[165][1518068813](R[165], 0)
+                        R[165][-4.1841251770218103e-19](R[165], 0.28236655411154843)
+                        v55 = 10
+                        _pc = 242
+                    elseif _pc == 354 then
+                        if v55 <= 3 then
+                            _pc = 896
+                        else
+                            _pc = 832
+                        end
+                    elseif _pc == 442 then
+                        if v55 <= 23 then
+                            _pc = 450
+                        else
+                            _pc = 459
+                        end
+                    elseif _pc == 450 then
+                        assert(1220657731)
+                        getfenv(-678426134)
+                        type(0.07201588946245951)
+                        typeof(-52062713)
+                        select(-1003635185, 564306828, 774349989, 1509563140)
+                        tonumber(1642259404)
+                        tostring(2132300050)
+                        _G[-1155232354](scratch, scratch)
+                        v6 = {}
+                        v34 = next
+                        v55 = 19
+                        _pc = 19
+                    elseif _pc == 459 then
+                        v38(v35, v44)
+                        R[94][1691213359](v6, v35, v44, v54)
+                        R[94][-607900226](v22, v23, v24, v25)
+                        v56[1684359797](v56)
+                        v56[-1236705202](v56)
+                        v56[564306828](v56, v31, 0.2619975075914177)
+                        v56[1742739898](v56, v31)
+                        v56[-1200508301](v56, v31)
+                        v56[2086999687](v56)
+                        v56[1665955302](v56)
+                        v55 = 21
+                        _pc = 19
+                    elseif _pc == 503 then
+                        if v55 <= 2 then
+                            _pc = 573
+                        else
+                            _pc = 354
+                        end
+                    elseif _pc == 551 then
+                        if v55 <= 1 then
+                            _pc = 764
+                        else
+                            _pc = 332
+                        end
+                    elseif _pc == 573 then
+                        if v55 <= 0 then
+                            _pc = 309
+                        else
+                            _pc = 551
+                        end
+                    elseif _pc == 576 then
+                        if v55 <= 18 then
+                            _pc = 615
+                        else
+                            _pc = 712
+                        end
+                    elseif _pc == 615 then
+                        v34(v6, 8, 61571)
+                        buffer.readstring(v6, 29, 20)
+                        buffer.writestring(v6, 20, 1867039170, 5)
+                        buffer.readbits(v6, 135, 18)
+                        buffer.writebits(v6, 21, 16, -1114759240)
+                        buffer.copy(v6, 32, v6, 0, 16)
+                        buffer.fill(v6, 0, 139, 27)
+                        v5 = R[95][-1596360037]()
+                        v5[955331315](v5, 58, 315)
+                        v5[-1260540225](v5, 52, 800)
+                        v5[-1628452799](v5)
+                        v5[-1260540225](v5)
+                        v5[{ __t = "buffer_ref", len = 426960331 }](v5, {})
+                        v5:Clone()
+                        v38 = Vector3.new(-1.549627093311301e-11, 4765441724455583744, 14359694671872) + -1160002515
+                        v55 = 3
+                        v6 = Vector3.new(-1.549627093311301e-11, 4765441724455583744, 14359694671872)
+                        v34 = -1160002515
+                        v35 = { nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil }
+                        v44 = Vector3.new(0, 1, 0)
+                        v54 = -1.532989237524277e-296
+                        _pc = 503
+                    elseif _pc == 696 then
+                        v34(v6)
+                        v3 = pairs(v6)
+                        v3(v6)
+                        v3 = ipairs(v6)
+                        v3(v6, 1417498335)
+                        _G[1455931641](v6)
+                        rawget(v6, 930113866)
+                        rawset(v6, { __t = "buffer_ref", len = 426960331 }, { __t = "buffer_ref", len = 426960331 })
+                        getmetatable(v6)
+                        setmetatable(v6, v6)
+                        setmetatable(v6, v57)
+                        R[78](-138, { nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil })
+                        bit32.bor({ nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil }, { __t = "buffer", len = 495, hex = "0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f" })
+                        v55 = 5
+                        _pc = 503
+                    elseif _pc == 705 then
+                        v6[-1350041342](v6)
+                        v6[970652516](v6, v34)
+                        v6[407966291](v6, v34)
+                        v6[480222796](v6, v34)
+                        v6[1128974691](v6, v34)
+                        v6[564306828](v6, v34, -152608615)
+                        v6[-699973511](v6, v34)
+                        v6[-2021607078](v6, v34)
+                        v3 = R[89](142705155, 2127538337)
+                        v19 = R[89](502202264, 10)
+                        v39 = R[53](0.8484585057337344, 34, 1853823057, 92)
+                        v6 = v39
+                        v55 = 11
+                        v34 = R[53]
+                        v38 = -77279778
+                        v35 = 101
+                        v44 = -0.5150962006035729
+                        _pc = 242
+                    elseif _pc == 712 then
+                        if v55 <= 19 then
+                            _pc = 696
+                        else
+                            _pc = 705
+                        end
+                    elseif _pc == 764 then
+                        buffer.readf64(v6, -1677347161)
+                        buffer.writei8(v6, 29, 65803526)
+                        buffer.writeu8(v6, 19, 117)
+                        buffer.writei16(v6, 19, { __t = "buffer_ref", len = 426960331 })
+                        buffer.writeu16(v6, 25, 29549)
+                        buffer.writei32(v6, 25, -1417410213)
+                        buffer.writeu32(v6, 10, 1071124946)
+                        buffer.writef32(v6, 4, 7915)
+                        v34 = buffer.writef64
+                        v55 = 18
+                        _pc = 19
+                    elseif _pc == 832 then
+                        if v55 <= 4 then
+                            _pc = 834
+                        else
+                            _pc = 844
+                        end
+                    elseif _pc == 834 then
+                        _G[-28366815][220098376](v6)
+                        _G[-28366815][-207878730](v6, -1044233428)
+                        _G[-28366815][-207878730](v6, -746822378)
+                        v3 = _G[-28366815][277441227]
+                        v3, v4, v5 = v3(v6)
+                        v3(v4, v5)
+                        v19 = _G[-28366815][-207878730]
+                        v19 = { v19(v6, 2) }
+                        v3(v4, table.unpack(v19))
+                        v3 = _G[-28366815][1978013648]
+                        v3 = v3(107, 879)
+                        v34 = v3
+                        v55 = 8
+                        _pc = 242
+                    elseif _pc == 844 then
+                        bit32.bxor(-223126331, -2122185748)
+                        bit32.band(1695975296, 1742739898)
+                        bit32.bnot(-1724228796)
+                        bit32.lshift(-935247165, -1044233428)
+                        bit32.rshift(453275134, 2016506419)
+                        bit32.lrotate(-1551059674, -387882397)
+                        bit32.rrotate(870073846, -77279778)
+                        bit32.countlz(-207878730)
+                        v34 = 217
+                        bit32.countrz(217)
+                        v6 = buffer.create(1518068813)
+                        buffer.len(v6)
+                        buffer.fromstring(-464691537)
+                        buffer.tostring(v6)
+                        buffer.readi8(v6, 1509563140)
+                        buffer.readu8(v6, 440116237)
+                        buffer.readi16(v6, 789086594)
+                        buffer.readu16(v6, { __t = "buffer_ref", len = 426960331 })
+                        buffer.readi32(v6, { __t = "buffer_ref", len = 426960331 })
+                        buffer.readu32(v6, { nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil })
+                        buffer.readf32(v6, { __t = "buffer", len = 495, hex = "0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f" })
+                        v55 = 1
+                        _pc = 503
+                    elseif _pc == 896 then
+                        v56 = R[94][-1596360037]()
+                        v31 = R[94][-1596360037](v6)
+                        R[94][1485918867](-678426134, 95856416, 0.16582928257219076)
+                        v25 = _G[-513645748][1386439753][-1878398389]
+                        R[94][-1596360037](v6, v38)
+                        v24 = 0.16582928257219076
+                        R[94][-1596360037](v6[-841076984], v6[-88141700], v6[702160641])
+                        R[94][-1596360037](v6[-841076984], v6[-122555725], v6[735378894], 0, 0, 0, 1)
+                        v8 = R[94][-1596360037]
+                        v9 = v6[-841076984]
+                        v10 = v6[-122555725]
+                        v1 = v6[735378894]
+                        v55 = 9
+                        v12 = 1
+                        v13 = 0
+                        v14 = 0
+                        v15 = 0
+                        v16 = 1
+                        v17 = 0
+                        v18 = 0
+                        _pc = 242
+                    elseif _pc == 976 then
+                        if v55 <= 6 then
+                            _pc = 1005
+                        else
+                            _pc = 1057
+                        end
+                    elseif _pc == 1005 then
+                        v27 = v35(v6, v34, v34)
+                        v5 = R[81]
+                        v36 = v6[564306828]
+                        v36 = { v36(v6, v38, { __t = "buffer_ref", len = 433301326 }) }
+                        v6 = v5(table.unpack(v36))
+                        v34 = {}
+                        v5 = R[81](v38)
+                        v4 = R[115]
+                        v39 = R[53](0, 342, 0, 439)
+                        v4[-1731095853] = v39
+                        R[165]:GetControlPoints()
+                        R[165][{ nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil }](R[165], v34)
+                        v55 = 2
+                        v38 = 2
+                        v35 = 3
+                        v44 = R[165]
+                        _pc = 503
+                    elseif _pc == 1012 then
+                        _G[-28366815][-199364865](v34)
+                        _G[-28366815][1417498335](v6)
+                        v27 = _G[-28366815][-98892691]
+                        v27 = v27(v34, 1, #v34)
+                        v27()
+                        v3 = 649811 * R[113]
+                        v3 = v3 + 103901539
+                        v3 = v3 % 268435456
+                        R[113] = v3
+                        v3 = 1 * R[114]
+                        v3 = v3 + 31099020
+                        v3 = v3 % 268435456
+                        R[114] = v3
+                        v55 = 22
+                        _pc = 19
+                    elseif _pc == 1057 then
+                        if v55 <= 7 then
+                            _pc = 1088
+                        else
+                            _pc = 1012
+                        end
+                    elseif _pc == 1088 then
+                        v6[-699973511](v6, v34)
+                        v6[-2021607078](v6, v34)
+                        (-83)[-1521192191](-83)
+                        (-83)[-2034765591](-83)
+                        (-83)[-1824774698](-83)
+                        v55 = 20
+                        v6 = -83
+                        v34 = -2.3354831988815652e-206
+                        _pc = 19
+                    elseif _pc == 1151 then
+                        v55 = 23
+                        v23 = v18
+                        v24 = v57
+                        v56 = v57
+                        v31 = v17
+                        v25 = v1
+                        v8 = v46
+                        v9 = v41
+                        v10 = v14
+                        v1 = v43
+                        v12 = v20
+                        v13 = v36
+                        v14 = v39
+                        v15 = v32
+                        v16 = v19
+                        v17 = v49
+                        v18 = v39
+                        _pc = 19
+                    else
+                        break
+                    end
+                end
+            end
+            R[166] = coroutine.wrap(R[117])
+            R[167] = {}
+            R[168] = 0
+            R[9] = function() end
+            R[6] = setmetatable
+            R[7] = {}
+            R[7][1791718557] = R[9]
+            R[7][-1566339915] = R[9]
+            R[6](R[167], R[7])
+            R[87] = R[36] - R[43]
+            R[6], R[7] = (0.8977609890572384)(R[9])
+            R[67] = R[7]
+            R[6] = not R[6]
+            R[45] = R[21] * 50
+            if R[6] then
+                _pc = 9727
+            else
+                _pc = 9778
+            end
+        elseif _pc == 9778 then
+            R[88] = 101
+            R[79] = 9781
+            R[80] = nil
+            R[71] = upval_9975[R[118]]
+            _pc = 9795
+        elseif _pc == 9795 then
+            R[177] = R[21]
+            R[178] = R[22]
+            R[86] = R[23]
+            R[180] = R[25]
+            R[181] = R[26]
+            R[185] = R[33]
+            R[89] = 335712561
+            R[90] = nil
+            R[108] = nil
+            if R[88] <= 144 then
+                _pc = 4827
+            else
+                _pc = 353
+            end
+        elseif _pc == 9820 then
+            R[124] = R[44]
+            R[125] = R[43]
+            R[66] = R[42]
+            R[27] = R[49]
+            R[126] = R[127]
+            R[127] = R[39]
+            R[131] = R[51]
+            R[134] = R[76]
+            R[137] = R[50]
+            _pc = 9828
+        elseif _pc == 9828 then
+            R[143] = R[43]
+            R[152] = R[42]
+            R[153] = R[57]
+            R[154] = R[48]
+            R[155] = R[38]
+            R[156] = R[48]
+            R[76] = R[38]
+            R[57] = R[36]
+            R[169] = R[13]
+            R[170] = R[14]
+            R[172] = R[16]
+            R[173] = R[17]
+            _pc = 9795
+        elseif _pc == 9862 then
+            R[115] = R[21]
+            R[117] = R[123]
+            R[64] = R[120]
+            R[118] = R[10]
+            R[119] = R[23]
+            R[61] = R[45]
+            R[59] = R[24]
+            R[120] = R[50]
+            R[121] = R[9]
+            R[122] = R[38]
+            R[123] = R[20]
+            R[70] = { n = 0 }
+            R[88] = 232
+            R[40] = R[33]
+            R[1] = R[46]
+            R[3] = R[23]
+            R[7] = R[17]
+            R[8] = R[126]
+            R[9] = R[39]
+            R[12] = R[125]
+            R[13] = R[60]
+            R[14] = R[42]
+            R[16] = R[18]
+            R[17] = R[46]
+            R[18] = R[4]
+            R[20] = R[36]
+            R[21] = R[32]
+            R[22] = R[79]
+            R[23] = R[46]
+            R[24] = R[34]
+            R[25] = R[51]
+            R[26] = R[31]
+            R[30] = R[31]
+            R[31] = R[42]
+            R[32] = R[51]
+            R[33] = R[50]
+            R[34] = R[58]
+            R[71] = R[43]
+            R[55] = R[79]
+            R[58] = R[60]
+            R[63] = R[83]
+            R[4] = R[42]
+            R[85] = R[57]
+            R[69] = R[41]
+            _pc = 54
+        elseif _pc == 9888 then
+            R[99] = R[73]
+            R[84] = R[86]
+            R[100] = R[118]
+            R[102] = R[49]
+            R[103] = R[21]
+            R[104] = R[51]
+            R[105] = R[109]
+            R[106] = R[42]
+            R[78] = R[30]
+            R[80] = R[123]
+            R[109] = R[112]
+            R[54] = R[87]
+            R[62] = R[53]
+            R[72] = R[20]
+            R[73] = R[37]
+            R[74] = R[61]
+            R[75] = R[63]
+            R[53] = R[120]
+            R[81] = R[16]
+            R[110] = R[86]
+            R[52] = R[18]
+            R[111] = R[122]
+            R[112] = R[71]
+            R[113] = R[16]
+            R[114] = R[34]
+            _pc = 9862
         else
             break
         end
