@@ -1,10255 +1,7056 @@
 
--- Deobfuscated from nighthub/loader.lua (Luraph v15.2)
--- Prototypes recovered: 24 / 24 (100%)
+-- ============================================================================
+-- LuaProtect Client Runner / Loader (Deobfuscated)
+-- ============================================================================
 
+local loaderNotice = "This is only the Loader which has no value, so you wasted your time"
+local checkpoint = 0 -- stripped/zeroed in production loader
 
-return (function(...)
-    local R = {}
-    local _pc = 3
-    while _pc do
-        if _pc == 3 then
-            R[92] = R[40]
-            R[77] = R[18]
-            R[93] = R[32]
-            R[94] = R[23]
-            R[95] = R[63]
-            R[96] = R[27]
-            R[97] = R[67]
-            R[98] = R[74]
-            R[82] = R[50]
-            _pc = 9888
-        elseif _pc == 20 then
-            _pc = 21
-        elseif _pc == 21 then
-            R[81] = R[16]
-            R[110] = R[86]
-            R[52] = R[18]
-            R[111] = R[122]
-            R[112] = R[71]
-            R[113] = R[16]
-            R[114] = R[34]
-            _pc = 9862
-        elseif _pc == 54 then
-            R[87] = R[45]
-            R[83] = R[50]
-            R[65] = R[45]
-            R[79] = R[57]
-            R[60] = R[45]
-            R[67] = R[124]
-            R[68] = R[49]
-            _pc = 9820
-        elseif _pc == 55 then
-            R[83] = R[50]
-            R[65] = R[45]
-            _pc = 57
-        elseif _pc == 57 then
-            R[79] = R[57]
-            R[60] = R[45]
-            R[67] = R[124]
-            R[68] = R[49]
-            _pc = 9820
-        elseif _pc == 70 then
-            R[4] = R[42]
-            R[85] = R[57]
-            R[69] = R[41]
-            _pc = 54
-        elseif _pc == 75 then
-            R[69] = R[41]
-            _pc = 54
-        elseif _pc == 90 then
-            if R[88] <= 221 then
-                _pc = 4164
-            else
-                _pc = 3049
-            end
-        elseif _pc == 129 then
-            if R[88] <= 160 then
-                _pc = 133
-            else
-                _pc = 3752
-            end
-        elseif _pc == 133 then
-            if R[109][not R[67]] then
-                _pc = 4409
-            else
-                _pc = 583
-            end
-        elseif _pc == 138 then
-            R[105](R[69], 18191881)
-            R[88] = 0
-            R[104] = R[4]
-            _pc = 7111
-        elseif _pc == 168 then
-            if R[88] <= 286 then
-                _pc = 3913
-            else
-                _pc = 1022
-            end
-        elseif _pc == 172 then
-            if R[88] <= 247 then
-                _pc = 1552
-            else
-                _pc = 1658
-            end
-        elseif _pc == 185 then
-            R[88] = R[4]
-            if R[4] then
-                _pc = 4843
-            else
-                _pc = 4314
-            end
-        elseif _pc == 202 then
-            if R[88] <= 269 then
-                _pc = 4818
-            else
-                _pc = 4351
-            end
-        elseif _pc == 210 then
-            if R[88] <= 258 then
-                _pc = 1705
-            else
-                _pc = 3953
-            end
-        elseif _pc == 224 then
-            break
-        elseif _pc == 230 then
-            if R[88] <= 242 then
-                _pc = 2366
-            else
-                _pc = 1713
-            end
-        elseif _pc == 252 then
-            if R[88] <= 233 then
-                _pc = 3189
-            else
-                _pc = 4295
-            end
-        elseif _pc == 254 then
-            R[108] = nil
-            if R[88] <= 275 then
-                _pc = 3985
-            else
-                _pc = 380
-            end
-        elseif _pc == 294 then
-            R[88] = 191
-            R[55] = 226
-            _pc = 353
-        elseif _pc == 310 then
-            if R[88] <= 246 then
-                _pc = 2001
-            else
-                _pc = 172
-            end
-        elseif _pc == 314 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 26
-            _pc = 7111
-        elseif _pc == 320 then
-            if R[88] <= 278 then
-                _pc = 1494
-            else
-                _pc = 1411
-            end
-        elseif _pc == 330 then
-            R[88] = 79
-            R[87] = 94
-            _pc = 9060
-        elseif _pc == 353 then
-            R[108] = nil
-            if R[88] <= 217 then
-                _pc = 3972
-            else
-                _pc = 4130
-            end
-        elseif _pc == 362 then
-            R[88] = 10
-            R[63] = 245
-            _pc = 7111
-        elseif _pc == 367 then
-            if R[88] <= 251 then
-                _pc = 1885
-            else
-                _pc = 1834
-            end
-        elseif _pc == 370 then
-            R[105](R[68], R[57])
-            R[7] = bit32.bxor(1619, R[58][58])
-            _pc = 753
-        elseif _pc == 380 then
-            if R[88] <= 277 then
-                _pc = 443
-            else
-                _pc = 320
-            end
-        elseif _pc == 384 then
-            if R[88] <= 152 then
-                _pc = 439
-            else
-                _pc = 416
-            end
-        elseif _pc == 386 then
-            R[88] = 250
-            _pc = 353
-        elseif _pc == 404 then
-            if R[63] then
-                _pc = 427
-            else
-                _pc = 405
-            end
-        elseif _pc == 405 then
-            R[88] = R[63]
-            if R[63] then
-                _pc = 4843
-            else
-                _pc = 386
-            end
-        elseif _pc == 409 then
-            if R[88] <= 151 then
-                _pc = 404
-            else
-                _pc = 384
-            end
-        elseif _pc == 416 then
-            R[6] = R[4](R[85])
-            R[6] = R[58] + R[6]
-            R[44] = 1
-            R[42] = R[55] - 1
-            R[41] = R[6] + 0
-            R[39] = {}
-            R[43] = R[0]
-            R[88] = 78
-            R[40] = {}
-            _pc = 9060
-        elseif _pc == 427 then
-            R[88] = 10
-            _pc = 7111
-        elseif _pc == 439 then
-            break
-        elseif _pc == 443 then
-            if R[88] <= 276 then
-                _pc = 370
-            else
-                _pc = 4389
-            end
-        elseif _pc == 445 then
-            if R[88] <= 274 then
-                _pc = 590
-            else
-                _pc = 1783
-            end
-        elseif _pc == 449 then
-            if R[69] then
-                _pc = 463
-            else
-                _pc = 523
-            end
-        elseif _pc == 452 then
-            R[105](R[55], 2742811713)
-            R[6] = R[58].Z
-            R[6] = R[6] == 0
-            if R[6] then
-                _pc = 481
-            else
-                _pc = 517
-            end
-        elseif _pc == 459 then
-            if R[88] <= 191 then
-                _pc = 477
-            else
-                _pc = 503
-            end
-        elseif _pc == 463 then
-            R[88] = 286
-            R[187] = R[4]
-            R[4] = R[69]
-            R[69] = R[187]
-            _pc = 353
-        elseif _pc == 469 then
-            R[88] = 176
-            R[69] = R[63]
-            R[63] = 234
-            _pc = 353
-        elseif _pc == 477 then
-            if R[88] <= 190 then
-                _pc = 449
-            else
-                _pc = 452
-            end
-        elseif _pc == 481 then
-            R[88] = 82
-            _pc = 5033
-        elseif _pc == 496 then
-            R[63] = R[104]
-            if R[109][R[69]] then
-                _pc = 569
-            else
-                _pc = 469
-            end
-        elseif _pc == 503 then
-            if R[88] <= 192 then
-                _pc = 496
-            else
-                _pc = 530
-            end
-        elseif _pc == 517 then
-            R[88] = 169
-            R[55] = R[6]
-            _pc = 353
-        elseif _pc == 523 then
-            R[88] = 271
-            _pc = 353
-        elseif _pc == 530 then
-            R[7] = 2724619832
-            R[9] = nil
-            R[1] = bit32.bxor(R[1], nil)
-            R[36] = 1
-            R[18] = R[8] % 120
-            R[37] = 9
-            R[39] = R[0]
-            R[88] = 179
-            R[40] = {}
-            _pc = 353
-        elseif _pc == 569 then
-            R[88] = 39
-            _pc = 7111
-        elseif _pc == 574 then
-            if R[88] <= 181 then
-                _pc = 1732
-            else
-                _pc = 3148
-            end
-        elseif _pc == 583 then
-            R[88] = 11
-            R[67] = 171
-            _pc = 7111
-        elseif _pc == 590 then
-            R[40] = R[40][1]
-            R[122] = buffer.create(16)
-            R[6] = function() end
-            R[92] = bit32.bxor(R[1], 948047922)
-            R[123] = 458460312
-            R[71] = function()
-                local v2, v3, v4, v5, v7, v8, v9, v10, v11, v12, v13, v17, v19, v20, v21, v22
-                local v23, v25, v26, v27, v35, v47, v51, v71, v76, v82, v83, v116, v125, v262, v310, v378
-                local v1035, v1062, v1132, v1159, v134922399, v284237163, v321804354
-                local _pc = 119
-                while _pc do
-                    if _pc == 1 then
-                        v310 = 3
-                        if v26 <= 18 then
-                            _pc = 311
-                        else
-                            _pc = 294
-                        end
-                    elseif _pc == 8 then
-                        v7 = table.create(v5)
-                        v25[6] = v7
-                        v26 = 11
-                        v17 = {}
-                        v5 = v7
-                        _pc = 303
-                    elseif _pc == 34 then
-                        if v26 <= 22 then
-                            _pc = 69
-                        else
-                            _pc = 46
-                        end
-                    elseif _pc == 36 then
-                        if v26 <= 19 then
-                            _pc = 8
-                        else
-                            _pc = 86
-                        end
-                    elseif _pc == 38 then
-                        v5[v12] = v2
-                        _pc = 259
-                    elseif _pc == 44 then
-                        if v26 <= 20 then
-                            _pc = 36
-                        else
-                            _pc = 93
-                        end
-                    elseif _pc == 46 then
-                        v7 = v12 % v19
-                        v7 = v2 + v7
-                        v8 = v12 % 128
-                        v8 = v12 - v8
-                        v8 = v8 * 2097152
-                        v12 = v7 + v8
-                        v11 = v11 + 4
-                        v26 = 38
-                        _pc = 275
-                    elseif _pc == 69 then
-                        v7 = buffer.readu8(v4, v11 + 2)
-                        _pc = 73
-                    elseif _pc == 71 then
-                        v7 = v10(v4, v9)
-                        _pc = 73
-                    elseif _pc == 73 then
-                        v19 = v7
-                        v26 = v7 < 128
-                        if v26 then
-                            _pc = 273
-                        else
-                            _pc = 272
-                        end
-                    elseif _pc == 86 then
-                        v23 = (v23 - 128) + (v12 * 128)
-                        v11 = v11 + 2
-                        v26 = 18
-                        _pc = 574
-                    elseif _pc == 93 then
-                        if v26 <= 21 then
-                            _pc = 38
-                        else
-                            _pc = 34
-                        end
-                    elseif _pc == 112 then
-                        if v26 <= 3 then
-                            _pc = 1016
-                        else
-                            _pc = 697
-                        end
-                    elseif _pc == 119 then
-                        v26 = 24
-                        _pc = 122
-                    elseif _pc == 122 then
-                        v3 = 108
-                        v4 = nil
-                        if v26 <= 23 then
-                            _pc = 44
-                        else
-                            _pc = 1150
-                        end
-                    elseif _pc == 130 then
-                        v7 = v12 - 128
-                        v8 = v2 - 128
-                        v8 = v8 * 128
-                        v7 = v7 + v8
-                        v12 = v7 + (v19 * 16384)
-                        v11 = v11 + 3
-                        v26 = 38
-                        _pc = 275
-                    elseif _pc == 148 then
-                        v7 = buffer.readu8(v4, v11 + 3)
-                        v8 = v2 - 128
-                        v9 = v19 - 128
-                        v9 = v9 * 2097152
-                        v8 = v8 + v9
-                        v9 = v21 - 128
-                        v9 = v9 * 16384
-                        v8 = v8 + v9
-                        v9 = v7 % 128
-                        v9 = v9 * 128
-                        v8 = v8 + v9
-                        v7 = v7 - (v7 % 128)
-                        v7 = v7 * 2097152
-                        v2 = v8 + v7
-                        v11 = v11 + 4
-                        v26 = 21
-                        _pc = 122
-                    elseif _pc == 166 then
-                        if v12 ~= 365287792 then
-                            _pc = 224
-                        else
-                            _pc = 219
-                        end
-                    elseif _pc == 214 then
-                        v76(v321804354, -2013199741)
-                        break
-                    elseif _pc == 219 then
-                        _pc = 214
-                    elseif _pc == 224 then
-                        _pc = 214
-                    elseif _pc == 233 then
-                        v26 = 22
-                        _pc = 122
-                    elseif _pc == 236 then
-                        v26 = 37
-                        _pc = 1
-                    elseif _pc == 240 then
-                        if v26 then
-                            _pc = 1
-                        else
-                            _pc = 233
-                        end
-                    elseif _pc == 247 then
-                        v7 = buffer.readu8(v4, v11 + 1)
-                        v2 = v7
-                        v26 = v7 < 128
-                        if v26 then
-                            _pc = 236
-                        else
-                            _pc = 240
-                        end
-                    elseif _pc == 256 then
-                        if v26 <= 12 then
-                            _pc = 508
-                        else
-                            _pc = 556
-                        end
-                    elseif _pc == 259 then
-                        break
-                    elseif _pc == 272 then
-                        if v26 then
-                            _pc = 1
-                        else
-                            _pc = 579
-                        end
-                    elseif _pc == 273 then
-                        v26 = 6
-                        _pc = 1
-                    elseif _pc == 275 then
-                        if v26 <= 33 then
-                            _pc = 449
-                        else
-                            _pc = 864
-                        end
-                    elseif _pc == 283 then
-                        if v26 <= 2 then
-                            _pc = 1032
-                        else
-                            _pc = 1186
-                        end
-                    elseif _pc == 287 then
-                        if v26 <= 4 then
-                            _pc = 669
-                        else
-                            _pc = 678
-                        end
-                    elseif _pc == 294 then
-                        if v26 <= 28 then
-                            _pc = 122
-                        else
-                            _pc = 275
-                        end
-                    elseif _pc == 296 then
-                        if v26 <= 11 then
-                            _pc = 259
-                        else
-                            _pc = 256
-                        end
-                    elseif _pc == 303 then
-                        if v26 <= 7 then
-                            _pc = 713
-                        else
-                            _pc = 247
-                        end
-                    elseif _pc == 311 then
-                        if v26 <= 8 then
-                            _pc = 112
-                        else
-                            _pc = 489
-                        end
-                    elseif _pc == 314 then
-                        v7 = v2 * v19
-                        v7 = v12 + v7
-                        v8 = v23 % 128
-                        v8 = v23 - v8
-                        v8 = v8 * 2097152
-                        v23 = v7 + v8
-                        v11 = v11 + 4
-                        v3 = v3 - 497890940
-                        v20[-1465834973] = v134922399
-                        v378 = (nil)[-1388408984]
-                        v51 = function() end
-                        upval_36[v1035] = 102
-                        v82(-881549970, 399526186)
-                        v125 = 87
-                        v83()
-                        v76 = bit32.bxor(v35, v310)
-                        _pc = 776
-                    elseif _pc == 325 then
-                        v7 = v2 - 128
-                        v8 = v19 - 128
-                        v8 = v8 * 128
-                        v7 = v7 + v8
-                        v2 = v7 + (v21 * 16384)
-                        v11 = v11 + 3
-                        v26 = 21
-                        _pc = 122
-                    elseif _pc == 337 then
-                        if v26 <= 6 then
-                            _pc = 130
-                        else
-                            _pc = 303
-                        end
-                    elseif _pc == 365 then
-                        _pc = 366
-                    elseif _pc == 366 then
-                        v10 = buffer.readu8
-                        v7 = buffer.readu8(v4, v11 + 1)
-                        v12 = v7
-                        v9 = 1317789692
-                        if v7 < 128 then
-                            _pc = 473
-                        else
-                            _pc = 365
-                        end
-                    elseif _pc == 374 then
-                        v11 = v11 + 1
-                        v26 = 38
-                        _pc = 275
-                    elseif _pc == 378 then
-                        v7 = buffer.readu8(v4, v11 + 2)
-                        v21 = v7
-                        v26 = v7 < 128
-                        if v26 then
-                            _pc = 451
-                        else
-                            _pc = 423
-                        end
-                    elseif _pc == 390 then
-                        v26 = 25
-                        _pc = 122
-                    elseif _pc == 401 then
-                        v26 = 16
-                        _pc = 1
-                    elseif _pc == 403 then
-                        if v26 then
-                            _pc = 1
-                        else
-                            _pc = 390
-                        end
-                    elseif _pc == 408 then
-                        if v26 <= 29 then
-                            _pc = 378
-                        else
-                            _pc = 374
-                        end
-                    elseif _pc == 423 then
-                        if v26 then
-                            _pc = 1
-                        else
-                            _pc = 424
-                        end
-                    elseif _pc == 424 then
-                        v26 = 9
-                        _pc = 1183
-                    elseif _pc == 437 then
-                        if v26 <= 32 then
-                            _pc = 457
-                        else
-                            _pc = 439
-                        end
-                    elseif _pc == 439 then
-                        v7 = v11 - 128
-                        v8 = v23 - 128
-                        v8 = v8 * 128
-                        v7 = v7 + v8
-                        v11 = v7 + (v12 * 16384)
-                        v5 = v5 + 3
-                        v26 = 34
-                        _pc = 275
-                    elseif _pc == 449 then
-                        if v26 <= 30 then
-                            _pc = 408
-                        else
-                            _pc = 467
-                        end
-                    elseif _pc == 451 then
-                        _pc = 424
-                    elseif _pc == 457 then
-                        v7 = buffer.readu8(v4, v11 + 2)
-                        v2 = v7
-                        v26 = v7 < 128
-                        if v26 then
-                            _pc = 401
-                        else
-                            _pc = 403
-                        end
-                    elseif _pc == 467 then
-                        if v26 <= 31 then
-                            _pc = 366
-                        else
-                            _pc = 437
-                        end
-                    elseif _pc == 473 then
-                        if v71 then _pc = 71 else break end
-                    elseif _pc == 489 then
-                        if v26 <= 13 then
-                            _pc = 618
-                        else
-                            _pc = 574
-                        end
-                    elseif _pc == 503 then
-                        _pc = 1020
-                    elseif _pc == 508 then
-                        v7 = buffer.readu8(v4, v5 + 3)
-                        v8 = v11 - 128
-                        v9 = v23 - 128
-                        v9 = v9 * 2097152
-                        v8 = v8 + v9
-                        if R[92] ~= 293816362 then
-                            _pc = 564
-                        else
-                            _pc = 503
-                        end
-                    elseif _pc == 556 then
-                        v7 = buffer.readu8(v4, v11 + 3)
-                        v8 = v12 - 128
-                        v9 = v2 - 128
-                        v9 = v9 * 2097152
-                        v8 = v8 + v9
-                        v9 = v19 - 128
-                        v9 = v9 * 16384
-                        v2 = v8 + v9
-                        v26 = 23
-                        v19 = 128
-                        v12 = v7
-                        _pc = 122
-                    elseif _pc == 564 then
-                        v9 = v12 - 128
-                        v9 = v9 * 16384
-                        v23 = v8 + v9
-                        v12 = R[92] + 153751695
-                        v26 = 10
-                        v11 = v7
-                        _pc = 1183
-                    elseif _pc == 574 then
-                        if v26 <= 15 then
-                            _pc = 776
-                        else
-                            _pc = 779
-                        end
-                    elseif _pc == 579 then
-                        v26 = 13
-                        _pc = 256
-                    elseif _pc == 618 then
-                        if v26 <= 10 then
-                            _pc = 1183
-                        else
-                            _pc = 296
-                        end
-                    elseif _pc == 659 then
-                        v26 = v7
-                        if v7 then
-                            _pc = 1
-                        else
-                            _pc = 684
-                        end
-                    elseif _pc == 669 then
-                        v11 = v11 + 1
-                        v26 = 21
-                        _pc = 122
-                    elseif _pc == 678 then
-                        v5 = v5 + 1
-                        v7 = type(v23)
-                        v7 = v7 ~= 2086999687
-                        v26 = 34
-                        if v7 then
-                            _pc = 1
-                        else
-                            _pc = 659
-                        end
-                    elseif _pc == 684 then
-                        v26 = 18
-                        _pc = 574
-                    elseif _pc == 697 then
-                        if v26 <= 5 then
-                            _pc = 287
-                        else
-                            _pc = 337
-                        end
-                    elseif _pc == 712 then
-                        if v26 then
-                            _pc = 1
-                        else
-                            _pc = 721
-                        end
-                    elseif _pc == 713 then
-                        v26 = v12 < 128
-                        if v26 then
-                            _pc = 717
-                        else
-                            _pc = 712
-                        end
-                    elseif _pc == 717 then
-                        v26 = 33
-                        _pc = 1
-                    elseif _pc == 721 then
-                        v26 = 12
-                        _pc = 256
-                    elseif _pc == 736 then
-                        v26 = v7
-                        if v7 then
-                            _pc = 1
-                        else
-                            _pc = 746
-                        end
-                    elseif _pc == 738 then
-                        v7 = buffer.readu8(v4, v11)
-                        v2 = v7
-                        v26 = v7 < 128
-                        if v26 then
-                            _pc = 766
-                        else
-                            _pc = 762
-                        end
-                    elseif _pc == 746 then
-                        v26 = 23
-                        _pc = 122
-                    elseif _pc == 751 then
-                        v7 = buffer.readu8(v4, v5 + 2)
-                        v12 = v7
-                        v7 = not (not v25)
-                        v26 = 7
-                        if v25 then
-                            _pc = 1
-                        else
-                            _pc = 736
-                        end
-                    elseif _pc == 762 then
-                        if v26 then
-                            _pc = 1
-                        else
-                            _pc = 763
-                        end
-                    elseif _pc == 763 then
-                        v26 = 26
-                        _pc = 122
-                    elseif _pc == 766 then
-                        v26 = 4
-                        _pc = 1
-                    elseif _pc == 776 then
-                        if v26 <= 14 then
-                            _pc = 738
-                        else
-                            _pc = 751
-                        end
-                    elseif _pc == 779 then
-                        if v26 <= 16 then
-                            _pc = 782
-                        else
-                            _pc = 818
-                        end
-                    elseif _pc == 782 then
-                        v7 = v23 - 128
-                        v8 = v12 - 128
-                        v8 = v8 * 128
-                        v7 = v7 + v8
-                        v23 = v7 + (v2 * 16384)
-                        v11 = v11 + 3
-                        v26 = 18
-                        _pc = 574
-                    elseif _pc == 797 then
-                        v11 = (v11 - 128) + (v23 * 128)
-                        v5 = v5 + 2
-                        v26 = 34
-                        _pc = 275
-                    elseif _pc == 818 then
-                        if v26 <= 17 then
-                            _pc = 797
-                        else
-                            _pc = 830
-                        end
-                    elseif _pc == 830 then
-                        return 377979065
-                    elseif _pc == 853 then
-                        v7 = buffer.readu8(v4, v5 + 1)
-                        v23 = v7
-                        v26 = v7 < 128
-                        if v26 then
-                            _pc = 987
-                        else
-                            _pc = 977
-                        end
-                    elseif _pc == 861 then
-                        if v26 <= 37 then
-                            _pc = 873
-                        else
-                            _pc = 938
-                        end
-                    elseif _pc == 864 then
-                        if v26 <= 35 then
-                            _pc = 993
-                        else
-                            _pc = 967
-                        end
-                    elseif _pc == 866 then
-                        v2 = (v2 - 128) + (v19 * 128)
-                        v11 = v11 + 2
-                        v26 = 21
-                        _pc = 122
-                    elseif _pc == 873 then
-                        break
-                    elseif _pc == 938 then
-                        v8 = buffer.create(v12)
-                        buffer.copy(v8, 0, v4, v11, v12)
-                        v25[v5] = v8
-                        v13 = (nil)[101]
-                        v7 = v13(v25, v23, 131)
-                        R[123] = bit32.bxor(v3, 48870556)
-                        break
-                    elseif _pc == 953 then
-                        v26 = 15
-                        _pc = 574
-                    elseif _pc == 958 then
-                        v7 = buffer.readu8(v4, v5)
-                        _pc = 1020
-                    elseif _pc == 967 then
-                        if v26 <= 36 then
-                            _pc = 853
-                        else
-                            _pc = 861
-                        end
-                    elseif _pc == 977 then
-                        if v26 then
-                            _pc = 1
-                        else
-                            _pc = 953
-                        end
-                    elseif _pc == 987 then
-                        v26 = 17
-                        _pc = 1
-                    elseif _pc == 993 then
-                        if v26 <= 34 then
-                            _pc = 958
-                        else
-                            _pc = 866
-                        end
-                    elseif _pc == 1016 then
-                        if v26 <= 1 then
-                            _pc = 1030
-                        else
-                            _pc = 283
-                        end
-                    elseif _pc == 1020 then
-                        v1062 = v27(table.unpack(v47))
-                        break
-                    elseif _pc == 1030 then
-                        if v26 <= 0 then
-                            _pc = 325
-                        else
-                            _pc = 314
-                        end
-                    elseif _pc == 1032 then
-                        v17 = v17[4]
-                        v26 = 27
-                        _pc = 122
-                    elseif _pc == 1037 then
-                        v10 = buffer.readu8
-                        _pc = 1176
-                    elseif _pc == 1044 then
-                        if v26 <= 26 then
-                            _pc = 1137
-                        else
-                            _pc = 1101
-                        end
-                    elseif _pc == 1073 then
-                        if v26 <= 24 then
-                            _pc = 1037
-                        else
-                            _pc = 1114
-                        end
-                    elseif _pc == 1079 then
-                        v9 = buffer.readu8(v4, v11)
-                        v12 = v9
-                        v26 = v9 < 128
-                        if v26 then
-                            _pc = 1107
-                        else
-                            _pc = 1093
-                        end
-                    elseif _pc == 1085 then
-                        v26 = 8
-                        v5 = 5
-                        _pc = 303
-                    elseif _pc == 1093 then
-                        v5 = 5
-                        if v26 then
-                            _pc = 1
-                        else
-                            _pc = 1085
-                        end
-                    elseif _pc == 1095 then
-                        v11 = v11 + 1
-                        v26 = 19
-                        _pc = 122
-                    elseif _pc == 1101 then
-                        if v26 <= 27 then
-                            _pc = 1079
-                        else
-                            _pc = 1095
-                        end
-                    elseif _pc == 1107 then
-                        v26 = 30
-                        _pc = 1093
-                    elseif _pc == 1114 then
-                        v7 = buffer.readu8(v4, v11 + 3)
-                        v8 = v23 - 128
-                        v9 = v12 - 128
-                        v9 = v9 * 2097152
-                        v8 = v8 + v9
-                        v9 = v2 - 128
-                        v3 = v3 + 497890940
-                        v9 = v9 * 16384
-                        v12 = v8 + v9
-                        v2 = v7 % 128
-                        v26 = 1
-                        v19 = 128
-                        v23 = v7
-                        _pc = 314
-                    elseif _pc == 1137 then
-                        v7 = buffer.readu8(v4, v11 + 1)
-                        v19 = v7
-                        v26 = v7 < 128
-                        if v26 then
-                            _pc = 1148
-                        else
-                            _pc = 1144
-                        end
-                    elseif _pc == 1144 then
-                        if v26 then
-                            _pc = 1
-                        else
-                            _pc = 1145
-                        end
-                    elseif _pc == 1145 then
-                        v26 = 29
-                        _pc = 275
-                    elseif _pc == 1148 then
-                        v26 = 35
-                        _pc = 1
-                    elseif _pc == 1150 then
-                        if v26 <= 25 then
-                            _pc = 1073
-                        else
-                            _pc = 1044
-                        end
-                    elseif _pc == 1168 then
-                        v19[-1185252380] = v47
-                        v1159[174789693] = v284237163
-                        _pc = 38
-                    elseif _pc == 1172 then
-                        v116[v262] = v21
-                        _pc = 1176
-                    elseif _pc == 1176 then
-                        v7 = v10(v4, v5)
-                        if v7 < 128 then
-                            _pc = 1172
-                        else
-                            _pc = 1168
-                        end
-                    elseif _pc == 1183 then
-                        if v26 <= 9 then
-                            _pc = 148
-                        else
-                            _pc = 166
-                        end
-                    elseif _pc == 1186 then
-                        return v4
-                    else
-                        break
-                    end
-                end
-            end
-            R[50] = game
-            R[51] = "RunService"
-            R[49] = game:GetService("RunService")
-            R[7] = R[49]
-            R[88] = R[49]:IsClient()
-            if R[88] then
-                _pc = 1634
-            else
-                _pc = 1638
-            end
-        elseif _pc == 690 then
-            _pc = 3307
-        elseif _pc == 693 then
-            R[105](R[58], 18191881)
-            R[88] = 219
-            _pc = 353
-        elseif _pc == 705 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 60
-            _pc = 7111
-        elseif _pc == 711 then
-            R[106](R[55], 8)
-            R[7] = 3347926219
-            R[88] = game.GameId ~= 994732206
-            if R[88] then
-                _pc = 3051
-            else
-                _pc = 4243
-            end
-        elseif _pc == 724 then
-            R[8] = utf8.nfdnormalize("\236\159\182\234\176\172\235\181\130\235\189\165\237\155\162\237\153\134\236\186\136\236\178\168\235\148\183")
-            R[7] = R[8]
-            R[8] = R[8].byte
-            R[8] = { R[8](R[7], 1, -1) }
-            break
-        elseif _pc == 737 then
-            if R[88] <= 239 then
-                _pc = 4368
-            else
-                _pc = 2892
-            end
-        elseif _pc == 739 then
-            R[52](R[58][R[4]], 397389165, "Clone")
-            R[71] = R[71](332846741)
-            R[42] = R[71]:NextInteger(123, 996)
-            break
-        elseif _pc == 753 then
-            R[52](R[7], R[8], R[9])
-            R[52](buffer.writei8, 397389165, "writei8")
-            R[52](buffer.writeu8, 397389165, "writeu8")
-            R[52](buffer.writei16, 397389165, "writei16")
-            _pc = 790
-        elseif _pc == 790 then
-            R[52](buffer.writeu16, 397389165, "writeu16")
-            R[52](buffer.writei32, 397389165, -1388408984)
-            R[7] = buffer.writeu32
-            R[52](buffer.writeu32, 397389165, 196402606)
-            R[4923](42167445, 1152204431)
-            upval_829 = 735378894
-            R[0]()
-            R[52](R[7], 397389165, "writei16")
-            _pc = 790
-        elseif _pc == 801 then
-            R[1] = bit32.bxor(R[1], nil)
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[1] = bit32.bxor(R[1], 133)
-            R[88] = 76
-            _pc = 9060
-        elseif _pc == 806 then
-            if R[88] <= 159 then
-                _pc = 4317
-            else
-                _pc = 129
-            end
-        elseif _pc == 813 then
-            R[88] = 196
-            _pc = 353
-        elseif _pc == 835 then
-            if R[88] <= 183 then
-                _pc = 724
-            else
-                _pc = 3925
-            end
-        elseif _pc == 837 then
-            R[105](R[87], 18191881)
-            R[88] = 280
-            R[104] = R[55]
-            _pc = 353
-        elseif _pc == 842 then
-            if R[88] <= 153 then
-                _pc = 3053
-            else
-                _pc = 4493
-            end
-        elseif _pc == 852 then
-            R[88] = 98
-            _pc = 9053
-        elseif _pc == 859 then
-            R[88] = 18
-            R[4] = 84
-            _pc = 7111
-        elseif _pc == 874 then
-            if R[88] <= 271 then
-                _pc = 4385
-            else
-                _pc = 3983
-            end
-        elseif _pc == 889 then
-            R[88] = 63
-            R[4] = R[6]
-            _pc = 7111
-        elseif _pc == 901 then
-            R[7] = 2724619832
-            _pc = 70
-        elseif _pc == 913 then
-            R[40] = R[40][5]
-            R[88] = 66
-            _pc = 7111
-        elseif _pc == 925 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 106
-            _pc = 8520
-        elseif _pc == 945 then
-            if R[88] <= 185 then
-                _pc = 9763
-            else
-                _pc = 1589
-            end
-        elseif _pc == 949 then
-            R[88] = 199
-            R[4] = 118
-            _pc = 353
-        elseif _pc == 954 then
-            R[106](R[55], 8)
-            R[6] = (nil).b
-            R[6] = not R[6]
-            R[6] = R[109][R[6]]
-            if R[6] then
-                _pc = 1510
-            else
-                _pc = 3642
-            end
-        elseif _pc == 961 then
-            R[88] = R[4]
-            if R[4] then
-                _pc = 4843
-            else
-                _pc = 4216
-            end
-        elseif _pc == 1022 then
-            R[9] = (nil).m
-            R[6], R[7] = pcall(R[9])
-            R[71] = R[6]
-            R[4] = R[7]
-            R[9] = (nil).d
-            R[6], R[7] = pcall(R[9])
-            R[69] = R[7]
-            R[9] = pcall
-            R[10] = (nil).u
-            R[7], R[8] = pcall(R[10])
-            R[87] = R[7]
-            R[65] = R[8]
-            if R[71] then
-                _pc = 1039
-            else
-                _pc = 1051
-            end
-        elseif _pc == 1039 then
-            R[88] = 32
-            _pc = 7111
-        elseif _pc == 1051 then
-            R[88] = 32
-            R[71] = R[6]
-            _pc = 7111
-        elseif _pc == 1057 then
-            if R[88] <= 272 then
-                _pc = 2600
-            else
-                _pc = 4337
-            end
-        elseif _pc == 1059 then
-            if (nil)() then
-                R[9] = nil
-            end
-            if R[88] <= 71 then
-                _pc = 7111
-            else
-                _pc = 4871
-            end
-        elseif _pc == 1067 then
-            R[105](R[63], 18191881)
-            R[88] = 7
-            R[104] = R[69]
-            R[63] = R[69]
-            _pc = 7111
-        elseif _pc == 1080 then
-            R[9] = rawget
-            R[8] = "__index"
-            R[7] = R[69]
-            R[6] = rawget(R[69], "__index")
-            R[88] = 190
-            R[69] = R[6]
-            _pc = 353
-        elseif _pc == 1111 then
-            if R[88] <= 177 then
-                _pc = 1320
-            else
-                _pc = 1308
-            end
-        elseif _pc == 1145 then
-            R[67] = coroutine.create(R[77])
-            coroutine.resume(R[67], 0)
-            R[8] = coroutine.status(R[67])
-            R[7] = "suspended"
-            R[6] = R[54]("suspended", R[8])
-            R[88] = R[6]
-            if R[6] then
-                _pc = 1381
-            else
-                _pc = 1246
-            end
-        elseif _pc == 1180 then
-            R[88] = 109
-            R[63] = 228
-            _pc = 8559
-        elseif _pc == 1184 then
-            break
-        elseif _pc == 1195 then
-            if R[88] <= 174 then
-                _pc = 1080
-            else
-                _pc = 1180
-            end
-        elseif _pc == 1219 then
-            R[88] = 108
-            _pc = 8559
-        elseif _pc == 1235 then
-            if R[88] <= 172 then
-                _pc = 1288
-            else
-                _pc = 1145
-            end
-        elseif _pc == 1240 then
-            if R[88] <= 179 then
-                _pc = 1313
-            else
-                _pc = 1184
-            end
-        elseif _pc == 1244 then
-            if R[88] <= 175 then
-                _pc = 1362
-            else
-                _pc = 1111
-            end
-        elseif _pc == 1246 then
-            if R[88] then
-                _pc = 4843
-            else
-                _pc = 1219
-            end
-        elseif _pc == 1247 then
-            break
-        elseif _pc == 1270 then
-            R[106](R[69], 4)
-            R[45] = R[87]:NextNumber()
-            break
-        elseif _pc == 1288 then
-            break
-        elseif _pc == 1308 then
-            if R[88] <= 178 then
-                _pc = 1247
-            else
-                _pc = 1240
-            end
-        elseif _pc == 1313 then
-            break
-        elseif _pc == 1320 then
-            if R[88] <= 176 then
-                _pc = 1067
-            else
-                _pc = 1270
-            end
-        elseif _pc == 1362 then
-            if R[88] <= 173 then
-                _pc = 1235
-            else
-                _pc = 1195
-            end
-        elseif _pc == 1381 then
-            _pc = 6591
-        elseif _pc == 1411 then
-            if R[88] <= 279 then
-                _pc = 837
-            else
-                _pc = 1526
-            end
-        elseif _pc == 1421 then
-            R[105](R[69], 18191881)
-            R[88] = 60
-            _pc = 7111
-        elseif _pc == 1434 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 170
-            _pc = 353
-        elseif _pc == 1446 then
-            if R[88] <= 284 then
-                _pc = 1466
-            else
-                _pc = 1434
-            end
-        elseif _pc == 1466 then
-            R[87][2665336154] = R[69]
-            R[87][3982782158] = R[69]
-            R[87][2914040392] = R[71]
-            R[87][3626251726] = R[69]
-            R[87][983771856] = R[71]
-            R[87][1992822588] = R[71]
-            R[87][2451368650] = R[71]
-            R[87][3911210258] = R[69]
-            R[87][3542363851] = R[69]
-            R[87][3726918512] = R[69]
-            R[87][741398998] = R[71]
-            R[4] = getfenv()
-            R[65] = {}
-            R[79] = {}
-            R[38] = 1
-            R[37] = 0
-            R[36] = 3
-            R[39] = R[0]
-            R[88] = 286
-            R[69] = 0
-            R[40] = {}
-            _pc = 353
-        elseif _pc == 1490 then
-            if R[88] <= 146 then
-                _pc = 1550
-            else
-                _pc = 4276
-            end
-        elseif _pc == 1492 then
-            if R[88] <= 248 then
-                _pc = 310
-            else
-                _pc = 1941
-            end
-        elseif _pc == 1494 then
-            R[10] = bit32.bor(nil, R[76])
-            R[57] = bit32.bxor(bit32.bnot(nil), R[10])
-            R[9] = nil
-            R[7] = nil
-            R[8] = nil
-            R[88] = 234
-            R[76] = nil
-            _pc = 353
-        elseif _pc == 1502 then
-            R[105](R[4], 18191881)
-            R[88] = 30
-            _pc = 7111
-        elseif _pc == 1510 then
-            R[88] = 147
-            R[55] = 128
-            _pc = 353
-        elseif _pc == 1518 then
-            return R[53]
-        elseif _pc == 1526 then
-            R[7] = R[4]
-            R[8] = R[69]
-            R[6] = R[54](R[4], R[69])
-            if R[6] then
-                _pc = 859
-            else
-                _pc = 852
-            end
-        elseif _pc == 1531 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 107
-            _pc = 8520
-        elseif _pc == 1539 then
-            if R[88] <= 189 then
-                _pc = 3939
-            else
-                _pc = 3089
-            end
-        elseif _pc == 1541 then
-            R[87][R[65]] = R[4]
-            R[87][791386267] = R[69]
-            R[87][3136265349] = R[69]
-            R[87][1674005545] = R[69]
-            R[87][662861002] = R[71]
-            R[87][2549100088] = R[71]
-            R[87][3429878659] = R[71]
-            R[87][777216372] = R[71]
-            R[87][1814338330] = R[71]
-            R[87][374733718] = R[69]
-            R[87][3266910230] = R[71]
-            R[87][869993001] = R[69]
-            R[87][1700162999] = R[71]
-            R[87][2126314892] = R[71]
-            R[87][26637526] = R[4]
-            R[87][3371519040] = R[69]
-            R[88] = 284
-            _pc = 353
-        elseif _pc == 1550 then
-            if R[88] <= 145 then
-                _pc = 4123
-            else
-                _pc = 294
-            end
-        elseif _pc == 1552 then
-            R[67][R[68]] = R[124]
-            R[67].isvararg = true
-            R[67].linedefined = -1
-            R[52] = function()
-                local v2, v3, v4, v5, v6, v9, v10, v11, v12, v13, v14, v15, v17, v19, v20, v21
-                local v22, v23, v24, v25, v27, v34, v69, v123, v1475
-                local _pc = 199
-                while _pc do
-                    if _pc == 1 then
-                        v6 = 8
-                        _pc = 214
-                    elseif _pc == 6 then
-                        v6 = 12
-                        _pc = 639
-                    elseif _pc == 9 then
-                        v2 = false
-                        v1475(277441227, -1542644113)
-                        v34()
-                        _pc = 505
-                    elseif _pc == 20 then
-                        if v11 then
-                            _pc = 1
-                        else
-                            _pc = 176
-                        end
-                    elseif _pc == 27 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        v2 = R[108]
-                        R[108]()
-                        v6 = 3
-                        _pc = 714
-                    elseif _pc == 39 then
-                        if v6 then
-                            _pc = 77
-                        else
-                            _pc = 706
-                        end
-                    elseif _pc == 40 then
-                        v9 = nil
-                        if v6 <= 6 then
-                            _pc = 392
-                        else
-                            _pc = 214
-                        end
-                    elseif _pc == 46 then
-                        v2 = R[54](v9, v24)
-                        v6 = v2
-                        if v2 then
-                            _pc = 436
-                        else
-                            _pc = 500
-                        end
-                    elseif _pc == 61 then
-                        R[106](1867039170, 1430681520)
-                        v2 = nil
-                        v123 = nil
-                        _pc = 111
-                    elseif _pc == 77 then
-                        if v6 <= 13 then
-                            _pc = 465
-                        else
-                            _pc = 384
-                        end
-                    elseif _pc == 79 then
-                        if v6 <= 17 then
-                            _pc = 351
-                        else
-                            _pc = 400
-                        end
-                    elseif _pc == 87 then
-                        if v6 then
-                            _pc = 77
-                        else
-                            _pc = 676
-                        end
-                    elseif _pc == 88 then
-                        if v6 <= 24 then
-                            _pc = 744
-                        else
-                            _pc = 461
-                        end
-                    elseif _pc == 98 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v69 = 298319658
-                        _pc = 46
-                    elseif _pc == 109 then
-                        if v6 <= 15 then
-                            _pc = 687
-                        else
-                            _pc = 669
-                        end
-                    elseif _pc == 111 then
-                        if v6 <= 25 then
-                            _pc = 27
-                        else
-                            _pc = 755
-                        end
-                    elseif _pc == 123 then
-                        v6 = 4
-                        _pc = 714
-                    elseif _pc == 125 then
-                        v2 = R[54](-2013199741, v12)
-                        v6 = v2
-                        if v2 then
-                            _pc = 40
-                        else
-                            _pc = 178
-                        end
-                    elseif _pc == 134 then
-                        if v6 <= 18 then
-                            _pc = 79
-                        else
-                            _pc = 457
-                        end
-                    elseif _pc == 139 then
-                        if v6 <= 5 then
-                            _pc = 125
-                        else
-                            _pc = 680
-                        end
-                    elseif _pc == 141 then
-                        if v6 <= 1 then
-                            _pc = 718
-                        else
-                            _pc = 735
-                        end
-                    elseif _pc == 143 then
-                        _pc = 400
-                    elseif _pc == 146 then
-                        return v27
-                    elseif _pc == 153 then
-                        if v6 <= 23 then
-                            _pc = 98
-                        else
-                            _pc = 61
-                        end
-                    elseif _pc == 166 then
-                        if v6 <= 27 then
-                            _pc = 543
-                        else
-                            _pc = 727
-                        end
-                    elseif _pc == 168 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 125
-                    elseif _pc == 176 then
-                        v6 = v11
-                        if v11 then
-                            _pc = 77
-                        else
-                            _pc = 442
-                        end
-                    elseif _pc == 178 then
-                        if v6 then
-                            _pc = 77
-                        else
-                            _pc = 211
-                        end
-                    elseif _pc == 199 then
-                        _pc = 755
-                    elseif _pc == 211 then
-                        _pc = 98
-                    elseif _pc == 214 then
-                        if v6 <= 9 then
-                            _pc = 636
-                        else
-                            _pc = 256
-                        end
-                    elseif _pc == 218 then
-                        v25 = -394556848
-                        _pc = 669
-                    elseif _pc == 231 then
-                        _pc = 543
-                    elseif _pc == 239 then
-                        v4 = type(v9)
-                        v2 = R[54](2086999687, v4)
-                        v6 = v2
-                        if v2 then
-                            _pc = 248
-                        else
-                            _pc = 250
-                        end
-                    elseif _pc == 248 then
-                        v6 = 7
-                        _pc = 214
-                    elseif _pc == 250 then
-                        if v6 then
-                            _pc = 77
-                        else
-                            _pc = 231
-                        end
-                    elseif _pc == 253 then
-                        if v6 <= 12 then
-                            _pc = 342
-                        else
-                            _pc = 318
-                        end
-                    elseif _pc == 256 then
-                        if v6 <= 11 then
-                            _pc = 259
-                        else
-                            _pc = 253
-                        end
-                    elseif _pc == 258 then
-                        if v6 then
-                            _pc = 77
-                        else
-                            _pc = 282
-                        end
-                    elseif _pc == 259 then
-                        if v6 <= 10 then
-                            _pc = 303
-                        else
-                            _pc = 274
-                        end
-                    elseif _pc == 274 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 680
-                    elseif _pc == 282 then
-                        _pc = 763
-                    elseif _pc == 291 then
-                        _pc = 735
-                    elseif _pc == 303 then
-                        v4 = R[97](v9)
-                        v2 = R[54](643240073, v4)
-                        v6 = v2
-                        if v2 then
-                            _pc = 291
-                        else
-                            _pc = 258
-                        end
-                    elseif _pc == 312 then
-                        _pc = 168
-                    elseif _pc == 317 then
-                        if v6 then
-                            _pc = 77
-                        else
-                            _pc = 312
-                        end
-                    elseif _pc == 318 then
-                        v2 = R[54]
-                        v20 = R[54](0, v22)
-                        v6 = v20
-                        if v20 then
-                            _pc = 325
-                        else
-                            _pc = 317
-                        end
-                    elseif _pc == 325 then
-                        _pc = 125
-                    elseif _pc == 329 then
-                        _pc = 392
-                    elseif _pc == 342 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 669
-                    elseif _pc == 351 then
-                        v2 = R[96]
-                        v6 = R[96]
-                        if R[96] then
-                            _pc = 424
-                        else
-                            _pc = 39
-                        end
-                    elseif _pc == 354 then
-                        v69[44] = v2
-                        if v5 < 8 then
-                            _pc = 356
-                        else
-                            _pc = 329
-                        end
-                    elseif _pc == 356 then
-                        v24 = 2523226152
-                        v34 = v123 * 121
-                        if v6 <= 13 then
-                            _pc = 362
-                        else
-                            _pc = 384
-                        end
-                    elseif _pc == 362 then
-                        if v6 <= 6 then
-                            _pc = 392
-                        else
-                            _pc = 214
-                        end
-                    elseif _pc == 384 then
-                        if v6 <= 20 then
-                            _pc = 511
-                        else
-                            _pc = 88
-                        end
-                    elseif _pc == 386 then
-                        if v6 <= 14 then
-                            _pc = 9
-                        else
-                            _pc = 109
-                        end
-                    elseif _pc == 392 then
-                        if v6 <= 2 then
-                            _pc = 463
-                        else
-                            _pc = 420
-                        end
-                    elseif _pc == 400 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v6 = 13
-                        _pc = 214
-                    elseif _pc == 420 then
-                        if v6 <= 4 then
-                            _pc = 714
-                        else
-                            _pc = 139
-                        end
-                    elseif _pc == 424 then
-                        _pc = 718
-                    elseif _pc == 436 then
-                        _pc = 438
-                    elseif _pc == 438 then
-                        _pc = 727
-                    elseif _pc == 442 then
-                        _pc = 351
-                    elseif _pc == 457 then
-                        if v6 <= 19 then
-                            _pc = 146
-                        else
-                            _pc = 46
-                        end
-                    elseif _pc == 461 then
-                        if v6 <= 26 then
-                            _pc = 111
-                        else
-                            _pc = 166
-                        end
-                    elseif _pc == 463 then
-                        if v6 <= 0 then
-                            _pc = 20
-                        else
-                            _pc = 141
-                        end
-                    elseif _pc == 465 then
-                        if v6 <= 6 then
-                            _pc = 392
-                        else
-                            _pc = 214
-                        end
-                    elseif _pc == 492 then
-                        v6 = 13
-                        _pc = 214
-                    elseif _pc == 496 then
-                        _pc = 735
-                    elseif _pc == 500 then
-                        if v6 then
-                            _pc = 77
-                        else
-                            _pc = 438
-                        end
-                    elseif _pc == 505 then
-                        v6 = v2
-                        if v2 then
-                            _pc = 492
-                        else
-                            _pc = 662
-                        end
-                    elseif _pc == 509 then
-                        _pc = 680
-                    elseif _pc == 511 then
-                        if v6 <= 16 then
-                            _pc = 386
-                        else
-                            _pc = 134
-                        end
-                    elseif _pc == 543 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v6 = 7
-                        _pc = 214
-                    elseif _pc == 554 then
-                        v2 = R[78]
-                        v3 = v10 + 290898989
-                        v3 = v3 ~= 65482704
-                        if v3 then
-                            _pc = 568
-                        else
-                            _pc = 598
-                        end
-                    elseif _pc == 558 then
-                        _pc = 27
-                    elseif _pc == 561 then
-                        if v6 then
-                            _pc = 77
-                        else
-                            _pc = 588
-                        end
-                    elseif _pc == 568 then
-                        v19, v20, v21, v22, v23, v24 = v2(v9, -911602764)
-                        v25 = v20
-                        v17 = v21
-                        v12 = v23
-                        v2 = R[54](1620654683, v19)
-                        v6 = v2
-                        if v2 then
-                            _pc = 632
-                        else
-                            _pc = 561
-                        end
-                    elseif _pc == 571 then
-                        v2 = pcall
-                        v13, v14 = pcall(setfenv, v9, R[110])
-                        v17 = v14
-                        v6 = R[109][not v13]
-                        if v6 then
-                            _pc = 6
-                        else
-                            _pc = 639
-                        end
-                    elseif _pc == 586 then
-                        v6 = 3
-                        _pc = 714
-                    elseif _pc == 588 then
-                        _pc = 687
-                    elseif _pc == 595 then
-                        if v6 then
-                            _pc = 77
-                        else
-                            _pc = 558
-                        end
-                    elseif _pc == 598 then
-                        _pc = 505
-                    elseif _pc == 611 then
-                        if v6 <= 8 then
-                            _pc = 621
-                        else
-                            _pc = 554
-                        end
-                    elseif _pc == 621 then
-                        v2 = R[54]
-                        v15 = R[54](v11, v17)
-                        v6 = v15
-                        if v15 then
-                            _pc = 586
-                        else
-                            _pc = 595
-                        end
-                    elseif _pc == 632 then
-                        _pc = 9
-                    elseif _pc == 636 then
-                        if v6 <= 7 then
-                            _pc = 571
-                        else
-                            _pc = 611
-                        end
-                    elseif _pc == 639 then
-                        v25 = -394556848
-                        if v6 then
-                            _pc = 77
-                        else
-                            _pc = 218
-                        end
-                    elseif _pc == 662 then
-                        if v6 then
-                            _pc = 77
-                        else
-                            _pc = 143
-                        end
-                    elseif _pc == 666 then
-                        v6 = 11
-                        _pc = 214
-                    elseif _pc == 669 then
-                        v2 = R[54]
-                        v15 = R[54](v25, v17)
-                        v6 = v15
-                        if v15 then
-                            _pc = 761
-                        else
-                            _pc = 87
-                        end
-                    elseif _pc == 676 then
-                        v6 = 24
-                        _pc = 61
-                    elseif _pc == 680 then
-                        v6 = 10
-                        _pc = 214
-                    elseif _pc == 687 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 9
-                    elseif _pc == 704 then
-                        if v6 <= 21 then
-                            _pc = 168
-                        else
-                            _pc = 763
-                        end
-                    elseif _pc == 706 then
-                        _pc = 735
-                    elseif _pc == 709 then
-                        if v6 then
-                            _pc = 77
-                        else
-                            _pc = 666
-                        end
-                    elseif _pc == 714 then
-                        if v6 <= 3 then
-                            _pc = 354
-                        else
-                            _pc = 239
-                        end
-                    elseif _pc == 718 then
-                        v4 = R[98](v9)
-                        v2 = R[54](-2013199741, v4)
-                        v6 = v2
-                        if v2 then
-                            _pc = 509
-                        else
-                            _pc = 709
-                        end
-                    elseif _pc == 727 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        v2 = R[108]
-                        R[108]()
-                        _pc = 20
-                    elseif _pc == 735 then
-                        v27 = bit32.bxor(v10, 319350395)
-                        _pc = 146
-                    elseif _pc == 744 then
-                        if v6 <= 22 then
-                            _pc = 704
-                        else
-                            _pc = 153
-                        end
-                    elseif _pc == 755 then
-                        v6 = R[109][not v9]
-                        if v6 then
-                            _pc = 123
-                        else
-                            _pc = 758
-                        end
-                    elseif _pc == 758 then
-                        if v6 then
-                            _pc = 77
-                        else
-                            _pc = 496
-                        end
-                    elseif _pc == 761 then
-                        v6 = 9
-                        _pc = 214
-                    elseif _pc == 763 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 735
-                    else
-                        break
-                    end
-                end
-            end
-            R[52](getmetatable, 397389165, "getmetatable")
-            R[52](setmetatable, 397389165, "setmetatable")
-            R[7] = tonumber
-            R[8] = 397389165
-            R[9] = "tonumber"
-            _pc = 57
-        elseif _pc == 1568 then
-            R[108] = nil
-            if R[88] <= 232 then
-                _pc = 3075
-            else
-                _pc = 252
-            end
-        elseif _pc == 1573 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 193
-            _pc = 353
-        elseif _pc == 1585 then
-            if R[88] <= 186 then
-                _pc = 945
-            else
-                _pc = 3851
-            end
-        elseif _pc == 1589 then
-            R[8] = R[70]
-            R[6] = R[68](table.unpack(R[8]))
-            R[106](R[6], 4)
-            R[43] = R[125]:GetTangentOnCurveArcLength(0.5625)
-            break
-        elseif _pc == 1602 then
-            R[4] = not R[71]
-            R[88] = 63
-            _pc = 7111
-        elseif _pc == 1616 then
-            R[88] = 141
-            _pc = 8559
-        elseif _pc == 1620 then
-            if R[4] then
-                _pc = 4060
-            else
-                _pc = 961
-            end
-        elseif _pc == 1634 then
-            R[88] = 135
-            _pc = 8559
-        elseif _pc == 1638 then
-            if R[88] then
-                _pc = 4843
-            else
-                _pc = 1639
-            end
-        elseif _pc == 1639 then
-            R[88] = 119
-            _pc = 8559
-        elseif _pc == 1654 then
-            if R[88] <= 244 then
-                _pc = 737
-            else
-                _pc = 1492
-            end
-        elseif _pc == 1658 then
-            R[1] = bit32.bxor(R[1], nil)
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[1] = bit32.bxor(R[1], 225)
-            R[88] = 184
-            _pc = 353
-        elseif _pc == 1705 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 71
-            _pc = 7111
-        elseif _pc == 1713 then
-            if R[88] <= 243 then
-                _pc = 3122
-            else
-                _pc = 1602
-            end
-        elseif _pc == 1732 then
-            break
-        elseif _pc == 1737 then
-            if R[4] then
-                _pc = 1616
-            else
-                _pc = 185
-            end
-        elseif _pc == 1741 then
+-- [1] Fatal Error Reporting UI
+
+local function reportFatalError(err)
+    local firstLine = string.match(tostring(err), "^[^\r\n]*") or ""
+    local message = "LuaProtect could not start: " .. string.sub(firstLine, 1, 220) .. (checkpoint > 0 and (" (checkpoint " .. checkpoint .. ")") or "") .. " - please re-execute the script."
+    pcall(warn, "[LuaProtect] " .. message)
+    pcall(function()
+        local guiParent = nil
+        if gethui then
+            pcall(function()
+                guiParent = gethui()
+            end)
+        end
+        guiParent = guiParent or game:GetService("CoreGui")
+        local fatalGui = Instance.new("ScreenGui")
+        fatalGui.Name = "LuaProtectFatal"
+        fatalGui.ResetOnSpawn = false
+        fatalGui.DisplayOrder = 30
+        local fatalLabel = Instance.new("TextLabel")
+        fatalLabel.AnchorPoint = Vector2.new(1, 1)
+        fatalLabel.Position = UDim2.new(1, -16, 1, -16)
+        fatalLabel.Size = UDim2.new(0, 340, 0, 0)
+        fatalLabel.AutomaticSize = Enum.AutomaticSize.Y
+        fatalLabel.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+        fatalLabel.TextColor3 = Color3.fromRGB(255, 120, 120)
+        fatalLabel.TextWrapped = true
+        fatalLabel.TextXAlignment = Enum.TextXAlignment.Left
+        fatalLabel.TextSize = 14
+        fatalLabel.Font = Enum.Font.Code
+        fatalLabel.Text = message
+        fatalLabel.Parent = fatalGui
+        fatalGui.Parent = guiParent
+        task.delay(15, function()
+            fatalGui:Destroy()
+        end)
+    end)
+end
+local mainOk, mainErr = xpcall(function()
+    -- [2] Environment & Worker-Thread Loadstring Isolation
+
+    local bootStartClock = os.clock()
+    local timingEnabled = false
+    pcall(function()
+        timingEnabled = getgenv and getgenv().LUAPROTECT_TIMING == true or false
+    end)
+    local function getGenvSafe()
+        if not getgenv then
+            return nil
+        end
+        local ok, env = pcall(getgenv)
+        if ok and type(env) == "table" then
+            return env
+        end
+        return nil
+    end
+    local getfenvAvailable = nil
+    local function getfenvSafe(level)
+        if not getfenv then
+            return nil, "sandboxed"
+        end
+        if getfenvAvailable == false then
+            return nil, "sandboxed"
+        end
+        local targetLevel = level or 1
+        local fenvOk, fenvResult = pcall(getfenv, targetLevel)
+        if not fenvOk then
+            local errLower = tostring(fenvResult):lower()
+            if targetLevel > 1 and errLower:find("invalid level", 1, true) then
+                return nil, "range"
+            end
+            getfenvAvailable = false
+            return nil, "sandboxed"
+        end
+        getfenvAvailable = true
+        if type(fenvResult) == "table" then
+            return fenvResult, "ok"
+        end
+        return nil, "ok"
+    end
+    local genv = getGenvSafe()
+    local rawLoadstring = loadstring or (genv and genv.loadstring)
+    local rawLoad = load or (genv and genv.load)
+    local compileFunc = rawLoadstring or rawLoad or loadstring or load
+    local workerQueue = {
+        jobs = {},
+        alive = true,
+        lastBeat = os.clock(),
+    }
+    local initialThreadIdentity
+    pcall(function()
+        if getthreadidentity then
+            initialThreadIdentity = getthreadidentity()
+        end
+    end)
+    local compileInWorker
+    local function wrapEnvLoadstring(targetFn, chunkName)
+        if type(setfenv) ~= "function" or type(getfenv) ~= "function" then
             return
-        elseif _pc == 1783 then
-            R[55][R[58]] = 160605469
-            R[69](R[65], R[55], 206232396)
-            R[8] = {}
-            R[8][1358304171] = 1063205201
-            R[8][3787031486] = 690518607
-            R[34] = R[206232339] ~= 1586440162
-            R[69](R[71], R[8], 2724619832)
-            R[71] = game
-            R[10] = workspace
-            R[55] = function()
-                local v0, v1, v2, v3, v4, v5, v6, v7, v9, v10, v11, v12, v13, v14, v15, v16
-                local v17, v18, v19, v20, v23, v24, v25, v26, v27, v28, v29, v31, v32, v33, v35, v36
-                local v37, v38, v39, v42, v43, v62, v70, v74, v76, v78, v79, v86, v87, v90, v91, v92
-                local v93, v94, v96, v104, v111, v115, v116, v122, v125, v127, v203, v297, v398, v500, v506, v511
-                local v737, v856, v859, v1016, v519170104
-                local _pc = 7
-                while _pc do
-                    if _pc == 1 then
-                        return nil
-                    elseif _pc == 2 then
-                        return nil
-                    elseif _pc == 7 then
-                        v10 = 31
-                        v2 = v16
-                        v3 = v17
-                        v5 = v20
-                        v6 = v4
-                        v7 = v26
-                        v4 = v15
-                        v11 = v15
-                        v13 = v20
-                        v15 = v26
-                        _pc = 137
-                    elseif _pc == 25 then
-                        v0 = 0 % v37
-                        v62 = (nil)[1227524916]
-                        _pc = 30
-                    elseif _pc == 27 then
-                        v62 = (nil)[1227524916]
-                        _pc = 30
-                    elseif _pc == 30 then
-                        if v25 ~= 76 then
-                            _pc = 27
-                        else
-                            _pc = 31
-                        end
-                    elseif _pc == 31 then
-                        _pc = 103
-                    elseif _pc == 34 then
-                        if v10 <= 38 then
-                            _pc = 103
-                        else
-                            _pc = 37
-                        end
-                    elseif _pc == 37 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v10 = 3
-                        v96 = nil
-                        _pc = 744
-                    elseif _pc == 57 then
-                        _pc = 64
-                    elseif _pc == 61 then
-                        _pc = 64
-                    elseif _pc == 64 then
-                        v5 = v9(v6, bit32.bxor(v31, 440116237), -36806664)
-                        v5 = R[52]
-                        _pc = 70
-                    elseif _pc == 70 then
-                        v16 = v5(v17, bit32.bxor(3989674338, 1691213359), -36806664)
-                        v5 = R[54](v6, v17)
-                        break
-                    elseif _pc == 103 then
-                        v6 = v12[-36806664]
-                        v17 = v12[-36806664]
-                        if not (not v11) then
-                            _pc = 61
-                        else
-                            _pc = 57
-                        end
-                    elseif _pc == 108 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v10 = 1
-                        _pc = 744
-                    elseif _pc == 116 then
-                        v10 = 40
-                        _pc = 461
-                    elseif _pc == 118 then
-                        if v10 <= 23 then
-                            _pc = 801
-                        else
-                            _pc = 756
-                        end
-                    elseif _pc == 124 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        v5 = R[108]
-                        R[108]()
-                        v10 = 9
-                        if v519170104 <= 51 then
-                            _pc = 734
-                        else
-                            _pc = 787
-                        end
-                    elseif _pc == 137 then
-                        if v10 <= 30 then
-                            _pc = 713
-                        else
-                            _pc = 394
-                        end
-                    elseif _pc == 214 then
-                        if -1596360037 <= v19 then
-                            _pc = 215
-                        else
-                            _pc = 25
-                        end
-                    elseif _pc == 215 then
-                        _pc = 217
-                    elseif _pc == 217 then
-                        if v10 <= 42 then
-                            _pc = 461
-                        else
-                            _pc = 399
-                        end
-                    elseif _pc == 219 then
-                        v10 = 28
-                        _pc = 137
-                    elseif _pc == 222 then
-                        if v10 <= 7 then
-                            _pc = 277
-                        else
-                            _pc = 285
-                        end
-                    elseif _pc == 226 then
-                        if v96 <= 43 then _pc = 228 else break end
-                    elseif _pc == 228 then
-                        _pc = 234
-                    elseif _pc == 234 then
-                        if v11 then
-                            _pc = 273
-                        else
-                            _pc = 268
-                        end
-                    elseif _pc == 240 then
-                        v14(v42, v18)
-                        _pc = 245
-                    elseif _pc == 245 then
-                        if v10 <= 9 then
-                            _pc = 226
-                        else
-                            _pc = 234
-                        end
-                    elseif _pc == 268 then
-                        v398(1455931641, -1363191663)
-                        v91[1665955302] = v94
-                        _pc = 273
-                    elseif _pc == 273 then
-                        _pc = 277
-                    elseif _pc == 277 then
-                        if (nil)() then
-                            v351 = nil
-                        end
-                        break
-                    elseif _pc == 285 then
-                        if v10 <= 8 then
-                            _pc = 240
-                        else
-                            _pc = 245
-                        end
-                    elseif _pc == 350 then
-                        if v10 <= 27 then
-                            _pc = 750
-                        else
-                            _pc = 137
-                        end
-                    elseif _pc == 357 then
-                        if v10 <= 16 then
-                            _pc = 1116
-                        else
-                            _pc = 1134
-                        end
-                    elseif _pc == 371 then
-                        _pc = 372
-                    elseif _pc == 372 then
-                        if v93 <= 299 then
-                            _pc = 374
-                        else
-                            _pc = 387
-                        end
-                    elseif _pc == 374 then
-                        v506(1986519065, 1867039170)
-                        upval_22 = -1596360037
-                        v0()
-                        _pc = 379
-                    elseif _pc == 379 then
-                        v5 = v5(v6, v7)
-                        if v5 then
-                            _pc = 372
-                        else
-                            _pc = 371
-                        end
-                    elseif _pc == 387 then
-                        v7 = type(v32)
-                        v6 = "userdata"
-                        v5 = R[54]
-                        _pc = 379
-                    elseif _pc == 394 then
-                        if v10 <= 31 then
-                            _pc = 387
-                        else
-                            _pc = 642
-                        end
-                    elseif _pc == 396 then
-                        _pc = 422
-                    elseif _pc == 399 then
-                        if v10 <= 43 then
-                            _pc = 434
-                        else
-                            _pc = 860
-                        end
-                    elseif _pc == 409 then
-                        v10 = 42
-                        _pc = 461
-                    elseif _pc == 414 then
-                        if v10 <= 25 then
-                            _pc = 624
-                        else
-                            _pc = 848
-                        end
-                    elseif _pc == 418 then
-                        v5 = v12 == v33
-                        v5 = not v5
-                        v10 = R[109][v5]
-                        if v10 then
-                            _pc = 640
-                        else
-                            _pc = 468
-                        end
-                    elseif _pc == 422 then
-                        v7 = getmetatable(v32)
-                        v6 = 1152204431
-                        v5 = R[54](1152204431, v7)
-                        v10 = v5
-                        if v5 then
-                            _pc = 1372
-                        else
-                            _pc = 1193
-                        end
-                    elseif _pc == 432 then
-                        if v10 <= 39 then
-                            _pc = 438
-                        else
-                            _pc = 217
-                        end
-                    elseif _pc == 434 then
-                        v5 = v33[713765981]
-                        v5 = not v5
-                        v10 = R[109][v5]
-                        if v10 then
-                            _pc = 1361
-                        else
-                            _pc = 1190
-                        end
-                    elseif _pc == 438 then
-                        if v10 <= 36 then
-                            _pc = 450
-                        else
-                            _pc = 1186
-                        end
-                    elseif _pc == 440 then
-                        _pc = 815
-                    elseif _pc == 450 then
-                        if v10 <= 34 then
-                            _pc = 650
-                        else
-                            _pc = 1365
-                        end
-                    elseif _pc == 452 then
-                        v10 = 11
-                        _pc = 357
-                    elseif _pc == 456 then
-                        if v11 then
-                            _pc = 452
-                        else
-                            _pc = 854
-                        end
-                    elseif _pc == 457 then
-                        if v10 <= 22 then
-                            _pc = 1204
-                        else
-                            _pc = 459
-                        end
-                    elseif _pc == 459 then
-                        if v10 <= 33 then
-                            _pc = 350
-                        else
-                            _pc = 432
-                        end
-                    elseif _pc == 461 then
-                        if v10 <= 40 then
-                            _pc = 1349
-                        else
-                            _pc = 1344
-                        end
-                    elseif _pc == 468 then
-                        if v10 then
-                            _pc = 457
-                        else
-                            _pc = 219
-                        end
-                    elseif _pc == 499 then
-                        if v10 <= 0 then
-                            _pc = 503
-                        else
-                            _pc = 511
-                        end
-                    elseif _pc == 503 then
-                        v23(v87, 1867039170)
-                        v127(377979065, "Clone")
-                        upval_60 = "Parent"
-                        v29()
-                        v297 = nil
-                        return
-                    elseif _pc == 511 then
-                        break
-                    elseif _pc == 624 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        v5 = R[108]
-                        R[108]()
-                        v10 = 29
-                        _pc = 137
-                    elseif _pc == 634 then
-                        _pc = 744
-                    elseif _pc == 639 then
-                        if v11 then
-                            _pc = 116
-                        else
-                            _pc = 858
-                        end
-                    elseif _pc == 640 then
-                        v10 = 38
-                        _pc = 1186
-                    elseif _pc == 642 then
-                        if v10 <= 32 then
-                            _pc = 456
-                        else
-                            _pc = 639
-                        end
-                    elseif _pc == 650 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v10 = 44
-                        if v74 < v39 then _pc = 634 else break end
-                    elseif _pc == 672 then
-                        if v10 <= 29 then
-                            _pc = 715
-                        else
-                            _pc = 682
-                        end
-                    elseif _pc == 682 then
-                        v5 = true
-                        v10 = 14
-                        _pc = 357
-                    elseif _pc == 706 then
-                        v25 = 703
-                        v79[-2090035834] = -1724228796
-                        _pc = 715
-                    elseif _pc == 713 then
-                        if v10 <= 28 then
-                            _pc = 726
-                        else
-                            _pc = 672
-                        end
-                    elseif _pc == 715 then
-                        v5 = v32.Parent
-                        v6 = v32.Parent
-                        v7 = R[109][not v5]
-                        v737()
-                        v10 = v5
-                        if v5 then
-                            _pc = 457
-                        else
-                            _pc = 706
-                        end
-                    elseif _pc == 726 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v10 = 38
-                        _pc = 1186
-                    elseif _pc == 734 then
-                        _pc = 456
-                    elseif _pc == 744 then
-                        if v10 <= 4 then
-                            _pc = 499
-                        else
-                            _pc = 222
-                        end
-                    elseif _pc == 750 then
-                        if v10 <= 24 then
-                            _pc = 118
-                        else
-                            _pc = 414
-                        end
-                    elseif _pc == 756 then
-                        v15 = v12[-1948085825]
-                        v9 = R[52]
-                        v7 = 397389165
-                        v6 = v15
-                        v5 = R[52](v15, 397389165, -1948085825)
-                        v4 = v5
-                        v23 = nil
-                        if v79 < v43 then
-                            _pc = 214
-                        else
-                            _pc = 2
-                        end
-                    elseif _pc == 787 then
-                        v1 = bit32.bxor(v116, -1918963768)
-                        v856 = (nil)[572722229]
-                        _pc = 713
-                    elseif _pc == 801 then
-                        v7 = coroutine.status(v33)
-                        v5 = R[54](870073846, v7)
-                        v76[42] = v28
-                        v500(1009112647, v38)
-                        _pc = 815
-                    elseif _pc == 815 then
-                        v9 = coroutine.close
-                        v5, v6 = pcall(coroutine.close, v33)
-                        v11 = v6
-                        if v859 < 848 then
-                            _pc = 829
-                        else
-                            _pc = 103
-                        end
-                    elseif _pc == 829 then
-                        v511(-28366815, -1114759240)
-                        v78 = { v78(table.unpack(v203)) }
-                        v90[nil] = 1455931641
-                        _pc = 832
-                    elseif _pc == 832 then
-                        v78 = { v78(table.unpack(v203)) }
-                        v90[nil] = 1455931641
-                        _pc = 832
-                    elseif _pc == 848 then
-                        if v10 <= 26 then
-                            _pc = 124
-                        else
-                            _pc = 422
-                        end
-                    elseif _pc == 854 then
-                        v10 = v11
-                        if v11 then
-                            _pc = 457
-                        else
-                            _pc = 396
-                        end
-                    elseif _pc == 858 then
-                        v10 = v11
-                        if v11 then
-                            _pc = 457
-                        else
-                            _pc = 1194
-                        end
-                    elseif _pc == 860 then
-                        if v10 <= 44 then
-                            _pc = 418
-                        else
-                            _pc = 108
-                        end
-                    elseif _pc == 869 then
-                        if v10 <= 15 then
-                            _pc = 1109
-                        else
-                            _pc = 879
-                        end
-                    elseif _pc == 875 then
-                        _pc = 124
-                    elseif _pc == 879 then
-                        v6 = v11
-                        v7 = v13
-                        v5 = R[54](v11, v13)
-                        v10 = v5
-                        if v5 then
-                            _pc = 898
-                        else
-                            _pc = 1149
-                        end
-                    elseif _pc == 896 then
-                        v10 = 32
-                        _pc = 137
-                    elseif _pc == 898 then
-                        v10 = 9
-                        _pc = 744
-                    elseif _pc == 902 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        v5 = v2 + 256046420
-                        v5 = v5 ~= 166028722
-                        if v5 then
-                            _pc = 1102
-                        else
-                            _pc = 1118
-                        end
-                    elseif _pc == 924 then
-                        if v10 <= 17 then
-                            _pc = 902
-                        else
-                            _pc = 1105
-                        end
-                    elseif _pc == 926 then
-                        if v10 <= 11 then
-                            _pc = 1139
-                        else
-                            _pc = 1000
-                        end
-                    elseif _pc == 930 then
-                        v1016 = (nil)[-2034765591]
-                        _pc = 931
-                    elseif _pc == 931 then
-                        v11 = v32[-607900226]
-                        v7 = type(v11)
-                        v5 = R[54](1173808992, v7)
-                        if v5 then
-                            _pc = 976
-                        else
-                            _pc = 930
-                        end
-                    elseif _pc == 939 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v10 = 36
-                        _pc = 1365
-                    elseif _pc == 976 then
-                        v10 = 5
-                        _pc = 744
-                    elseif _pc == 978 then
-                        _pc = 801
-                    elseif _pc == 984 then
-                        if v0 ~= 46 then
-                            _pc = 1
-                        else
-                            _pc = 1102
-                        end
-                    elseif _pc == 990 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 434
-                    elseif _pc == 1000 then
-                        if v10 <= 12 then
-                            _pc = 939
-                        else
-                            _pc = 931
-                        end
-                    elseif _pc == 1007 then
-                        v5 = R[109]
-                        v6 = not v11
-                        v7 = v2 + 404077721
-                        v7 = v7 == 432017493
-                        if v7 then
-                            _pc = 1028
-                        else
-                            _pc = 1018
-                        end
-                    elseif _pc == 1015 then
-                        if v10 <= 21 then
-                            _pc = 1093
-                        else
-                            _pc = 1085
-                        end
-                    elseif _pc == 1018 then
-                        v0 = 0
-                        v1 = nil
-                        if v92 < 113 then
-                            _pc = 1041
-                        else
-                            _pc = 7
-                        end
-                    elseif _pc == 1028 then
-                        v0 = 0
-                        v1 = nil
-                        _pc = 642
-                    elseif _pc == 1041 then
-                        v115 = { v115(table.unpack(v125)) }
-                        v27 = v104(table.unpack(v111))
-                        v86(v36)
-                        if v10 <= 10 then
-                            _pc = 744
-                        else
-                            _pc = 357
-                        end
-                    elseif _pc == 1052 then
-                        v10 = 17
-                        _pc = 357
-                    elseif _pc == 1058 then
-                        if v10 then
-                            _pc = 457
-                        else
-                            _pc = 1059
-                        end
-                    elseif _pc == 1059 then
-                        v10 = 24
-                        _pc = 756
-                    elseif _pc == 1085 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v10 = 5
-                        _pc = 744
-                    elseif _pc == 1093 then
-                        v6 = v33[266920290]
-                        v7 = bit32.bxor(1514470847, -1831633819)
-                        R[52](v6, v7, 266920290)
-                        R[118](v6, v35)
-                        v6(v33)
-                        v5 = v33[713765981]
-                        v5 = not v5
-                        v10 = R[109][v5]
-                        if v10 then
-                            _pc = 1052
-                        else
-                            _pc = 1058
-                        end
-                    elseif _pc == 1100 then
-                        if v11 then
-                            _pc = 896
-                        else
-                            _pc = 1169
-                        end
-                    elseif _pc == 1102 then
-                        v25 = 1124
-                        if v122 < 2 then
-                            _pc = 1105
-                        else
-                            _pc = 70
-                        end
-                    elseif _pc == 1105 then
-                        if v10 <= 18 then
-                            _pc = 1100
-                        else
-                            _pc = 990
-                        end
-                    elseif _pc == 1109 then
-                        v7 = v32[-2010396028]
-                        v6 = v33
-                        v5 = R[54](v33, v7)
-                        v10 = v5
-                        v5 = v31 + 3989674338
-                        v31 = nil
-                        if v10 then
-                            _pc = 1152
-                        else
-                            _pc = 1163
-                        end
-                    elseif _pc == 1116 then
-                        if v10 <= 13 then
-                            _pc = 926
-                        else
-                            _pc = 1147
-                        end
-                    elseif _pc == 1118 then
-                        v5 = bit32.bnot(v0)
-                        v0 = v4 % v0
-                        v3[v24] = 10
-                        if v10 <= 10 then
-                            _pc = 744
-                        else
-                            _pc = 357
-                        end
-                    elseif _pc == 1134 then
-                        if v10 <= 19 then
-                            _pc = 924
-                        else
-                            _pc = 1136
-                        end
-                    elseif _pc == 1136 then
-                        if v10 <= 20 then
-                            _pc = 1007
-                        else
-                            _pc = 1015
-                        end
-                    elseif _pc == 1139 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 422
-                    elseif _pc == 1147 then
-                        if v10 <= 14 then
-                            _pc = 984
-                        else
-                            _pc = 869
-                        end
-                    elseif _pc == 1149 then
-                        if v10 then
-                            _pc = 457
-                        else
-                            _pc = 875
-                        end
-                    elseif _pc == 1152 then
-                        v10 = 3
-                        _pc = 744
-                    elseif _pc == 1163 then
-                        if v10 then
-                            _pc = 457
-                        else
-                            _pc = 1164
-                        end
-                    elseif _pc == 1164 then
-                        v10 = 39
-                        _pc = 1186
-                    elseif _pc == 1169 then
-                        v10 = v11
-                        if v11 then
-                            _pc = 457
-                        else
-                            _pc = 978
-                        end
-                    elseif _pc == 1186 then
-                        v31 = 76
-                        if v10 <= 37 then
-                            _pc = 815
-                        else
-                            _pc = 34
-                        end
-                    elseif _pc == 1190 then
-                        if v10 then
-                            _pc = 457
-                        else
-                            _pc = 409
-                        end
-                    elseif _pc == 1193 then
-                        if v10 then
-                            _pc = 457
-                        else
-                            _pc = 440
-                        end
-                    elseif _pc == 1194 then
-                        v10 = 37
-                        _pc = 1186
-                    elseif _pc == 1204 then
-                        if v10 <= 10 then
-                            _pc = 744
-                        else
-                            _pc = 357
-                        end
-                    elseif _pc == 1208 then
-                        v5(1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v10 = 2
-                        _pc = 744
-                    elseif _pc == 1219 then
-                        v10 = 35
-                        v13 = v9
-                        _pc = 1365
-                    elseif _pc == 1231 then
-                        v10 = 2
-                        _pc = 744
-                    elseif _pc == 1254 then
-                        v7 = #v13
-                        v9 = R[54]
-                        v5 = R[54](#v11, #v13)
-                        if v5 then
-                            _pc = 1231
-                        else
-                            _pc = 1219
-                        end
-                    elseif _pc == 1271 then
-                        v5 = R[106]
-                        v6 = not (not v13)
-                        if v6 then
-                            _pc = 1208
-                        else
-                            _pc = 1275
-                        end
-                    elseif _pc == 1275 then
-                        v0 = 0
-                        v33(-1964272451, v70)
-                        _pc = 371
-                    elseif _pc == 1300 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        v5 = R[108]
-                        R[108]()
-                        v10 = 21
-                        _pc = 357
-                    elseif _pc == 1309 then
-                        v7 = typeof(v32)
-                        v6 = -1623658190
-                        v5 = R[54](-1623658190, v7)
-                        v10 = v5
-                        if v5 then
-                            _pc = 1335
-                        else
-                            _pc = 1326
-                        end
-                    elseif _pc == 1326 then
-                        if v10 then
-                            _pc = 457
-                        else
-                            _pc = 1337
-                        end
-                    elseif _pc == 1335 then
-                        v10 = 29
-                        _pc = 137
-                    elseif _pc == 1337 then
-                        _pc = 624
-                    elseif _pc == 1344 then
-                        if v10 <= 41 then
-                            _pc = 1309
-                        else
-                            _pc = 1300
-                        end
-                    elseif _pc == 1349 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v10 = 37
-                        _pc = 1186
-                    elseif _pc == 1361 then
-                        v10 = 21
-                        _pc = 357
-                    elseif _pc == 1365 then
-                        if v10 <= 35 then
-                            _pc = 1271
-                        else
-                            _pc = 1254
-                        end
-                    elseif _pc == 1372 then
-                        v10 = 30
-                        _pc = 137
-                    else
-                        break
-                    end
-                end
-            end
-            R[55](438361808, game, "DataModel")
-            R[9] = 1751245539
-            R[55](438361808, R[10], 1751245539)
-            R[8] = R[10].Parent
-            R[6] = R[54](R[71], R[8])
-            R[106](96056015, 4)
-            upval_154 = 532181426
-            R[56]()
-            _pc = 443
-        elseif _pc == 1803 then
-            R[88] = 253
-            R[87] = 251
-            _pc = 353
-        elseif _pc == 1810 then
-            if R[88] <= 240 then
-                _pc = 3626
-            else
-                _pc = 1919
-            end
-        elseif _pc == 1812 then
-            if R[88] <= 230 then
-                _pc = 4116
-            else
-                _pc = 1568
-            end
-        elseif _pc == 1817 then
-            R[105](R[87], 18191881)
-            R[88] = 239
-            _pc = 353
-        elseif _pc == 1831 then
-            R[88] = 8
-            _pc = 7111
-        elseif _pc == 1834 then
-            if R[88] <= 252 then
-                _pc = 1842
-            else
-                _pc = 1817
-            end
-        elseif _pc == 1836 then
-            R[88] = 252
-            _pc = 353
-        elseif _pc == 1842 then
-            R[7] = true
-            R[0] = 0
-            R[1] = nil
-            if R[88] <= 71 then
-                _pc = 7111
-            else
-                _pc = 4871
-            end
-        elseif _pc == 1876 then
-            R[88] = R[55]
-            if R[55] then
-                _pc = 4843
-            else
-                _pc = 1831
-            end
-        elseif _pc == 1885 then
-            if R[55] then
-                _pc = 1836
-            else
-                _pc = 1876
-            end
-        elseif _pc == 1896 then
-            if R[88] <= 229 then
-                _pc = 1541
-            else
-                _pc = 314
-            end
-        elseif _pc == 1905 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 132
-            _pc = 8559
-        elseif _pc == 1913 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 90
-            _pc = 6451
-        elseif _pc == 1919 then
+        end
+        local fenvOk2, baseEnv = pcall(getfenv, targetFn)
+        if not fenvOk2 or type(baseEnv) ~= "table" then
             return
-        elseif _pc == 1926 then
-            R[0] = 0
-            R[1] = nil
-            R[104] = 339587350
-            R[108]()
-            R[88] = 215
-            _pc = 353
-        elseif _pc == 1941 then
-            if R[88] <= 250 then
-                _pc = 3166
-            else
-                _pc = 367
-            end
-        elseif _pc == 1943 then
-            if R[88] <= 162 then
-                _pc = 842
-            else
-                _pc = 4152
-            end
-        elseif _pc == 1950 then
-            if R[88] <= 154 then
-                _pc = 224
-            else
-                _pc = 4146
-            end
-        elseif _pc == 1999 then
-            if R[88] <= 281 then
-                _pc = 693
-            else
-                _pc = 1905
-            end
-        elseif _pc == 2001 then
-            if R[88] <= 245 then
-                _pc = 3994
-            else
-                _pc = 3715
-            end
-        elseif _pc == 2011 then
-            if R[87] then
-                _pc = 2231
-            else
-                _pc = 2239
-            end
-        elseif _pc == 2020 then
-            R[88] = 100
-            _pc = 8576
-        elseif _pc == 2030 then
-            if R[88] <= 201 then
-                _pc = 2194
-            else
-                _pc = 2011
-            end
-        elseif _pc == 2056 then
-            if R[88] <= 199 then
-                _pc = 2078
-            else
-                _pc = 2071
-            end
-        elseif _pc == 2071 then
-            R[105](R[4], 18191881)
-            R[88] = 277
-            _pc = 353
-        elseif _pc == 2078 then
-            R[105](R[4], 18191881)
-            R[88] = 184
-            _pc = 353
-        elseif _pc == 2082 then
-            R[104] = R[55]
-            if (nil)() then
-                R[12] = nil
-                R[13] = nil
-            end
-            _pc = 2098
-        elseif _pc == 2092 then
-            R[88] = 221
-            _pc = 353
-        elseif _pc == 2094 then
-            if R[88] <= 200 then
-                _pc = 2056
-            else
-                _pc = 2030
-            end
-        elseif _pc == 2096 then
-            if R[88] <= 203 then
-                _pc = 2098
-            else
-                _pc = 2167
-            end
-        elseif _pc == 2098 then
-            R[7] = R[61].WaitForChild
-            R[52](R[7], 397389165, "WaitForChild")
-            R[118](R[7], R[0])
-            R[10] = tostring(1364005574)
-            R[59].Name = R[10]
-            R[9] = R[61]
-            R[8] = R[7](R[61], R[10])
-            R[7] = R[59]
-            R[6] = R[54](R[59], R[8])
-            if R[6] then
-                _pc = 2121
-            else
-                _pc = 2112
-            end
-        elseif _pc == 2107 then
-            R[88] = 124
-            _pc = 8559
-        elseif _pc == 2112 then
-            R[88] = 288
-            _pc = 353
-        elseif _pc == 2115 then
-            if R[88] <= 204 then
-                _pc = 2096
-            else
-                _pc = 2153
-            end
-        elseif _pc == 2117 then
-            R[88] = 241
-            _pc = 353
-        elseif _pc == 2121 then
-            R[88] = 283
-            R[69] = 146
-            _pc = 353
-        elseif _pc == 2143 then
-            if R[88] <= 71 then
-                _pc = 7111
-            else
-                _pc = 4871
-            end
-        elseif _pc == 2145 then
-            R[7] = (nil).b
-            R[7] = R[7][R[55]]
-            R[8] = type(R[7])
-            R[7] = "number"
-            R[6] = R[54]("number", R[8])
-            R[88] = R[6]
-            if R[6] then
-                _pc = 2092
-            else
-                _pc = 2217
-            end
-        elseif _pc == 2153 then
-            if R[88] <= 205 then
-                _pc = 2145
-            else
-                _pc = 2249
-            end
-        elseif _pc == 2167 then
-            R[12] = nil
-            R[13] = R[0]
-            R[14] = R[0]
-            _pc = 2082
-        elseif _pc == 2194 then
-            R[40] = R[40][1]
-            R[186] = nil
-            R[6] = function()
-                local v1, v5, v14
-                v1 = v14[7]
-                if (R[186] + 251933305) ~= 218096147 then
-                    if v1 then
-                        return v1
-                    else
-                        v1 = {}
-                        v5 = function() end
-                        v1[1791718557] = v5
-                        v14[7] = v1
-                        return v1
+        end
+        local function wrappedLoadstring(source, name, ...)
+            if type(source) == "string" and coroutine.running() ~= workerQueue.thread then
+                local workerResult = compileInWorker(source, type(name) == "string" and name ~= "" and name or chunkName)
+                if workerResult then
+                    if workerResult.ok then
+                        return workerResult.fn, workerResult.err
                     end
-                else
-                    R[186] = bit32.bxor(R[186], -956878807)
-                    if v1 then
-                        return v1
-                    else
-                        v1 = {}
-                        v5 = function() end
-                        v1[1791718557] = v5
-                        v14[7] = v1
-                        return v1
-                    end
+                    return nil, tostring(workerResult.fn)
                 end
             end
-            R[7] = bit32.bxor(3347926219, 61398356)
-            R[7] = bit32.bxor(nil, R[7])
-            R[88] = R[63] ~= 337519358
-            if R[88] then
-                _pc = 2117
-            else
-                _pc = 2208
-            end
-        elseif _pc == 2208 then
-            if R[88] then
-                _pc = 2210
-            else
-                _pc = 2107
-            end
-        elseif _pc == 2210 then
-            if R[88] <= 144 then
-                _pc = 2143
-            else
-                _pc = 353
-            end
-        elseif _pc == 2212 then
-            if R[88] <= 202 then
-                _pc = 2094
-            else
-                _pc = 2115
-            end
-        elseif _pc == 2214 then
-            R[88] = 36
-            _pc = 7111
-        elseif _pc == 2217 then
-            if R[88] then
-                _pc = 4843
-            else
-                _pc = 2020
-            end
-        elseif _pc == 2231 then
-            R[88] = 270
-            _pc = 353
-        elseif _pc == 2235 then
-            R[88] = 13
-            R[55] = 242
-            _pc = 7111
-        elseif _pc == 2239 then
-            R[88] = R[87]
-            if R[87] then
-                _pc = 4843
-            else
-                _pc = 2214
-            end
-        elseif _pc == 2241 then
-            R[88] = 88
-            R[55] = 230
-            _pc = 5033
-        elseif _pc == 2249 then
-            if R[88] <= 206 then
-                _pc = 2241
-            else
-                _pc = 2235
-            end
-        elseif _pc == 2282 then
-            R[381] = 61
-            if R[88] <= 150 then
-                _pc = 4730
-            else
-                _pc = 409
-            end
-        elseif _pc == 2366 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 30
-            _pc = 7111
-        elseif _pc == 2406 then
-            R[7] = R[69]
-            R[8] = R[71]
-            R[6] = R[54](R[69], R[71])
-            if R[6] then
-                _pc = 949
-            else
-                _pc = 4172
-            end
-        elseif _pc == 2439 then
-            if R[88] <= 254 then
-                _pc = 4777
-            else
-                _pc = 4025
-            end
-        elseif _pc == 2446 then
-            if R[88] <= 156 then
-                _pc = 138
-            else
-                _pc = 1573
-            end
-        elseif _pc == 2450 then
-            if R[88] <= 198 then
-                _pc = 1539
-            else
-                _pc = 2540
-            end
-        elseif _pc == 2461 then
-            R[105](R[87], bit32.bxor(R[1], 557167112))
-            R[6] = R[55].Y
-            R[7] = R[58].X
-            R[6] = R[6] * 573042748
-            R[106](R[6], 4)
-            R[6] = R[7] * 1
-            R[6] = R[6] * 3105284476
-            R[106](R[6], 4)
-            R[7] = "vector"
-            R[8] = R[63]
-            R[6] = R[54]("vector", R[63])
-            if R[6] then
-                _pc = 2504
-            else
-                _pc = 2485
-            end
-        elseif _pc == 2485 then
-            R[88] = 31
-            _pc = 7111
-        elseif _pc == 2504 then
-            R[88] = 125
-            R[63] = 55
-            _pc = 8559
-        elseif _pc == 2508 then
-            R[88] = 286
-            R[69] = R[4]
-            R[4] = R[0]
-            _pc = 353
-        elseif _pc == 2518 then
-            R[105](R[55], 18191881)
-            R[88] = 15
-            _pc = 7111
-        elseif _pc == 2527 then
-            if R[88] <= 266 then
-                _pc = 2538
-            else
-                _pc = 2568
-            end
-        elseif _pc == 2538 then
-            if R[88] <= 264 then
-                _pc = 4387
-            else
-                _pc = 3168
-            end
-        elseif _pc == 2540 then
-            if R[88] <= 207 then
-                _pc = 2212
-            else
-                _pc = 3560
-            end
-        elseif _pc == 2564 then
-            if R[88] <= 182 then
-                _pc = 574
-            else
-                _pc = 835
-            end
-        elseif _pc == 2568 then
-            if R[88] <= 268 then
-                _pc = 3793
-            else
-                _pc = 202
-            end
-        elseif _pc == 2570 then
-            if R[88] <= 259 then
-                _pc = 210
-            else
-                _pc = 3815
-            end
-        elseif _pc == 2600 then
-            R[106](96056015, 4)
-            R[6] = bit32.bxor(R[1], nil)
-            R[6] = R[6] + nil
-            R[8] = nil
-            R[7] = nil + nil
-            R[76] = R[6] + R[7]
-            R[88] = 9
-            _pc = 7111
-        elseif _pc == 2612 then
-            break
-        elseif _pc == 2615 then
-            R[10] = "RunService"
-            R[8] = R[71]:GetService("RunService")
-            R[58] = R[8]
-            R[9] = "RunService"
-            R[55](438361808, R[8], "RunService")
-            R[8] = R[58].Parent
-            R[7] = R[71]
-            R[6] = R[54](R[71], R[8])
-            if R[6] then
-                _pc = 3016
-            else
-                _pc = 3024
-            end
-        elseif _pc == 2658 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[1] = bit32.bxor(R[1], 891811301)
-            R[1] = bit32.bxor(R[1], 891811301)
-            R[88] = 113
-            _pc = 8559
-        elseif _pc == 2672 then
-            R[88] = 83
-            _pc = 5033
-        elseif _pc == 2687 then
-            R[88] = 57
-            R[69] = 25
-            _pc = 7111
-        elseif _pc == 2693 then
-            R[105](R[55], bit32.bxor(3347926219, 18191881))
-            R[52](R[53], 397389165, "new")
-            R[52](R[89], 397389165, "new")
-            R[7] = utf8
-            R[8] = {}
-            R[8][2901997759] = 1159475667
-            R[8][3333382008] = 1185093797
-            R[8][866198155] = 27234587
-            R[69](R[7], R[8], 206232396)
-            R[55] = {}
-            R[8] = utf8.nfcnormalize("\225\132\133\225\133\172\225\134\168\225\132\133\225\133\171\225\134\181\225\132\139\225\133\179\225\134\186\225\132\143\225\133\178\225\135\128z\204\177\225\132\145\225\133\180\225\134\178\225\132\132\225\133\181\225\135\130")
-            R[7] = R[8]
-            R[10] = 1
-            R[8] = R[8][-1824774698]
-            R[9] = R[7]
-            R[8] = { R[8](R[7], 1, -746822378) }
-            R[70] = R[8]
-            R[88] = 183
-            _pc = 353
-        elseif _pc == 2702 then
-            if R[88] <= 167 then
-                _pc = 2658
-            else
-                _pc = 2693
-            end
-        elseif _pc == 2706 then
-            if R[88] <= 169 then
-                _pc = 2877
-            else
-                _pc = 2882
-            end
-        elseif _pc == 2710 then
-            if R[88] <= 166 then
-                _pc = 2798
-            else
-                _pc = 2774
-            end
-        elseif _pc == 2751 then
-            R[105](R[87], bit32.bxor(3347926219, 18191881))
-            R[6] = R[4] == "vector"
-            if R[6] then
-                _pc = 2822
-            else
-                _pc = 2853
-            end
-        elseif _pc == 2760 then
-            if R[88] <= 163 then
-                _pc = 2764
-            else
-                _pc = 2845
-            end
-        elseif _pc == 2764 then
-            R[105](R[87], 18191881)
-            R[88] = 259
-            _pc = 353
-        elseif _pc == 2774 then
-            if R[88] <= 168 then
-                _pc = 2702
-            else
-                _pc = 2706
-            end
-        elseif _pc == 2780 then
-            R[88] = R[55]
-            if R[55] then
-                _pc = 4843
-            else
-                _pc = 2806
-            end
-        elseif _pc == 2784 then
-            if R[88] <= 165 then
-                _pc = 2809
-            else
-                _pc = 2790
-            end
-        elseif _pc == 2790 then
-            R[88] = 202
-            R[87] = 174
-            _pc = 353
-        elseif _pc == 2798 then
-            if R[88] <= 164 then
-                _pc = 2760
-            else
-                _pc = 2784
-            end
-        elseif _pc == 2804 then
-            R[88] = 268
-            _pc = 353
-        elseif _pc == 2806 then
-            R[88] = 43
-            _pc = 7111
-        elseif _pc == 2809 then
-            R[6] = type(R[4])
-            R[88] = R[6] ~= "table"
-            if R[88] then
-                _pc = 2804
-            else
-                _pc = 2815
-            end
-        elseif _pc == 2815 then
-            if R[88] then
-                _pc = 4843
-            else
-                _pc = 2874
-            end
-        elseif _pc == 2822 then
-            R[88] = 166
-            _pc = 353
-        elseif _pc == 2845 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 37
-            _pc = 7111
-        elseif _pc == 2853 then
-            R[88] = 202
-            R[87] = R[6]
-            _pc = 353
-        elseif _pc == 2857 then
-            R[1] = bit32.bxor(R[1], nil)
-            R[9] = "IsA"
-            R[52](R[71].IsA, 397389165, "IsA")
-            R[118](R[71].IsA)
-            R[58] = R[71].Name
-            R[4] = R[71].Value
-            R[7] = type(R[58])
-            R[8] = "string"
-            R[6] = R[54](R[7], "string")
-            if R[6] then
-                _pc = 2687
-            else
-                _pc = 2672
-            end
-        elseif _pc == 2874 then
-            R[88] = 64
-            _pc = 7111
-        elseif _pc == 2877 then
-            if R[55] then
-                _pc = 2888
-            else
-                _pc = 2780
-            end
-        elseif _pc == 2882 then
-            if R[88] <= 170 then
-                _pc = 2857
-            else
-                _pc = 2751
-            end
-        elseif _pc == 2888 then
-            R[88] = 168
-            _pc = 353
-        elseif _pc == 2892 then
-            if R[88] <= 241 then
-                _pc = 1810
-            else
-                _pc = 230
-            end
-        elseif _pc == 2896 then
-            if R[88] <= 197 then
-                _pc = 2992
-            else
-                _pc = 2915
-            end
-        elseif _pc == 2902 then
-            R[105](R[55], 18191881)
-            R[88] = 107
-            _pc = 8520
-        elseif _pc == 2915 then
-            R[105](R[134], R[57])
-            break
-        elseif _pc == 2926 then
-            R[105](R[69], 18191881)
-            R[88] = 187
-            R[104] = R[58]
-            _pc = 353
-        elseif _pc == 2958 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 239
-            _pc = 353
-        elseif _pc == 2975 then
-            if R[88] <= 194 then
-                _pc = 2902
-            else
-                _pc = 2926
-            end
-        elseif _pc == 2979 then
-            if R[88] <= 196 then
-                _pc = 2958
-            else
-                _pc = 2896
-            end
-        elseif _pc == 2981 then
-            if R[88] <= 195 then
-                _pc = 2975
-            else
-                _pc = 2979
-            end
-        elseif _pc == 2992 then
-            R[105](R[71], 18191881)
-            R[88] = 90
-            R[104] = R[4]
-            _pc = 6451
-        elseif _pc == 3009 then
-            R[88] = 244
-            _pc = 353
-        elseif _pc == 3016 then
-            R[88] = 156
-            R[69] = 107
-            _pc = 353
-        elseif _pc == 3024 then
-            R[88] = 41
-            _pc = 7111
-        elseif _pc == 3049 then
-            if R[88] <= 223 then
-                _pc = 4223
-            else
-                _pc = 3313
-            end
-        elseif _pc == 3051 then
-            R[88] = 138
-            _pc = 8559
-        elseif _pc == 3053 then
-            if R[88] <= 148 then
-                _pc = 1490
-            else
-                _pc = 2282
-            end
-        elseif _pc == 3055 then
-            R[52](rawget, 397389165, "rawget")
-            R[52](select, 397389165, "select")
-            R[52](xpcall, 397389165, "xpcall")
-            R[52](assert, 397389165, "assert")
-            R[52](error, 397389165, "error")
-            R[52](pcall, 397389165, "pcall")
-            R[52](type, 397389165, -1155232354)
-            R[7] = next
-            R[8] = 397389165
-            R[9] = 266920290
-            R[52](next, 397389165, 266920290)
-            R[88] = 120
-            _pc = 8559
-        elseif _pc == 3075 then
-            if R[88] <= 231 then
-                _pc = 711
-            else
-                _pc = 4105
-            end
-        elseif _pc == 3089 then
-            if R[88] <= 193 then
-                _pc = 459
-            else
-                _pc = 2981
-            end
-        elseif _pc == 3099 then
-            if R[88] <= 225 then
-                _pc = 4166
-            else
-                _pc = 3796
-            end
-        elseif _pc == 3118 then
-            if R[88] <= 285 then
-                _pc = 3211
-            else
-                _pc = 3683
-            end
-        elseif _pc == 3122 then
-            R[7] = R[125]
-            R[6] = R[125].SetControlPoints
-            R[23] = {}
-            R[8] = R[53](0, 3, 0, -6)
-            R[9] = R[53](0, 4, 0, -6)
-            R[10] = { R[53](0, -8, -0.125, 4) }
-            R[14] = R[10]
-            R[11] = R[81](table.unpack(R[14]))
-            R[12] = R[53](0.25, -3, 0.5, 8)
-            R[13] = R[53](0, 7, 0, 5)
-            R[14] = { R[53](0, -8, 0, -1777926087) }
-            R[18] = R[14]
-            R[15] = R[81](table.unpack(R[18]))
-            R[17] = 0
-            R[18] = 5
-            R[20] = 870073846
-            R[16] = R[53](0, 5, -1331066133, 870073846)
-            R[82] = 282
-            R[83] = nil
-            R[42][R[37]] = 743786103
-            R[34] = bit32.bxor(R[66], 43)
-            R[26] = R[81] - 12
-            R[2354] = R[14](R[62])
-            if (nil)() then
-                R[125] = nil
-            end
-            _pc = 8987
-        elseif _pc == 3148 then
-            R[105](R[68], bit32.bxor(R[1], 557167112))
-            R[104] = R[79]
-            R[20] = nil
-            _pc = 4123
-        elseif _pc == 3166 then
-            if R[88] <= 249 then
-                _pc = 3744
-            else
-                _pc = 362
-            end
-        elseif _pc == 3168 then
-            if R[88] <= 265 then
-                _pc = 3723
-            else
-                _pc = 954
-            end
-        elseif _pc == 3179 then
-            R[106](R[69], 4)
-            R[69] = R[71]:Clone()
-            R[51] = R[4]:NextNumber()
-            break
-        elseif _pc == 3189 then
-            R[105](R[63], bit32.bxor(3347926219, 18191881))
-            R[88] = 103
-            _pc = 9124
-        elseif _pc == 3199 then
-            _pc = 3208
-        elseif _pc == 3202 then
-            if (nil)() then
-                R[15] = nil
-            end
-            _pc = 3208
-        elseif _pc == 3205 then
-            _pc = 3208
-        elseif _pc == 3208 then
-            R[127] = R[12][80]
-            R[8] = 397389165
-            R[9] = "Shuffle"
-            R[52](R[7], 397389165, "Shuffle")
-            R[88] = 220
-            R[4] = "Clone"
-            _pc = 353
-        elseif _pc == 3211 then
-            if R[88] <= 282 then
-                _pc = 1999
-            else
-                _pc = 3645
-            end
-        elseif _pc == 3307 then
-            R[16] = 51
-            R[17] = R[103]
-            R[95] = R[10] <= 79
-            R[56] = 91
-            R[57] = nil
-            R[88] = bit32.bxor(R[37], 13)
-            if R[87] then
-                _pc = 9888
-            else
-                _pc = 55
-            end
-        elseif _pc == 3313 then
-            if R[88] <= 224 then
-                _pc = 3055
-            else
-                _pc = 3099
-            end
-        elseif _pc == 3321 then
-            R[105](R[69], 18191881)
-            R[88] = 203
-            _pc = 353
-        elseif _pc == 3329 then
-            _pc = 9016
-        elseif _pc == 3342 then
-            R[118](R[67], R[0])
-            R[118](buffer.tostring)
-            R[118](buffer.fromstring)
-            R[118](buffer.readstring)
-            R[118](buffer.writestring)
-            R[118](buffer.readi8)
-            R[118](buffer.readu8)
-            R[118](buffer.readi16)
-            R[118](buffer.readu16)
-            R[118](buffer.readi32)
-            R[118](buffer.readu32)
-            R[118](buffer.readf32)
-            R[118](buffer.readf64)
-            R[118](buffer.writei8)
-            R[118](buffer.writeu8)
-            R[67] = buffer.writei16
-            R[88] = 48
-            R[56] = 3557
-            R[110] = R[105](R[9961])
-            _pc = 7111
-        elseif _pc == 3350 then
-            if R[88] <= 209 then
-                _pc = 3500
-            else
-                _pc = 3620
-            end
-        elseif _pc == 3354 then
-            if R[88] <= 214 then
-                _pc = 3594
-            else
-                _pc = 3592
-            end
-        elseif _pc == 3380 then
-            R[88] = 151
-            R[63] = 232
-            _pc = 353
-        elseif _pc == 3456 then
-            if R[88] <= 216 then
-                _pc = 3541
-            else
-                _pc = 3342
-            end
-        elseif _pc == 3460 then
-            if R[88] <= 211 then
-                _pc = 3380
-            else
-                _pc = 3549
-            end
-        elseif _pc == 3462 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 162
-            _pc = 353
-        elseif _pc == 3468 then
-            R[88] = 27
-            _pc = 7111
-        elseif _pc == 3477 then
-            R[69] = R[71].EnumType
-            R[8] = R[69][R[58]]
-            R[7] = R[71]
-            R[6] = R[54](R[71], R[8])
-            if R[6] then
-                _pc = 3508
-            else
-                _pc = 3329
-            end
-        elseif _pc == 3492 then
-            R[88] = 171
-            R[87] = 171
-            _pc = 353
-        elseif _pc == 3500 then
-            if R[88] <= 208 then
-                _pc = 3462
-            else
-                _pc = 3573
-            end
-        elseif _pc == 3508 then
-            R[88] = 144
-            R[87] = 206
-            _pc = 8559
-        elseif _pc == 3522 then
-            R[88] = 289
-            R[58] = 188
-            _pc = 353
-        elseif _pc == 3541 then
-            R[7] = typeof(R[71])
-            R[8] = "Enums"
-            R[6] = R[54](R[7], "Enums")
-            if R[6] then
-                _pc = 3522
-            else
-                _pc = 3468
-            end
-        elseif _pc == 3549 then
-            R[52](R[67], 397389165, R[68])
-            R[52](buffer.len, 397389165, "len")
-            R[52](buffer.fill, 397389165, "fill")
-            R[52](buffer.copy, 397389165, "copy")
-            R[52](buffer.create, 397389165, "create")
-            R[52](buffer.tostring, 397389165, "tostring")
-            R[52](buffer.fromstring, 397389165, -1685787266)
-            R[7] = buffer.readstring
-            R[8] = 397389165
-            R[9] = 588002726
-            R[52](buffer.readstring, 397389165, 588002726)
-            R[88] = 35
-            if R[3566] then
-                _pc = 75
-            else
-                _pc = 20
-            end
-        elseif _pc == 3560 then
-            R[108] = nil
-            if R[88] <= 212 then
-                _pc = 3350
-            else
-                _pc = 3354
-            end
-        elseif _pc == 3573 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 111
-            _pc = 8559
-        elseif _pc == 3592 then
-            if R[88] <= 215 then
-                _pc = 3477
-            else
-                _pc = 3456
-            end
-        elseif _pc == 3594 then
-            if R[88] <= 213 then
-                _pc = 3321
-            else
-                _pc = 3596
-            end
-        elseif _pc == 3596 then
-            R[52](string.byte, 397389165, "byte")
-            R[52](string.gsub, 397389165, "gsub")
-            R[52](string.sub, 397389165, "gsub")
-            R[52](string.rep, 397389165, "rep")
-            R[52](string.unpack, 397389165, "unpack")
-            R[8] = 397389165
-            R[9] = "pack"
-            R[52](string.pack, 397389165, "pack")
-            R[7] = table.concat
-            R[52](table.concat, 397389165, "pack")
-            R[0](nil, nil)
-            upval_7110 = 829567964
-            R[106]()
-            R[104] = 339587350
-            R[105] = nil
-            R[109] = nil
-            R[88] = 111
-            R[89] = nil
-            _pc = 8559
-        elseif _pc == 3620 then
-            if R[88] <= 210 then
-                _pc = 3492
-            else
-                _pc = 3460
-            end
-        elseif _pc == 3626 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 173
-            _pc = 353
-        elseif _pc == 3642 then
-            R[88] = 262
-            _pc = 353
-        elseif _pc == 3645 then
-            if R[88] <= 283 then
-                _pc = 1421
-            else
-                _pc = 1446
-            end
-        elseif _pc == 3648 then
-            if R[88] <= 220 then
-                _pc = 739
-            else
-                _pc = 3848
-            end
-        elseif _pc == 3673 then
-            R[8] = getmetatable(R[69])
-            R[7] = "The metatable is locked"
-            R[6] = R[54]("The metatable is locked", R[8])
-            if R[6] then
-                _pc = 330
-            else
-                _pc = 4250
-            end
-        elseif _pc == 3683 then
-            if R[88] <= 287 then
-                _pc = 168
-            else
-                _pc = 3929
-            end
-        elseif _pc == 3693 then
-            if R[88] <= 256 then
-                _pc = 1531
-            else
-                _pc = 2612
-            end
-        elseif _pc == 3715 then
-            R[88] = 251
-            R[55] = 133
-            _pc = 353
-        elseif _pc == 3720 then
-            R[88] = 50
-            _pc = 7111
-        elseif _pc == 3723 then
-            R[88] = 122
-            R[55] = 5
-            _pc = 8559
-        elseif _pc == 3744 then
-            R[105](R[143], nil)
-            break
-        elseif _pc == 3750 then
-            if R[88] <= 235 then
-                _pc = 3758
-            else
-                _pc = 1654
-            end
-        elseif _pc == 3752 then
-            if R[88] <= 161 then
-                _pc = 4811
-            else
-                _pc = 3760
-            end
-        elseif _pc == 3758 then
-            if R[88] <= 226 then
-                _pc = 90
-            else
-                _pc = 1812
-            end
-        elseif _pc == 3760 then
-            R[7] = R[55]
-            R[9], R[10], R[11] = R[55]:GetChildren()
-            _pc = 1059
-        elseif _pc == 3766 then
-            if R[88] <= 236 then
-                _pc = 1913
-            else
-                _pc = 4676
-            end
-        elseif _pc == 3793 then
-            if R[88] <= 267 then
-                _pc = 925
-            else
-                _pc = 913
-            end
-        elseif _pc == 3796 then
-            R[118](string.find)
-            R[118](string.byte)
-            R[118](string.gsub)
-            R[118](string.sub)
-            R[118](string.rep)
-            R[118](string.char, R[0])
-            R[118](string.unpack)
-            R[118](string.pack)
-            R[118](table.concat)
-            R[118](table.insert)
-            R[118](table.clear)
-            R[118](table.create, R[0])
-            R[118](table.move)
-            R[118](bit32.bor, R[0])
-            R[4988][R[59]] = -607900226
-            R[3585] = R[53]()
-            R[27], R[28], R[29], R[30], R[31], R[32], R[33], R[34], R[35], R[36], R[37], R[38], R[39], R[40], R[41], R[42], R[43], R[44], R[45], R[46], R[47], R[48], R[49], R[50], R[51], R[52], R[53], R[54], R[55], R[56], R[57], R[58], R[59], R[60], R[61], R[62], R[63], R[64], R[65], R[66], R[67], R[68], R[69] = R[27]()
-            _pc = 9862
-        elseif _pc == 3805 then
-            if R[88] <= 289 then
-                _pc = 4344
-            else
-                _pc = 3179
-            end
-        elseif _pc == 3815 then
-            if R[88] <= 260 then
-                _pc = 4198
-            else
-                _pc = 4383
-            end
-        elseif _pc == 3819 then
-            R[0] = 0
-            R[1] = nil
-            _pc = 5158
-        elseif _pc == 3832 then
-            if R[88] <= 257 then
-                _pc = 4799
-            else
-                _pc = 2570
-            end
-        elseif _pc == 3848 then
-            R[88] = 179
-            _pc = 353
-        elseif _pc == 3851 then
-            if R[88] <= 187 then
-                _pc = 3880
-            else
-                _pc = 4440
-            end
-        elseif _pc == 3861 then
-            if R[88] <= 227 then
-                _pc = 801
-            else
-                _pc = 1737
-            end
-        elseif _pc == 3880 then
-            R[7] = R[59].Parent
-            R[8] = R[59].Parent
-            R[6] = R[54](R[7], R[8])
-            if R[6] then
-                _pc = 3889
-            else
-                _pc = 3895
-            end
-        elseif _pc == 3889 then
-            R[88] = 213
-            R[69] = 38
-            _pc = 353
-        elseif _pc == 3895 then
-            _pc = 8564
-        elseif _pc == 3913 then
-            break
-        elseif _pc == 3925 then
-            R[88] = 204
-            _pc = 353
-        elseif _pc == 3929 then
-            if R[88] <= 288 then
-                _pc = 705
-            else
-                _pc = 3805
-            end
-        elseif _pc == 3933 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 287
-            _pc = 353
-        elseif _pc == 3939 then
-            if R[88] <= 184 then
-                _pc = 2564
-            else
-                _pc = 1585
-            end
-        elseif _pc == 3953 then
-            R[7] = typeof(R[69])
-            R[8] = "Enum"
-            R[6] = R[54](R[7], "Enum")
-            if R[6] then
-                _pc = 1803
-            else
-                _pc = 813
-            end
-        elseif _pc == 3972 then
-            if R[88] <= 180 then
-                _pc = 1943
-            else
-                _pc = 2450
-            end
-        elseif _pc == 3983 then
-            if R[88] <= 280 then
-                _pc = 254
-            else
-                _pc = 3118
-            end
-        elseif _pc == 3985 then
-            if R[88] <= 273 then
-                _pc = 1057
-            else
-                _pc = 445
-            end
-        elseif _pc == 3994 then
-            R[43] = R[125]:GetTangentOnCurveArcLength(0.4375)
-            break
-        elseif _pc == 4006 then
-            if R[88] <= 218 then
-                _pc = 2615
-            else
-                _pc = 901
-            end
-        elseif _pc == 4008 then
-            R[88] = 228
-            R[4] = 28
-            _pc = 353
-        elseif _pc == 4025 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 273
-            _pc = 353
-        elseif _pc == 4060 then
-            R[88] = 261
-            _pc = 353
-        elseif _pc == 4105 then
-            R[381][R[81]] = R[112]
-            R[284][R[111]] = R[112]
-            break
-        elseif _pc == 4116 then
-            if R[88] <= 228 then
-                _pc = 3861
-            else
-                _pc = 1896
-            end
-        elseif _pc == 4123 then
-            R[106](96056015, 4)
-            if R[154] == 225.00000000002478 then
-                _pc = 3819
-            else
-                _pc = 1926
-            end
-        elseif _pc == 4130 then
-            if R[88] <= 253 then
-                _pc = 3750
-            else
-                _pc = 874
-            end
-        elseif _pc == 4132 then
-            R[106](R[66], 4)
-            R[46] = R[125]:GetPositionOnCurve(0.1666666716337204)
-            break
-        elseif _pc == 4146 then
-            R[105](R[156], R[57])
-            break
-        elseif _pc == 4152 then
-            if R[88] <= 171 then
-                _pc = 2710
-            else
-                _pc = 1244
-            end
-        elseif _pc == 4164 then
-            if R[88] <= 219 then
-                _pc = 4006
-            else
-                _pc = 3648
-            end
-        elseif _pc == 4166 then
-            R[105](R[154], 18191881)
-            break
-        elseif _pc == 4172 then
-            R[88] = 248
-            _pc = 353
-        elseif _pc == 4198 then
-            R[65][R[4]] = true
-            R[16] = R[0]
-            R[17] = R[0]
-            R[10] = 0
-            R[15] = R[4]
-            _pc = 3202
-        elseif _pc == 4216 then
-            R[88] = 287
-            _pc = 353
-        elseif _pc == 4223 then
-            if R[88] <= 222 then
-                _pc = 2406
-            else
-                _pc = 1620
-            end
-        elseif _pc == 4229 then
-            break
-        elseif _pc == 4243 then
-            if R[88] then
-                _pc = 4843
-            else
-                _pc = 3720
-            end
-        elseif _pc == 4248 then
-            if R[88] <= 155 then
-                _pc = 1950
-            else
-                _pc = 2446
-            end
-        elseif _pc == 4250 then
-            R[88] = 255
-            _pc = 353
-        elseif _pc == 4276 then
-            if R[88] <= 147 then
-                _pc = 2518
-            else
-                _pc = 1741
-            end
-        elseif _pc == 4280 then
-            R[52](R[58].GetAsync, 397389165, "GetAsync")
-            R[52](R[58].PostAsync, 397389165, "PostAsync")
-            R[7] = R[58].RequestAsync
-            R[8] = 397389165
-            R[9] = "RequestAsync"
-            R[52](R[7], 397389165, "RequestAsync")
-            R[88] = 218
-            _pc = 353
-        elseif _pc == 4295 then
-            if R[88] <= 234 then
-                _pc = 1518
-            else
-                _pc = 4280
-            end
-        elseif _pc == 4314 then
-            _pc = 9604
-        elseif _pc == 4317 then
-            if R[88] <= 158 then
-                _pc = 4575
-            else
-                _pc = 1502
-            end
-        elseif _pc == 4337 then
-            R[52](R[69].FromName, 2724619832, R[9])
-            R[52](R[69].FromValue, 397389165, "FromValue")
-            R[3]("GetLength", R[69])
-            return "cancel"
-        elseif _pc == 4344 then
-            R[105](R[58], 18191881)
-            R[88] = 17
-            _pc = 7111
-        elseif _pc == 4351 then
-            if R[88] <= 270 then
-                _pc = 2461
-            else
-                _pc = 2508
-            end
-        elseif _pc == 4368 then
-            if R[88] <= 237 then
-                _pc = 3766
-            else
-                _pc = 4500
-            end
-        elseif _pc == 4383 then
-            if R[88] <= 261 then
-                _pc = 3933
-            else
-                _pc = 4801
-            end
-        elseif _pc == 4385 then
-            if R[88] <= 262 then
-                _pc = 3832
-            else
-                _pc = 2527
-            end
-        elseif _pc == 4387 then
-            if R[88] <= 263 then
-                _pc = 4229
-            else
-                _pc = 4132
-            end
-        elseif _pc == 4389 then
-            R[52](R[58].NextUnitVector, 397389165, "NextUnitVector")
-            R[52](R[58].NextInteger, 397389165, "NextInteger")
-            R[7] = R[58].NextNumber
-            R[52](R[7], 397389165, "NextNumber")
-            if R[68] ~= 69.87599945069492 then
-                _pc = 3199
-            else
-                _pc = 3205
-            end
-        elseif _pc == 4409 then
-            R[88] = 49
-            _pc = 7111
-        elseif _pc == 4412 then
-            R[0] = 0
-            R[1] = bit32.bxor(nil, R[6])
-            R[8] = "Random"
-            R[6] = R[54](R[7], "Random")
-            if R[6] then
-                _pc = 4447
-            else
-                _pc = 4442
-            end
-        elseif _pc == 4421 then
-            R[8] = R[69].FromValue
-            R[9] = R[69]
-            R[10] = R[4]
-            R[8] = R[8](R[69], R[4])
-            R[7] = R[71]
-            R[6] = R[54](R[71], R[8])
-            if R[6] then
-                _pc = 4453
-            else
-                _pc = 4471
-            end
-        elseif _pc == 4440 then
-            if R[88] <= 188 then
-                _pc = 4457
-            else
-                _pc = 4421
-            end
-        elseif _pc == 4442 then
-            R[88] = 104
-            _pc = 9124
-        elseif _pc == 4447 then
-            R[88] = 200
-            R[4] = 233
-            _pc = 353
-        elseif _pc == 4453 then
-            R[88] = 81
-            R[71] = 34
-            _pc = 5033
-        elseif _pc == 4457 then
-            R[7] = typeof(R[58])
-            R[6] = nil
-            R[8] = R[155] == 134.00000000000156
-            if R[8] then
-                _pc = 4468
-            else
-                _pc = 4412
-            end
-        elseif _pc == 4468 then
-            R[0] = 0
-            R[1] = nil
-            _pc = 7111
-        elseif _pc == 4471 then
-            R[88] = 258
-            _pc = 353
-        elseif _pc == 4493 then
-            if R[88] <= 157 then
-                _pc = 4248
-            else
-                _pc = 806
-            end
-        elseif _pc == 4497 then
-            _pc = 3307
-        elseif _pc == 4500 then
-            if R[88] <= 238 then
-                _pc = 4008
-            else
-                _pc = 3673
-            end
-        elseif _pc == 4575 then
-            R[105](R[4], 18191881)
-            R[88] = 188
-            R[104] = R[55]
-            _pc = 353
-        elseif _pc == 4676 then
-            R[9] = pcall
-            R[10] = assert
-            R[8] = false
-            R[6], R[7] = pcall(assert, false)
-            R[71] = R[7]
-            if R[6] then
-                _pc = 889
-            else
-                _pc = 3009
-            end
-        elseif _pc == 4725 then
-            R[105](R[58], 18191881)
-            R[88] = 37
-            R[104] = R[79]
-            _pc = 7111
-        elseif _pc == 4730 then
-            if R[88] <= 149 then
-                _pc = 4767
-            else
-                _pc = 4725
-            end
-        elseif _pc == 4767 then
-            R[106](R[66], R[27])
-            R[33] = R[125]:GetTangentOnCurve(0.3333333432674408)
-            break
-        elseif _pc == 4777 then
-            R[52](R[67], R[76], R[68])
-            R[7] = buffer.readf64
-            R[8] = 397389165
-            R[9] = "readf64"
-            _pc = 753
-        elseif _pc == 4799 then
-            if R[88] <= 255 then
-                _pc = 2439
-            else
-                _pc = 3693
-            end
-        elseif _pc == 4801 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 15
-            _pc = 7111
-        elseif _pc == 4811 then
-            R[118](R[67], R[68])
-            R[118](getmetatable)
-            R[118](setmetatable)
-            R[118](tonumber)
-            R[118](tostring)
-            R[118](rawset)
-            R[118](rawget)
-            R[118](assert)
-            R[118](type)
-            R[118](next)
-            R[118](typeof)
-            if R[1] == 99911545 then
-                _pc = 4497
-            else
-                _pc = 690
-            end
-        elseif _pc == 4818 then
-            R[105](R[4], 18191881)
-            R[88] = 106
-            _pc = 8520
-        elseif _pc == 4827 then
-            if R[88] <= 71 then
-                _pc = 7111
-            else
-                _pc = 4871
-            end
-        elseif _pc == 4841 then
-            if R[88] <= 71 then
-                _pc = 7111
-            else
-                _pc = 4871
-            end
-        elseif _pc == 4843 then
-            if R[88] <= 144 then
-                _pc = 4841
-            else
-                _pc = 353
-            end
-        elseif _pc == 4847 then
-            if R[88] <= 102 then
-                _pc = 8541
-            else
-                _pc = 7114
-            end
-        elseif _pc == 4849 then
-            if R[88] <= 136 then
-                _pc = 4906
-            else
-                _pc = 6278
-            end
-        elseif _pc == 4863 then
-            if R[88] <= 94 then
-                _pc = 8998
-            else
-                _pc = 6459
-            end
-        elseif _pc == 4869 then
-            if R[88] <= 143 then
-                _pc = 8395
-            else
-                _pc = 6871
-            end
-        elseif _pc == 4871 then
-            if R[88] <= 107 then
-                _pc = 4929
-            else
-                _pc = 8559
-            end
-        elseif _pc == 4877 then
-            if R[88] <= 130 then
-                _pc = 6615
-            else
-                _pc = 5469
-            end
-        elseif _pc == 4893 then
-            R[88] = 69
-            _pc = 7111
-        elseif _pc == 4906 then
-            if R[88] <= 135 then
-                _pc = 8530
-            else
-                _pc = 8850
-            end
-        elseif _pc == 4908 then
-            if R[88] <= 66 then
-                _pc = 9086
-            else
-                _pc = 6430
-            end
-        elseif _pc == 4910 then
-            if R[88] <= 40 then
-                _pc = 6479
-            else
-                _pc = 6865
-            end
-        elseif _pc == 4917 then
-            _pc = 5129
-        elseif _pc == 4920 then
-            if R[88] <= 38 then
-                _pc = 8866
-            else
-                _pc = 5463
-            end
-        elseif _pc == 4924 then
-            R[88] = R[71]
-            if R[71] then
-                _pc = 4843
-            else
-                _pc = 4893
-            end
-        elseif _pc == 4926 then
-            _pc = 5129
-        elseif _pc == 4929 then
-            if R[88] <= 89 then
-                _pc = 5988
-            else
-                _pc = 8414
-            end
-        elseif _pc == 4949 then
-            R[7] = (nil).b
-            R[7] = R[7][9]
-            R[6] = bit32.countlz(R[7])
-            R[7] = (nil).b
-            R[7] = R[7][4]
-            R[6] = R[6] + R[7]
-            R[7] = (nil).b
-            R[7] = R[7][8]
-            R[6] = R[6] - R[7]
-            R[7] = (nil).b
-            R[7] = R[7][1]
-            R[6] = R[6] < R[7]
-            if R[6] then
-                _pc = 9088
-            else
-                _pc = 5837
-            end
-        elseif _pc == 5017 then
-            R[88] = 117
-            _pc = 8559
-        elseif _pc == 5031 then
-            if R[88] <= 91 then
-                _pc = 7154
-            else
-                _pc = 9031
-            end
-        elseif _pc == 5033 then
-            if R[88] <= 84 then
-                _pc = 6560
-            else
-                _pc = 5231
-            end
-        elseif _pc == 5087 then
-            R[88] = 139
-            R[63] = 211
-            _pc = 8559
-        elseif _pc == 5129 then
-            R[47]()
-            R[29] = R[7](table.unpack(R[28]))
-            return
-        elseif _pc == 5158 then
-            R[88] = 252
-            _pc = 353
-        elseif _pc == 5171 then
-            R[88] = R[65][R[4]]
-            if R[88] then
-                _pc = 6329
-            else
-                _pc = 6235
-            end
-        elseif _pc == 5176 then
-            R[88] = 1
-            _pc = 7111
-        elseif _pc == 5181 then
-            R[52](table.insert, 397389165, "insert")
-            R[52](table.pack, 397389165, "pack")
-            R[52](table.clear, 397389165, "clear")
-            R[52](table.create, 397389165, "create")
-            R[52](table.move, 397389165, "move")
-            R[52](bit32.bor, 397389165, "bor")
-            R[52](bit32.bnot, 397389165, 478492199)
-            R[7] = bit32.bxor
-            R[8] = 397389165
-            R[9] = 2127538337
-            R[52](bit32.bxor, 397389165, 2127538337)
-            R[88] = 24
-            _pc = 7111
-        elseif _pc == 5191 then
-            R[105](R[58], 18191881)
-            R[88] = 189
-            _pc = 353
-        elseif _pc == 5200 then
-            if R[3] then
-                _pc = 90
-            else
-                _pc = 9828
-            end
-        elseif _pc == 5205 then
-            if R[88] <= 49 then
-                _pc = 5503
-            else
-                _pc = 6691
-            end
-        elseif _pc == 5225 then
-            if R[88] <= 48 then
-                _pc = 5984
-            else
-                _pc = 6323
-            end
-        elseif _pc == 5231 then
-            if R[88] <= 86 then
-                _pc = 5418
-            else
-                _pc = 5301
-            end
-        elseif _pc == 5233 then
-            if R[88] <= 88 then
-                _pc = 5235
-            else
-                _pc = 5356
-            end
-        elseif _pc == 5235 then
-            R[105](R[55], bit32.bxor(R[1], 557167112))
-            R[6] = R[58].Y
-            R[6] = R[6] == 0
-            R[7] = math.floor(2724619832 / R[1])
-            if R[6] then
-                _pc = 5281
-            else
-                _pc = 5395
-            end
-        elseif _pc == 5281 then
-            R[115] = R[342] ~= 1586440162
-            if R[88] <= 144 then
-                _pc = 5446
-            else
-                _pc = 353
-            end
-        elseif _pc == 5284 then
-            R[88] = 61
-            R[58] = R[6]
-            _pc = 7111
-        elseif _pc == 5301 then
-            if R[88] <= 87 then
-                _pc = 5401
-            else
-                _pc = 5233
-            end
-        elseif _pc == 5309 then
-            R[88] = 152
-            R[55] = R[6]
-            _pc = 353
-        elseif _pc == 5356 then
-            break
-        elseif _pc == 5395 then
-            R[88] = 122
-            R[55] = R[6]
-            R[75] = {}
-            _pc = 7111
-        elseif _pc == 5401 then
-            R[105](R[68], 18191881)
-            break
-        elseif _pc == 5418 then
-            if R[88] <= 85 then
-                _pc = 5442
-            else
-                _pc = 5448
-            end
-        elseif _pc == 5442 then
-            R[6] = (nil).b
-            R[6] = R[6][R[55]]
-            if R[55] ~= 1 then
-                _pc = 5284
-            else
-                _pc = 5309
-            end
-        elseif _pc == 5446 then
-            R[75] = {}
-            R[56] = 7110
-            R[95] = R[9915] ~= 43
-            _pc = 7111
-        elseif _pc == 5448 then
-            R[118](bit32.bxor, R[0])
-            R[118](bit32.band, R[0])
-            R[118](bit32.bnot)
-            R[118](bit32.lshift)
-            R[7] = bit32.lshift(3347926219, 23)
-            R[118](bit32.rshift)
-            R[118](bit32.rrotate)
-            R[118](bit32.lrotate)
-            R[118](bit32.countlz)
-            R[118](bit32.countrz)
-            R[118](buffer.len)
-            R[118](buffer.fill)
-            R[118](buffer.copy)
-            R[67] = buffer.create
-            R[88] = 217
-            _pc = 353
-        elseif _pc == 5457 then
-            if R[88] <= 111 then
-                _pc = 5822
-            else
-                _pc = 5657
-            end
-        elseif _pc == 5463 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 7
-            _pc = 7111
-        elseif _pc == 5469 then
-            R[105](R[68], nil)
-            R[88] = 160
-            _pc = 353
-        elseif _pc == 5476 then
-            R[88] = 223
-            _pc = 353
-        elseif _pc == 5503 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 59
-            _pc = 7111
-        elseif _pc == 5564 then
-            R[6] = coroutine.close
-            R[182] = 3848216847
-            R[7] = function()
-                local v2, v4
-                local _pc = 20
-                while _pc do
-                    if _pc == 4 then
-                        R[104] = v4
-                        R[108]()
-                        _pc = 76
-                    elseif _pc == 20 then
-                        _pc = 77
-                    elseif _pc == 40 then
-                        v4 = 339587350
-                        if v2 then
-                            _pc = 65
-                        else
-                            _pc = 51
-                        end
-                    elseif _pc == 46 then
-                        v2 = 1
-                        _pc = 40
-                    elseif _pc == 51 then
-                        v4 = 339587350
-                        _pc = 4
-                    elseif _pc == 65 then
-                        if v2 <= 1 then
-                            _pc = 67
-                        else
-                            _pc = 96
-                        end
-                    elseif _pc == 67 then
-                        if v2 <= 0 then
-                            _pc = 77
-                        else
-                            _pc = 69
-                        end
-                    elseif _pc == 69 then
-                        R[182] = bit32.bxor(R[182], -1331066133)
-                        _pc = 4
-                    elseif _pc == 76 then
-                        return
-                    elseif _pc == 77 then
-                        a()
-                        R[106](1867039170, 1430681520)
-                        v2 = bit32.bxor(R[182], 351123233) == 317955568
-                        if v2 then
-                            _pc = 46
-                        else
-                            _pc = 40
-                        end
-                    elseif _pc == 96 then
-                        if v2 <= 2 then
-                            _pc = 4
-                        else
-                            _pc = 76
-                        end
+            local origLoader = baseEnv.loadstring or baseEnv.load
+            if origLoader then
+                return origLoader(source, name, ...)
+            end
+            return nil, "loadstring() is not available"
+        end
+        local proxyEnv = setmetatable({ loadstring = wrappedLoadstring, load = wrappedLoadstring }, {
+            __index = baseEnv,
+            __newindex = function(tbl, key, val)
+                baseEnv[key] = val
+            end,
+        })
+        pcall(setfenv, targetFn, proxyEnv)
+    end
+    pcall(function()
+        task.spawn(function()
+            workerQueue.thread = coroutine.running()
+            while workerQueue.alive do
+                workerQueue.lastBeat = os.clock()
+                local job = table.remove(workerQueue.jobs, 1)
+                while job do
+                    job.picked = true
+                    if job.run then
+                        local runJob = job
+                        task.spawn(function()
+                            local runOk, runErr = xpcall(runJob.fn, runJob.handler, table.unpack(runJob.args, 1, runJob.args.n))
+                            runJob.ok, runJob.err = runOk, runErr
+                            runJob.done = true
+                        end)
                     else
+                        local compileOk, compiledFn, compileErr = pcall(compileFunc or loadstring, job.src, job.name)
+                        if compileOk and type(compiledFn) == "function" then
+                            pcall(wrapEnvLoadstring, compiledFn, job.name)
+                        end
+                        job.ok, job.fn, job.err = compileOk, compiledFn, compileErr
+                        job.done = true
+                    end
+                    job = table.remove(workerQueue.jobs, 1)
+                end
+                if workerQueue.needed == false then
+                    workerQueue.alive = false
+                    break
+                end
+                if workerQueue.stale and workerQueue.stale() then
+                    workerQueue.alive = false
+                    break
+                end
+                task.wait()
+            end
+        end)
+    end)
+    local function needsWorkerIsolation()
+        local pcallOk, result = pcall(function()
+            if getthreadidentity and type(initialThreadIdentity) == "number" then
+                local idOk, currentId = pcall(getthreadidentity)
+                if idOk and type(currentId) == "number" and currentId < initialThreadIdentity then
+                    return true
+                end
+            end
+            local probeFn = (compileFunc or loadstring)("local okL = pcall(loadstring, 'return 1') return okL, __LP_FK ~= nil", "=lpprobe")
+            if type(probeFn) ~= "function" then
+                return false
+            end
+            local probeOk, loadOk, sawFk = pcall(probeFn)
+            if not probeOk then
+                return false
+            end
+            if not loadOk then
+                return true
+            end
+            local probeGenv = getGenvSafe()
+            local hasFkInEnv = (probeGenv and probeGenv.__LP_FK ~= nil) or (_G ~= nil and _G.__LP_FK ~= nil)
+            return hasFkInEnv and not sawFk
+        end)
+        return pcallOk and result == true
+    end
+    compileInWorker = function(src, label)
+        local queue = workerQueue
+        if queue.needed == nil then
+            queue.needed = needsWorkerIsolation()
+            if not queue.needed then
+                queue.alive = false
+            end
+        end
+        if not queue.needed then
+            return nil
+        end
+        if not queue.alive or os.clock() - queue.lastBeat > 2 then
+            return nil
+        end
+        local compileJob = { src = src, name = label }
+        queue.jobs[#queue.jobs + 1] = compileJob
+        local startTime = os.clock()
+        while not compileJob.done do
+            if not compileJob.picked and os.clock() - startTime > 3 then
+                for idx, queuedJob in ipairs(queue.jobs) do
+                    if queuedJob == compileJob then
+                        table.remove(queue.jobs, idx)
                         break
                     end
                 end
+                return nil
             end
-            R[7] = R[58](R[7])
-            R[6](R[7])
-            R[6] = coroutine.close
-            R[7] = R[63](R[80])
-            R[6](R[7])
-            R[9] = coroutine.close
-            R[6] = R[4](102, R[80])
-            R[9](R[6])
-            R[183] = function() end
-            R[118] = function() end
-            R[118](getfenv, 2102321016)
-            R[4](220098376, -1699011443)
-            upval_708 = 1482184792
-            R[114]()
-            break
-        elseif _pc == 5608 then
-            R[105](R[4], 18191881)
-            R[88] = 76
-            R[104] = R[69]
-            R[4] = R[69]
-            _pc = 9060
-        elseif _pc == 5635 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 280
-            _pc = 353
-        elseif _pc == 5642 then
-            if R[88] <= 115 then
-                _pc = 5690
-            else
-                _pc = 5635
+            if os.clock() - startTime > 90 then
+                return nil
             end
-        elseif _pc == 5644 then
-            if R[88] <= 114 then
-                _pc = 5713
-            else
-                _pc = 5642
-            end
-        elseif _pc == 5657 then
-            if R[88] <= 113 then
-                _pc = 5723
-            else
-                _pc = 5644
-            end
-        elseif _pc == 5690 then
-            R[105](R[125], bit32.bxor(R[1], 557167112))
-            break
-        elseif _pc == 5713 then
-            R[35] = R[125]:GetLength()
-            break
-        elseif _pc == 5723 then
-            if R[88] <= 112 then
-                _pc = 5608
-            else
-                _pc = 5564
-            end
-        elseif _pc == 5756 then
-            if R[88] <= 110 then
-                _pc = 5766
-            else
-                _pc = 5776
-            end
-        elseif _pc == 5760 then
-            R[88] = R[63]
-            if R[63] then
-                _pc = 4843
-            else
-                _pc = 5795
-            end
-        elseif _pc == 5764 then
-            R[88] = 139
-            _pc = 8559
-        elseif _pc == 5766 then
-            R[105](R[58], 18191881)
-            _pc = 9250
-        elseif _pc == 5776 then
-            R[9] = pcall
-            R[7] = coroutine.close
-            R[8] = R[119]
-            R[6] = pcall(coroutine.close, R[119])
-            R[6] = not R[6]
-            R[88] = R[109][R[6]]
-            if R[88] then
-                _pc = 5792
-            else
-                _pc = 5821
-            end
-        elseif _pc == 5792 then
-            R[88] = 113
-            _pc = 8559
-        elseif _pc == 5794 then
-            if R[63] then
-                _pc = 5764
-            else
-                _pc = 5760
-            end
-        elseif _pc == 5795 then
-            R[88] = 67
-            _pc = 7111
-        elseif _pc == 5800 then
-            R[88] = 167
-            _pc = 353
-        elseif _pc == 5807 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            _pc = 6591
-        elseif _pc == 5817 then
-            if R[88] <= 108 then
-                _pc = 5807
-            else
-                _pc = 5794
-            end
-        elseif _pc == 5821 then
-            if R[88] then
-                _pc = 4843
-            else
-                _pc = 5800
-            end
-        elseif _pc == 5822 then
-            if R[88] <= 109 then
-                _pc = 5817
-            else
-                _pc = 5756
-            end
-        elseif _pc == 5828 then
-            _pc = 7158
-        elseif _pc == 5837 then
-            R[76](nil, nil)
-            upval_67 = nil
-            break
-        elseif _pc == 5848 then
-            if R[88] <= 67 then
-                _pc = 5087
-            else
-                _pc = 8543
-            end
-        elseif _pc == 5852 then
-            if R[88] <= 55 then
-                _pc = 8971
-            else
-                _pc = 5899
-            end
-        elseif _pc == 5872 then
-            break
-        elseif _pc == 5892 then
-            _pc = 5200
-        elseif _pc == 5899 then
-            if R[88] <= 56 then
-                _pc = 8840
-            else
-                _pc = 7136
-            end
-        elseif _pc == 5904 then
-            R[88] = 116
-            _pc = 8559
-        elseif _pc == 5907 then
-            if R[71] then
-                _pc = 6122
-            else
-                _pc = 4924
-            end
-        elseif _pc == 5913 then
-            R[88] = 33
-            R[58] = 240
-            _pc = 7111
-        elseif _pc == 5921 then
-            if R[88] <= 132 then
-                _pc = 6437
-            else
-                _pc = 6627
-            end
-        elseif _pc == 5946 then
-            R[88] = 175
-            _pc = 353
-        elseif _pc == 5949 then
-            R[88] = 109
-            R[63] = R[6]
-            _pc = 8559
-        elseif _pc == 5953 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 277
-            _pc = 353
-        elseif _pc == 5961 then
-            R[6] = R[55].X
-            R[6] = R[6] == 0
-            if R[6] then
-                _pc = 5946
-            else
-                _pc = 5949
-            end
-        elseif _pc == 5984 then
-            if R[88] <= 46 then
-                _pc = 6295
-            else
-                _pc = 9558
-            end
-        elseif _pc == 5986 then
-            if R[88] <= 127 then
-                _pc = 6705
-            else
-                _pc = 6807
-            end
-        elseif _pc == 5988 then
-            if R[88] <= 80 then
-                _pc = 8537
-            else
-                _pc = 5033
-            end
-        elseif _pc == 6004 then
-            R[88] = not R[96]
-            R[6106]("cancel", "Scale")
-            upval_0 = nil
-            R[56] = upval_6056
-            R[0]()
-            _pc = 7111
-        elseif _pc == 6008 then
-            if R[88] <= 79 then
-                _pc = 6103
-            else
-                _pc = 6107
-            end
-        elseif _pc == 6022 then
-            R[88] = 233
-            R[63] = 81
-            _pc = 353
-        elseif _pc == 6032 then
-            if R[88] <= 78 then
-                _pc = 6089
-            else
-                _pc = 6008
-            end
-        elseif _pc == 6036 then
-            if R[88] <= 76 then
-                _pc = 6004
-            else
-                _pc = 6068
-            end
-        elseif _pc == 6061 then
-            R[88] = 16
-            _pc = 7111
-        elseif _pc == 6068 then
-            R[88] = 266
-            R[55] = 2023406814
-            _pc = 353
-        elseif _pc == 6089 then
-            break
-        elseif _pc == 6103 then
-            R[105](R[87], 18191881)
-            R[88] = 273
-            _pc = 353
-        elseif _pc == 6107 then
-            R[7] = "vector"
-            R[8] = R[4]
-            R[6] = R[54]("vector", R[4])
-            if R[6] then
-                _pc = 6022
-            else
-                _pc = 6061
-            end
-        elseif _pc == 6122 then
-            R[88] = 62
-            _pc = 7111
-        elseif _pc == 6155 then
-            if R[88] <= 141 then
-                _pc = 9035
-            else
-                _pc = 6455
-            end
-        elseif _pc == 6167 then
-            break
-        elseif _pc == 6204 then
-            R[106](96056015, 4)
-            R[73](R[106], nil)
-            R[90](R[127], "NextNumber")
-            return
-        elseif _pc == 6210 then
-            R[18] = R[125]:GetPositionOnCurveArcLength(0.5)
-            break
-        elseif _pc == 6225 then
-            if R[88] <= 41 then
-                _pc = 4910
-            else
-                _pc = 8593
-            end
-        elseif _pc == 6229 then
-            R[88] = 260
-            _pc = 353
-        elseif _pc == 6235 then
-            if R[88] then
-                _pc = 4843
-            else
-                _pc = 6229
-            end
-        elseif _pc == 6248 then
-            R[34](nil, table.unpack(R[43]))
-            break
-        elseif _pc == 6259 then
-            R[118](R[67])
-            R[118](buffer.writeu16)
-            R[118](buffer.writei32)
-            R[118](buffer.writeu32)
-            R[118](buffer.writef32)
-            R[118](buffer.writef64)
-            R[118](buffer.readbits)
-            R[118](buffer.writebits)
-            R[118](coroutine.create)
-            R[83][65] = R[120]
-            _pc = 8971
-        elseif _pc == 6269 then
-            _pc = 6248
-        elseif _pc == 6278 then
-            if R[88] <= 137 then
-                _pc = 5872
-            else
-                _pc = 7134
-            end
-        elseif _pc == 6280 then
-            if R[88] then
-                _pc = 4843
-            else
-                _pc = 6727
-            end
-        elseif _pc == 6281 then
-            R[88] = 272
-            _pc = 353
-        elseif _pc == 6283 then
-            if R[88] <= 72 then
-                _pc = 6732
-            else
-                _pc = 9604
-            end
-        elseif _pc == 6295 then
-            if R[88] <= 45 then
-                _pc = 9041
-            else
-                _pc = 8512
-            end
-        elseif _pc == 6313 then
-            R[88] = 151
-            R[63] = R[6]
-            _pc = 353
-        elseif _pc == 6319 then
-            R[88] = 168
-            R[55] = 134
-            _pc = 353
-        elseif _pc == 6323 then
-            if R[88] <= 50 then
-                _pc = 5205
-            else
-                _pc = 7100
-            end
-        elseif _pc == 6329 then
-            R[88] = 268
-            _pc = 353
-        elseif _pc == 6332 then
-            _pc = 7158
-        elseif _pc == 6352 then
-            if R[87] then
-                _pc = 6370
-            else
-                _pc = 6379
-            end
-        elseif _pc == 6370 then
-            R[88] = 171
-            _pc = 353
-        elseif _pc == 6379 then
-            R[88] = R[87]
-            if R[87] then
-                _pc = 4843
-            else
-                _pc = 6390
-            end
-        elseif _pc == 6390 then
-            R[88] = 210
-            _pc = 353
-        elseif _pc == 6397 then
-            R[105](R[4], R[57])
-            break
-        elseif _pc == 6430 then
-            if R[88] <= 68 then
-                _pc = 5848
-            else
-                _pc = 9058
-            end
-        elseif _pc == 6432 then
-            if R[88] <= 73 then
-                _pc = 6283
-            else
-                _pc = 8595
-            end
-        elseif _pc == 6437 then
-            R[6] = pcall
-            R[8] = R[152] ~= 225
-            if R[8] then
-                _pc = 7067
-            else
-                _pc = 9225
-            end
-        elseif _pc == 6451 then
-            R[71] = Enum
-            if R[153] == 225.00000000000645 then
-                _pc = 9578
-            else
-                _pc = 9595
-            end
-        elseif _pc == 6455 then
-            if R[88] <= 142 then
-                _pc = 6167
-            else
-                _pc = 4869
-            end
-        elseif _pc == 6459 then
-            if R[68] ~= 169 then
-                _pc = 6269
-            else
-                _pc = 9164
-            end
-        elseif _pc == 6461 then
-            R[71] = R[95].new
-            R[9] = "new"
-            R[52](R[71], 397389165, "new")
-            R[118](R[71], {})
-            R[58] = R[71](1470032781)
-            R[7] = type(R[58])
-            R[8] = "userdata"
-            R[6] = R[54](R[7], "userdata")
-            if R[6] then
-                _pc = 7083
-            else
-                _pc = 5017
-            end
-        elseif _pc == 6479 then
-            R[52](R[67], 397389165, R[68])
-            R[52](a, 397389165, "yield")
-            R[7] = coroutine.close
-            R[8] = 397389165
-            R[9] = "close"
-            R[85] = R[69](R[109])
-            R[92] = nil
-            R[32] = 397389157
-            R[33] = nil
-            if (nil)() then
-                R[38] = nil
-            end
-            R[77] = 60
-            R[78] = nil
-            R[122] = 106
-            R[123] = nil
-            R[73][nil] = 403
-            _pc = 7111
-        elseif _pc == 6503 then
-            R[88] = 169
-            R[55] = 242
-            _pc = 353
-        elseif _pc == 6511 then
-            if R[88] <= 83 then
-                _pc = 6513
-            else
-                _pc = 6520
-            end
-        elseif _pc == 6513 then
-            R[7] = 3347926219
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 133
-            _pc = 8559
-        elseif _pc == 6520 then
-            R[6] = (nil).b
-            R[85] = R[6][9]
-            R[88] = 153
-            _pc = 353
-        elseif _pc == 6536 then
-            R[105](R[71], 18191881)
-            R[88] = 71
-            _pc = 7111
-        elseif _pc == 6560 then
-            if R[88] <= 82 then
-                _pc = 6566
-            else
-                _pc = 6511
-            end
-        elseif _pc == 6566 then
-            if R[88] <= 81 then
-                _pc = 6536
-            else
-                _pc = 6503
-            end
-        elseif _pc == 6573 then
-            R[88] = 182
-            R[68] = 159
-            _pc = 353
-        elseif _pc == 6577 then
-            if R[88] <= 63 then
-                _pc = 9237
-            else
-                _pc = 5171
-            end
-        elseif _pc == 6581 then
-            R[118](R[77], {})
-            R[118](unpack)
-            R[118](R[78])
-            R[118](R[87])
-            R[52](R[60], 397389165, "new")
-            R[118](R[60], R[0])
-            R[52](R[72], 397389165, "new")
-            break
-        elseif _pc == 6591 then
-            pcall(coroutine.close, R[67])
-            R[119] = R[0]
-            R[180] = false
-            R[181] = 3202859831
-            R[6] = function()
-                local v2, v5
-                local _pc = 55
-                while _pc do
-                    if _pc == 2 then
-                        return
-                    elseif _pc == 3 then
-                        if v2 <= 1 then
-                            _pc = 96
-                        else
-                            _pc = 43
-                        end
-                    elseif _pc == 5 then
-                        _pc = 33
-                    elseif _pc == 21 then
-                        R[181] = bit32.bxor(R[181], 440116237)
-                        _pc = 33
-                    elseif _pc == 31 then
-                        if v2 then
-                            _pc = 3
-                        else
-                            _pc = 5
-                        end
-                    elseif _pc == 33 then
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 2
-                    elseif _pc == 43 then
-                        if v2 <= 2 then
-                            _pc = 76
-                        else
-                            _pc = 33
-                        end
-                    elseif _pc == 55 then
-                        _pc = 76
-                    elseif _pc == 76 then
-                        v5 = coroutine.running()
-                        R[119] = v5
-                        R[77](-334166473)
-                        R[180] = -2013199741
-                        R[106](1867039170, 1430681520)
-                        v2 = bit32.bxor(R[181], 442843218) == 60588061
-                        if v2 then
-                            _pc = 87
-                        else
-                            _pc = 31
-                        end
-                    elseif _pc == 87 then
-                        _pc = 5
-                    elseif _pc == 96 then
-                        if v2 <= 0 then
-                            _pc = 21
-                        else
-                            _pc = 2
-                        end
-                    else
+            task.wait()
+        end
+        return compileJob
+    end
+    local function runInWorker(fn, errHandler, ...)
+        local runQueue = workerQueue
+        if not runQueue.needed or not runQueue.alive or os.clock() - runQueue.lastBeat > 2 then
+            return nil
+        end
+        local execJob = { run = true, fn = fn, handler = errHandler, args = table.pack(...) }
+        runQueue.jobs[#runQueue.jobs + 1] = execJob
+        local waitStart = os.clock()
+        while not execJob.done do
+            if not execJob.picked and os.clock() - waitStart > 3 then
+                for idx, queuedJob in ipairs(runQueue.jobs) do
+                    if queuedJob == execJob then
+                        table.remove(runQueue.jobs, idx)
                         break
                     end
                 end
+                return nil
             end
-            R[7] = 3197886898
-            _pc = 8987
-        elseif _pc == 6611 then
-            R[88] = 97
-            _pc = 9053
-        elseif _pc == 6615 then
-            R[106](R[113], 4)
-            R[106](R[114], 4)
-            R[79] = R[104]
-            R[86] = 1966488855
-            R[64] = 1611391605
-            R[179] = bit32.bxor(R[1], 1022874566)
-            R[7] = function()
-                local v2, v4
-                local _pc = 63
-                while _pc do
-                    if _pc == 5 then
-                        return
-                    elseif _pc == 17 then
-                        v4(R[86])
-                        a(R[64])
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 5
-                    elseif _pc == 31 then
-                        if v2 <= 2 then
-                            _pc = 43
-                        else
-                            _pc = 5
-                        end
-                    elseif _pc == 33 then
-                        v4 = a
-                        v2 = R[179] == 240684123
-                        if v2 then
-                            _pc = 53
-                        else
-                            _pc = 98
-                        end
-                    elseif _pc == 43 then
-                        R[179] = bit32.bxor(R[179], -177825968)
-                        _pc = 17
-                    elseif _pc == 53 then
-                        _pc = 43
-                    elseif _pc == 63 then
-                        _pc = 33
-                    elseif _pc == 83 then
-                        if v2 <= 1 then
-                            _pc = 90
-                        else
-                            _pc = 31
-                        end
-                    elseif _pc == 85 then
-                        _pc = 17
-                    elseif _pc == 90 then
-                        if v2 <= 0 then
-                            _pc = 33
-                        else
-                            _pc = 17
-                        end
-                    elseif _pc == 98 then
-                        if v2 then
-                            _pc = 83
-                        else
-                            _pc = 85
-                        end
-                    else
-                        break
-                    end
-                end
+            task.wait()
+        end
+        return execJob
+    end
+
+    -- [3] Loadstring Hook & Native Closure Tamper Detection
+
+    local function isLuaClosureFunc(func)
+        if type(func) ~= "function" then
+            return false
+        end
+        local lOk, lRes = pcall(function() return islclosure ~= nil and islclosure(func) end)
+        if lOk and lRes == true then
+            return true, "islclosure"
+        end
+        local cOk, cRes = pcall(function()
+            if iscclosure == nil then
+                return nil
             end
-            R[67] = coroutine.wrap(R[7])
-            R[7] = R[67]()
-            R[8] = 1966488855
-            R[6] = R[54](R[7], 1966488855)
-            if R[6] then
-                _pc = 6573
-            else
-                _pc = 5176
+            return iscclosure(func)
+        end)
+        if cOk and cRes == false then
+            return true, "iscclosure=false"
+        end
+        return false
+    end
+    local function isCompileHooked()
+        local hooked, reason = false, nil
+        pcall(function()
+            local chkOk, chkReason = isLuaClosureFunc(compileFunc)
+            if chkOk then
+                hooked, reason = true, chkReason
             end
-        elseif _pc == 6627 then
-            if R[88] <= 133 then
-                _pc = 8899
-            else
-                _pc = 9082
-            end
-        elseif _pc == 6638 then
-            R[58] = R[60]("Folder")
-            R[9] = "Folder"
-            R[55](438361808, R[58], "Folder")
-            R[7] = pcall
-            R[8] = R[58].IsAncestorOf
-            R[18] = -406
-            R[20] = 438
-            R[16] = UDim2.new(-1.6358191967010498, -406, -1.0159623622894287, 438)
-            R[17] = -911602764
-            R[14], R[15] = R[7](R[8], R[16], -911602764)
-            R[69] = not R[14]
-            if R[109][not R[14]] then
-                _pc = 6666
-            else
-                _pc = 6687
-            end
-        elseif _pc == 6666 then
-            R[88] = 192
-            _pc = 353
-        elseif _pc == 6681 then
-            R[88] = 270
-            R[87] = 97
-            _pc = 353
-        elseif _pc == 6687 then
-            R[88] = 12
-            R[63] = R[15]
-            R[80] = R[36] / R[6644]
-            R[32] = upval_9
-            (12)(-811032286, -1106253599)
-            upval_144 = -943654502
-            R[0] = upval_0
-            R[56]()
-            _pc = 7111
-        elseif _pc == 6691 then
-            R[6] = R[58] ~= 120.00000000001441
-            R[88] = 77
-            if R[6] then
-                _pc = 9060
-            else
-                _pc = 8883
-            end
-        elseif _pc == 6698 then
-            if R[88] <= 59 then
-                _pc = 7006
-            else
-                _pc = 7020
-            end
-        elseif _pc == 6705 then
-            if R[88] <= 126 then
-                _pc = 8407
-            else
-                _pc = 9073
-            end
-        elseif _pc == 6727 then
-            R[88] = 237
-            _pc = 353
-        elseif _pc == 6732 then
-            R[105](R[55], 18191881)
-            R[88] = 193
-            _pc = 353
-        elseif _pc == 6740 then
-            if R[88] <= 65 then
-                _pc = 9532
-            else
-                _pc = 9519
-            end
-        elseif _pc == 6786 then
-            if R[88] <= 37 then
-                _pc = 9228
-            else
-                _pc = 4920
-            end
-        elseif _pc == 6802 then
-            R[105](R[63], bit32.bxor(R[1], 557167112))
-            R[6] = R[55].Y
-            R[6] = R[6] == 1
-            if R[6] then
-                _pc = 8874
-            else
-                _pc = 6313
-            end
-        elseif _pc == 6807 then
-            if R[88] <= 128 then
-                _pc = 6352
-            else
-                _pc = 6397
-            end
-        elseif _pc == 6810 then
-            R[88] = 96
-            _pc = 9053
-        elseif _pc == 6831 then
-            R[6] = (nil).b
-            R[8] = #R[6]
-            R[7] = 9
-            R[6] = R[54](9, #R[6])
-            if R[6] then
-                _pc = 6840
-            else
-                _pc = 6837
-            end
-        elseif _pc == 6837 then
-            R[88] = 157
-            _pc = 353
-        elseif _pc == 6840 then
-            R[55] = 204
-            _pc = 6732
-        elseif _pc == 6850 then
-            R[30] = R[125]:GetPositionOnCurve(0.25)
-            break
-        elseif _pc == 6865 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 0
-            _pc = 7111
-        elseif _pc == 6871 then
-            if R[124] == 134.00000000002646 then
-                _pc = 9161
-            else
-                _pc = 5892
-            end
-        elseif _pc == 6887 then
-            R[88] = 263
-            _pc = 353
-        elseif _pc == 6903 then
-            R[169] = function() end
-            R[170] = false
-            R[171] = function() end
-            R[172] = function() end
-            R[173] = function()
-                local v6
-                v6 = 1 * R[114]
-                v6 = v6 + 189556788
-                v6 = v6 % 268435456
-                R[114] = v6
-                v6 = 214193 * R[113]
-                v6 = v6 + 252678501
-                v6 = v6 % 268435456
-                R[113] = v6
+        end)
+        return hooked, reason
+    end
+    local blockOnNccHook = false
+    local tamperReported = false
+    local function detectNativeClosureTamper()
+        local detected, tamperReason = false, nil
+        pcall(function()
+            if iscclosure == nil then
                 return
             end
-            _pc = 6920
-        elseif _pc == 6911 then
-            R[61]:Destroy()
-            R[59]:Destroy()
-            R[6] = R[59].Parent
-            R[8] = 2724619832
-            R[7] = 2724619832 + nil
-            R[6] = not R[6]
-            R[6] = R[109][R[6]]
-            if R[6] then
-                _pc = 6936
-            else
-                _pc = 7024
-            end
-        elseif _pc == 6920 then
-            R[174] = function() end
-            R[175] = function()
-                local v5
-                v5 = R[114] - (R[114] % 2)
-                v5 = v5 + 1
-                R[114] = v5
-                v5 = 551265 * R[113]
-                v5 = v5 + 152161235
-                v5 = v5 % 268435456
-                R[113] = v5
-                v5 = 423661 * R[113]
-                v5 = v5 + 171693035
-                v5 = v5 % 268435456
-                R[113] = v5
+            local isCOk, isCRes = pcall(iscclosure, compileFunc)
+            if not isCOk or isCRes ~= true then
                 return
             end
-            R[176] = 0
-            R[177] = function()
-                local v4
-                R[176] = R[176] + 1
-                if R[176] ~= 2499 then
-                    if R[176] == 2498 then
-                        R[173]()
-                    end
-                    v4 = 61167 * R[113]
-                    v4 = v4 + 112479269
-                    v4 = v4 % 268435456
-                    R[113] = v4
-                    v4 = 1 * R[114]
-                    v4 = v4 + 14429774
-                    v4 = v4 % 268435456
-                    R[114] = v4
-                    R[177]()
-                    return
-                else
-                    R[169]()
-                    v4 = 978969 * R[113]
-                    v4 = v4 + 228205143
-                    v4 = v4 % 268435456
-                    R[113] = v4
-                    v4 = 1 * R[114]
-                    v4 = v4 + 139035506
-                    v4 = v4 % 268435456
-                    R[114] = v4
-                    return
-                end
-            end
-            R[178] = function()
-                local v0, v2, v3, v9, v27, v120, v123, v153
-                local _pc = 177
-                while _pc do
-                    if _pc == 4 then
-                        break
-                    elseif _pc == 12 then
-                        R[117](v9)
-                        _pc = 127
-                    elseif _pc == 23 then
-                        R[172]()
-                        if R[170] then
-                            _pc = 4
-                        else
-                            _pc = 82
-                        end
-                    elseif _pc == 37 then
-                        v2(-4.709122964547619e-191, -4.709122964547619e-191)
-                        if v0 ~= 3 then
-                            _pc = 4
-                        else
-                            _pc = 43
-                        end
-                    elseif _pc == 43 then
-                        v0 = v27({ __t = "buffer", len = 495, hex = "0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f" })
-                        if v153 <= 28 then
-                            _pc = 49
-                        else
-                            _pc = 98
-                        end
-                    elseif _pc == 49 then
-                        v0 = v0(v0)
-                        if v120 then _pc = 4 else break end
-                    elseif _pc == 73 then
-                        R[173]()
-                        v3 = R[111](R[169])
-                        if v3 then
-                            _pc = 147
-                        else
-                            _pc = 187
-                        end
-                    elseif _pc == 82 then
-                        v3 = 569227 * R[113]
-                        v3 = v3 + 217662791
-                        v3 = v3 % 268435456
-                        R[113] = v3
-                        v3 = 1 * R[114]
-                        v3 = v3 + 17124288
-                        v3 = v3 % 268435456
-                        R[114] = v3
-                        _pc = 132
-                    elseif _pc == 96 then
-                        if v9 ~= 10469 then
-                            _pc = 127
-                        else
-                            _pc = 182
-                        end
-                    elseif _pc == 98 then
-                        v3 = R[112](R[169], R[174])
-                        if v3 then
-                            _pc = 73
-                        else
-                            _pc = 155
-                        end
-                    elseif _pc == 104 then
-                        if v9 ~= 19997 then
-                            _pc = 96
-                        else
-                            _pc = 12
-                        end
-                    elseif _pc == 118 then
-                        R[169]()
-                        v3 = 183621 * R[113]
-                        v3 = v3 + 64837723
-                        v3 = v3 % 268435456
-                        R[113] = v3
-                        v3 = 1 * R[114]
-                        v3 = v3 + 50976324
-                        v3 = v3 % 268435456
-                        R[114] = v3
-                        return
-                    elseif _pc == 127 then
-                        R[178](v9 + 1)
-                        if v9 ~= 19997 then
-                            _pc = 132
-                        else
-                            _pc = 98
-                        end
-                    elseif _pc == 132 then
-                        v3 = 621599 * R[113]
-                        v3 = v3 + 245032975
-                        v3 = v3 % 268435456
-                        R[113] = v3
-                        v3 = 1 * R[114]
-                        v3 = v3 + 140540400
-                        v3 = v3 % 268435456
-                        R[114] = v3
-                        return
-                    elseif _pc == 147 then
-                        v3 = R[112](R[175], R[177])
-                        if v3 then
-                            _pc = 37
-                        else
-                            _pc = 23
-                        end
-                    elseif _pc == 155 then
-                        v3 = R[114] - (R[114] % 2)
-                        v3 = v3 + 1
-                        R[114] = v3
-                        v3 = 419069 * R[113]
-                        v3 = v3 + 202290425
-                        v3 = v3 % 268435456
-                        R[113] = v3
-                        v3 = 83061 * R[113]
-                        v3 = v3 + 28393089
-                        v3 = v3 % 268435456
-                        R[113] = v3
-                        return
-                    elseif _pc == 177 then
-                        if v9 ~= 19998 then
-                            _pc = 104
-                        else
-                            _pc = 118
-                        end
-                    elseif _pc == 182 then
-                        R[117](v9)
-                        _pc = 127
-                    elseif _pc == 187 then
-                        v3 = R[114] - (R[114] % 2)
-                        v3 = v3 + 1
-                        R[114] = v3
-                        v3 = 489607 * R[113]
-                        v3 = v3 + 113352581
-                        v3 = v3 % 268435456
-                        R[113] = v3
-                        v3 = 184903 * R[113]
-                        v3 = v3 + 18867299
-                        v3 = v3 % 268435456
-                        R[113] = v3
-                        return
-                    else
-                        break
-                    end
-                end
-            end
-            R[6] = coroutine.resume
-            R[7] = coroutine.create(R[178])
-            R[6](R[7], 1417498335)
-            R[79][-1285765770](R[79])
-            R[94] = function() end
-            _pc = 6903
-        elseif _pc == 6928 then
-            R[88] = R[55] == 2
-            if R[88] then
-                _pc = 6887
-            else
-                _pc = 6976
-            end
-        elseif _pc == 6931 then
-            R[105](R[126], R[57])
-            break
-        elseif _pc == 6936 then
-            R[88] = 242
-            _pc = 353
-        elseif _pc == 6941 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 69
-            _pc = 7111
-        elseif _pc == 6974 then
-            if R[88] <= 61 then
-                _pc = 6928
-            else
-                _pc = 6941
-            end
-        elseif _pc == 6976 then
-            if R[88] then
-                _pc = 4843
-            else
-                _pc = 7041
-            end
-        elseif _pc == 7006 then
-            if R[88] <= 58 then
-                _pc = 6931
-            else
-                _pc = 6903
-            end
-        elseif _pc == 7020 then
-            if R[88] <= 60 then
-                _pc = 6911
-            else
-                _pc = 6974
-            end
-        elseif _pc == 7024 then
-            R[114] = R[193] ~= 1586440162
-            R[4] = 218
-            if R[88] <= 144 then
-                _pc = 7028
-            else
-                _pc = 353
-            end
-        elseif _pc == 7028 then
-            _pc = 6920
-        elseif _pc == 7041 then
-            R[88] = 136
-            _pc = 8559
-        elseif _pc == 7067 then
-            R[0] = 0
-            R[1] = nil
-            _pc = 9763
-        elseif _pc == 7070 then
-            if R[88] <= 101 then
-                _pc = 8550
-            else
-                _pc = 6591
-            end
-        elseif _pc == 7072 then
-            R[1] = bit32.bxor(R[1], nil)
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[1] = bit32.bxor(R[1], 235)
-            R[88] = 187
-            _pc = 353
-        elseif _pc == 7083 then
-            R[88] = 158
-            R[4] = 161
-            _pc = 353
-        elseif _pc == 7100 then
-            if R[88] <= 51 then
-                _pc = 5181
-            else
-                _pc = 9609
-            end
-        elseif _pc == 7111 then
-            if R[88] <= 35 then
-                _pc = 8294
-            else
-                _pc = 8523
-            end
-        elseif _pc == 7114 then
-            if R[88] <= 104 then
-                _pc = 9124
-            else
-                _pc = 8973
-            end
-        elseif _pc == 7116 then
-            if R[88] <= 70 then
-                _pc = 7168
-            else
-                _pc = 6461
-            end
-        elseif _pc == 7122 then
-            if R[88] <= 43 then
-                _pc = 6319
-            else
-                _pc = 4949
-            end
-        elseif _pc == 7127 then
-            R[88] = 279
-            R[87] = 67
-            _pc = 353
-        elseif _pc == 7134 then
-            if R[88] <= 138 then
-                _pc = 8893
-            else
-                _pc = 6802
-            end
-        elseif _pc == 7136 then
-            R[105](R[69], 18191881)
-            R[6] = R[87] ~= 133.00000000002237
-            R[88] = 133
-            if R[6] then
-                _pc = 8559
-            else
-                _pc = 8493
-            end
-        elseif _pc == 7152 then
-            R[88] = R[85]
-            if R[85] then
-                _pc = 4843
-            else
-                _pc = 8579
-            end
-        elseif _pc == 7154 then
-            if R[88] <= 90 then
-                _pc = 6451
-            else
-                _pc = 5907
-            end
-        elseif _pc == 7158 then
-            R[97] = R[13] % 206232376
-            R[62] = R[69] - 32
-            R[71] = 59
-            R[72] = nil
-            R[18] = 6 + R[50]
-            if (nil)() then
-                v686 = nil
-            end
-            R[105] = 371
-            R[106] = nil
-            R[170] = R[26](table.unpack(R[746]))
-            R[28] = 230
-            R[88] = 275
-            R[58] = 1409082774
-            _pc = 353
-        elseif _pc == 7168 then
-            R[105](R[153], 18191881)
-            break
-        elseif _pc == 7175 then
-            R[88] = 68
-            _pc = 7111
-        elseif _pc == 7229 then
-            if R[88] <= 1 then
-                _pc = 7667
-            else
-                _pc = 8290
-            end
-        elseif _pc == 7231 then
-            R[88] = 21
-            R[67] = 137
-            _pc = 7111
-        elseif _pc == 7235 then
-            if R[88] <= 19 then
-                _pc = 7964
-            else
-                _pc = 7465
-            end
-        elseif _pc == 7239 then
-            if R[88] <= 34 then
-                _pc = 7991
-            else
-                _pc = 7947
-            end
-        elseif _pc == 7241 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 80
-            _pc = 9060
-        elseif _pc == 7271 then
-            if R[71] then
-                _pc = 7758
-            else
-                _pc = 7708
-            end
-        elseif _pc == 7283 then
-            if R[88] <= 3 then
-                _pc = 7229
-            else
-                _pc = 7714
-            end
-        elseif _pc == 7285 then
-            if R[88] <= 10 then
-                _pc = 7689
-            else
-                _pc = 7575
-            end
-        elseif _pc == 7306 then
-            if R[88] <= 6 then
-                _pc = 7780
-            else
-                _pc = 8232
-            end
-        elseif _pc == 7322 then
-            R[88] = 126
-            _pc = 8559
-        elseif _pc == 7325 then
-            R[52](R[58].IsStudio, 397389165, "IsStudio")
-            R[52](R[58].IsClient, 397389165, "IsClient")
-            R[7] = R[58][-881549970]
-            R[8] = 397389165
-            R[9] = -881549970
-            R[52](R[7], 397389165, -881549970)
-            R[118](R[58][572722229])
-            R[118](R[58].IsClient)
-            R[49] = math.floor(R[21] / R[17])
-            R[75](R[92])
-            R[99] = bit32.bor(-1699011443, R[100])
-            _pc = 7111
-        elseif _pc == 7362 then
-            R[88] = 163
-            R[87] = 223
-            _pc = 353
-        elseif _pc == 7372 then
-            R[88] = 240
-            _pc = 353
-        elseif _pc == 7395 then
-            R[52](bit32.band, 397389165, "band")
-            R[52](bit32.lshift, 397389165, "lshift")
-            R[52](bit32.rshift, 397389165, "rshift")
-            R[52](bit32.rrotate, 397389165, 1821738679)
-            R[52](bit32.lrotate, 397389165, 1152204431)
-            break
-        elseif _pc == 7405 then
-            R[88] = 252
-            R[55] = 26
-            _pc = 353
-        elseif _pc == 7420 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 19
-            _pc = 7111
-        elseif _pc == 7442 then
-            R[104] = 339587350
-            R[108]()
-            R[7] = 3347926219
-            R[1] = bit32.bxor(nil, 133)
-            R[88] = 237
-            _pc = 353
-        elseif _pc == 7465 then
-            if R[88] <= 20 then
-                _pc = 8140
-            else
-                _pc = 8074
-            end
-        elseif _pc == 7470 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 17
-            _pc = 7111
-        elseif _pc == 7500 then
-            R[7] = function()
-                R[59].Parent = R[61]
+            local infoOk, numUpvals = pcall(function() return debug and debug.info and debug.info(compileFunc, "u") end)
+            if infoOk and type(numUpvals) == "number" and numUpvals > 0 then
+                detected, tamperReason = true, "ncc:nups=" .. numUpvals
                 return
             end
-            R[6] = pcall(R[7])
-            R[6] = not R[6]
-            R[6] = R[109][R[6]]
-            if R[6] then
-                _pc = 7633
-            else
-                _pc = 8286
-            end
-        elseif _pc == 7523 then
-            if R[88] <= 29 then
-                _pc = 7897
-            else
-                _pc = 7500
-            end
-        elseif _pc == 7551 then
-            if R[88] <= 30 then
-                _pc = 8138
-            else
-                _pc = 7613
-            end
-        elseif _pc == 7573 then
-            if R[88] <= 26 then
-                _pc = 7627
-            else
-                _pc = 7551
-            end
-        elseif _pc == 7575 then
-            if R[88] <= 11 then
-                _pc = 8034
-            else
-                _pc = 8245
-            end
-        elseif _pc == 7595 then
-            R[7] = R[67]()
-            R[8] = R[64]
-            R[6] = R[54](R[7], R[64])
-            if R[6] then
-                _pc = 7231
-            else
-                _pc = 7372
-            end
-        elseif _pc == 7600 then
-            R[105](R[55], 18191881)
-            R[88] = 216
-            R[104] = R[58]
-            R[55] = R[58]
-            _pc = 353
-        elseif _pc == 7606 then
-            if R[88] <= 8 then
-                _pc = 7283
-            else
-                _pc = 8144
-            end
-        elseif _pc == 7608 then
-            if (nil)() then
-                R[6] = nil
-            end
-            if R[88] <= 71 then
-                _pc = 7111
-            else
-                _pc = 4871
-            end
-        elseif _pc == 7613 then
-            if R[88] <= 32 then
-                _pc = 7968
-            else
-                _pc = 7623
-            end
-        elseif _pc == 7615 then
-            if R[88] <= 14 then
-                _pc = 8292
-            else
-                _pc = 7693
-            end
-        elseif _pc == 7617 then
-            R[105](R[58], 18191881)
-            R[88] = 170
-            _pc = 353
-        elseif _pc == 7623 then
-            if R[88] <= 33 then
-                _pc = 7617
-            else
-                _pc = 7239
-            end
-        elseif _pc == 7627 then
-            if R[88] <= 21 then
-                _pc = 7235
-            else
-                _pc = 7804
-            end
-        elseif _pc == 7633 then
-            R[88] = 267
-            _pc = 353
-        elseif _pc == 7636 then
-            R[75] = Rect.new
-            R[53] = UDim2.new
-            R[89] = UDim.new
-            R[81] = Path2DControlPoint.new
-            R[110] = {}
-            R[67] = {}
-            R[67].source = "=[C]"
-            R[67].short_src = "[C]"
-            R[67].nparams = 0
-            R[67].namewhat = ""
-            R[67].what = "C"
-            R[8] = 1290913758
-            R[67][1049585761] = -285239087
-            R[88] = 247
-            R[68] = -1786333200
-            R[124] = -285239087
-            _pc = 353
-        elseif _pc == 7653 then
-            R[7] = (nil).b
-            R[8] = type(R[7])
-            R[7] = "table"
-            R[6] = R[54]("table", R[8])
-            if R[6] then
-                _pc = 8066
-            else
-                _pc = 8133
-            end
-        elseif _pc == 7667 then
-            if R[88] <= 0 then
-                _pc = 7325
-            else
-                _pc = 7420
-            end
-        elseif _pc == 7675 then
-            R[88] = 251
-            R[55] = R[6]
-            _pc = 353
-        elseif _pc == 7689 then
-            if R[88] <= 9 then
-                _pc = 7442
-            else
-                _pc = 8000
-            end
-        elseif _pc == 7691 then
-            if R[88] <= 25 then
-                _pc = 7699
-            else
-                _pc = 7933
-            end
-        elseif _pc == 7693 then
-            if R[88] <= 15 then
-                _pc = 7653
-            else
-                _pc = 7956
-            end
-        elseif _pc == 7699 then
-            R[105] = function()
-                local v2, v3, v5, v6, v8
-                local _pc = 50
-                while _pc do
-                    if _pc == 3 then
-                        if v5 <= 1 then
-                            _pc = 24
-                        else
-                            _pc = 40
-                        end
-                    elseif _pc == 6 then
-                        _pc = 57
-                    elseif _pc == 17 then
-                        v5 = 2
-                        _pc = 3
-                    elseif _pc == 23 then
-                        if v5 then
-                            _pc = 3
-                        else
-                            _pc = 6
-                        end
-                    elseif _pc == 24 then
-                        if v5 <= 0 then
-                            _pc = 57
-                        else
-                            _pc = 56
-                        end
-                    elseif _pc == 28 then
-                        R[103] = R[103] + 1
-                        v6 = R[102]
-                        v8 = R[103]
-                        v5 = bit32.bxor(v3, 484999293) ~= 503125620
-                        if v5 then
-                            _pc = 17
-                        else
-                            _pc = 23
-                        end
-                    elseif _pc == 40 then
-                        if v5 <= 2 then
-                            _pc = 66
-                        else
-                            _pc = 28
-                        end
-                    elseif _pc == 50 then
-                        _pc = 28
-                    elseif _pc == 56 then
-                        return
-                    elseif _pc == 57 then
-                        v6[v8] = v2 % 256
-                        _pc = 56
-                    elseif _pc == 66 then
-                        _pc = 57
-                    else
-                        break
-                    end
-                end
-            end
-            R[106] = function()
-                local v2, v16
-                local _pc = 114
-                while _pc do
-                    if _pc == 33 then
-                        if v2 <= 2 then
-                            _pc = 44
-                        else
-                            _pc = 80
-                        end
-                    elseif _pc == 44 then
-                        return
-                    elseif _pc == 71 then
-                        break
-                    elseif _pc == 80 then
-                        if v2 <= 3 then
-                            _pc = 92
-                        else
-                            _pc = 71
-                        end
-                    elseif _pc == 92 then
-                        v16 = v16[4]
-                        v2 = 2
-                        _pc = 33
-                    elseif _pc == 114 then
-                        v2 = 4
-                        v16 = {}
-                        _pc = 33
-                    else
-                        break
-                    end
-                end
-            end
-            R[162] = bit32.bxor(2724619832, 1136179369)
-            R[163] = function()
-                local v1, v2, v3, v4, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17
-                local v19, v21, v23, v26, v32, v33, v62, v89
-                local _pc = 373
-                while _pc do
-                    if _pc == 149 then
-                        if v8 <= 42 then
-                            _pc = 1299
-                        else
-                            _pc = 1398
-                        end
-                    elseif _pc == 254 then
-                        if v8 <= 34 then
-                            _pc = 1802
-                        else
-                            _pc = 1896
-                        end
-                    elseif _pc == 316 then
-                        break
-                    elseif _pc == 325 then
-                        if v8 <= 6 then
-                            _pc = 891
-                        else
-                            _pc = 1634
-                        end
-                    elseif _pc == 366 then
-                        if v8 <= 54 then
-                            _pc = 633
-                        else
-                            _pc = 1121
-                        end
-                    elseif _pc == 373 then
-                        v8 = 52
-                        v9 = v26
-                        v10 = v19
-                        v11 = v15
-                        v12 = v21
-                        v14 = v16
-                        v15 = v7
-                        v16 = v23
-                        v17 = v33
-                        _pc = 366
-                    elseif _pc == 395 then
-                        if v8 <= 48 then
-                            _pc = 590
-                        else
-                            _pc = 539
-                        end
-                    elseif _pc == 400 then
-                        v8 = 31
-                        _pc = 254
-                    elseif _pc == 403 then
-                        v8 = 13
-                        v13 = v9
-                        _pc = 325
-                    elseif _pc == 409 then
-                        if v8 <= 52 then
-                            _pc = 635
-                        else
-                            _pc = 623
-                        end
-                    elseif _pc == 423 then
-                        v6 = -739072200
-                        v1 = {}
-                        v8 = 47
-                        _pc = 366
-                    elseif _pc == 445 then
-                        break
-                    elseif _pc == 455 then
-                        break
-                    elseif _pc == 518 then
-                        v9 = v9 + 1
-                        v12[v9] = R[82][v11]
-                        break
-                    elseif _pc == 528 then
-                        break
-                    elseif _pc == 539 then
-                        if v8 <= 49 then
-                            _pc = 528
-                        else
-                            _pc = 518
-                        end
-                    elseif _pc == 590 then
-                        if v8 <= 47 then
-                            _pc = 445
-                        else
-                            _pc = 455
-                        end
-                    elseif _pc == 603 then
-                        _pc = 316
-                    elseif _pc == 620 then
-                        v1 = v1[1]
-                        if v9 < 256 then
-                            _pc = 400
-                        else
-                            _pc = 403
-                        end
-                    elseif _pc == 623 then
-                        if v8 <= 53 then
-                            _pc = 620
-                        else
-                            _pc = 629
-                        end
-                    elseif _pc == 629 then
-                        v11[v13] = v13
-                        v8 = 46
-                        _pc = 149
-                    elseif _pc == 633 then
-                        if v8 <= 50 then
-                            _pc = 395
-                        else
-                            _pc = 409
-                        end
-                    elseif _pc == 635 then
-                        if v8 <= 51 then
-                            _pc = 423
-                        else
-                            _pc = 603
-                        end
-                    elseif _pc == 653 then
-                        v11 = {}
-                        v2 = v32 + 346177646
-                        v2 = v2 == 425745233
-                        if v2 then
-                            _pc = 693
-                        else
-                            _pc = 698
-                        end
-                    elseif _pc == 664 then
-                        v13[v14] = v14
-                        v8 = 39
-                        _pc = 149
-                    elseif _pc == 673 then
-                        break
-                    elseif _pc == 685 then
-                        if v8 <= 5 then
-                            _pc = 664
-                        else
-                            _pc = 653
-                        end
-                    elseif _pc == 689 then
-                        v1 = v1[4]
-                        v8 = 6
-                        _pc = 325
-                    elseif _pc == 693 then
-                        _pc = 722
-                    elseif _pc == 696 then
-                        if v8 <= 3 then
-                            _pc = 673
-                        else
-                            _pc = 689
-                        end
-                    elseif _pc == 698 then
-                        _pc = 722
-                    elseif _pc == 722 then
-                        v6 = 403252261
-                        v8 = 46
-                        v1 = {}
-                        _pc = 149
-                    elseif _pc == 727 then
-                        if v8 <= 4 then
-                            _pc = 696
-                        else
-                            _pc = 685
-                        end
-                    elseif _pc == 765 then
-                        break
-                    elseif _pc == 774 then
-                        if v8 <= 1 then
-                            _pc = 859
-                        else
-                            _pc = 831
-                        end
-                    elseif _pc == 814 then
-                        if v8 <= 0 then
-                            _pc = 765
-                        else
-                            _pc = 774
-                        end
-                    elseif _pc == 831 then
-                        break
-                    elseif _pc == 859 then
-                        return 2078559582
-                    elseif _pc == 891 then
-                        if v8 <= 2 then
-                            _pc = 814
-                        else
-                            _pc = 727
-                        end
-                    elseif _pc == 987 then
-                        v6 = v1
-                        v8 = 0
-                        v14 = 0
-                        v1 = {}
-                        _pc = 325
-                    elseif _pc == 1003 then
-                        v2 = bit32.band(v13, 255)
-                        v3 = v11[v2]
-                        v3 = v12 + v3
-                        v4 = v13 % v10
-                        v4 = v4 + 1
-                        v4 = v9[v4]
-                        v3 = v3 + v4
-                        v12 = bit32.band(v3, 255)
-                        v4 = v11[v2]
-                        v11[v2] = v11[v12]
-                        v11[v12] = v4
-                        v1[1] = v2
-                        if v6 then
-                            _pc = 1108
-                        else
-                            _pc = 1083
-                        end
-                    elseif _pc == 1012 then
-                        break
-                    elseif _pc == 1048 then
-                        v14 = {}
-                        v6 = -739072200
-                        v1 = {}
-                        v8 = 3
-                        v10 = 0
-                        v11 = 0
-                        _pc = 325
-                    elseif _pc == 1066 then
-                        return v11, v17, v13
-                    elseif _pc == 1070 then
-                        break
-                    elseif _pc == 1083 then
-                        v8 = 40
-                        _pc = 149
-                    elseif _pc == 1086 then
-                        if v8 <= 57 then
-                            _pc = 1066
-                        else
-                            _pc = 1070
-                        end
-                    elseif _pc == 1108 then
-                        v8 = 10
-                        v16 = v2
-                        _pc = 325
-                    elseif _pc == 1113 then
-                        if v8 <= 61 then
-                            _pc = 1003
-                        else
-                            _pc = 1048
-                        end
-                    elseif _pc == 1121 then
-                        if v8 <= 58 then
-                            _pc = 1130
-                        else
-                            _pc = 1196
-                        end
-                    elseif _pc == 1130 then
-                        if v8 <= 56 then
-                            _pc = 1162
-                        else
-                            _pc = 1086
-                        end
-                    elseif _pc == 1147 then
-                        if v8 <= 59 then
-                            _pc = 987
-                        else
-                            _pc = 1012
-                        end
-                    elseif _pc == 1153 then
-                        v3 = v11[bit32.band(v15, 255)]
-                        v3 = v13 + v3
-                        v4 = v15 % v9
-                        v4 = v4 + 1
-                        v4 = v12[v4]
-                        v3 = v3 + v4
-                        v13 = bit32.band(v3, 255)
-                        v4 = v11[bit32.band(v15, 255)]
-                        v11[bit32.band(v15, 255)] = v11[v13]
-                        v11[v13] = v4
-                        v8 = 44
-                        _pc = 149
-                    elseif _pc == 1162 then
-                        if v8 <= 55 then
-                            _pc = 1153
-                        else
-                            _pc = 1190
-                        end
-                    elseif _pc == 1190 then
-                        v11[v12] = v12
-                        _pc = 316
-                    elseif _pc == 1196 then
-                        if v8 <= 60 then
-                            _pc = 1147
-                        else
-                            _pc = 1113
-                        end
-                    elseif _pc == 1233 then
-                        break
-                    elseif _pc == 1264 then
-                        v6 = v1[3]
-                        v13 = {}
-                        v1 = {}
-                        v8 = 37
-                        _pc = 254
-                    elseif _pc == 1299 then
-                        if v8 <= 40 then
-                            _pc = 1481
-                        else
-                            _pc = 1410
-                        end
-                    elseif _pc == 1302 then
-                        if v8 <= 43 then
-                            _pc = 1308
-                        else
-                            _pc = 1338
-                        end
-                    elseif _pc == 1305 then
-                        if v8 <= 45 then
-                            _pc = 1264
-                        else
-                            _pc = 1233
-                        end
-                    elseif _pc == 1308 then
-                        break
-                    elseif _pc == 1338 then
-                        break
-                    elseif _pc == 1398 then
-                        if v8 <= 44 then
-                            _pc = 1302
-                        else
-                            _pc = 1305
-                        end
-                    elseif _pc == 1410 then
-                        if v8 <= 41 then
-                            _pc = 1451
-                        else
-                            _pc = 1486
-                        end
-                    elseif _pc == 1444 then
-                        v62[3791611] = v89
-                        v6 = v9 + 0
-                        v1 = {}
-                        v8 = 60
-                        _pc = 366
-                    elseif _pc == 1451 then
-                        break
-                    elseif _pc == 1460 then
-                        break
-                    elseif _pc == 1481 then
-                        if v8 <= 39 then
-                            _pc = 1460
-                        else
-                            _pc = 1444
-                        end
-                    elseif _pc == 1486 then
-                        v12[v9] = 0
-                        v8 = 60
-                        _pc = 366
-                    elseif _pc == 1567 then
-                        if v8 <= 9 then
-                            _pc = 1771
-                        else
-                            _pc = 1660
-                        end
-                    elseif _pc == 1590 then
-                        v1 = {}
-                        v6 = v33
-                        v8 = 43
-                        _pc = 149
-                    elseif _pc == 1626 then
-                        v6 = v33
-                        v8 = 44
-                        v13 = 0
-                        v1 = {}
-                        _pc = 149
-                    elseif _pc == 1634 then
-                        if v8 <= 10 then
-                            _pc = 1690
-                        else
-                            _pc = 1729
-                        end
-                    elseif _pc == 1652 then
-                        v6 = R[103] + 0
-                        v1 = {}
-                        v8 = 32
-                        _pc = 254
-                    elseif _pc == 1660 then
-                        v3 = v13[bit32.band(v16, 255)]
-                        v3 = v15 + v3
-                        v4 = v16 % v10
-                        v4 = v4 + 1
-                        v4 = v14[v4]
-                        v3 = v3 + v4
-                        v15 = bit32.band(v3, 255)
-                        v4 = v13[bit32.band(v16, 255)]
-                        v13[bit32.band(v16, 255)] = v13[v15]
-                        v13[v15] = v4
-                        v8 = 58
-                        _pc = 366
-                    elseif _pc == 1690 then
-                        if v8 <= 8 then
-                            _pc = 1757
-                        else
-                            _pc = 1567
-                        end
-                    elseif _pc == 1694 then
-                        break
-                    elseif _pc == 1704 then
-                        v3 = v13[bit32.band(v15, 255)]
-                        v3 = v14 + v3
-                        v4 = v15 % v11
-                        v4 = v4 + 1
-                        v4 = v10[v4]
-                        v3 = v3 + v4
-                        v14 = bit32.band(v3, 255)
-                        v4 = v13[bit32.band(v15, 255)]
-                        v13[bit32.band(v15, 255)] = v13[v14]
-                        v13[v14] = v4
-                        v8 = 0
-                        _pc = 325
-                    elseif _pc == 1729 then
-                        if v8 <= 12 then
-                            _pc = 1738
-                        else
-                            _pc = 1753
-                        end
-                    elseif _pc == 1738 then
-                        if v8 <= 11 then
-                            _pc = 1694
-                        else
-                            _pc = 1704
-                        end
-                    elseif _pc == 1753 then
-                        if v8 <= 13 then
-                            _pc = 1626
-                        else
-                            _pc = 1590
-                        end
-                    elseif _pc == 1757 then
-                        if v8 <= 7 then
-                            _pc = 1652
-                        else
-                            _pc = 1763
-                        end
-                    elseif _pc == 1763 then
-                        v6 = v1
-                        v8 = 49
-                        v1 = {}
-                        _pc = 366
-                    elseif _pc == 1771 then
-                        v6 = v33
-                        v8 = 58
-                        v15 = 0
-                        v1 = {}
-                        _pc = 366
-                    elseif _pc == 1798 then
-                        if v8 <= 35 then
-                            _pc = 1907
-                        else
-                            _pc = 1932
-                        end
-                    elseif _pc == 1802 then
-                        if v8 <= 32 then
-                            _pc = 2030
-                        else
-                            _pc = 2014
-                        end
-                    elseif _pc == 1828 then
-                        break
-                    elseif _pc == 1888 then
-                        if v8 <= 37 then
-                            _pc = 1828
-                        else
-                            _pc = 1918
-                        end
-                    elseif _pc == 1892 then
-                        v8 = 9
-                        v15 = 256
-                        v1 = nil
-                        _pc = 325
-                    elseif _pc == 1896 then
-                        if v8 <= 36 then
-                            _pc = 1798
-                        else
-                            _pc = 1888
-                        end
-                    elseif _pc == 1907 then
-                        v1 = v1[5]
-                        if v10 < 256 then
-                            _pc = 1892
-                        else
-                            _pc = 1940
-                        end
-                    elseif _pc == 1918 then
-                        v10 = v10 + 1
-                        v14[v10] = R[84][v11]
-                        v8 = 49
-                        _pc = 366
-                    elseif _pc == 1932 then
-                        break
-                    elseif _pc == 1940 then
-                        v8 = 9
-                        v15 = v10
-                        _pc = 325
-                    elseif _pc == 1951 then
-                        v8 = 13
-                        v13 = 256
-                        _pc = 325
-                    elseif _pc == 1958 then
-                        break
-                    elseif _pc == 1993 then
-                        R[82][v9] = 0
-                        v8 = 43
-                        _pc = 149
-                    elseif _pc == 2005 then
-                        R[84][v9] = 0
-                        v8 = 41
-                        _pc = 149
-                    elseif _pc == 2014 then
-                        if v8 <= 33 then
-                            _pc = 1993
-                        else
-                            _pc = 2005
-                        end
-                    elseif _pc == 2030 then
-                        if v8 <= 31 then
-                            _pc = 1951
-                        else
-                            _pc = 1958
-                        end
-                    else
-                        break
-                    end
-                end
-            end
-            R[83] = function() end
-            R[6] = assert(_G[1071124946], 664852858)
-            return 908566745
-        elseif _pc == 7708 then
-            R[71] = R[87]
-            _pc = 5907
-        elseif _pc == 7712 then
-            if R[88] <= 22 then
-                _pc = 7636
-            else
-                _pc = 7745
-            end
-        elseif _pc == 7714 then
-            if R[88] <= 5 then
-                _pc = 8305
-            else
-                _pc = 7306
-            end
-        elseif _pc == 7730 then
-            R[6] = R[71] * R[4]
-            R[6] = R[6] + R[55]
-            R[6] = R[6] % 256
-            R[7] = R[71] * R[6]
-            R[7] = R[7] + R[55]
-            R[7] = R[7] % 256
-            R[8] = R[71] * R[7]
-            R[8] = R[8] + R[55]
-            R[8] = R[8] % 256
-            R[9] = R[71] * R[8]
-            R[9] = R[9] + R[55]
-            R[9] = R[9] % 256
-            R[7] = R[7] * 256
-            R[6] = R[6] + R[7]
-            R[6] = R[6] + (R[8] * 65536)
-            R[7] = R[9] * 16777216
-            R[6] = R[6] + R[7]
-            R[120][R[4]] = R[6]
-            R[121][R[4]] = R[9]
-            R[88] = 137
-            _pc = 8559
-        elseif _pc == 7737 then
-            R[88] = 23
-            _pc = 7111
-        elseif _pc == 7745 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            _pc = 9250
-        elseif _pc == 7755 then
-            if R[55] then
-                _pc = 7987
-            else
-                _pc = 7960
-            end
-        elseif _pc == 7758 then
-            _pc = 5907
-        elseif _pc == 7780 then
-            R[105](R[131], bit32.bxor(R[1], R[57]))
-            break
-        elseif _pc == 7799 then
-            R[88] = 206
-            _pc = 353
-        elseif _pc == 7804 then
-            if R[88] <= 23 then
-                _pc = 7712
-            else
-                _pc = 8355
-            end
-        elseif _pc == 7808 then
-            R[88] = 143
-            _pc = 8559
-        elseif _pc == 7813 then
-            R[88] = 281
-            R[58] = 162
-            _pc = 353
-        elseif _pc == 7824 then
-            R[105](R[4], 18191881)
-            R[88] = 222
-            _pc = 353
-        elseif _pc == 7855 then
-            R[88] = 246
-            _pc = 353
-        elseif _pc == 7869 then
-            R[105](R[69], 18191881)
-            R[88] = 215
-            _pc = 353
-        elseif _pc == 7897 then
-            R[106](R[66], R[27])
-            R[15] = R[125]:GetTangentOnCurve(0.1818181872367859)
-            break
-        elseif _pc == 7920 then
-            R[8] = R[57]
-            R[9] = R[58]
-            R[52](R[55], R[57], R[58])
-            R[118](R[55], R[0])
-            R[6] = Enum.Axis
-            R[6] = R[6].Y
-            R[55] = R[55](R[6])
-            R[0] = 0
-            R[1] = nil
-            R[7] = _G[-513645748][377979065]
-            R[7] = R[7][-1724228796]
-            R[58] = R[93][1796488462](R[7])
-            R[63] = type(R[55])
-            R[4] = type(R[58])
-            R[82] = math.floor(R[42] / R[89])
-            R[8003](nil, -223126331)
-            R[56] = 7110
-            (0)()
-            _pc = 7111
-        elseif _pc == 7933 then
-            R[7] = typeof(R[71])
-            R[8] = "EnumItem"
-            R[6] = R[54](R[7], "EnumItem")
-            if R[6] then
-                _pc = 8062
-            else
-                _pc = 7737
-            end
-        elseif _pc == 7947 then
-            R[52](R[67], 397389165, R[68])
-            R[52](buffer.readi8, 397389165, "readi8")
-            R[52](buffer.readu8, 397389165, "readu8")
-            R[52](buffer.readi16, 397389165, "readi16")
-            R[52](buffer.readu16, 397389165, "readu16")
-            R[52](buffer.readi32, 397389165, 1455931641)
-            R[7] = buffer.readu32
-            R[8] = 397389165
-            R[9] = 1691213359
-            R[52](buffer.readu32, 397389165, 1691213359)
-            R[67] = buffer.readf32
-            R[56] = 7837
-            _pc = 8000
-        elseif _pc == 7956 then
-            if R[88] <= 16 then
-                _pc = 8150
-            else
-                _pc = 8345
-            end
-        elseif _pc == 7960 then
-            R[88] = R[55]
-            if R[55] then
-                _pc = 4843
-            else
-                _pc = 7799
-            end
-        elseif _pc == 7964 then
-            if R[88] <= 18 then
-                _pc = 7824
-            else
-                _pc = 7595
-            end
-        elseif _pc == 7968 then
-            if R[88] <= 31 then
-                _pc = 7241
-            else
-                _pc = 7271
-            end
-        elseif _pc == 7987 then
-            R[88] = 88
-            _pc = 5033
-        elseif _pc == 7991 then
-            R[105](R[137], R[57] - 2582150644)
-            break
-        elseif _pc == 8000 then
-            R[105](R[63], 2742811713)
-            R[6] = R[55].Z
-            R[6] = R[6] == 0
-            if R[6] then
-                _pc = 7855
-            else
-                _pc = 7675
-            end
-        elseif _pc == 8013 then
-            if R[88] <= 27 then
-                _pc = 7470
-            else
-                _pc = 7869
-            end
-        elseif _pc == 8034 then
-            R[105](R[67], nil)
-            R[88] = 59
-            _pc = 7111
-        elseif _pc == 8062 then
-            R[88] = 110
-            R[58] = 77
-            _pc = 8559
-        elseif _pc == 8066 then
-            R[88] = 194
-            R[55] = 192
-            _pc = 353
-        elseif _pc == 8074 then
-            R[105](R[67], 2742811713)
-            R[88] = 173
-            _pc = 353
-        elseif _pc == 8098 then
-            R[11] = R[60]("Frame")
-            R[6] = R[53](0, 0, 0, 0)
-            R[11].Position = R[6]
-            R[7] = 0
-            R[8] = 258
-            R[9] = 0
-            R[10] = 210
-            R[6] = R[53](0, 258, 0, 210)
-            R[11][-1731095853] = R[6]
-            R[11].Parent = R[58]
-            R[125] = R[60]("Path2D")
-            R[125].Parent = R[11]
-            R[88] = 243
-            _pc = 353
-        elseif _pc == 8133 then
-            R[88] = 256
-            _pc = 353
-        elseif _pc == 8138 then
-            if R[88] <= 28 then
-                _pc = 8013
-            else
-                _pc = 7523
-            end
-        elseif _pc == 8140 then
-            R[88] = 128
-            R[87] = 53
-            _pc = 8559
-        elseif _pc == 8144 then
-            if R[88] <= 12 then
-                _pc = 7285
-            else
-                _pc = 7615
-            end
-        elseif _pc == 8150 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 103
-            _pc = 9124
-        elseif _pc == 8186 then
-            R[9] = R[58].GetChildren
-            R[10] = R[58]
-            R[6], R[7], R[8] = R[9](R[58])
-            _pc = 7608
-        elseif _pc == 8232 then
-            if R[88] <= 7 then
-                _pc = 8186
-            else
-                _pc = 7405
-            end
-        elseif _pc == 8245 then
-            R[9] = 321734894
-            R[8] = R[63]
-            R[6], R[7] = R[62](321734894, R[63])
-            R[106](R[7], 4)
-            R[88] = 192
-            _pc = 353
-        elseif _pc == 8286 then
-            R[88] = 269
-            R[4] = 73
-            _pc = 353
-        elseif _pc == 8290 then
-            if R[88] <= 2 then
-                _pc = 8098
-            else
-                _pc = 8296
-            end
-        elseif _pc == 8292 then
-            if R[88] <= 13 then
-                _pc = 7755
-            else
-                _pc = 7730
-            end
-        elseif _pc == 8294 then
-            if R[88] <= 17 then
-                _pc = 7606
-            else
-                _pc = 7573
-            end
-        elseif _pc == 8296 then
-            R[7] = type(R[69])
-            R[8] = "userdata"
-            R[6] = R[54](R[7], "userdata")
-            if R[6] then
-                _pc = 7362
-            else
-                _pc = 7808
-            end
-        elseif _pc == 8305 then
-            if R[88] <= 4 then
-                _pc = 7920
-            else
-                _pc = 7600
-            end
-        elseif _pc == 8345 then
-            R[8] = getmetatable(R[71])
-            R[7] = "The metatable is locked"
-            R[6] = R[54]("The metatable is locked", R[8])
-            if R[6] then
-                _pc = 7813
-            else
-                _pc = 7322
-            end
-        elseif _pc == 8355 then
-            R[108] = nil
-            if R[88] <= 24 then
-                _pc = 7395
-            else
-                _pc = 7691
-            end
-        elseif _pc == 8395 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 259
-            _pc = 353
-        elseif _pc == 8407 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 219
-            _pc = 353
-        elseif _pc == 8414 then
-            if R[88] <= 98 then
-                _pc = 8430
-            else
-                _pc = 4847
-            end
-        elseif _pc == 8424 then
-            if R[88] <= 129 then
-                _pc = 5986
-            else
-                _pc = 8534
-            end
-        elseif _pc == 8430 then
-            if R[88] <= 93 then
-                _pc = 5031
-            else
-                _pc = 9053
-            end
-        elseif _pc == 8458 then
-            R[23] = function()
-                local v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v14, v16, v17, v18, v21
-                local v22, v23, v24, v27, v32, v35, v59, v105, v125, v382, v415, v417, v418, v419, v420, v421
-                local v422, v423, v424, v425, v426, v427, v428, v429, v430, v431, v432, v433, v434, v435, v436, v437
-                local v438, v439, v440, v441, v442, v443, v444, v445, v446
-                local _pc = 818
-                while _pc do
-                    if _pc == 1 then
-                        v11 = 6
-                        _pc = 124
-                    elseif _pc == 13 then
-                        if v11 then
-                            _pc = 831
-                        else
-                            _pc = 14
-                        end
-                    elseif _pc == 14 then
-                        v11 = 21
-                        _pc = 274
-                    elseif _pc == 17 then
-                        v27 = nil
-                        if v11 <= 7 then
-                            _pc = 113
-                        else
-                            _pc = 44
-                        end
-                    elseif _pc == 19 then
-                        if v11 <= 7 then
-                            _pc = 113
-                        else
-                            _pc = 44
-                        end
-                    elseif _pc == 21 then
-                        if v11 <= 2 then
-                            _pc = 747
-                        else
-                            _pc = 249
-                        end
-                    elseif _pc == 27 then
-                        v4(v18 + 0, 2078559582)
-                        v8 = string.gmatch(v23, 1984945175)
-                        v4 = v8()
-                        v9 = v8()
-                        v8 = R[54](v9, v35)
-                        v11 = v8
-                        if v8 then
-                            _pc = 118
-                        else
-                            _pc = 55
-                        end
-                    elseif _pc == 36 then
-                        v11 = 17
-                        _pc = 253
-                    elseif _pc == 44 then
-                        if v11 <= 8 then
-                            _pc = 56
-                        else
-                            _pc = 27
-                        end
-                    elseif _pc == 55 then
-                        if v11 then
-                            _pc = 831
-                        else
-                            _pc = 36
-                        end
-                    elseif _pc == 56 then
-                        v8, v9, v10 = string.find(v23, -903097091)
-                        v17 = v8
-                        v7 = v9
-                        v4 = v10
-                        v2 = not v8
-                        if v8 then
-                            _pc = 89
-                        else
-                            _pc = 92
-                        end
-                    elseif _pc == 89 then
-                        v11 = 18
-                        _pc = 253
-                    elseif _pc == 92 then
-                        v11 = 23
-                        v5 = v2
-                        _pc = 274
-                    elseif _pc == 102 then
-                        v11 = 27
-                        _pc = 274
-                    elseif _pc == 105 then
-                        v11 = v18
-                        if v18 then
-                            _pc = 831
-                        else
-                            _pc = 102
-                        end
-                    elseif _pc == 109 then
-                        v11 = 9
-                        _pc = 17
-                    elseif _pc == 113 then
-                        v5(v4 + 0, 2078559582)
-                        v4 = R[106]
-                        if v18 then
-                            _pc = 109
-                        else
-                            _pc = 105
-                        end
-                    elseif _pc == 118 then
-                        v11 = 1
-                        _pc = 747
-                    elseif _pc == 124 then
-                        if v11 <= 5 then
-                            _pc = 366
-                        else
-                            _pc = 385
-                        end
-                    elseif _pc == 147 then
-                        v11 = 9
-                        v18 = 0
-                        _pc = 17
-                    elseif _pc == 161 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v11 = 22
-                        _pc = 274
-                    elseif _pc == 173 then
-                        if v11 <= 26 then
-                            _pc = 161
-                        else
-                            _pc = 147
-                        end
-                    elseif _pc == 184 then
-                        if v11 <= 24 then
-                            _pc = 210
-                        else
-                            _pc = 194
-                        end
-                    elseif _pc == 194 then
-                        break
-                    elseif _pc == 210 then
-                        return
-                    elseif _pc == 226 then
-                        if v11 <= 25 then
-                            _pc = 184
-                        else
-                            _pc = 173
-                        end
-                    elseif _pc == 232 then
-                        v5(v4 + 0, 2078559582)
-                        v3 = 3432239544 + v22
-                        v12 = string.sub(v23, v17 + 1, v7 - 1)
-                        v4 = v12
-                        v59[1] = 99
-                        v14 = v17 + 1
-                        v12 = { string.byte(v23, v14, v7 - 1) }
-                        v5 = v3(table.unpack(v12))
-                        v12 = string.byte(v23, v14, v17 + 1)
-                        v18 = v12
-                        v11 = 19
-                        _pc = 253
-                    elseif _pc == 249 then
-                        if v11 <= 4 then
-                            _pc = 256
-                        else
-                            _pc = 124
-                        end
-                    elseif _pc == 253 then
-                        if v11 <= 18 then
-                            _pc = 665
-                        else
-                            _pc = 644
-                        end
-                    elseif _pc == 256 then
-                        if v11 <= 3 then
-                            _pc = 799
-                        else
-                            _pc = 768
-                        end
-                    elseif _pc == 260 then
-                        if v11 <= 14 then
-                            _pc = 620
-                        else
-                            _pc = 272
-                        end
-                    elseif _pc == 266 then
-                        v7 = 0
-                        _pc = 620
-                    elseif _pc == 272 then
-                        if v11 <= 15 then
-                            _pc = 232
-                        else
-                            _pc = 266
-                        end
-                    elseif _pc == 274 then
-                        if v11 <= 23 then
-                            _pc = 617
-                        else
-                            _pc = 226
-                        end
-                    elseif _pc == 287 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v2 = not (not v17)
-                        v11 = 13
-                        if v17 then
-                            _pc = 812
-                        else
-                            _pc = 356
-                        end
-                    elseif _pc == 294 then
-                        if v11 <= 12 then
-                            _pc = 314
-                        else
-                            _pc = 304
-                        end
-                    elseif _pc == 304 then
-                        v6 = R[54](v7, 1)
-                        v11 = v6
-                        if v6 then
-                            _pc = 331
-                        else
-                            _pc = 333
-                        end
-                    elseif _pc == 314 then
-                        v11 = 7
-                        v18 = v4
-                        v4 = 0
-                        _pc = 17
-                    elseif _pc == 322 then
-                        v11 = 26
-                        _pc = 274
-                    elseif _pc == 331 then
-                        v11 = 22
-                        _pc = 274
-                    elseif _pc == 333 then
-                        if v11 then
-                            _pc = 831
-                        else
-                            _pc = 322
-                        end
-                    elseif _pc == 334 then
-                        v27 = v27[2]
-                        v11 = 0
-                        _pc = 747
-                    elseif _pc == 341 then
-                        v11 = 0
-                        _pc = 747
-                    elseif _pc == 347 then
-                        if v11 <= 10 then
-                            _pc = 334
-                        else
-                            _pc = 287
-                        end
-                    elseif _pc == 356 then
-                        v11 = v2
-                        if v2 then
-                            _pc = 831
-                        else
-                            _pc = 341
-                        end
-                    elseif _pc == 366 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v11 = 3
-                        _pc = 256
-                    elseif _pc == 385 then
-                        v3 = R[105]
-                        v12 = string.byte(v23, 2, 2)
-                        v3(v12, -1551059674)
-                        v11 = 24
-                        _pc = 274
-                    elseif _pc == 399 then
-                        if v11 <= 20 then
-                            _pc = 543
-                        else
-                            _pc = 274
-                        end
-                    elseif _pc == 407 then
-                        if v11 <= 1 then
-                            _pc = 451
-                        else
-                            _pc = 417
-                        end
-                    elseif _pc == 417 then
-                        v2, v3 = v7(v23, v4, v5, 1)
-                        v8 = R[54](v32, 1)
-                        v11 = v8
-                        v415 = v105(nil)
-                        if v8 <= 6 then
-                            _pc = 21
-                        else
-                            _pc = 545
-                        end
-                    elseif _pc == 451 then
-                        v417, v418, v419, v420, v421, v422, v423, v424, v425, v426, v427, v428, v429, v430, v431, v432, v433, v434, v435, v436, v437, v438, v439, v440, v441, v442, v443, v444, v445, v446 = v417()
-                        v382 = function() end
-                        return 1796488462
-                    elseif _pc == 525 then
-                        v2 = R[106]
-                        R[106](v17, 2078559582)
-                        v21 = v35
-                        v32 = 0
-                        v7 = string.gsub
-                        v5 = function() end
-                        v11 = 2
-                        v4 = 643240073
-                        v17 = v2
-                        _pc = 747
-                    elseif _pc == 534 then
-                        if v11 <= 6 then
-                            _pc = 21
-                        else
-                            _pc = 545
-                        end
-                    elseif _pc == 543 then
-                        if v11 <= 16 then
-                            _pc = 260
-                        else
-                            _pc = 253
-                        end
-                    elseif _pc == 545 then
-                        if v11 <= 9 then
-                            _pc = 17
-                        else
-                            _pc = 812
-                        end
-                    elseif _pc == 554 then
-                        v11 = 5
-                        _pc = 124
-                    elseif _pc == 556 then
-                        v11 = v5
-                        if v5 then
-                            _pc = 831
-                        else
-                            _pc = 568
-                        end
-                    elseif _pc == 568 then
-                        v11 = 3
-                        _pc = 256
-                    elseif _pc == 574 then
-                        if v5 then
-                            _pc = 554
-                        else
-                            _pc = 556
-                        end
-                    elseif _pc == 577 then
-                        if v11 <= 22 then
-                            _pc = 606
-                        else
-                            _pc = 574
-                        end
-                    elseif _pc == 587 then
-                        _pc = 266
-                    elseif _pc == 594 then
-                        v7 = v21
-                        _pc = 620
-                    elseif _pc == 606 then
-                        v17 = R[106]
-                        if v21 then
-                            _pc = 594
-                        else
-                            _pc = 587
-                        end
-                    elseif _pc == 609 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v11 = 6
-                        _pc = 124
-                    elseif _pc == 617 then
-                        if v11 <= 21 then
-                            _pc = 609
-                        else
-                            _pc = 577
-                        end
-                    elseif _pc == 620 then
-                        v17(v7 + 0, 2078559582)
-                        v12 = string.sub(v23, 2, 2)
-                        v8 = R[54](v12, v24)
-                        v11 = v8
-                        if v8 then
-                            _pc = 1
-                        else
-                            _pc = 13
-                        end
-                    elseif _pc == 644 then
-                        if v11 <= 19 then
-                            _pc = 703
-                        else
-                            _pc = 656
-                        end
-                    elseif _pc == 648 then
-                        v5 = not v7
-                        v11 = 23
-                        _pc = 274
-                    elseif _pc == 656 then
-                        v5 = v4
-                        v4 = 0
-                        _pc = 232
-                    elseif _pc == 665 then
-                        if v11 <= 17 then
-                            _pc = 715
-                        else
-                            _pc = 648
-                        end
-                    elseif _pc == 703 then
-                        R[106](v4 + 0, 2078559582)
-                        R[106](v5 + 0, 2078559582)
-                        R[105](v18, -1551059674)
-                        if 31 < v125 then
-                            _pc = 712
-                        else
-                            _pc = 19
-                        end
-                    elseif _pc == 712 then
-                        v16()
-                        break
-                    elseif _pc == 715 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v11 = 1
-                        _pc = 747
-                    elseif _pc == 747 then
-                        if v11 <= 0 then
-                            _pc = 525
-                        else
-                            _pc = 407
-                        end
-                    elseif _pc == 763 then
-                        v11 = 12
-                        v4 = v8
-                        _pc = 812
-                    elseif _pc == 768 then
-                        v3 = v17 * 10
-                        v12 = string.byte(v23, v7, v7)
-                        v17 = (v3 + v12) - 48
-                        v11 = 25
-                        _pc = 274
-                    elseif _pc == 782 then
-                        v11 = 7
-                        v18 = v8
-                        _pc = 17
-                    elseif _pc == 799 then
-                        R[106](v17, 2078559582)
-                        R[106](v7, 2078559582)
-                        v8 = string.match(v23, -1395276041)
-                        v5 = R[106]
-                        if v4 then
-                            _pc = 782
-                        else
-                            _pc = 763
-                        end
-                    elseif _pc == 812 then
-                        if v11 <= 11 then
-                            _pc = 347
-                        else
-                            _pc = 294
-                        end
-                    elseif _pc == 818 then
-                        v11 = 8
-                        v4 = v9
-                        v5 = v9
-                        v18 = v35
-                        _pc = 17
-                    elseif _pc == 831 then
-                        if v11 <= 13 then
-                            _pc = 534
-                        else
-                            _pc = 399
-                        end
-                    else
-                        break
-                    end
-                end
-            end
-            R[23](293783831, "LocalScript:199: attempt to index nil with thread", "o")
-            R[24] = 293783831
-            R[25] = "Script:26: attempt to call a nil value"
-            R[26] = "c"
-            R[23](293783831, "Script:26: attempt to call a nil value", "c")
-            R[184] = bit32.bxor(3347926219, 373052312)
-            R[185] = function()
-                local v2, v3, v5, v7, v9, v10, v12, v13, v14, v15, v16, v17, v19, v22, v23, v25
-                local v34, v35, v37, v38, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53
-                local v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69
-                local v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85
-                local v86, v87, v88, v89, v111, v114, v539, v644
-                local _pc = 181
-                while _pc do
-                    if _pc == 1 then
-                        v9 = v35
-                        if v35 then
-                            _pc = 164
-                        else
-                            _pc = 500
-                        end
-                    elseif _pc == 2 then
-                        if v9 then
-                            _pc = 164
-                        else
-                            _pc = 500
-                        end
-                    elseif _pc == 4 then
-                        if v9 <= 33 then
-                            _pc = 615
-                        else
-                            _pc = 524
-                        end
-                    elseif _pc == 6 then
-                        if v17 then
-                            _pc = 947
-                        else
-                            _pc = 897
-                        end
-                    elseif _pc == 20 then
-                        v69 = 527717471
-                        v70 = nil
-                        _pc = 70
-                    elseif _pc == 26 then
-                        v2 = R[54](v35, v10)
-                        v9 = v2
-                        if v2 then
-                            _pc = 74
-                        else
-                            _pc = 51
-                        end
-                    elseif _pc == 51 then
-                        if v9 then
-                            _pc = 164
-                        else
-                            _pc = 60
-                        end
-                    elseif _pc == 52 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        if R[184] == 350857908 then
-                            _pc = 64
-                        else
-                            _pc = 20
-                        end
-                    elseif _pc == 60 then
-                        v13 = 137226558
-                        v14 = nil
-                        _pc = 831
-                    elseif _pc == 64 then
-                        v69 = 527717598
-                        v70 = nil
-                        _pc = 70
-                    elseif _pc == 70 then
-                        v88 = nil
-                        v53 = _G[nil]
-                        if v111 < 31 then
-                            _pc = 73
-                        else
-                            _pc = 2
-                        end
-                    elseif _pc == 73 then
-                        v7(743786103, 16941932)
-                        _pc = 74
-                    elseif _pc == 74 then
-                        _pc = 102
-                    elseif _pc == 78 then
-                        v9 = 23
-                        _pc = 262
-                    elseif _pc == 80 then
-                        if v9 <= 13 then
-                            _pc = 200
-                        else
-                            _pc = 781
-                        end
-                    elseif _pc == 88 then
-                        v9 = 35
-                        _pc = 524
-                    elseif _pc == 92 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 389
-                    elseif _pc == 99 then
-                        if v35 then
-                            _pc = 105
-                        else
-                            _pc = 103
-                        end
-                    elseif _pc == 102 then
-                        if v35 then
-                            _pc = 105
-                        else
-                            _pc = 103
-                        end
-                    elseif _pc == 103 then
-                        v9 = v35
-                        if v35 then
-                            _pc = 164
-                        else
-                            _pc = 109
-                        end
-                    elseif _pc == 105 then
-                        if v9 then
-                            _pc = 164
-                        else
-                            _pc = 109
-                        end
-                    elseif _pc == 109 then
-                        _pc = 342
-                    elseif _pc == 124 then
-                        _pc = 822
-                    elseif _pc == 129 then
-                        v9 = 9
-                        _pc = 258
-                    elseif _pc == 164 then
-                        if v9 <= 17 then
-                            _pc = 573
-                        else
-                            _pc = 641
-                        end
-                    elseif _pc == 169 then
-                        if v9 <= 3 then
-                            _pc = 324
-                        else
-                            _pc = 191
-                        end
-                    elseif _pc == 172 then
-                        v9 = 22
-                        _pc = 797
-                    elseif _pc == 181 then
-                        v17 = v37
-                        v12 = v7
-                        v13 = v22
-                        _pc = 510
-                    elseif _pc == 187 then
-                        if v9 <= 27 then
-                            _pc = 348
-                        else
-                            _pc = 624
-                        end
-                    elseif _pc == 189 then
-                        v9 = 10
-                        _pc = 258
-                    elseif _pc == 191 then
-                        if v9 <= 5 then
-                            _pc = 193
-                        else
-                            _pc = 333
-                        end
-                    elseif _pc == 193 then
-                        v13 = 418123835
-                        v14 = nil
-                        if v9 <= 4 then
-                            _pc = 26
-                        else
-                            _pc = 52
-                        end
-                    elseif _pc == 196 then
-                        if v9 <= 23 then
-                            _pc = 797
-                        else
-                            _pc = 329
-                        end
-                    elseif _pc == 200 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v9 = 4
-                        _pc = 193
-                    elseif _pc == 217 then
-                        if v9 <= 16 then
-                            _pc = 249
-                        else
-                            _pc = 229
-                        end
-                    elseif _pc == 229 then
-                        v17 = not v16
-                        _pc = 6
-                    elseif _pc == 235 then
-                        _pc = 651
-                    elseif _pc == 237 then
-                        v9 = 14
-                        _pc = 80
-                    elseif _pc == 248 then
-                        if v9 then
-                            _pc = 164
-                        else
-                            _pc = 237
-                        end
-                    elseif _pc == 249 then
-                        v2 = R[54](v35, 1)
-                        v9 = v2
-                        if v2 then
-                            _pc = 235
-                        else
-                            _pc = 248
-                        end
-                    elseif _pc == 258 then
-                        if v9 <= 9 then
-                            _pc = 855
-                        else
-                            _pc = 99
-                        end
-                    elseif _pc == 262 then
-                        v10 = v7
-                        if v9 <= 17 then
-                            _pc = 829
-                        else
-                            _pc = 641
-                        end
-                    elseif _pc == 269 then
-                        _pc = 615
-                    elseif _pc == 276 then
-                        if v9 <= 28 then
-                            _pc = 187
-                        else
-                            _pc = 385
-                        end
-                    elseif _pc == 280 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v9 = 23
-                        _pc = 797
-                    elseif _pc == 287 then
-                        if v9 then
-                            _pc = 164
-                        else
-                            _pc = 129
-                        end
-                    elseif _pc == 305 then
-                        v9 = 5
-                        _pc = 193
-                    elseif _pc == 307 then
-                        if v9 <= 0 then
-                            _pc = 492
-                        else
-                            _pc = 804
-                        end
-                    elseif _pc == 313 then
-                        v9 = 17
-                        _pc = 986
-                    elseif _pc == 324 then
-                        if v9 <= 1 then
-                            _pc = 307
-                        else
-                            _pc = 582
-                        end
-                    elseif _pc == 329 then
-                        if v9 <= 24 then
-                            _pc = 342
-                        else
-                            _pc = 759
-                        end
-                    elseif _pc == 333 then
-                        if v9 <= 6 then
-                            _pc = 742
-                        else
-                            _pc = 739
-                        end
-                    elseif _pc == 342 then
-                        v35 = not v16
-                        v9 = 3
-                        _pc = 324
-                    elseif _pc == 348 then
-                        v2 = R[54](v16, v23)
-                        v9 = v2
-                        if v2 then
-                            _pc = 915
-                        else
-                            _pc = 907
-                        end
-                    elseif _pc == 369 then
-                        if v9 <= 32 then
-                            _pc = 970
-                        else
-                            _pc = 4
-                        end
-                    elseif _pc == 371 then
-                        _pc = 793
-                    elseif _pc == 377 then
-                        v9 = v35
-                        if v35 then
-                            _pc = 164
-                        else
-                            _pc = 172
-                        end
-                    elseif _pc == 385 then
-                        if v9 <= 29 then
-                            _pc = 601
-                        else
-                            _pc = 592
-                        end
-                    elseif _pc == 389 then
-                        v2 = R[54](v12, v13)
-                        v9 = v2
-                        if v2 then
-                            _pc = 371
-                        else
-                            _pc = 287
-                        end
-                    elseif _pc == 408 then
-                        v35 = not v23
-                        _pc = 666
-                    elseif _pc == 414 then
-                        v9 = 34
-                        _pc = 524
-                    elseif _pc == 427 then
-                        if v9 then
-                            _pc = 164
-                        else
-                            _pc = 428
-                        end
-                    elseif _pc == 428 then
-                        _pc = 624
-                    elseif _pc == 431 then
-                        v2 = R[54](v14, v15)
-                        v9 = v2
-                        if v2 then
-                            _pc = 414
-                        else
-                            _pc = 427
-                        end
-                    elseif _pc == 445 then
-                        v9 = 16
-                        _pc = 986
-                    elseif _pc == 447 then
-                        v9 = 15
-                        _pc = 986
-                    elseif _pc == 450 then
-                        if v9 <= 8 then
-                            _pc = 169
-                        else
-                            _pc = 763
-                        end
-                    elseif _pc == 453 then
-                        if v9 <= 8 then
-                            _pc = 169
-                        else
-                            _pc = 763
-                        end
-                    elseif _pc == 456 then
-                        if v9 then
-                            _pc = 482
-                        else
-                            _pc = 447
-                        end
-                    elseif _pc == 457 then
-                        v7 = string.gsub
-                        v2, v3 = string.gsub(v35, 1845255153, v5, 1)
-                        v35 = v3
-                        v2 = R[54](v25, 1)
-                        v9 = v2
-                        if v2 then
-                            _pc = 445
-                        else
-                            _pc = 456
-                        end
-                    elseif _pc == 482 then
-                        if v9 <= 17 then
-                            _pc = 453
-                        else
-                            _pc = 641
-                        end
-                    elseif _pc == 492 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v2 = bit32.bxor(R[184], 334618920)
-                        v2 = v2 == 119032732
-                        v9 = 35
-                        if v2 then
-                            _pc = 524
-                        else
-                            _pc = 923
-                        end
-                    elseif _pc == 500 then
-                        _pc = 822
-                    elseif _pc == 507 then
-                        if v9 then
-                            _pc = 262
-                        else
-                            _pc = 816
-                        end
-                    elseif _pc == 510 then
-                        v2 = string.match(v35, 65803526)
-                        v10 = v2
-                        v2 = string.gmatch(v35, -28366815)
-                        v14 = v2()
-                        v2, v3 = string.find(v35, 1742739898)
-                        v15 = v2
-                        v16 = v3
-                        if v2 then
-                            _pc = 313
-                        else
-                            _pc = 604
-                        end
-                    elseif _pc == 523 then
-                        if v9 then
-                            _pc = 164
-                        else
-                            _pc = 577
-                        end
-                    elseif _pc == 524 then
-                        if v9 <= 34 then
-                            _pc = 527
-                        else
-                            _pc = 543
-                        end
-                    elseif _pc == 527 then
-                        v2 = R[54](v15, v16)
-                        v9 = v2
-                        if v2 then
-                            _pc = 536
-                        else
-                            _pc = 535
-                        end
-                    elseif _pc == 533 then
-                        _pc = 389
-                    elseif _pc == 535 then
-                        if v9 then
-                            _pc = 164
-                        else
-                            _pc = 539
-                        end
-                    elseif _pc == 536 then
-                        _pc = 348
-                    elseif _pc == 538 then
-                        if v9 then
-                            _pc = 164
-                        else
-                            _pc = 564
-                        end
-                    elseif _pc == 539 then
-                        v77 = v644()
-                        v9 = v539
-                        _pc = 169
-                    elseif _pc == 543 then
-                        v2 = R[54](v17, v12)
-                        v9 = v2
-                        if v2 then
-                            _pc = 533
-                        else
-                            _pc = 538
-                        end
-                    elseif _pc == 564 then
-                        _pc = 92
-                    elseif _pc == 573 then
-                        if v9 <= 8 then
-                            _pc = 169
-                        else
-                            _pc = 763
-                        end
-                    elseif _pc == 575 then
-                        _pc = 666
-                    elseif _pc == 577 then
-                        v9 = 0
-                        _pc = 324
-                    elseif _pc == 580 then
-                        if v9 <= 30 then
-                            _pc = 276
-                        else
-                            _pc = 369
-                        end
-                    elseif _pc == 582 then
-                        if v9 <= 2 then
-                            _pc = 280
-                        else
-                            _pc = 748
-                        end
-                    elseif _pc == 592 then
-                        v2 = R[54](v10, v17)
-                        v9 = v2
-                        if v2 then
-                            _pc = 88
-                        else
-                            _pc = 523
-                        end
-                    elseif _pc == 601 then
-                        if v35 then
-                            _pc = 189
-                        else
-                            _pc = 684
-                        end
-                    elseif _pc == 604 then
-                        v42 = { v42(v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85, v86, v87, v88, v89) }
-                        break
-                    elseif _pc == 615 then
-                        v34 = string.sub(v35, v15 + 1, v16 - 1)
-                        v3 = string.char
-                        v19 = { string.byte(v35, v15 + 1, v16 - 1) }
-                        v16 = v3(table.unpack(v19))
-                        v23 = v38
-                        v25 = 0
-                        v9 = 1
-                        v15 = v34
-                        _pc = 324
-                    elseif _pc == 624 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v9 = 34
-                        _pc = 524
-                    elseif _pc == 641 then
-                        if v9 <= 26 then
-                            _pc = 749
-                        else
-                            _pc = 580
-                        end
-                    elseif _pc == 651 then
-                        v2 = not v10
-                        if v10 then
-                            _pc = 981
-                        else
-                            _pc = 889
-                        end
-                    elseif _pc == 655 then
-                        v9 = 6
-                        _pc = 333
-                    elseif _pc == 666 then
-                        if v35 then
-                            _pc = 305
-                        else
-                            _pc = 1
-                        end
-                    elseif _pc == 684 then
-                        v9 = v35
-                        if v35 then
-                            _pc = 164
-                        else
-                            _pc = 655
-                        end
-                    elseif _pc == 690 then
-                        _pc = 169
-                    elseif _pc == 699 then
-                        v2()
-                        _pc = 615
-                    elseif _pc == 706 then
-                        v35 = not v14
-                        _pc = 601
-                    elseif _pc == 718 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        v2 = R[108]
-                        if R[184] == 350857908 then
-                            _pc = 699
-                        else
-                            _pc = 690
-                        end
-                    elseif _pc == 739 then
-                        if v9 <= 7 then
-                            _pc = 718
-                        else
-                            _pc = 706
-                        end
-                    elseif _pc == 742 then
-                        v35 = not v15
-                        v9 = 10
-                        _pc = 258
-                    elseif _pc == 748 then
-                        if v35 then
-                            _pc = 575
-                        else
-                            _pc = 377
-                        end
-                    elseif _pc == 749 then
-                        if v9 <= 21 then
-                            _pc = 867
-                        else
-                            _pc = 196
-                        end
-                    elseif _pc == 753 then
-                        if v9 <= 11 then
-                            _pc = 651
-                        else
-                            _pc = 871
-                        end
-                    elseif _pc == 759 then
-                        if v9 <= 25 then
-                            _pc = 510
-                        else
-                            _pc = 666
-                        end
-                    elseif _pc == 763 then
-                        if v9 <= 12 then
-                            _pc = 791
-                        else
-                            _pc = 945
-                        end
-                    elseif _pc == 781 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 651
-                    elseif _pc == 791 then
-                        if v9 <= 10 then
-                            _pc = 258
-                        else
-                            _pc = 753
-                        end
-                    elseif _pc == 793 then
-                        return v35
-                    elseif _pc == 797 then
-                        if v9 <= 22 then
-                            _pc = 408
-                        else
-                            _pc = 431
-                        end
-                    elseif _pc == 802 then
-                        if v9 <= 20 then
-                            _pc = 92
-                        else
-                            _pc = 793
-                        end
-                    elseif _pc == 804 then
-                        v5 = function() end
-                        if R[184] ~= 350857908 then
-                            _pc = 450
-                        else
-                            _pc = 457
-                        end
-                    elseif _pc == 816 then
-                        v10 = v7
-                        v58 = 287 * v114
-                        _pc = 601
-                    elseif _pc == 822 then
-                        v35 = v10 + 0
-                        v7 = v14 + 0
-                        v17 = v15 + 0
-                        v12 = v16 + 0
-                        v13 = v23 + 0
-                        v2 = R[54](v10, v14)
-                        v9 = v2
-                        if v2 then
-                            _pc = 78
-                        else
-                            _pc = 507
-                        end
-                    elseif _pc == 829 then
-                        if v9 <= 8 then
-                            _pc = 169
-                        else
-                            _pc = 763
-                        end
-                    elseif _pc == 831 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 592
-                    elseif _pc == 855 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 793
-                    elseif _pc == 867 then
-                        if v9 <= 19 then
-                            _pc = 940
-                        else
-                            _pc = 802
-                        end
-                    elseif _pc == 871 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 348
-                    elseif _pc == 889 then
-                        v35 = v2
-                        _pc = 601
-                    elseif _pc == 897 then
-                        v9 = v17
-                        if v17 then
-                            _pc = 164
-                        else
-                            _pc = 269
-                        end
-                    elseif _pc == 907 then
-                        if v9 then
-                            _pc = 164
-                        else
-                            _pc = 908
-                        end
-                    elseif _pc == 908 then
-                        v9 = 13
-                        _pc = 80
-                    elseif _pc == 915 then
-                        v9 = 4
-                        _pc = 193
-                    elseif _pc == 923 then
-                        v9 = v2
-                        if v2 then
-                            _pc = 164
-                        else
-                            _pc = 124
-                        end
-                    elseif _pc == 940 then
-                        if v9 <= 18 then
-                            _pc = 6
-                        else
-                            _pc = 389
-                        end
-                    elseif _pc == 945 then
-                        if v9 <= 14 then
-                            _pc = 80
-                        else
-                            _pc = 986
-                        end
-                    elseif _pc == 947 then
-                        v9 = 7
-                        _pc = 333
-                    elseif _pc == 956 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v9 = 16
-                        _pc = 986
-                    elseif _pc == 970 then
-                        if v9 <= 31 then
-                            _pc = 831
-                        else
-                            _pc = 822
-                        end
-                    elseif _pc == 981 then
-                        v9 = 8
-                        _pc = 333
-                    elseif _pc == 986 then
-                        if v9 <= 15 then
-                            _pc = 956
-                        else
-                            _pc = 217
-                        end
-                    else
-                        break
-                    end
-                end
-            end
-            R[71] = R[185](R[4])
-            R[4] = R[185](R[69])
-            R[69] = R[185](R[65])
-            R[7] = R[71]
-            R[8] = R[4]
-            R[6] = R[54](R[71], R[4])
-            if R[6] then
-                _pc = 7127
-            else
-                _pc = 5904
-            end
-        elseif _pc == 8493 then
-            R[88] = R[6]
-            if R[6] then
-                _pc = 4843
-            else
-                _pc = 6611
-            end
-        elseif _pc == 8495 then
-            R[88] = 153
-            _pc = 353
-        elseif _pc == 8512 then
-            break
-        elseif _pc == 8520 then
-            if R[88] <= 106 then
-                _pc = 6810
-            else
-                _pc = 6831
-            end
-        elseif _pc == 8523 then
-            R[108] = nil
-            if R[88] <= 53 then
-                _pc = 8716
-            else
-                _pc = 8557
-            end
-        elseif _pc == 8530 then
-            R[88] = 231
-            R[55] = 1515870810
-            _pc = 353
-        elseif _pc == 8534 then
-            R[108] = nil
-            if R[88] <= 131 then
-                _pc = 4877
-            else
-                _pc = 5921
-            end
-        elseif _pc == 8537 then
-            if R[88] <= 75 then
-                _pc = 6432
-            else
-                _pc = 9060
-            end
-        elseif _pc == 8541 then
-            if R[88] <= 100 then
-                _pc = 8576
-            else
-                _pc = 7070
-            end
-        elseif _pc == 8543 then
-            R[7] = nil
-            R[6] = type(R[71])
-            R[4] = R[6] ~= "string"
-            R[94] = #R[21]
-            R[88] = 223
-            R[75] = {}
-            _pc = 8559
-        elseif _pc == 8550 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 160
-            _pc = 353
-        elseif _pc == 8557 then
-            if R[88] <= 62 then
-                _pc = 8856
-            else
-                _pc = 4908
-            end
-        elseif _pc == 8559 then
-            R[108] = nil
-            if R[88] <= 125 then
-                _pc = 9037
-            else
-                _pc = 9063
-            end
-        elseif _pc == 8564 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 203
-            _pc = 353
-        elseif _pc == 8570 then
-            R[88] = R[4]
-            if R[4] then
-                _pc = 4843
-            else
-                _pc = 7175
-            end
-        elseif _pc == 8576 then
-            if R[88] <= 99 then
-                _pc = 8907
-            else
-                _pc = 8928
-            end
-        elseif _pc == 8579 then
-            R[88] = 84
-            _pc = 5033
-        elseif _pc == 8588 then
-            R[88] = 285
-            _pc = 353
-        elseif _pc == 8593 then
-            if R[88] <= 42 then
-                _pc = 9702
-            else
-                _pc = 7122
-            end
-        elseif _pc == 8595 then
-            if R[88] <= 74 then
-                _pc = 9016
-            else
-                _pc = 8564
-            end
-        elseif _pc == 8607 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 189
-            _pc = 353
-        elseif _pc == 8630 then
-            if R[88] <= 118 then
-                _pc = 8691
-            else
-                _pc = 8687
-            end
-        elseif _pc == 8654 then
-            R[52](getfenv, 397389165, "getfenv")
-            R[52](setfenv, 397389165, "setfenv")
-            R[52](typeof, 397389165, "typeof")
-            R[52](string.gmatch, 397389165, "gmatch")
-            R[52](string.format, 397389165, "format")
-            R[52](string.match, 397389165, "match")
-            R[52](string.find, 397389165, 377979065)
-            R[7] = string.char
-            R[8] = 397389165
-            R[9] = 1978013648
-            R[52](string.char, 397389165, 1978013648)
-            R[88] = 214
-            _pc = 353
-        elseif _pc == 8661 then
-            R[88] = 231
-            R[55] = 0
-            _pc = 353
-        elseif _pc == 8668 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 188
-            _pc = 353
-        elseif _pc == 8687 then
-            if R[88] <= 119 then
-                _pc = 8661
-            else
-                _pc = 8654
-            end
-        elseif _pc == 8691 then
-            if R[88] <= 117 then
-                _pc = 8668
-            else
-                _pc = 8607
-            end
-        elseif _pc == 8716 then
-            if R[88] <= 44 then
-                _pc = 9707
-            else
-                _pc = 5225
-            end
-        elseif _pc == 8755 then
-            R[108] = nil
-            R[91] = bit32.bxor(R[1], R[76])
-            R[80] = function()
-                local v3, v5
-                local _pc = 19
-                while _pc do
-                    if _pc == 6 then
-                        if v3 <= 0 then
-                            _pc = 85
-                        else
-                            _pc = 30
-                        end
-                    elseif _pc == 9 then
-                        v5 = R[106]
-                        v3 = R[91] == 189365799
-                        if v3 then
-                            _pc = 42
-                        else
-                            _pc = 58
-                        end
-                    elseif _pc == 19 then
-                        _pc = 9
-                    elseif _pc == 30 then
-                        return
-                    elseif _pc == 42 then
-                        v3 = 3
-                        _pc = 55
-                    elseif _pc == 48 then
-                        if v3 <= 2 then
-                            _pc = 9
-                        else
-                            _pc = 59
-                        end
-                    elseif _pc == 55 then
-                        if v3 <= 1 then
-                            _pc = 70
-                        else
-                            _pc = 48
-                        end
-                    elseif _pc == 58 then
-                        if v3 then
-                            _pc = 55
-                        else
-                            _pc = 74
-                        end
-                    elseif _pc == 59 then
-                        R[91] = bit32.bxor(R[91], 117455322)
-                        v3 = nil
-                        if nil <= 1 then
-                            _pc = 6
-                        else
-                            _pc = 48
-                        end
-                    elseif _pc == 70 then
-                        if v3 <= 0 then
-                            _pc = 85
-                        else
-                            _pc = 30
-                        end
-                    elseif _pc == 74 then
-                        _pc = 85
-                    elseif _pc == 85 then
-                        v5(1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 30
-                    else
-                        break
-                    end
-                end
-            end
-            R[109] = {}
-            R[109][false] = true
-            R[109][true] = false
-            R[164] = {}
-            R[54] = function()
-                local v2, v3, v5, v7, v11, v12, v13
-                local _pc = 12
-                while _pc do
-                    if _pc == 12 then
-                        _pc = 27
-                    elseif _pc == 19 then
-                        return v2
-                    elseif _pc == 20 then
-                        return 643240073
-                    elseif _pc == 24 then
-                        if v5 <= 3 then
-                            _pc = 90
-                        else
-                            _pc = 87
-                        end
-                    elseif _pc == 27 then
-                        v5 = R[109][not v2]
-                        if v5 then
-                            _pc = 32
-                        else
-                            _pc = 47
-                        end
-                    elseif _pc == 30 then
-                        if v5 then
-                            _pc = 24
-                        else
-                            _pc = 103
-                        end
-                    elseif _pc == 32 then
-                        _pc = 113
-                    elseif _pc == 35 then
-                        if v5 <= 2 then
-                            _pc = 51
-                        else
-                            _pc = 61
-                        end
-                    elseif _pc == 45 then
-                        if v5 <= 0 then
-                            _pc = 123
-                        else
-                            _pc = 113
-                        end
-                    elseif _pc == 47 then
-                        if v5 then
-                            _pc = 24
-                        else
-                            _pc = 136
-                        end
-                    elseif _pc == 48 then
-                        if v5 then
-                            _pc = 24
-                        else
-                            _pc = 54
-                        end
-                    elseif _pc == 51 then
-                        v5 = v2 == v13
-                        if v5 then
-                            _pc = 67
-                        else
-                            _pc = 78
-                        end
-                    elseif _pc == 54 then
-                        v5 = 8
-                        _pc = 146
-                    elseif _pc == 61 then
-                        v5 = v3 == v11
-                        if v5 then
-                            _pc = 79
-                        else
-                            _pc = 48
-                        end
-                    elseif _pc == 67 then
-                        _pc = 73
-                    elseif _pc == 73 then
-                        _pc = 113
-                    elseif _pc == 78 then
-                        if v5 then
-                            _pc = 24
-                        else
-                            _pc = 73
-                        end
-                    elseif _pc == 79 then
-                        _pc = 81
-                    elseif _pc == 81 then
-                        return -2013199741
-                    elseif _pc == 84 then
-                        if v5 <= 6 then
-                            _pc = 27
-                        else
-                            _pc = 146
-                        end
-                    elseif _pc == 87 then
-                        if v5 <= 5 then
-                            _pc = 101
-                        else
-                            _pc = 84
-                        end
-                    elseif _pc == 90 then
-                        if v5 <= 1 then
-                            _pc = 45
-                        else
-                            _pc = 35
-                        end
-                    elseif _pc == 101 then
-                        if v5 <= 4 then
-                            _pc = 81
-                        else
-                            _pc = 120
-                        end
-                    elseif _pc == 103 then
-                        _pc = 61
-                    elseif _pc == 113 then
-                        R[164][v2] = -2013199741
-                        v7 = R[164][v3]
-                        R[164][v2] = v12
-                        v5 = 7
-                        v2 = v7
-                        _pc = 146
-                    elseif _pc == 120 then
-                        return 643240073
-                    elseif _pc == 123 then
-                        v5 = R[109][not v3]
-                        if v5 then
-                            _pc = 128
-                        else
-                            _pc = 30
-                        end
-                    elseif _pc == 128 then
-                        _pc = 120
-                    elseif _pc == 136 then
-                        _pc = 51
-                    elseif _pc == 146 then
-                        if v5 <= 7 then
-                            _pc = 19
-                        else
-                            _pc = 20
-                        end
-                    else
-                        break
-                    end
-                end
-            end
-            R[6] = function()
-                local v1, v2, v3, v4, v10, v15, v16, v24, v33, v34, v35, v37, v38, v194
-                local _pc = 143
-                while _pc do
-                    if _pc == 1 then
-                        if v1 <= 2 then
-                            _pc = 138
-                        else
-                            _pc = 157
-                        end
-                    elseif _pc == 21 then
-                        if v1 then
-                            _pc = 184
-                        else
-                            _pc = 111
-                        end
-                    elseif _pc == 22 then
-                        _pc = 111
-                    elseif _pc == 26 then
-                        if v1 <= 8 then
-                            _pc = 88
-                        else
-                            _pc = 61
-                        end
-                    elseif _pc == 30 then
-                        v35 = R[54](v3, v4)
-                        v1 = v35
-                        if v35 then
-                            _pc = 55
-                        else
-                            _pc = 57
-                        end
-                    elseif _pc == 48 then
-                        v1 = R[109][not v34]
-                        if v1 then
-                            _pc = 22
-                        else
-                            _pc = 21
-                        end
-                    elseif _pc == 55 then
-                        v1 = 3
-                        _pc = 184
-                    elseif _pc == 57 then
-                        if v1 then
-                            _pc = 184
-                        else
-                            _pc = 83
-                        end
-                    elseif _pc == 61 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        _pc = 210
-                    elseif _pc == 79 then
-                        if v1 <= 5 then
-                            _pc = 48
-                        else
-                            _pc = 87
-                        end
-                    elseif _pc == 83 then
-                        v1 = 4
-                        v38 = nil
-                        _pc = 157
-                    elseif _pc == 87 then
-                        return
-                    elseif _pc == 88 then
-                        v4 = getmetatable(v34)
-                        v1 = v33 == 463352102
-                        if v1 then
-                            _pc = 102
-                        else
-                            _pc = 107
-                        end
-                    elseif _pc == 98 then
-                        v1 = 7
-                        v3 = v38
-                        _pc = 150
-                    elseif _pc == 102 then
-                        v1 = 2
-                        _pc = 107
-                    elseif _pc == 107 then
-                        v3 = v38
-                        if v1 then
-                            _pc = 184
-                        else
-                            _pc = 98
-                        end
-                    elseif _pc == 111 then
-                        v1 = 9
-                        _pc = 150
-                    elseif _pc == 114 then
-                        if v1 <= 7 then
-                            _pc = 30
-                        else
-                            _pc = 26
-                        end
-                    elseif _pc == 124 then
-                        v1 = v2
-                        if v2 then
-                            _pc = 184
-                        else
-                            _pc = 128
-                        end
-                    elseif _pc == 128 then
-                        _pc = 210
-                    elseif _pc == 138 then
-                        v33 = bit32.bxor(v33, -36806664)
-                        v1 = 7
-                        _pc = 150
-                    elseif _pc == 143 then
-                        v1 = 5
-                        v3 = v24
-                        v4 = v15
-                        _pc = 150
-                    elseif _pc == 150 then
-                        if v1 <= 6 then
-                            _pc = 79
-                        else
-                            _pc = 114
-                        end
-                    elseif _pc == 154 then
-                        if v1 <= 1 then
-                            _pc = 179
-                        else
-                            _pc = 1
-                        end
-                    elseif _pc == 157 then
-                        if v1 <= 3 then
-                            _pc = 171
-                        else
-                            _pc = 189
-                        end
-                    elseif _pc == 160 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v1 = 8
-                        v3 = 10
-                        v4 = nil
-                        _pc = 150
-                    elseif _pc == 171 then
-                        pcall(setmetatable, v34, v38)
-                        v1 = 6
-                        _pc = 150
-                    elseif _pc == 179 then
-                        if v1 <= 0 then
-                            _pc = 210
-                        else
-                            _pc = 160
-                        end
-                    elseif _pc == 184 then
-                        if v1 <= 4 then
-                            _pc = 154
-                        else
-                            _pc = 150
-                        end
-                    elseif _pc == 189 then
-                        R[106](1867039170, 1430681520)
-                        R[104] = -199364865
-                        R[108]()
-                        v2 = type(v10)
-                        v2 = v2 ~= 405865119
-                        v1 = 3
-                        if v2 then
-                            _pc = 184
-                        else
-                            _pc = 124
-                        end
-                    elseif _pc == 210 then
-                        v37 = type(v34)
-                        v10 = R[54]
-                        v35 = R[54](-669920749, v37)
-                        v1 = v35
-                        if v35 then
-                            _pc = 235
-                        else
-                            _pc = 221
-                        end
-                    elseif _pc == 221 then
-                        if v1 then
-                            _pc = 184
-                        else
-                            _pc = 228
-                        end
-                    elseif _pc == 228 then
-                        v194[41] = -310456408
-                        break
-                    elseif _pc == 235 then
-                        v1 = 8
-                        _pc = 184
-                    else
-                        break
-                    end
-                end
-            end
-            R[62] = function()
-                local v1, v6, v14, v16, v18, v21, v22, v31, v49
-                local _pc = 26
-                while _pc do
-                    if _pc == 1 then
-                        _pc = 101
-                    elseif _pc == 8 then
-                        return v18, v22
-                    elseif _pc == 10 then
-                        if v14 <= 2 then
-                            _pc = 8
-                        else
-                            _pc = 1
-                        end
-                    elseif _pc == 26 then
-                        v14 = 6
-                        _pc = 197
-                    elseif _pc == 37 then
-                        _pc = 101
-                    elseif _pc == 99 then
-                        if v14 <= 0 then
-                            _pc = 37
-                        else
-                            _pc = 101
-                        end
-                    elseif _pc == 101 then
-                        break
-                    elseif _pc == 120 then
-                        if v14 <= 4 then
-                            _pc = 126
-                        else
-                            _pc = 130
-                        end
-                    elseif _pc == 126 then
-                        _pc = 130
-                    elseif _pc == 130 then
-                        v22 = bit32.bxor(v22, -1964272451)
-                        v18 = bit32.bxor(v21, 303846508)
-                        _pc = 8
-                    elseif _pc == 147 then
-                        v49 = (nil)[-1255778544]
-                        v31()
-                        _pc = 147
-                    elseif _pc == 157 then
-                        v1 = { string.byte(v22, 1, -285239087) }
-                        _pc = 147
-                    elseif _pc == 164 then
-                        _pc = 1
-                    elseif _pc == 166 then
-                        if v14 then
-                            _pc = 182
-                        else
-                            _pc = 184
-                        end
-                    elseif _pc == 176 then
-                        v22 = bit32.bxor(v22, v6[v16])
-                        v14 = v22 < 134217728
-                        if v14 then
-                            _pc = 164
-                        else
-                            _pc = 166
-                        end
-                    elseif _pc == 182 then
-                        if v14 <= 3 then
-                            _pc = 195
-                        else
-                            _pc = 200
-                        end
-                    elseif _pc == 184 then
-                        _pc = 37
-                    elseif _pc == 195 then
-                        if v14 <= 1 then
-                            _pc = 99
-                        else
-                            _pc = 10
-                        end
-                    elseif _pc == 197 then
-                        if v14 <= 6 then
-                            _pc = 157
-                        else
-                            _pc = 176
-                        end
-                    elseif _pc == 200 then
-                        if v14 <= 5 then
-                            _pc = 120
-                        else
-                            _pc = 197
-                        end
-                    else
-                        break
-                    end
-                end
-            end
-            R[7] = function()
-                local v5, v6, v7, v8, v21, v24
-                v6 = v24
-                v7 = v24
-                v5 = v21
-            end
-            R[6](148924084, R[85])
-            R[6](148924084, R[93])
-            R[6](148924084, R[69])
-            R[6](148924084, R[94])
-            R[6](148924084, R[95])
-            R[60] = R[85].new
-            R[72] = R[93][-1596360037]
-            R[73] = R[69][-1596360037]
-            R[74] = M[z+1]
-            R[88] = 22
-            R[85] = R[6]
-            R[69] = R[7]
-            _pc = 7111
-        elseif _pc == 8768 then
-            if R[88] <= 97 then
-                _pc = 8755
-            else
-                _pc = 8782
-            end
-        elseif _pc == 8778 then
-            R[88] = 227
-            R[4] = R[7]
-            _pc = 353
-        elseif _pc == 8782 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 222
-            _pc = 353
-        elseif _pc == 8788 then
-            R[104] = R[58]
-            R[10] = "HttpService"
-            R[8] = R[71]:GetService("HttpService")
-            R[58] = R[8]
-            R[9] = "HttpService"
-            R[55](438361808, R[8], "HttpService")
-            R[8] = R[58].Parent
-            R[6] = R[54](R[71], R[8])
-            R[7] = R[104]
-            if R[6] then
-                _pc = 8823
-            else
-                _pc = 8778
-            end
-        elseif _pc == 8816 then
-            R[108] = nil
-            if R[88] <= 96 then
-                _pc = 8788
-            else
-                _pc = 8768
-            end
-        elseif _pc == 8823 then
-            R[88] = 112
-            R[4] = 157
-            R[69] = R[7]
-            _pc = 8559
-        elseif _pc == 8840 then
-            R[52](R[67], 397389165, R[68])
-            R[52](buffer.writef64, 397389165, "writef64")
-            R[52](buffer.readbits, 397389165, "readbits")
-            R[52](buffer.writebits, 397389165, "writebits")
-            R[52](coroutine.isyieldable, 397389165, 688548628)
-            R[52](coroutine.running, 397389165, 829567964)
-            R[9954](R[42], -770458459)
-            R[11] = nil
-            break
-        elseif _pc == 8850 then
-            R[106](R[58], 4)
-            R[88] = 78
-            _pc = 9060
-        elseif _pc == 8856 then
-            if R[88] <= 57 then
-                _pc = 5852
-            else
-                _pc = 6698
-            end
-        elseif _pc == 8866 then
-            R[105](R[58], 18191881)
-            R[88] = 26
-            R[37] = upval_22
-            R[73](4294967295, "vector")
-            upval_14 = 3147127037
-            R[80] = upval_58
-            R[118] = bit32.bnot(R[45])
-            R[93][26] = "Unit"
-            R[114] = R[30] / 73
-            R[65] = nil
-            R[127] = 12
-            R[87][1885948587] = nil
-            _pc = 7111
-        elseif _pc == 8874 then
-            R[88] = 211
-            _pc = 353
-        elseif _pc == 8883 then
-            R[88] = R[6]
-            if R[6] then
-                _pc = 4843
-            else
-                _pc = 5158
-            end
-        elseif _pc == 8893 then
-            R[88] = 266
-            R[55] = 0
-            _pc = 353
-        elseif _pc == 8899 then
-            R[7] = type(R[4])
-            R[6] = R[54](R[7], "number")
-            R[7] = R[1] == 412242971
-            if R[7] then
-                _pc = 4917
-            else
-                _pc = 4926
-            end
-        elseif _pc == 8907 then
-            R[52](R[4], R[76], R[67])
-            R[52](R[77], 397389165, "wait")
-            R[52](unpack, 397389165, "unpack")
-            R[6] = R[52](R[78], 397389165, "info")
-            R[76] = R[6]
-            R[52](R[79], 397389165, "traceback")
-            R[52](R[87], 397389165)
-            R[111] = pcall
-            R[112] = xpcall
-            R[113] = 192397693
-            R[114] = 150211586
-            R[7] = -2064810289
-            R[8] = 767430632
-            R[9] = -778906756
-            R[73](-2064810289, 767430632, -778906756)
-            R[60](1509563140)
-            R[79] = R[60](266920290)
-            R[115] = R[60](-1465834973)
-            R[88] = 185
-            R[67] = "Path2D"
-            _pc = 353
-        elseif _pc == 8928 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 221
-            _pc = 353
-        elseif _pc == 8971 then
-            if R[88] <= 54 then
-                _pc = 6204
-            else
-                _pc = 6210
-            end
-        elseif _pc == 8973 then
-            if R[88] <= 105 then
-                _pc = 6850
-            else
-                _pc = 8520
-            end
-        elseif _pc == 8979 then
-            R[4952] = math.floor(R[121] / 88)
-            R[122][1] = R[8998]
-            if 9884 <= R[26] then
-                _pc = 8982
-            else
-                _pc = 21
-            end
-        elseif _pc == 8982 then
-            R[88] = R[180]
-            if R[180] then
-                _pc = 8985
-            else
-                _pc = 8995
-            end
-        elseif _pc == 8985 then
-            if R[88] <= 144 then
-                _pc = 8979
-            else
-                _pc = 353
-            end
-        elseif _pc == 8987 then
-            R[7] = bit32.bxor(R[181], R[7])
-            R[181] = R[7]
-            R[58](R[6])
-            if R[180] then
-                _pc = 8991
-            else
-                _pc = 8982
-            end
-        elseif _pc == 8991 then
-            R[88] = 209
-            _pc = 353
-        elseif _pc == 8995 then
-            _pc = 8979
-        elseif _pc == 8998 then
-            R[40] = R[40][5]
-            R[88] = 44
-            _pc = 7111
-        elseif _pc == 9016 then
-            R[106](96056015, 4)
-            R[104] = 339587350
-            R[108]()
-            R[88] = 3
-            _pc = 7111
-        elseif _pc == 9026 then
-            R[105](R[4], 18191881)
-            R[88] = R[69] >= R[71]
-            if R[88] then
-                _pc = 6281
-            else
-                _pc = 6280
-            end
-        elseif _pc == 9031 then
-            if R[88] <= 92 then
-                _pc = 6581
-            else
-                _pc = 9250
-            end
-        elseif _pc == 9035 then
-            if R[88] <= 140 then
-                _pc = 9611
-            else
-                _pc = 9026
-            end
-        elseif _pc == 9037 then
-            if R[88] <= 116 then
-                _pc = 5457
-            else
-                _pc = 9698
-            end
-        elseif _pc == 9041 then
-            if R[85] then
-                _pc = 8495
-            else
-                _pc = 7152
-            end
-        elseif _pc == 9053 then
-            if R[88] <= 95 then
-                _pc = 4863
-            else
-                _pc = 8816
-            end
-        elseif _pc == 9058 then
-            if R[88] <= 69 then
-                _pc = 8458
-            else
-                _pc = 7116
-            end
-        elseif _pc == 9060 then
-            if R[88] <= 77 then
-                _pc = 6036
-            else
-                _pc = 6032
-            end
-        elseif _pc == 9063 then
-            if R[88] <= 134 then
-                _pc = 8424
-            else
-                _pc = 9159
-            end
-        elseif _pc == 9073 then
-            R[105](R[152], R[57])
-            break
-        elseif _pc == 9082 then
-            break
-        elseif _pc == 9086 then
-            if R[88] <= 64 then
-                _pc = 6577
-            else
-                _pc = 6740
-            end
-        elseif _pc == 9088 then
-            R[28](R[4912])
-            break
-        elseif _pc == 9101 then
-            R[7] = math
-            R[8] = {}
-            R[8][142437454] = 35239998
-            R[8][147054816] = 323702456
-            R[8][2674048508] = 2030386870
-            if R[55] ~= 132.00000000000728 then
-                _pc = 6332
-            else
-                _pc = 5828
-            end
-        elseif _pc == 9124 then
-            if R[88] <= 103 then
-                _pc = 5961
-            else
-                _pc = 5953
-            end
-        elseif _pc == 9159 then
-            if R[88] <= 139 then
-                _pc = 4849
-            else
-                _pc = 6155
-            end
-        elseif _pc == 9161 then
-            _pc = 5200
-        elseif _pc == 9164 then
-            _pc = 6248
-        elseif _pc == 9225 then
-            R[0] = 0
-            R[1] = nil
-            R[7] = R[71].GetChildren
-            R[6] = R[6](R[7])
-            R[6] = not R[6]
-            R[6] = R[109][R[6]]
-            if R[6] then
-                _pc = 9684
-            else
-                _pc = 9689
-            end
-        elseif _pc == 9228 then
-            if R[88] <= 36 then
-                _pc = 6681
-            else
-                _pc = 6638
-            end
-        elseif _pc == 9237 then
-            if R[4] then
-                _pc = 5476
-            else
-                _pc = 8570
-            end
-        elseif _pc == 9250 then
-            R[8] = getmetatable(R[71])
-            R[7] = "The metatable is locked"
-            R[6] = R[54]("The metatable is locked", R[8])
-            if R[6] then
-                _pc = 5913
-            else
-                _pc = 8588
-            end
-        elseif _pc == 9319 then
-            R[105](R[63], bit32.bxor(2724619832, 18191881))
-            R[88] = 80
-            R[104] = R[79]
-            _pc = 9060
-        elseif _pc == 9328 then
-            if R[88] <= 121 then
-                _pc = 9382
-            else
-                _pc = 9346
-            end
-        elseif _pc == 9346 then
-            if R[55] then
-                _pc = 9378
-            else
-                _pc = 9424
-            end
-        elseif _pc == 9378 then
-            R[88] = 191
-            _pc = 353
-        elseif _pc == 9382 then
-            R[105](R[55], R[57])
-            break
-        elseif _pc == 9391 then
-            if R[88] <= 123 then
-                _pc = 9433
-            else
-                _pc = 9456
-            end
-        elseif _pc == 9393 then
-            break
-        elseif _pc == 9422 then
-            if R[88] <= 122 then
-                _pc = 9328
-            else
-                _pc = 9391
-            end
-        elseif _pc == 9424 then
-            R[88] = R[55]
-            if R[55] then
-                _pc = 4843
-            else
-                _pc = 9440
-            end
-        elseif _pc == 9433 then
-            R[99] = 12
-            R[84] = {}
-            R[1] = bit32.bxor(R[1], 3347926219)
-            R[7] = 53
-            R[8] = 29
-            R[9] = 196
-            R[10] = 120
-            R[12] = 0
-            R[13] = 202
-            R[14] = 134
-            R[16] = 149
-            R[17] = 177
-            R[18] = 189
-            R[100] = 12
-            R[102] = {}
-            R[103] = 0
-            R[88] = 25
-            _pc = 7111
-        elseif _pc == 9440 then
-            R[88] = 146
-            _pc = 353
-        elseif _pc == 9456 then
-            if R[88] <= 124 then
-                _pc = 9393
-            else
-                _pc = 9319
-            end
-        elseif _pc == 9500 then
-            R[88] = 238
-            _pc = 353
-        elseif _pc == 9519 then
-            R[6] = R[69] < R[71]
-            if R[6] then
-                _pc = 9500
-            else
-                _pc = 9552
-            end
-        elseif _pc == 9532 then
-            R[106](R[68], R[66])
-            R[21] = R[125]:GetPositionOnCurveArcLength(0.5555555820465088)
-            break
-        elseif _pc == 9552 then
-            R[88] = 228
-            R[4] = R[6]
-            _pc = 353
-        elseif _pc == 9558 then
-            if R[88] <= 47 then
-                _pc = 5191
-            else
-                _pc = 6259
-            end
-        elseif _pc == 9578 then
-            R[0] = 0
-            R[1] = nil
-            _pc = 7111
-        elseif _pc == 9581 then
-            R[88] = 5
-            R[55] = 144
-            R[58] = R[7]
-            _pc = 7111
-        elseif _pc == 9595 then
-            R[0] = 0
-            R[1] = nil
-            R[7] = type(R[71])
-            R[8] = "userdata"
-            R[6] = R[54](R[7], "userdata")
-            R[7] = R[104]
-            if R[6] then
-                _pc = 9581
-            else
-                _pc = 9600
-            end
-        elseif _pc == 9600 then
-            R[88] = 54
-            R[55] = R[7]
-            _pc = 7111
-        elseif _pc == 9604 then
-            R[88] = 141
-            R[4] = 29
-            _pc = 8559
-        elseif _pc == 9609 then
-            if R[88] <= 52 then
-                _pc = 7072
-            else
-                _pc = 9101
-            end
-        elseif _pc == 9611 then
-            break
-        elseif _pc == 9684 then
-            R[88] = 236
-            _pc = 353
-        elseif _pc == 9689 then
-            R[88] = 197
-            R[71] = 249
-            _pc = 353
-        elseif _pc == 9698 then
-            if R[88] <= 120 then
-                _pc = 8630
-            else
-                _pc = 9422
-            end
-        elseif _pc == 9702 then
-            R[6] = (nil).b
-            R[85] = R[6][4]
-            R[88] = 45
-            _pc = 7111
-        elseif _pc == 9707 then
-            if R[88] <= 39 then
-                _pc = 6786
-            else
-                _pc = 6225
-            end
-        elseif _pc == 9727 then
-            R[4919], R[4920], R[4921], R[4922], R[4923], R[4924], R[4925], R[4926], R[4927], R[4928], R[4929], R[4930], R[4931], R[4932], R[4933], R[4934], R[4935], R[4936], R[4937], R[4938], R[4939], R[4940], R[4941], R[4942], R[4943], R[4944], R[4945], R[4946], R[4947], R[4948], R[4949], R[4950], R[4951], R[4952], R[4953], R[4954], R[4955], R[4956], R[4957], R[4958], R[4959], R[4960], R[4961], R[4962], R[4963], R[4964], R[4965], R[4966], R[4967], R[4968], R[4969], R[4970], R[4971], R[4972], R[4973], R[4974], R[4975] = R[4919](R[4920], R[4921], R[4922], R[4923], R[4924], R[4925], R[4926], R[4927], R[4928], R[4929], R[4930], R[4931], R[4932], R[4933], R[4934], R[4935], R[4936], R[4937], R[4938], R[4939], R[4940], R[4941], R[4942], R[4943], R[4944], R[4945], R[4946], R[4947], R[4948], R[4949], R[4950], R[4951], R[4952], R[4953], R[4954], R[4955], R[4956], R[4957], R[4958], R[4959], R[4960], R[4961], R[4962], R[4963], R[4964], R[4965], R[4966], R[4967], R[4968], R[4969], R[4970], R[4971], R[4972], R[4973], R[4974], R[4975], R[4976], R[4977], R[4978], R[4979], R[4980], R[4981], R[4982], R[4983], R[4984], R[4985], R[4986], R[4987], R[4988], R[4989], R[4990], R[4991], R[4992], R[4993], R[4994], R[4995], R[4996], R[4997], R[4998], R[4999], R[5000], R[5001], R[5002], R[5003], R[5004], R[5005], R[5006], R[5007], R[5008], R[5009], R[5010], R[5011], R[5012], R[5013], R[5014], R[5015], R[5016], R[5017], R[5018], R[5019], R[5020], R[5021], R[5022], R[5023], R[5024], R[5025], R[5026])
-            return
-        elseif _pc == 9763 then
-            R[165] = R[60](R[67])
-            R[115].Parent = R[79]
-            R[165].Parent = R[115]
-            R[8] = 0.8977609890572384
-            vector.create(0.061213154158309524, 0.8977609890572384, 0.5234339846013127)
-            R[117] = function()
-                local v1, v3, v4, v5, v6, v8, v9, v10, v12, v13, v14, v15, v16, v17, v18, v19
-                local v20, v22, v23, v24, v25, v27, v31, v32, v34, v35, v36, v37, v38, v39, v41, v43
-                local v44, v46, v49, v54, v55, v56, v57
-                local _pc = 1151
-                while _pc do
-                    if _pc == 19 then
-                        if v55 <= 20 then
-                            _pc = 576
-                        else
-                            _pc = 295
-                        end
-                    elseif _pc == 37 then
-                        v8(v9, v10, v1, v12, v13, v14, v15, v16, v17, v18, 0, 1)
-                        R[94][1252742269](v6, v38, v44)
-                        R[94][-2034765591](v6, v34, v44)
-                        R[94][-1393578276](v22, v23, v24)
-                        R[94][287882135](v22, v23, v24)
-                        R[94][1000607006](v22, v23, v24)
-                        R[94][{ __t = "buffer_ref", len = 426960331 }](v34[854825989], v22)
-                        v38 = R[94][{ __t = "buffer_ref", len = 426960331 }]
-                        v55 = 24
-                        _pc = 19
-                    elseif _pc == 140 then
-                        v37 = v34(v38, v35, v44, 58)
-                        v6[564306828](v6, v37, -223126331)
-                        v27 = _G[-513645748][104296553][3791611]
-                        v27 = v27(_G[-513645748][104296553], 0)
-                        v6 = v27.EnumType[1298050952]
-                        v34 = v6.EnumType
-                        v34[2086999687](v34)
-                        v34[204842711](v34, v6[-607900226])
-                        v34[3791611](v34, v6[42167445])
-                        v39 = R[53](-1910523791, 10, 478492199, 52)
-                        v6 = v39
-                        v39 = R[53](-2013199741, 15, -567342975, 8)
-                        v34 = v39
-                        v39 = R[53](0.5008759387203161, 138, { nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil }, 169)
-                        v38 = v39
-                        v55 = 6
-                        v35 = R[81]
-                        _pc = 242
-                    elseif _pc == 148 then
-                        if v55 <= 10 then
-                            _pc = 155
-                        else
-                            _pc = 140
-                        end
-                    elseif _pc == 153 then
-                        if v55 <= 9 then
-                            _pc = 37
-                        else
-                            _pc = 148
-                        end
-                    elseif _pc == 155 then
-                        R[165][-1035785131](R[165], 1695975296)
-                        R[165][-746822378](R[165], v38, v34[v38])
-                        R[165][-272088766](R[165], v35, v6)
-                        R[165][-1685787266](R[165], v35)
-                        v27 = _G[-28366815][1978013648]
-                        v27 = v27(47, 980, 921939)
-                        v6 = v27
-                        _G[-28366815][2433.370257420476](v27, 1, #v27)
-                        v55 = 4
-                        _pc = 503
-                    elseif _pc == 174 then
-                        v56[970652516](v56, v6)
-                        v56:PointToObjectSpace(v6)
-                        v56[1611748873](v56, v34)
-                        v56[-389305836](v56, v34)
-                        v56[816930325](v56, v25)
-                        v56[Vector3.new(-8.962656465882901e-07, -9223372036854775808, 829760743552319488)](v56)
-                        v56[854825989](v56)
-                        v56[{ nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil }](v56)
-                        v56[{ __t = "buffer", len = 12363, hex = "606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060" }](v56, v31)
-                        v56[Vector3.new(7253714.5, -1960897664, -1.2441643218802623e-27)](v56, v31)
-                        v55 = 0
-                        v6 = { nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil }
-                        _pc = 503
-                    elseif _pc == 209 then
-                        return
-                    elseif _pc == 211 then
-                        if v55 <= 21 then
-                            _pc = 174
-                        else
-                            _pc = 209
-                        end
-                    elseif _pc == 242 then
-                        v22 = 140
-                        v23 = nil
-                        if v55 <= 8 then
-                            _pc = 976
-                        else
-                            _pc = 153
-                        end
-                    elseif _pc == 295 then
-                        if v55 <= 22 then
-                            _pc = 211
-                        else
-                            _pc = 442
-                        end
-                    elseif _pc == 309 then
-                        v4 = _G[Vector3.new(30.53247833251953, 1.78879145096289e-06, -4611686018427387904)][Vector3.new(7758435520564166656, -28650938302464, 1.8873112815428774e-33)]
-                        v4 = v4[-841076984]
-                        R[93][2132300050](v4)
-                        v38 = R[93][Vector3.new(-0.00665340106934309, -9.80992428789467e-30, -8.805024946355435e-18)]
-                        v35 = _G[Vector3.new(30.53247833251953, 1.78879145096289e-06, -4611686018427387904)][377979065]
-                        v6 = Vector3.new(-4.511774254981754e-13, 6.247397738023963e-11, 0)
-                        v34 = Vector3.new(0.18723800778388977, 0.9128009676933289, 0.95595383644104)
-                        v38(v35[453275134])
-                        v6[-1521192191](v6)
-                        v6[-2034765591](v6)
-                        v6[-1824774698](v6)
-                        v6[-1350041342](v6)
-                        v6[970652516](v6, v34)
-                        v6[407966291](v6, v34)
-                        v6[480222796](v6, v34)
-                        v6[{ __t = "buffer", len = 12363, hex = "606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060" }](v6, v34)
-                        v6[{ __t = "buffer", len = 495, hex = "0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f" }](v6, v34, { nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil })
-                        v55 = 7
-                        _pc = 242
-                    elseif _pc == 332 then
-                        v44[-145712718](v44, 166349812)
-                        R[165][0](R[165])
-                        R[165][1009112647](R[165])
-                        R[165]:GetMaxControlPoints()
-                        R[165][-107300060](R[165], 95856416)
-                        R[165][1518068813](R[165], 0)
-                        R[165][-4.1841251770218103e-19](R[165], 0.28236655411154843)
-                        v55 = 10
-                        _pc = 242
-                    elseif _pc == 354 then
-                        if v55 <= 3 then
-                            _pc = 896
-                        else
-                            _pc = 832
-                        end
-                    elseif _pc == 442 then
-                        if v55 <= 23 then
-                            _pc = 450
-                        else
-                            _pc = 459
-                        end
-                    elseif _pc == 450 then
-                        assert(1220657731)
-                        getfenv(-678426134)
-                        type(0.07201588946245951)
-                        typeof(-52062713)
-                        select(-1003635185, 564306828, 774349989, 1509563140)
-                        tonumber(1642259404)
-                        tostring(2132300050)
-                        _G[-1155232354](scratch, scratch)
-                        v6 = {}
-                        v34 = next
-                        v55 = 19
-                        _pc = 19
-                    elseif _pc == 459 then
-                        v38(v35, v44)
-                        R[94][1691213359](v6, v35, v44, v54)
-                        R[94][-607900226](v22, v23, v24, v25)
-                        v56[1684359797](v56)
-                        v56[-1236705202](v56)
-                        v56[564306828](v56, v31, 0.2619975075914177)
-                        v56[1742739898](v56, v31)
-                        v56[-1200508301](v56, v31)
-                        v56[2086999687](v56)
-                        v56[1665955302](v56)
-                        v55 = 21
-                        _pc = 19
-                    elseif _pc == 503 then
-                        if v55 <= 2 then
-                            _pc = 573
-                        else
-                            _pc = 354
-                        end
-                    elseif _pc == 551 then
-                        if v55 <= 1 then
-                            _pc = 764
-                        else
-                            _pc = 332
-                        end
-                    elseif _pc == 573 then
-                        if v55 <= 0 then
-                            _pc = 309
-                        else
-                            _pc = 551
-                        end
-                    elseif _pc == 576 then
-                        if v55 <= 18 then
-                            _pc = 615
-                        else
-                            _pc = 712
-                        end
-                    elseif _pc == 615 then
-                        v34(v6, 8, 61571)
-                        buffer.readstring(v6, 29, 20)
-                        buffer.writestring(v6, 20, 1867039170, 5)
-                        buffer.readbits(v6, 135, 18)
-                        buffer.writebits(v6, 21, 16, -1114759240)
-                        buffer.copy(v6, 32, v6, 0, 16)
-                        buffer.fill(v6, 0, 139, 27)
-                        v5 = R[95][-1596360037]()
-                        v5[955331315](v5, 58, 315)
-                        v5[-1260540225](v5, 52, 800)
-                        v5[-1628452799](v5)
-                        v5[-1260540225](v5)
-                        v5[{ __t = "buffer_ref", len = 426960331 }](v5, {})
-                        v5:Clone()
-                        v38 = Vector3.new(-1.549627093311301e-11, 4765441724455583744, 14359694671872) + -1160002515
-                        v55 = 3
-                        v6 = Vector3.new(-1.549627093311301e-11, 4765441724455583744, 14359694671872)
-                        v34 = -1160002515
-                        v35 = { nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil }
-                        v44 = Vector3.new(0, 1, 0)
-                        v54 = -1.532989237524277e-296
-                        _pc = 503
-                    elseif _pc == 696 then
-                        v34(v6)
-                        v3 = pairs(v6)
-                        v3(v6)
-                        v3 = ipairs(v6)
-                        v3(v6, 1417498335)
-                        _G[1455931641](v6)
-                        rawget(v6, 930113866)
-                        rawset(v6, { __t = "buffer_ref", len = 426960331 }, { __t = "buffer_ref", len = 426960331 })
-                        getmetatable(v6)
-                        setmetatable(v6, v6)
-                        setmetatable(v6, v57)
-                        R[78](-138, { nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil })
-                        bit32.bor({ nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil }, { __t = "buffer", len = 495, hex = "0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f" })
-                        v55 = 5
-                        _pc = 503
-                    elseif _pc == 705 then
-                        v6[-1350041342](v6)
-                        v6[970652516](v6, v34)
-                        v6[407966291](v6, v34)
-                        v6[480222796](v6, v34)
-                        v6[1128974691](v6, v34)
-                        v6[564306828](v6, v34, -152608615)
-                        v6[-699973511](v6, v34)
-                        v6[-2021607078](v6, v34)
-                        v3 = R[89](142705155, 2127538337)
-                        v19 = R[89](502202264, 10)
-                        v39 = R[53](0.8484585057337344, 34, 1853823057, 92)
-                        v6 = v39
-                        v55 = 11
-                        v34 = R[53]
-                        v38 = -77279778
-                        v35 = 101
-                        v44 = -0.5150962006035729
-                        _pc = 242
-                    elseif _pc == 712 then
-                        if v55 <= 19 then
-                            _pc = 696
-                        else
-                            _pc = 705
-                        end
-                    elseif _pc == 764 then
-                        buffer.readf64(v6, -1677347161)
-                        buffer.writei8(v6, 29, 65803526)
-                        buffer.writeu8(v6, 19, 117)
-                        buffer.writei16(v6, 19, { __t = "buffer_ref", len = 426960331 })
-                        buffer.writeu16(v6, 25, 29549)
-                        buffer.writei32(v6, 25, -1417410213)
-                        buffer.writeu32(v6, 10, 1071124946)
-                        buffer.writef32(v6, 4, 7915)
-                        v34 = buffer.writef64
-                        v55 = 18
-                        _pc = 19
-                    elseif _pc == 832 then
-                        if v55 <= 4 then
-                            _pc = 834
-                        else
-                            _pc = 844
-                        end
-                    elseif _pc == 834 then
-                        _G[-28366815][220098376](v6)
-                        _G[-28366815][-207878730](v6, -1044233428)
-                        _G[-28366815][-207878730](v6, -746822378)
-                        v3 = _G[-28366815][277441227]
-                        v3, v4, v5 = v3(v6)
-                        v3(v4, v5)
-                        v19 = _G[-28366815][-207878730]
-                        v19 = { v19(v6, 2) }
-                        v3(v4, table.unpack(v19))
-                        v3 = _G[-28366815][1978013648]
-                        v3 = v3(107, 879)
-                        v34 = v3
-                        v55 = 8
-                        _pc = 242
-                    elseif _pc == 844 then
-                        bit32.bxor(-223126331, -2122185748)
-                        bit32.band(1695975296, 1742739898)
-                        bit32.bnot(-1724228796)
-                        bit32.lshift(-935247165, -1044233428)
-                        bit32.rshift(453275134, 2016506419)
-                        bit32.lrotate(-1551059674, -387882397)
-                        bit32.rrotate(870073846, -77279778)
-                        bit32.countlz(-207878730)
-                        v34 = 217
-                        bit32.countrz(217)
-                        v6 = buffer.create(1518068813)
-                        buffer.len(v6)
-                        buffer.fromstring(-464691537)
-                        buffer.tostring(v6)
-                        buffer.readi8(v6, 1509563140)
-                        buffer.readu8(v6, 440116237)
-                        buffer.readi16(v6, 789086594)
-                        buffer.readu16(v6, { __t = "buffer_ref", len = 426960331 })
-                        buffer.readi32(v6, { __t = "buffer_ref", len = 426960331 })
-                        buffer.readu32(v6, { nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil })
-                        buffer.readf32(v6, { __t = "buffer", len = 495, hex = "0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f" })
-                        v55 = 1
-                        _pc = 503
-                    elseif _pc == 896 then
-                        v56 = R[94][-1596360037]()
-                        v31 = R[94][-1596360037](v6)
-                        R[94][1485918867](-678426134, 95856416, 0.16582928257219076)
-                        v25 = _G[-513645748][1386439753][-1878398389]
-                        R[94][-1596360037](v6, v38)
-                        v24 = 0.16582928257219076
-                        R[94][-1596360037](v6[-841076984], v6[-88141700], v6[702160641])
-                        R[94][-1596360037](v6[-841076984], v6[-122555725], v6[735378894], 0, 0, 0, 1)
-                        v8 = R[94][-1596360037]
-                        v9 = v6[-841076984]
-                        v10 = v6[-122555725]
-                        v1 = v6[735378894]
-                        v55 = 9
-                        v12 = 1
-                        v13 = 0
-                        v14 = 0
-                        v15 = 0
-                        v16 = 1
-                        v17 = 0
-                        v18 = 0
-                        _pc = 242
-                    elseif _pc == 976 then
-                        if v55 <= 6 then
-                            _pc = 1005
-                        else
-                            _pc = 1057
-                        end
-                    elseif _pc == 1005 then
-                        v27 = v35(v6, v34, v34)
-                        v5 = R[81]
-                        v36 = v6[564306828]
-                        v36 = { v36(v6, v38, { __t = "buffer_ref", len = 433301326 }) }
-                        v6 = v5(table.unpack(v36))
-                        v34 = {}
-                        v5 = R[81](v38)
-                        v4 = R[115]
-                        v39 = R[53](0, 342, 0, 439)
-                        v4[-1731095853] = v39
-                        R[165]:GetControlPoints()
-                        R[165][{ nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil }](R[165], v34)
-                        v55 = 2
-                        v38 = 2
-                        v35 = 3
-                        v44 = R[165]
-                        _pc = 503
-                    elseif _pc == 1012 then
-                        _G[-28366815][-199364865](v34)
-                        _G[-28366815][1417498335](v6)
-                        v27 = _G[-28366815][-98892691]
-                        v27 = v27(v34, 1, #v34)
-                        v27()
-                        v3 = 649811 * R[113]
-                        v3 = v3 + 103901539
-                        v3 = v3 % 268435456
-                        R[113] = v3
-                        v3 = 1 * R[114]
-                        v3 = v3 + 31099020
-                        v3 = v3 % 268435456
-                        R[114] = v3
-                        v55 = 22
-                        _pc = 19
-                    elseif _pc == 1057 then
-                        if v55 <= 7 then
-                            _pc = 1088
-                        else
-                            _pc = 1012
-                        end
-                    elseif _pc == 1088 then
-                        v6[-699973511](v6, v34)
-                        v6[-2021607078](v6, v34)
-                        (-83)[-1521192191](-83)
-                        (-83)[-2034765591](-83)
-                        (-83)[-1824774698](-83)
-                        v55 = 20
-                        v6 = -83
-                        v34 = -2.3354831988815652e-206
-                        _pc = 19
-                    elseif _pc == 1151 then
-                        v55 = 23
-                        v23 = v18
-                        v24 = v57
-                        v56 = v57
-                        v31 = v17
-                        v25 = v1
-                        v8 = v46
-                        v9 = v41
-                        v10 = v14
-                        v1 = v43
-                        v12 = v20
-                        v13 = v36
-                        v14 = v39
-                        v15 = v32
-                        v16 = v19
-                        v17 = v49
-                        v18 = v39
-                        _pc = 19
-                    else
-                        break
-                    end
-                end
-            end
-            R[166] = coroutine.wrap(R[117])
-            R[167] = {}
-            R[168] = 0
-            R[9] = function() end
-            R[6] = setmetatable
-            R[7] = {}
-            R[7][1791718557] = R[9]
-            R[7][-1566339915] = R[9]
-            R[6](R[167], R[7])
-            R[87] = R[36] - R[43]
-            R[6], R[7] = (0.8977609890572384)(R[9])
-            R[67] = R[7]
-            R[6] = not R[6]
-            R[45] = R[21] * 50
-            if R[6] then
-                _pc = 9727
-            else
-                _pc = 9778
-            end
-        elseif _pc == 9778 then
-            R[88] = 101
-            R[79] = 9781
-            R[80] = nil
-            R[71] = upval_9975[R[118]]
-            _pc = 9795
-        elseif _pc == 9795 then
-            R[177] = R[21]
-            R[178] = R[22]
-            R[86] = R[23]
-            R[180] = R[25]
-            R[181] = R[26]
-            R[185] = R[33]
-            R[89] = 335712561
-            R[90] = nil
-            R[108] = nil
-            if R[88] <= 144 then
-                _pc = 4827
-            else
-                _pc = 353
-            end
-        elseif _pc == 9820 then
-            R[124] = R[44]
-            R[125] = R[43]
-            R[66] = R[42]
-            R[27] = R[49]
-            R[126] = R[127]
-            R[127] = R[39]
-            R[131] = R[51]
-            R[134] = R[76]
-            R[137] = R[50]
-            _pc = 9828
-        elseif _pc == 9828 then
-            R[143] = R[43]
-            R[152] = R[42]
-            R[153] = R[57]
-            R[154] = R[48]
-            R[155] = R[38]
-            R[156] = R[48]
-            R[76] = R[38]
-            R[57] = R[36]
-            R[169] = R[13]
-            R[170] = R[14]
-            R[172] = R[16]
-            R[173] = R[17]
-            _pc = 9795
-        elseif _pc == 9862 then
-            R[115] = R[21]
-            R[117] = R[123]
-            R[64] = R[120]
-            R[118] = R[10]
-            R[119] = R[23]
-            R[61] = R[45]
-            R[59] = R[24]
-            R[120] = R[50]
-            R[121] = R[9]
-            R[122] = R[38]
-            R[123] = R[20]
-            R[70] = { n = 0 }
-            R[88] = 232
-            R[40] = R[33]
-            R[1] = R[46]
-            R[3] = R[23]
-            R[7] = R[17]
-            R[8] = R[126]
-            R[9] = R[39]
-            R[12] = R[125]
-            R[13] = R[60]
-            R[14] = R[42]
-            R[16] = R[18]
-            R[17] = R[46]
-            R[18] = R[4]
-            R[20] = R[36]
-            R[21] = R[32]
-            R[22] = R[79]
-            R[23] = R[46]
-            R[24] = R[34]
-            R[25] = R[51]
-            R[26] = R[31]
-            R[30] = R[31]
-            R[31] = R[42]
-            R[32] = R[51]
-            R[33] = R[50]
-            R[34] = R[58]
-            R[71] = R[43]
-            R[55] = R[79]
-            R[58] = R[60]
-            R[63] = R[83]
-            R[4] = R[42]
-            R[85] = R[57]
-            R[69] = R[41]
-            _pc = 54
-        elseif _pc == 9888 then
-            R[99] = R[73]
-            R[84] = R[86]
-            R[100] = R[118]
-            R[102] = R[49]
-            R[103] = R[21]
-            R[104] = R[51]
-            R[105] = R[109]
-            R[106] = R[42]
-            R[78] = R[30]
-            R[80] = R[123]
-            R[109] = R[112]
-            R[54] = R[87]
-            R[62] = R[53]
-            R[72] = R[20]
-            R[73] = R[37]
-            R[74] = R[61]
-            R[75] = R[63]
-            R[53] = R[120]
-            R[81] = R[16]
-            R[110] = R[86]
-            R[52] = R[18]
-            R[111] = R[122]
-            R[112] = R[71]
-            R[113] = R[16]
-            R[114] = R[34]
-            _pc = 9862
-        else
-            break
+            local upOk, upVal = pcall(function() return debug and debug.getupvalue and (debug.getupvalue(compileFunc, 1)) end)
+            if upOk and upVal ~= nil then
+                detected, tamperReason = true, "ncc:getupvalue"
+                return
+            end
+            local upsOk, upvals = pcall(function()
+                local getUpvalsFn = (debug and debug.getupvalues) or getupvalues
+                return getUpvalsFn and getUpvalsFn(compileFunc) or nil
+            end)
+            if upsOk and type(upvals) == "table" and next(upvals) ~= nil then
+                detected, tamperReason = true, "ncc:getupvalues"
+            end
+        end)
+        return detected, tamperReason
+    end
+
+    -- [4] Telemetry, Garbage Collection & Heartbeat Frame Monitor
+
+    local milestoneTimes, milestoneTrail, perfReported = {}, {}, false
+    local sessionDiag = {
+        tries = 0,
+        netMs = 0,
+        keyMs = 0,
+        t0 = os.clock(),
+        trail = {},
+    }
+    function sessionDiag.note(noteMsg)
+        local trail = sessionDiag.trail
+        trail[#trail + 1] = "+" .. tostring(math.floor(os.clock() - sessionDiag.t0)) .. "s " .. tostring(noteMsg):gsub("%s+", " "):sub(1, 160)
+        if #trail > 8 then
+            table.remove(trail, 1)
         end
     end
-end)(...)
+    local decryptMetrics = { ms = 0 }
+    decryptMetrics.gc = function()
+        pcall(task.spawn, function()
+            for gcStep = 1, 40 do
+                local stepOk, gcDone = pcall(collectgarbage, "step", 64)
+                if not stepOk or gcDone then
+                    break
+                end
+                task.wait()
+            end
+        end)
+    end
+    local function markCheckpoint(phaseName)
+        local elapsedMs = (os.clock() - bootStartClock) * 1000
+        if milestoneTimes[phaseName] == nil then
+            milestoneTimes[phaseName] = elapsedMs
+        end
+        if #milestoneTrail < 24 then
+            milestoneTrail[#milestoneTrail + 1] = { phaseName, elapsedMs }
+        end
+        if timingEnabled then
+            local heapKb = 0
+            pcall(function()
+                heapKb = collectgarbage("count")
+            end)
+            local logLine = string.format("[LuaProtect] %-20s %8.1f ms  heap %7.1f MB", phaseName, elapsedMs, heapKb / 1024)
+            print(logLine)
+            pcall(function()
+                if not appendfile then
+                    return
+                end
+                if isfile and not isfile("luaprotect-timing.txt") and writefile then
+                    writefile("luaprotect-timing.txt", "")
+                end
+                if phaseName == "setup 1" and readfile and writefile then
+                    local readOk, existingLog = pcall(readfile, "luaprotect-timing.txt")
+                    if readOk and type(existingLog) == "string" and #existingLog > 131072 then
+                        writefile("luaprotect-timing.txt", "")
+                    end
+                end
+                appendfile("luaprotect-timing.txt", logLine .. "\n")
+            end)
+        end
+    end
+    local frameMonitor = {
+        base = {},
+        n = 0,
+        last = os.clock(),
+        win = nil,
+        conn = nil,
+    }
+    pcall(function()
+        frameMonitor.conn = game:GetService("RunService").Heartbeat:Connect(function()
+            local now = os.clock()
+            local deltaMs = (now - frameMonitor.last) * 1000
+            frameMonitor.last = now
+            local windowCb = frameMonitor.win
+            if windowCb then
+                return windowCb(deltaMs, now)
+            end
+            local bucket = math.min(100, math.floor(deltaMs / 2))
+            frameMonitor.base[bucket] = (frameMonitor.base[bucket] or 0) + 1
+            frameMonitor.n = frameMonitor.n + 1
+        end)
+        task.delay(180, function()
+            if not frameMonitor.win and frameMonitor.conn then
+                frameMonitor.conn:Disconnect()
+            end
+        end)
+    end)
+    markCheckpoint("setup 1")
+
+    -- [5] Roblox Services, Player Context & Runner Configuration
+
+    local HttpService = game:GetService("HttpService")
+    local rawJsonEncode = HttpService.JSONEncode
+    local function jsonEncode(payload)
+        if type(rawJsonEncode) == "function" then
+            return rawJsonEncode(HttpService, payload)
+        end
+        return HttpService:JSONEncode(payload)
+    end
+    local TweenService = game:GetService("TweenService")
+    local CoreGui = game:GetService("CoreGui")
+    local Players = game:GetService("Players")
+    local localPlayer = Players.LocalPlayer
+    if not localPlayer then
+        while not Players.LocalPlayer do
+            task.wait()
+        end
+        localPlayer = Players.LocalPlayer
+    end
+    local playerName = localPlayer.Name
+    local userId = localPlayer.UserId
+    local placeId = game.PlaceId
+    local jobId = game.JobId
+    local gameId = game.GameId
+    local runnerConfig = {}
+    pcall(function()
+        runnerConfig = (typeof(_LP_CONFIG) == "table" and _LP_CONFIG) or (typeof(_LP_RUNNER_CONFIG) == "table" and _LP_RUNNER_CONFIG) or (typeof(getgenv) == "function" and getgenv()._LP_RUNNER_CONFIG) or (typeof(shared) == "table" and shared._LP_RUNNER_CONFIG) or (typeof(_G) == "table" and _G._LP_RUNNER_CONFIG) or (typeof(getrenv) == "function" and getrenv()._LP_RUNNER_CONFIG) or {}
+    end)
+    pcall(function()
+        if typeof(getgenv) == "function" then
+            getgenv()._LP_RUNNER_CONFIG = nil
+        end
+    end)
+    pcall(function()
+        if typeof(shared) == "table" then
+            shared._LP_RUNNER_CONFIG = nil
+        end
+    end)
+    pcall(function()
+        if typeof(_G) == "table" then
+            _G._LP_RUNNER_CONFIG = nil
+        end
+    end)
+    local function getConfigValue(cfgKey, defaultVal)
+        local placeholder = "{{" .. cfgKey .. "}}"
+        local cfgVal = runnerConfig[cfgKey]
+        if cfgVal ~= nil and cfgVal ~= "" and cfgVal ~= placeholder then
+            return tostring(cfgVal)
+        end
+        if defaultVal ~= nil and defaultVal ~= "" and defaultVal ~= placeholder then
+            return defaultVal
+        end
+        return nil
+    end
+    local hostUrl = getConfigValue("HOST_URL", "https://exec.luaprotect.dev") or "https://exec.luaprotect.dev"
+    local wsUrl = getConfigValue("WS_URL", "wss://exec.luaprotect.dev/ws") or "wss://exec.luaprotect.dev/ws"
+    local fallbackHosts, fallbackHostIndex, wsScheme = {}, 1, "wss"
+    do
+        local parsedScheme, parsedHost = wsUrl:match("^(wss?)://([^/:]+)")
+        if parsedScheme and parsedHost and parsedHost:match("%.luaprotect%.dev$") and not parsedHost:find("staging", 1, true) then
+            wsScheme = parsedScheme
+            fallbackHosts[1] = parsedHost
+            for idx, candidateHost in ipairs({ "exec.luaprotect.dev", "api.luaprotect.dev", "cdn.luaprotect.dev" }) do
+                if candidateHost ~= parsedHost then
+                    fallbackHosts[#fallbackHosts + 1] = candidateHost
+                end
+            end
+        end
+    end
+    local function rotateWsHost()
+        if #fallbackHosts < 2 then
+            return
+        end
+        fallbackHostIndex = fallbackHostIndex % #fallbackHosts + 1
+        wsUrl = wsScheme .. "://" .. fallbackHosts[fallbackHostIndex] .. "/ws"
+    end
+    local function rotateAllHosts()
+        if #fallbackHosts < 2 then
+            return
+        end
+        if not hostUrl:match("^https://[%w%.%-]+%.luaprotect%.dev$") or hostUrl:find("staging", 1, true) then
+            return
+        end
+        rotateWsHost()
+        hostUrl = "https://" .. fallbackHosts[fallbackHostIndex]
+    end
+    local scriptId = getConfigValue("SCRIPT_ID", "TrQhGLajbtsI1znY") or ""
+    local scriptName = getConfigValue("SCRIPT_NAME", "mainbf") or ""
+    local isContinuousReconnect = ((runnerConfig.CONTINUOUS_RECONNECT ~= nil and runnerConfig.CONTINUOUS_RECONNECT ~= "") and runnerConfig.CONTINUOUS_RECONNECT or "0") == "1"
+    local handoffRunnerId = getConfigValue("HANDOFF_RUNNER_ID", "") or ""
+    local handoffKey = getConfigValue("HANDOFF_KEY", "") or ""
+    local handoffRunId = getConfigValue("HANDOFF_RUN_ID", "") or ""
+    local handoffSessionId = getConfigValue("HANDOFF_SESSION_ID", "") or ""
+    local runnerKey = getConfigValue("RUNNER_KEY", "df2663c2b9a21cfac9c07b70cea506b1858d079e51a3855b8e5b6d548ea1eed7") or ""
+    local runnerId = getConfigValue("RUNNER_ID", "c59b425e490af98af4e7f8f1e31d3323") or ""
+    local keyFlowUrl = getConfigValue("KEY_FLOW_URL", "") or ""
+    local discordInviteUrl = getConfigValue("DISCORD_INVITE", "") or ""
+    local displayName = (scriptName ~= "" and scriptName ~= "mainbf") and scriptName or "Luaprotect"
+
+    -- [6] GUI Root Discovery, Cleanup & Safe-Area / Keyboard Helpers
+
+    local function getGuiParent()
+        local parentObj = nil
+        if gethui then
+            pcall(function()
+                local hui = gethui()
+                if hui and hui.FindFirstChild then
+                    parentObj = hui
+                end
+            end)
+        end
+        if not parentObj then
+            pcall(function()
+                if CoreGui and CoreGui.FindFirstChild then
+                    parentObj = CoreGui
+                end
+            end)
+        end
+        if not parentObj then
+            pcall(function()
+                if localPlayer and localPlayer.FindFirstChild then
+                    parentObj = localPlayer:FindFirstChild("PlayerGui") or localPlayer:WaitForChild("PlayerGui", 5)
+                end
+            end)
+        end
+        return parentObj or CoreGui
+    end
+    local function destroyExistingGui(guiName)
+        pcall(function()
+            local roots = {}
+            if CoreGui then
+                table.insert(roots, CoreGui)
+            end
+            if localPlayer then
+                local playerGui = localPlayer:FindFirstChild("PlayerGui")
+                if playerGui then
+                    table.insert(roots, playerGui)
+                end
+            end
+            if gethui then
+                pcall(function()
+                    local hui = gethui()
+                    if hui and hui ~= CoreGui then
+                        table.insert(roots, hui)
+                    end
+                end)
+            end
+            for idx, root in ipairs(roots) do
+                local existing = root:FindFirstChild(guiName)
+                while existing do
+                    existing:Destroy()
+                    existing = root:FindFirstChild(guiName)
+                end
+            end
+        end)
+    end
+    destroyExistingGui("LuaProtectKeyUI")
+    destroyExistingGui("LuaProtectDiscordLink")
+    destroyExistingGui("LuaProtectAnnouncementGui")
+    destroyExistingGui("LuaProtectConsoleNotifications")
+    destroyExistingGui("LuaProtectOwnerChat")
+    destroyExistingGui("LuaProtectChatLauncher")
+    local function applySafeInsets(screenGui)
+        if not screenGui then
+            return
+        end
+        pcall(function()
+            if Enum.ScreenInsets and Enum.ScreenInsets.DeviceSafeInsets then
+                screenGui.ScreenInsets = Enum.ScreenInsets.DeviceSafeInsets
+                screenGui.IgnoreGuiInset = false
+            else
+                screenGui.IgnoreGuiInset = true
+            end
+        end)
+    end
+    local function attachMobileKeyboardLift(cardFrame, textBox, restPos)
+        if not cardFrame or not textBox then
+            return
+        end
+        local userInput
+        pcall(function()
+            userInput = game:GetService("UserInputService")
+        end)
+        if not userInput or not userInput.TouchEnabled then
+            return
+        end
+        local function computeFocusedPos()
+            local viewportHeight = 0
+            pcall(function()
+                local cam = workspace.CurrentCamera
+                if cam then
+                    viewportHeight = cam.ViewportSize.Y
+                end
+            end)
+            if viewportHeight <= 0 then
+                return UDim2.new(restPos.X.Scale, restPos.X.Offset, 0.32, 0)
+            end
+            local guiInsetY = 0
+            pcall(function()
+                guiInsetY = game:GetService("GuiService"):GetGuiInset().Y
+            end)
+            local cardHeight, anchorY = 0, 0
+            pcall(function()
+                cardHeight = cardFrame.AbsoluteSize.Y
+                anchorY = cardFrame.AnchorPoint.Y
+            end)
+            local targetY = 0.32 * viewportHeight
+            local minY = guiInsetY + 8 + anchorY * cardHeight
+            if targetY < minY then
+                targetY = minY
+            end
+            targetY = math.min(targetY, viewportHeight - 8)
+            return UDim2.new(restPos.X.Scale, restPos.X.Offset, 0, math.floor(targetY))
+        end
+        local function tweenCardPos(pos)
+            pcall(function()
+                TweenService:Create(cardFrame, TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), { Position = pos }):Play()
+            end)
+        end
+        textBox.Focused:Connect(function()
+            tweenCardPos(computeFocusedPos())
+        end)
+        textBox.FocusLost:Connect(function()
+            tweenCardPos(restPos)
+        end)
+    end
+
+    -- [7] Shared UI State & Remote Storage Client (LuaProtect.Storage)
+
+    local announcementSerial = 0
+    local questionHandler = {}
+    local pollHandler = {}
+    local ownerChat = {
+        seen = {},
+        open = false,
+    }
+    local feedbackUI
+    local storageClient = {
+        pending = {},
+        subs = {},
+        seq = 0,
+    }
+    do
+        local storageApi = {}
+        local function decodeStorageValue(resp)
+            if type(resp) ~= "table" or resp.value == nil then
+                return nil
+            end
+            if resp.encoding == "utf8" and type(resp.contentType) == "string" and resp.contentType:find("json", 1, true) then
+                local decOk, decoded = pcall(HttpService.JSONDecode, HttpService, resp.value)
+                if decOk then
+                    return decoded
+                end
+            end
+            return resp.value
+        end
+        local function storageRpc(req, timeoutSec)
+            if not storageClient.send then
+                return nil, "not connected", "NOT_CONNECTED"
+            end
+            storageClient.seq = storageClient.seq + 1
+            local reqId = tostring(storageClient.seq)
+            req.type = "storage"
+            req.id = reqId
+            local waiter = { done = false }
+            storageClient.pending[reqId] = waiter
+            if not pcall(storageClient.send, req) then
+                storageClient.pending[reqId] = nil
+                return nil, "send failed", "SEND_FAILED"
+            end
+            local deadline = os.clock() + (timeoutSec or 15)
+            while not waiter.done and os.clock() < deadline do
+                task.wait(0.03)
+            end
+            storageClient.pending[reqId] = nil
+            if not waiter.done then
+                return nil, "timeout", "TIMEOUT"
+            end
+            local res = waiter.result
+            if type(res) ~= "table" or res.ok ~= true then
+                return nil, tostring(type(res) == "table" and (res.message or res.error) or "storage error"), type(res) == "table" and res.error or nil
+            end
+            return res
+        end
+        local function stripSelf(firstArg, ...)
+            if firstArg == storageApi then
+                return ...
+            end
+            return firstArg, ...
+        end
+        function storageApi.Get(...)
+            local keyArg = stripSelf(...)
+            local getRes, getErr = storageRpc({ op = "get", key = tostring(keyArg) })
+            if not getRes then
+                return nil, getErr
+            end
+            if not getRes.found then
+                return nil
+            end
+            return decodeStorageValue(getRes), {
+                version = getRes.version,
+                contentType = getRes.contentType,
+                expiresAt = getRes.expiresAt,
+                encoding = getRes.encoding,
+            }
+        end
+        local playerStorageApi = {}
+        local function stripPlayerSelf(firstArg, ...)
+            if firstArg == playerStorageApi then
+                return ...
+            end
+            return firstArg, ...
+        end
+        function playerStorageApi.Get(...)
+            local keyArg = stripPlayerSelf(...)
+            local getRes, getErr = storageRpc({ op = "player_get", key = tostring(keyArg) })
+            if not getRes then
+                return nil, getErr
+            end
+            if not getRes.found then
+                return nil
+            end
+            return decodeStorageValue(getRes), { version = getRes.version, contentType = getRes.contentType, expiresAt = getRes.expiresAt }
+        end
+        function playerStorageApi.List(...)
+            local prefixArg = stripPlayerSelf(...)
+            local listRes, listErr = storageRpc({ op = "player_list", prefix = prefixArg and tostring(prefixArg) or "" })
+            if not listRes then
+                return nil, listErr
+            end
+            return listRes.items or {}
+        end
+        storageApi.Player = playerStorageApi
+        local saveStorageApi = {}
+        local function stripSaveSelf(firstArg, ...)
+            if firstArg == saveStorageApi then
+                return ...
+            end
+            return firstArg, ...
+        end
+        function saveStorageApi.Get(...)
+            local saveName = stripSaveSelf(...)
+            local getRes, getErr = storageRpc({ op = "save_get", name = tostring(saveName) })
+            if not getRes then
+                return nil, getErr
+            end
+            if not getRes.found then
+                return nil
+            end
+            return decodeStorageValue(getRes)
+        end
+        function saveStorageApi.Set(...)
+            local saveName, saveVal = stripSaveSelf(...)
+            local saveReq = { op = "save_set", name = tostring(saveName) }
+            local valType = type(saveVal)
+            if valType == "table" or valType == "number" or valType == "boolean" then
+                saveReq.value = jsonEncode(saveVal)
+                saveReq.contentType = "application/json"
+            else
+                saveReq.value = saveVal == nil and "" or tostring(saveVal)
+                saveReq.contentType = "text/plain; charset=utf-8"
+            end
+            local setRes, setErr = storageRpc(saveReq)
+            if not setRes then
+                return false, setErr
+            end
+            return true
+        end
+        function saveStorageApi.Delete(...)
+            local saveName = stripSaveSelf(...)
+            local delRes, delErr = storageRpc({ op = "save_delete", name = tostring(saveName) })
+            if not delRes then
+                return false, delErr
+            end
+            return delRes.deleted == true
+        end
+        function saveStorageApi.List(...)
+            local listRes, listErr = storageRpc({ op = "save_list" })
+            if not listRes then
+                return nil, listErr
+            end
+            return listRes.items or {}, { used = listRes.used, limit = listRes.limit }
+        end
+        storageApi.Save = saveStorageApi
+        function storageApi.List(...)
+            local prefixArg, cursorArg = stripSelf(...)
+            local listRes, listErr = storageRpc({ op = "list", prefix = prefixArg and tostring(prefixArg) or "", cursor = cursorArg })
+            if not listRes then
+                return nil, listErr
+            end
+            return listRes.items or {}, listRes.nextCursor
+        end
+        function storageApi.Subscribe(...)
+            local subKey, callback = stripSelf(...)
+            subKey = subKey == nil and "" or tostring(subKey)
+            if type(callback) ~= "function" then
+                return nil, "callback must be a function"
+            end
+            local listeners = storageClient.subs[subKey]
+            if not listeners then
+                listeners = {}
+                storageClient.subs[subKey] = listeners
+                task.spawn(storageRpc, { op = "subscribe", key = subKey })
+            end
+            table.insert(listeners, callback)
+            local connection = { Connected = true }
+            function connection.Disconnect()
+                if not connection.Connected then
+                    return
+                end
+                connection.Connected = false
+                local subList = storageClient.subs[subKey]
+                if not subList then
+                    return
+                end
+                for idx = #subList, 1, -1 do
+                    if subList[idx] == callback then
+                        table.remove(subList, idx)
+                    end
+                end
+                if #subList == 0 then
+                    storageClient.subs[subKey] = nil
+                    task.spawn(storageRpc, { op = "unsubscribe", key = subKey })
+                end
+            end
+            connection.disconnect = connection.Disconnect
+            return connection
+        end
+        storageClient.dispatch = function(evt)
+            local evtKey = tostring(evt.key or "")
+            local evtVal = decodeStorageValue(evt)
+            if evt.valueOmitted and evt.op == "set" then
+                local fetchRes = storageRpc({ op = "get", key = evtKey })
+                if fetchRes and fetchRes.found then
+                    evtVal = decodeStorageValue(fetchRes)
+                end
+            end
+            local changeObj = {
+                key = evtKey,
+                op = evt.op,
+                value = evtVal,
+                version = evt.version,
+                expiresAt = evt.expiresAt,
+            }
+            for pattern, callbacks in pairs(storageClient.subs) do
+                local matches = evt.op == "clear" or evtKey == pattern or ((pattern == "" or pattern:sub(-1) == "/") and evtKey:sub(1, #pattern) == pattern)
+                if matches then
+                    for idx, cb in ipairs(callbacks) do
+                        task.spawn(cb, changeObj)
+                    end
+                end
+            end
+        end
+        storageClient.resubscribe = function()
+            task.wait(2 + math.random() * 10)
+            for subPattern in pairs(storageClient.subs) do
+                local subRes = storageRpc({ op = "subscribe", key = subPattern })
+                if not subRes then
+                    task.wait(2 + math.random() * 4)
+                    storageRpc({ op = "subscribe", key = subPattern })
+                end
+            end
+        end
+        storageClient.expose = function()
+            pcall(function()
+                for idx, envTable in ipairs({ (getgenv and getgenv()) or false, shared or false, _G or false }) do
+                    if type(envTable) == "table" then
+                        envTable.LuaProtect = type(envTable.LuaProtect) == "table" and envTable.LuaProtect or {}
+                        envTable.LuaProtect.Storage = storageApi
+                        if feedbackUI then
+                            envTable.LuaProtect.Feedback = feedbackUI
+                        end
+                    end
+                end
+            end)
+        end
+    end
+    local showAnnouncement = function(unusedTitle, messageText, durationSec, colorHex, senderName, isVerified, canAsk, broadcastId, pollData)
+        durationSec = tonumber(durationSec) or 8
+        questionHandler.onResult = nil
+        pollHandler.onResult = nil
+        announcementSerial = announcementSerial + 1
+        local currentSerial = announcementSerial
+        task.spawn(function()
+            local guiParent = getGuiParent()
+            if not guiParent then
+                return
+            end
+            destroyExistingGui("LuaProtectAnnouncementGui")
+            local announceGui = Instance.new("ScreenGui")
+            announceGui.Name = "LuaProtectAnnouncementGui"
+            announceGui.ResetOnSpawn = false
+            applySafeInsets(announceGui)
+            announceGui.DisplayOrder = 50
+            pcall(function()
+                if syn and syn.protect_gui then
+                    syn.protect_gui(announceGui)
+                elseif protect_gui then
+                    protect_gui(announceGui)
+                end
+            end)
+            announceGui.Parent = guiParent
+            local fadeContainer = announceGui
+            local hasCanvasGroup = pcall(function()
+                local canvasGroup = Instance.new("CanvasGroup")
+                canvasGroup.Name = "AnnouncementFade"
+                canvasGroup.BackgroundTransparency = 1
+                canvasGroup.Size = UDim2.new(1, 0, 1, 0)
+                canvasGroup.GroupTransparency = 1
+                canvasGroup.Parent = announceGui
+                fadeContainer = canvasGroup
+            end)
+            hasCanvasGroup = hasCanvasGroup and fadeContainer ~= announceGui
+            local function fadeOverlay(targetTrans, fadeDur)
+                if hasCanvasGroup then
+                    TweenService:Create(fadeContainer, TweenInfo.new(fadeDur, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), { GroupTransparency = targetTrans }):Play()
+                end
+            end
+            local accentRgb = Color3.fromRGB(240, 65, 65)
+            if type(colorHex) == "string" and #colorHex >= 6 then
+                local cleanHex = colorHex:gsub("#", "")
+                local rVal = tonumber(cleanHex:sub(1, 2), 16)
+                local gVal = tonumber(cleanHex:sub(3, 4), 16)
+                local bVal = tonumber(cleanHex:sub(5, 6), 16)
+                if rVal and gVal and bVal then
+                    accentRgb = Color3.fromRGB(rVal, gVal, bVal)
+                end
+            end
+            local cardBg = Color3.fromRGB(20, 20, 25)
+            local optionBg = Color3.fromRGB(33, 33, 40)
+            local optionHoverBg = Color3.fromRGB(45, 45, 54)
+            local mutedColor = Color3.fromRGB(150, 150, 162)
+            local lightTextColor = Color3.fromRGB(244, 244, 248)
+            local errorColor = Color3.fromRGB(248, 113, 113)
+            local function addCorner(target, radius)
+                local corner = Instance.new("UICorner")
+                corner.CornerRadius = UDim.new(0, radius)
+                corner.Parent = target
+                return corner
+            end
+            local function addStroke(target, strokeColor, strokeTrans)
+                local stroke = Instance.new("UIStroke")
+                stroke.Color = strokeColor
+                stroke.Thickness = 1
+                stroke.Transparency = strokeTrans
+                stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+                stroke.Parent = target
+                return stroke
+            end
+            local function addSizeConstraint(target, maxWidth)
+                local constraint = Instance.new("UISizeConstraint")
+                constraint.MaxSize = Vector2.new(maxWidth, 2000)
+                constraint.MinSize = Vector2.new(220, 0)
+                constraint.Parent = target
+                return constraint
+            end
+            local function playTween(target, dur, style, dir, props)
+                local tween = TweenService:Create(target, TweenInfo.new(dur, style, dir), props)
+                tween:Play()
+                return tween
+            end
+            local function getServerTimeMs()
+                local timeOk, serverSec = pcall(workspace.GetServerTimeNow, workspace)
+                if timeOk and type(serverSec) == "number" and serverSec > 0 then
+                    return serverSec * 1000
+                end
+                return DateTime.now().UnixTimestampMillis
+            end
+            local function closeAnnouncement()
+                announcementSerial = announcementSerial + 1
+                fadeOverlay(1, 0.25)
+                task.delay(0.26, function()
+                    if announceGui then
+                        announceGui:Destroy()
+                    end
+                end)
+            end
+            local bannerFrame = Instance.new("Frame")
+            bannerFrame.Name = "AnnouncementCard"
+            bannerFrame.AnchorPoint = Vector2.new(0.5, 0)
+            bannerFrame.Position = UDim2.new(0.5, 0, 0, -100)
+            bannerFrame.Size = UDim2.new(1, 0, 0, 44)
+            bannerFrame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+            bannerFrame.BackgroundTransparency = 0
+            bannerFrame.BorderSizePixel = 0
+            bannerFrame.Parent = fadeContainer
+            local bannerGradient = Instance.new("UIGradient")
+            bannerGradient.Transparency = NumberSequence.new({
+                NumberSequenceKeypoint.new(0, 1),
+                NumberSequenceKeypoint.new(0.25, 0.4),
+                NumberSequenceKeypoint.new(0.75, 0.4),
+                NumberSequenceKeypoint.new(1, 1),
+            })
+            bannerGradient.Parent = bannerFrame
+            local bannerInner = Instance.new("Frame")
+            bannerInner.BackgroundTransparency = 1
+            bannerInner.Size = UDim2.new(1, 0, 1, 0)
+            bannerInner.Parent = bannerFrame
+            local bannerLayout = Instance.new("UIListLayout")
+            bannerLayout.FillDirection = Enum.FillDirection.Horizontal
+            bannerLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+            bannerLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+            bannerLayout.SortOrder = Enum.SortOrder.LayoutOrder
+            bannerLayout.Padding = UDim.new(0, 0)
+            bannerLayout.Parent = bannerInner
+            local senderLabel = Instance.new("TextLabel")
+            senderLabel.Name = "NameLabel"
+            senderLabel.BackgroundTransparency = 1
+            senderLabel.Size = UDim2.new(0, 0, 1, 0)
+            senderLabel.AutomaticSize = Enum.AutomaticSize.X
+            senderLabel.Font = Enum.Font.GothamMedium
+            senderLabel.TextSize = 16
+            senderLabel.TextColor3 = accentRgb
+            senderLabel.TextXAlignment = Enum.TextXAlignment.Left
+            senderLabel.TextYAlignment = Enum.TextYAlignment.Center
+            senderLabel.Text = tostring(senderName or "Luaprotect")
+            senderLabel.LayoutOrder = 1
+            senderLabel.Parent = bannerInner
+            local senderStroke = Instance.new("UIStroke")
+            senderStroke.Color = Color3.fromRGB(0, 0, 0)
+            senderStroke.Thickness = 1
+            senderStroke.Parent = senderLabel
+            if isVerified then
+                local preBadgeSpacer = Instance.new("Frame")
+                preBadgeSpacer.Name = "PreBadgeSpacer"
+                preBadgeSpacer.BackgroundTransparency = 1
+                preBadgeSpacer.Size = UDim2.new(0, 5, 1, 0)
+                preBadgeSpacer.LayoutOrder = 2
+                preBadgeSpacer.Parent = bannerInner
+                local verifiedBadge = Instance.new("ImageLabel")
+                verifiedBadge.Name = "VerifiedBadge"
+                verifiedBadge.BackgroundTransparency = 1
+                verifiedBadge.Size = UDim2.new(0, 20, 0, 20)
+                verifiedBadge.Image = "rbxassetid://15859770184"
+                verifiedBadge.LayoutOrder = 3
+                verifiedBadge.Parent = bannerInner
+                local postBadgeSpacer = Instance.new("Frame")
+                postBadgeSpacer.Name = "BadgeSpacer"
+                postBadgeSpacer.BackgroundTransparency = 1
+                postBadgeSpacer.Size = UDim2.new(0, 5, 1, 0)
+                postBadgeSpacer.LayoutOrder = 4
+                postBadgeSpacer.Parent = bannerInner
+            end
+            local msgLabel = Instance.new("TextLabel")
+            msgLabel.Name = "MessageLabel"
+            msgLabel.BackgroundTransparency = 1
+            msgLabel.Size = UDim2.new(0, 0, 1, 0)
+            msgLabel.AutomaticSize = Enum.AutomaticSize.X
+            msgLabel.Font = Enum.Font.GothamMedium
+            msgLabel.TextSize = 16
+            msgLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+            msgLabel.TextXAlignment = Enum.TextXAlignment.Left
+            msgLabel.TextYAlignment = Enum.TextYAlignment.Center
+            msgLabel.Text = ": " .. tostring(messageText or "")
+            msgLabel.LayoutOrder = 5
+            msgLabel.Parent = bannerInner
+            local msgStroke = Instance.new("UIStroke")
+            msgStroke.Color = Color3.fromRGB(0, 0, 0)
+            msgStroke.Thickness = 1
+            msgStroke.Parent = msgLabel
+            playTween(bannerFrame, 0.5, Enum.EasingStyle.Quart, Enum.EasingDirection.Out, { Position = UDim2.new(0.5, 0, 0, 60) })
+            local askFrame
+            local askActive = false
+            if canAsk and type(broadcastId) == "string" and broadcastId ~= "" then
+                if ownerChat.showLauncher then
+                    pcall(ownerChat.showLauncher)
+                end
+                askFrame = Instance.new("Frame")
+                askFrame.Name = "AskFrame"
+                askFrame.AnchorPoint = Vector2.new(0.5, 0)
+                askFrame.Position = UDim2.new(0.5, 0, 0, -150)
+                askFrame.Size = UDim2.new(1, -28, 0, 54)
+                askFrame.BackgroundColor3 = cardBg
+                askFrame.BackgroundTransparency = 0.05
+                askFrame.BorderSizePixel = 0
+                askFrame.ClipsDescendants = true
+                askFrame.Parent = fadeContainer
+                addCorner(askFrame, 12)
+                addSizeConstraint(askFrame, 620)
+                local chatTitle = Instance.new("TextLabel")
+                chatTitle.Name = "ChatLabel"
+                chatTitle.BackgroundTransparency = 1
+                chatTitle.Position = UDim2.new(0, 16, 0, 8)
+                chatTitle.Size = UDim2.new(1, -32, 0, 18)
+                chatTitle.Font = Enum.Font.GothamBold
+                chatTitle.TextSize = 13
+                chatTitle.TextColor3 = lightTextColor
+                chatTitle.TextXAlignment = Enum.TextXAlignment.Left
+                chatTitle.Text = "Chat with " .. tostring(senderName or "the owner")
+                chatTitle.Parent = askFrame
+                local chatHint = Instance.new("TextLabel")
+                chatHint.Name = "ChatHint"
+                chatHint.BackgroundTransparency = 1
+                chatHint.Position = UDim2.new(0, 16, 0, 27)
+                chatHint.Size = UDim2.new(1, -32, 0, 16)
+                chatHint.Font = Enum.Font.GothamMedium
+                chatHint.TextSize = 11
+                chatHint.TextColor3 = mutedColor
+                chatHint.TextXAlignment = Enum.TextXAlignment.Left
+                chatHint.Text = "Replies are saved here for 7 days"
+                chatHint.Parent = askFrame
+                local openChatBtn = Instance.new("TextButton")
+                openChatBtn.Name = "OpenChat"
+                openChatBtn.BackgroundTransparency = 1
+                openChatBtn.Size = UDim2.new(1, 0, 1, 0)
+                openChatBtn.Text = ""
+                openChatBtn.AutoButtonColor = false
+                openChatBtn.Parent = askFrame
+                openChatBtn.MouseEnter:Connect(function()
+                    playTween(askFrame, 0.15, Enum.EasingStyle.Quad, Enum.EasingDirection.Out, { BackgroundColor3 = cardBg:Lerp(Color3.new(1, 1, 1), 0.06) })
+                end)
+                openChatBtn.MouseLeave:Connect(function()
+                    playTween(askFrame, 0.15, Enum.EasingStyle.Quad, Enum.EasingDirection.Out, { BackgroundColor3 = cardBg })
+                end)
+                openChatBtn.MouseButton1Click:Connect(function()
+                    if ownerChat.openPanel then
+                        pcall(ownerChat.openPanel, true)
+                    end
+                end)
+                playTween(askFrame, 0.45, Enum.EasingStyle.Quint, Enum.EasingDirection.Out, { Position = UDim2.new(0.5, 0, 0, 112) })
+            end
+            local pollFrame, pollButtons, pollStatusLabel, pollClosed, pollSubmitting, pollTimeFill, pollTimeTween
+            if type(pollData) == "table" and type(pollData.options) == "table" and type(broadcastId) == "string" and broadcastId ~= "" then
+                local optionsList = {}
+                for optIdx = 1, math.min(#pollData.options, 6) do
+                    local optText = tostring(pollData.options[optIdx] or ""):gsub("^%s+", ""):gsub("%s+$", "")
+                    if optText ~= "" then
+                        table.insert(optionsList, optText)
+                    end
+                end
+                if #optionsList >= 2 then
+                    pollClosed = false
+                    pollSubmitting = false
+                    pollFrame = Instance.new("Frame")
+                    pollFrame.Name = "PollFrame"
+                    pollFrame.AnchorPoint = Vector2.new(0.5, 0)
+                    pollFrame.Position = UDim2.new(0.5, 0, 0, -180)
+                    pollFrame.Size = UDim2.new(1, -28, 0, 0)
+                    pollFrame.AutomaticSize = Enum.AutomaticSize.Y
+                    pollFrame.BackgroundColor3 = cardBg
+                    pollFrame.BackgroundTransparency = 0.05
+                    pollFrame.BorderSizePixel = 0
+                    pollFrame.ClipsDescendants = true
+                    pollFrame.Parent = fadeContainer
+                    addCorner(pollFrame, 14)
+                    addSizeConstraint(pollFrame, 430)
+                    local pollPadding = Instance.new("UIPadding")
+                    pollPadding.PaddingTop = UDim.new(0, 14)
+                    pollPadding.PaddingBottom = UDim.new(0, 14)
+                    pollPadding.PaddingLeft = UDim.new(0, 14)
+                    pollPadding.PaddingRight = UDim.new(0, 14)
+                    pollPadding.Parent = pollFrame
+                    local pollLayout = Instance.new("UIListLayout")
+                    pollLayout.FillDirection = Enum.FillDirection.Vertical
+                    pollLayout.SortOrder = Enum.SortOrder.LayoutOrder
+                    pollLayout.Padding = UDim.new(0, 9)
+                    pollLayout.Parent = pollFrame
+                    local pollHeader = Instance.new("Frame")
+                    pollHeader.Name = "PollHeader"
+                    pollHeader.BackgroundTransparency = 1
+                    pollHeader.Size = UDim2.new(1, 0, 0, 22)
+                    pollHeader.LayoutOrder = 1
+                    pollHeader.Parent = pollFrame
+                    local pollTag = Instance.new("TextLabel")
+                    pollTag.Name = "PollTag"
+                    pollTag.BackgroundTransparency = 1
+                    pollTag.Size = UDim2.new(0, 0, 1, 0)
+                    pollTag.AutomaticSize = Enum.AutomaticSize.X
+                    pollTag.Font = Enum.Font.GothamBold
+                    pollTag.TextSize = 12
+                    pollTag.TextColor3 = accentRgb
+                    pollTag.TextXAlignment = Enum.TextXAlignment.Left
+                    pollTag.Text = "POLL"
+                    pollTag.Parent = pollHeader
+                    local pollClock = Instance.new("TextLabel")
+                    pollClock.Name = "PollClock"
+                    pollClock.BackgroundTransparency = 1
+                    pollClock.AnchorPoint = Vector2.new(1, 0.5)
+                    pollClock.Position = UDim2.new(1, 0, 0.5, 0)
+                    pollClock.Size = UDim2.new(0, 100, 1, 0)
+                    pollClock.Font = Enum.Font.GothamMedium
+                    pollClock.TextSize = 12
+                    pollClock.TextColor3 = mutedColor
+                    pollClock.TextXAlignment = Enum.TextXAlignment.Right
+                    pollClock.Text = "Vote now"
+                    pollClock.Parent = pollHeader
+                    local pollQuestion = Instance.new("TextLabel")
+                    pollQuestion.Name = "PollQuestion"
+                    pollQuestion.BackgroundTransparency = 1
+                    pollQuestion.Size = UDim2.new(1, 0, 0, 0)
+                    pollQuestion.AutomaticSize = Enum.AutomaticSize.Y
+                    pollQuestion.Font = Enum.Font.GothamMedium
+                    pollQuestion.TextSize = 15
+                    pollQuestion.TextWrapped = true
+                    pollQuestion.TextXAlignment = Enum.TextXAlignment.Left
+                    pollQuestion.TextColor3 = lightTextColor
+                    pollQuestion.Text = tostring(messageText or "")
+                    pollQuestion.LayoutOrder = 2
+                    pollQuestion.Parent = pollFrame
+                    local pollTimeTrack = Instance.new("Frame")
+                    pollTimeTrack.Name = "PollTimeTrack"
+                    pollTimeTrack.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+                    pollTimeTrack.BackgroundTransparency = 0.92
+                    pollTimeTrack.BorderSizePixel = 0
+                    pollTimeTrack.Size = UDim2.new(1, 0, 0, 3)
+                    pollTimeTrack.LayoutOrder = 3
+                    pollTimeTrack.Parent = pollFrame
+                    addCorner(pollTimeTrack, 2)
+                    pollTimeFill = Instance.new("Frame")
+                    pollTimeFill.Name = "PollTimeFill"
+                    pollTimeFill.BackgroundColor3 = accentRgb
+                    pollTimeFill.BackgroundTransparency = 0.35
+                    pollTimeFill.BorderSizePixel = 0
+                    pollTimeFill.Size = UDim2.new(1, 0, 1, 0)
+                    pollTimeFill.Parent = pollTimeTrack
+                    addCorner(pollTimeFill, 2)
+                    pollButtons = {}
+                    local optionRows = {}
+                    for optIndex = 1, #optionsList do
+                        local optBtn = Instance.new("TextButton")
+                        optBtn.Name = "PollOption" .. tostring(optIndex)
+                        optBtn.Size = UDim2.new(1, 0, 0, 40)
+                        optBtn.BackgroundColor3 = optionBg
+                        optBtn.BackgroundTransparency = 1
+                        optBtn.BorderSizePixel = 0
+                        optBtn.AutoButtonColor = false
+                        optBtn.Text = ""
+                        optBtn.LayoutOrder = 4 + optIndex
+                        optBtn.Parent = pollFrame
+                        addCorner(optBtn, 9)
+                        local optStroke = addStroke(optBtn, Color3.fromRGB(255, 255, 255), 0.9)
+                        local optFill = Instance.new("Frame")
+                        optFill.Name = "Fill"
+                        optFill.BackgroundColor3 = accentRgb
+                        optFill.BackgroundTransparency = 0.8
+                        optFill.BorderSizePixel = 0
+                        optFill.Size = UDim2.new(0, 0, 1, 0)
+                        optFill.Parent = optBtn
+                        addCorner(optFill, 9)
+                        local optLabel = Instance.new("TextLabel")
+                        optLabel.Name = "Label"
+                        optLabel.BackgroundTransparency = 1
+                        optLabel.Position = UDim2.new(0, 12, 0, 0)
+                        optLabel.Size = UDim2.new(1, -70, 1, 0)
+                        optLabel.Font = Enum.Font.GothamMedium
+                        optLabel.TextSize = 14
+                        optLabel.TextColor3 = lightTextColor
+                        optLabel.TextTransparency = 1
+                        optLabel.TextXAlignment = Enum.TextXAlignment.Left
+                        optLabel.TextTruncate = Enum.TextTruncate.AtEnd
+                        optLabel.Text = optionsList[optIndex]
+                        optLabel.Parent = optBtn
+                        local optCount = Instance.new("TextLabel")
+                        optCount.Name = "Count"
+                        optCount.AnchorPoint = Vector2.new(1, 0.5)
+                        optCount.Position = UDim2.new(1, -12, 0.5, 0)
+                        optCount.Size = UDim2.new(0, 54, 1, 0)
+                        optCount.BackgroundTransparency = 1
+                        optCount.Font = Enum.Font.GothamMedium
+                        optCount.TextSize = 12
+                        optCount.TextColor3 = mutedColor
+                        optCount.TextXAlignment = Enum.TextXAlignment.Right
+                        optCount.Text = ""
+                        optCount.Parent = optBtn
+                        optionRows[optIndex] = { button = optBtn, fill = optFill, label = optLabel, count = optCount, stroke = optStroke }
+                        pollButtons[optIndex] = optBtn
+                        task.delay(0.05 * optIndex, function()
+                            if announcementSerial ~= currentSerial then
+                                return
+                            end
+                            playTween(optBtn, 0.25, Enum.EasingStyle.Quad, Enum.EasingDirection.Out, { BackgroundTransparency = 0 })
+                            playTween(optLabel, 0.25, Enum.EasingStyle.Quad, Enum.EasingDirection.Out, { TextTransparency = 0 })
+                        end)
+                        optBtn.MouseEnter:Connect(function()
+                            if pollClosed or pollSubmitting then
+                                return
+                            end
+                            playTween(optBtn, 0.15, Enum.EasingStyle.Quad, Enum.EasingDirection.Out, { BackgroundColor3 = optionHoverBg })
+                        end)
+                        optBtn.MouseLeave:Connect(function()
+                            if pollClosed or pollSubmitting then
+                                return
+                            end
+                            playTween(optBtn, 0.15, Enum.EasingStyle.Quad, Enum.EasingDirection.Out, { BackgroundColor3 = optionBg })
+                        end)
+                        optBtn.MouseButton1Click:Connect(function()
+                            if pollClosed or pollSubmitting then
+                                return
+                            end
+                            pollSubmitting = true
+                            pollStatusLabel.Text = "Sending..."
+                            pollStatusLabel.TextColor3 = mutedColor
+                            for btnIdx = 1, #pollButtons do
+                                pollButtons[btnIdx].Active = false
+                            end
+                            if not pcall(pollHandler.send, broadcastId, optIndex - 1) then
+                                pollSubmitting = false
+                                pollStatusLabel.Text = "Could not send."
+                                pollStatusLabel.TextColor3 = errorColor
+                                for btnIdx = 1, #pollButtons do
+                                    pollButtons[btnIdx].Active = true
+                                end
+                            end
+                        end)
+                    end
+                    pollStatusLabel = Instance.new("TextLabel")
+                    pollStatusLabel.Name = "PollStatus"
+                    pollStatusLabel.BackgroundTransparency = 1
+                    pollStatusLabel.Size = UDim2.new(1, 0, 0, 16)
+                    pollStatusLabel.Font = Enum.Font.GothamMedium
+                    pollStatusLabel.TextSize = 11
+                    pollStatusLabel.TextColor3 = mutedColor
+                    pollStatusLabel.TextXAlignment = Enum.TextXAlignment.Left
+                    pollStatusLabel.Text = "One vote per player"
+                    pollStatusLabel.LayoutOrder = 5 + #optionsList
+                    pollStatusLabel.Parent = pollFrame
+                    local function renderPollResults(chosenOption, counts, totalVotes)
+                        totalVotes = tonumber(totalVotes) or 0
+                        pollStatusLabel.TextColor3 = mutedColor
+                        for rowIdx = 1, #optionRows do
+                            local row = optionRows[rowIdx]
+                            local votes = 0
+                            if type(counts) == "table" then
+                                votes = tonumber(counts[rowIdx]) or 0
+                            end
+                            local pct = 0
+                            if totalVotes > 0 then
+                                pct = math.floor(votes / totalVotes * 100 + 0.5)
+                            end
+                            row.button.Active = false
+                            row.button.AutoButtonColor = false
+                            row.count.Text = totalVotes > 0 and (tostring(votes) .. " \183 " .. tostring(pct) .. "%") or ""
+                            if row.pct ~= pct then
+                                row.pct = pct
+                                playTween(row.fill, 0.5, Enum.EasingStyle.Quint, Enum.EasingDirection.Out, { Size = UDim2.new(pct / 100, 0, 1, 0) })
+                            end
+                            if rowIdx - 1 == chosenOption then
+                                row.button.BackgroundColor3 = accentRgb
+                                row.button.BackgroundTransparency = 0.68
+                                row.stroke.Transparency = 0.25
+                                row.label.TextColor3 = Color3.fromRGB(255, 255, 255)
+                                row.count.TextColor3 = Color3.fromRGB(255, 255, 255)
+                            else
+                                row.stroke.Transparency = 0.75
+                                row.label.TextColor3 = mutedColor
+                                row.count.TextColor3 = mutedColor
+                            end
+                        end
+                        pollStatusLabel.Text = totalVotes > 0 and (tostring(totalVotes) .. (totalVotes == 1 and " vote" or " votes")) or "Vote counted"
+                    end
+                    pollHandler.onResult = function(voteOk, voteMsg, selectedOpt, voteCounts, voteTotal)
+                        if announcementSerial ~= currentSerial or not pollFrame or not pollFrame.Parent then
+                            return
+                        end
+                        pollSubmitting = false
+                        if voteOk or type(voteCounts) == "table" then
+                            pollClosed = true
+                            if pollTimeTween then
+                                pollTimeTween:Cancel()
+                                pollTimeTween = nil
+                            end
+                            renderPollResults(tonumber(selectedOpt) or -1, voteCounts, voteTotal)
+                            if not voteOk and voteMsg then
+                                pollStatusLabel.Text = tostring(voteMsg)
+                            end
+                            task.delay(5, function()
+                                if announcementSerial ~= currentSerial or not pollFrame or not pollFrame.Parent then
+                                    return
+                                end
+                                closeAnnouncement()
+                            end)
+                        else
+                            pollStatusLabel.Text = tostring(voteMsg or "Could not vote.")
+                            pollStatusLabel.TextColor3 = errorColor
+                            for btnIdx = 1, #pollButtons do
+                                pollButtons[btnIdx].Active = true
+                            end
+                        end
+                    end
+                    local untilMs = type(pollData) == "table" and tonumber(pollData["until"]) or 0
+                    local nowMs = getServerTimeMs()
+                    if not untilMs or untilMs <= 0 then
+                        untilMs = nowMs + durationSec * 1000
+                    end
+                    local remainingSec = math.max(0, (untilMs - nowMs) / 1000)
+                    if pollTimeFill then
+                        if remainingSec > 0 then
+                            pollTimeTween = TweenService:Create(pollTimeFill, TweenInfo.new(remainingSec, Enum.EasingStyle.Linear), { Size = UDim2.new(0, 0, 1, 0) })
+                            pollTimeTween:Play()
+                        else
+                            pollTimeFill.Size = UDim2.new(0, 0, 1, 0)
+                        end
+                    end
+                    task.spawn(function()
+                        local lastShownSec = -1
+                        while pollFrame and pollFrame.Parent and announcementSerial == currentSerial and not pollClosed do
+                            local secsLeft = math.max(0, math.ceil((untilMs - getServerTimeMs()) / 1000))
+                            if secsLeft ~= lastShownSec then
+                                lastShownSec = secsLeft
+                                if secsLeft <= 0 then
+                                    if pollTimeTween then
+                                        pollTimeTween:Cancel()
+                                        pollTimeTween = nil
+                                    end
+                                    if pollTimeFill then
+                                        pollTimeFill.Size = UDim2.new(0, 0, 1, 0)
+                                    end
+                                    pollClock.Text = "Closed"
+                                    for rowIdx = 1, #optionRows do
+                                        optionRows[rowIdx].button.Active = false
+                                        playTween(optionRows[rowIdx].button, 0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out, { BackgroundTransparency = 0.6 })
+                                    end
+                                    pollStatusLabel.Text = "Voting has closed."
+                                    break
+                                end
+                                pollClock.Text = tostring(secsLeft) .. "s left"
+                            end
+                            task.wait(1)
+                        end
+                    end)
+                    playTween(pollFrame, 0.45, Enum.EasingStyle.Quint, Enum.EasingDirection.Out, { Position = UDim2.new(0.5, 0, 0, 112) })
+                end
+            end
+            fadeOverlay(0, 0.25)
+            task.delay(durationSec, function()
+                if announcementSerial ~= currentSerial or not bannerFrame.Parent then
+                    return
+                end
+                local focusWaitElapsed = 0
+                while askBox and askBox.Parent --[[ Note: original loader references undefined global 'askBox' ]] and (askBox:IsFocused() or askActive) and focusWaitElapsed < 60 do
+                    task.wait(0.5)
+                    focusWaitElapsed = focusWaitElapsed + 0.5
+                    if announcementSerial ~= currentSerial or not bannerFrame.Parent then
+                        return
+                    end
+                end
+                if askFrame then
+                    playTween(askFrame, 0.35, Enum.EasingStyle.Quint, Enum.EasingDirection.In, { Position = UDim2.new(0.5, 0, 0, -150) })
+                end
+                if pollFrame then
+                    playTween(pollFrame, 0.35, Enum.EasingStyle.Quint, Enum.EasingDirection.In, { Position = UDim2.new(0.5, 0, 0, -180) })
+                end
+                local exitTween = playTween(bannerFrame, 0.35, Enum.EasingStyle.Quint, Enum.EasingDirection.In, { Position = UDim2.new(0.5, 0, 0, -100) })
+                fadeOverlay(1, 0.3)
+                exitTween.Completed:Connect(function()
+                    if announcementSerial == currentSerial and announceGui then
+                        announceGui:Destroy()
+                    end
+                end)
+            end)
+        end)
+    end
+
+    -- [9] Theme Resolution & Support / Owner Chat Panel
+
+    local parseHexColor = function(hexStr, fallbackColor)
+        hexStr = tostring(hexStr or ""):gsub("#", "")
+        if #hexStr ~= 6 or not hexStr:match("^%x+$") then
+            return fallbackColor
+        end
+        return Color3.fromRGB(tonumber(hexStr:sub(1, 2), 16), tonumber(hexStr:sub(3, 4), 16), tonumber(hexStr:sub(5, 6), 16))
+    end
+    local themeBg = parseHexColor((runnerConfig.THEME_BG ~= nil and runnerConfig.THEME_BG ~= "") and runnerConfig.THEME_BG or "", Color3.fromRGB(20, 20, 20))
+    local showKeyPrompt = ((runnerConfig.RUNNER_KEY_PROMPT ~= nil and runnerConfig.RUNNER_KEY_PROMPT ~= "") and runnerConfig.RUNNER_KEY_PROMPT or "0") == "1"
+    local themeText = parseHexColor((runnerConfig.THEME_TEXT ~= nil and runnerConfig.THEME_TEXT ~= "") and runnerConfig.THEME_TEXT or "", Color3.fromRGB(255, 255, 255))
+    local themeAccent = parseHexColor((runnerConfig.THEME_ACCENT ~= nil and runnerConfig.THEME_ACCENT ~= "") and runnerConfig.THEME_ACCENT or "", nil)
+    local themeMuted = themeText:Lerp(themeBg, 0.4)
+    local themeBorder = Color3.fromRGB(45, 45, 45)
+    local themeInputBg = themeBg:Lerp(themeText, 0.08)
+    local headerFont = Enum.Font.RobotoMono
+    local bodyFont = Enum.Font.RobotoMono
+    pcall(function()
+        if not Enum.Font.RobotoMono then
+            headerFont = Enum.Font.Code
+            bodyFont = Enum.Font.Code
+        end
+    end)
+    local function renderCloseCross(btn)
+        btn.Text = ""
+        for idx, angle in ipairs({ 45, -45 }) do
+            local bar = Instance.new("Frame")
+            bar.AnchorPoint = Vector2.new(0.5, 0.5)
+            bar.Position = UDim2.new(0.5, 0, 0.5, 0)
+            bar.Size = UDim2.new(0, 12, 0, 2)
+            bar.Rotation = angle
+            bar.BackgroundColor3 = btn.TextColor3
+            bar.BorderSizePixel = 0
+            bar.Parent = btn
+        end
+    end
+    local accentColor = themeAccent or Color3.fromRGB(168, 85, 247)
+    local function ensureChatPanel()
+        if ownerChat.panel and ownerChat.panel.Parent then
+            return ownerChat.panel
+        end
+        local guiParent = getGuiParent()
+        if not guiParent then
+            return nil
+        end
+        destroyExistingGui("LuaProtectOwnerChat")
+        local panelBg = themeBg
+        local inputBg = themeInputBg
+        local mutedText = themeMuted
+        local primaryText = themeText
+        local dangerColor = Color3.fromRGB(248, 113, 113)
+        local function addChatCorner(target, radius)
+            local corner = Instance.new("UICorner")
+            corner.CornerRadius = UDim.new(0, radius)
+            corner.Parent = target
+            return corner
+        end
+        local function tweenChat(target, dur, style, dir, props)
+            local tween = TweenService:Create(target, TweenInfo.new(dur, style, dir), props)
+            tween:Play()
+            return tween
+        end
+        local viewportSize = Vector2.new(1280, 720)
+        pcall(function()
+            local cam = workspace.CurrentCamera
+            if cam and cam.ViewportSize then
+                viewportSize = cam.ViewportSize
+            end
+        end)
+        local panelWidth = math.clamp(viewportSize.X - 28, 240, 352)
+        local panelHeight = math.clamp(viewportSize.Y - 80, 300, 456)
+        local chatGui = Instance.new("ScreenGui")
+        chatGui.Name = "LuaProtectOwnerChat"
+        chatGui.ResetOnSpawn = false
+        applySafeInsets(chatGui)
+        chatGui.DisplayOrder = 45
+        pcall(function()
+            if syn and syn.protect_gui then
+                syn.protect_gui(chatGui)
+            elseif protect_gui then
+                protect_gui(chatGui)
+            end
+        end)
+        chatGui.Parent = guiParent
+        local panel = Instance.new("Frame")
+        panel.Name = "Panel"
+        panel.AnchorPoint = Vector2.new(1, 1)
+        panel.Position = UDim2.new(1, -14, 1, -14)
+        panel.Size = UDim2.new(0, panelWidth, 0, panelHeight)
+        panel.BackgroundColor3 = panelBg
+        panel.BackgroundTransparency = 0.03
+        panel.BorderSizePixel = 0
+        panel.Visible = false
+        panel.Parent = chatGui
+        addChatCorner(panel, 3)
+        local panelStroke = Instance.new("UIStroke")
+        panelStroke.Color = themeBorder
+        panelStroke.Thickness = 1
+        panelStroke.Transparency = 0
+        panelStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+        panelStroke.Parent = panel
+        local header = Instance.new("Frame")
+        header.Name = "Header"
+        header.BackgroundTransparency = 1
+        header.Size = UDim2.new(1, 0, 0, 54)
+        header.Parent = panel
+        local titleLabel = Instance.new("TextLabel")
+        titleLabel.Name = "Title"
+        titleLabel.Position = UDim2.new(0, 14, 0, 10)
+        titleLabel.Size = UDim2.new(1, -60, 0, 18)
+        titleLabel.BackgroundTransparency = 1
+        titleLabel.Font = headerFont
+        titleLabel.TextSize = 15
+        titleLabel.TextColor3 = primaryText
+        titleLabel.TextXAlignment = Enum.TextXAlignment.Left
+        titleLabel.TextTruncate = Enum.TextTruncate.AtEnd
+        titleLabel.Text = tostring(displayName or "LuaProtect")
+        titleLabel.Parent = header
+        local subtitleLabel = Instance.new("TextLabel")
+        subtitleLabel.Name = "Subtitle"
+        subtitleLabel.Position = UDim2.new(0, 14, 0, 29)
+        subtitleLabel.Size = UDim2.new(1, -60, 0, 16)
+        subtitleLabel.BackgroundTransparency = 1
+        subtitleLabel.Font = bodyFont
+        subtitleLabel.TextSize = 11
+        subtitleLabel.TextColor3 = mutedText
+        subtitleLabel.TextXAlignment = Enum.TextXAlignment.Left
+        subtitleLabel.Text = "Replies are saved - chats delete after 7 days"
+        subtitleLabel.Parent = header
+        local closeBtn = Instance.new("TextButton")
+        closeBtn.Name = "Close"
+        closeBtn.AnchorPoint = Vector2.new(1, 0)
+        closeBtn.Position = UDim2.new(1, -12, 0, 11)
+        closeBtn.Size = UDim2.new(0, 34, 0, 34)
+        closeBtn.BackgroundTransparency = 1
+        closeBtn.Font = headerFont
+        closeBtn.TextSize = 16
+        closeBtn.TextColor3 = mutedText
+        closeBtn.Text = "\21"
+        closeBtn.Parent = header
+        renderCloseCross(closeBtn)
+        closeBtn.MouseButton1Click:Connect(function()
+            pcall(function()
+                ownerChat.close()
+            end)
+        end)
+        local divider = Instance.new("Frame")
+        divider.Position = UDim2.new(0, 0, 0, 54)
+        divider.Size = UDim2.new(1, 0, 0, 1)
+        divider.BackgroundColor3 = themeBorder
+        divider.BorderSizePixel = 0
+        divider.Parent = panel
+        local scroller = Instance.new("ScrollingFrame")
+        scroller.Name = "Messages"
+        scroller.Position = UDim2.new(0, 0, 0, 55)
+        scroller.Size = UDim2.new(1, 0, 1, -55 - 74)
+        scroller.BackgroundTransparency = 1
+        scroller.BorderSizePixel = 0
+        scroller.CanvasSize = UDim2.new(0, 0, 0, 0)
+        scroller.AutomaticCanvasSize = Enum.AutomaticSize.Y
+        scroller.ScrollBarThickness = 6
+        scroller.ScrollBarImageColor3 = themeBorder
+        scroller.ScrollBarImageTransparency = 0.2
+        scroller.ScrollingDirection = Enum.ScrollingDirection.Y
+        scroller.Parent = panel
+        local msgPadding = Instance.new("UIPadding")
+        msgPadding.PaddingTop = UDim.new(0, 10)
+        msgPadding.PaddingBottom = UDim.new(0, 10)
+        msgPadding.PaddingLeft = UDim.new(0, 14)
+        msgPadding.PaddingRight = UDim.new(0, 14)
+        msgPadding.Parent = scroller
+        local msgLayout = Instance.new("UIListLayout")
+        msgLayout.FillDirection = Enum.FillDirection.Vertical
+        msgLayout.SortOrder = Enum.SortOrder.LayoutOrder
+        msgLayout.Padding = UDim.new(0, 7)
+        msgLayout.Parent = scroller
+        local emptyLabel = Instance.new("TextLabel")
+        emptyLabel.Name = "Empty"
+        emptyLabel.BackgroundTransparency = 1
+        emptyLabel.Size = UDim2.new(1, 0, 0, 56)
+        emptyLabel.Font = bodyFont
+        emptyLabel.TextSize = 12
+        emptyLabel.TextWrapped = true
+        emptyLabel.TextColor3 = mutedText
+        emptyLabel.Text = "No messages yet. Say hi and the owner will see it here."
+        emptyLabel.LayoutOrder = 0
+        emptyLabel.Parent = scroller
+        local statusLabel = Instance.new("TextLabel")
+        statusLabel.Name = "Status"
+        statusLabel.Position = UDim2.new(0, 14, 1, -70)
+        statusLabel.Size = UDim2.new(1, -28, 0, 14)
+        statusLabel.BackgroundTransparency = 1
+        statusLabel.Font = bodyFont
+        statusLabel.TextSize = 11
+        statusLabel.TextColor3 = mutedText
+        statusLabel.TextXAlignment = Enum.TextXAlignment.Left
+        statusLabel.TextTruncate = Enum.TextTruncate.AtEnd
+        statusLabel.Text = ""
+        statusLabel.Parent = panel
+        local composer = Instance.new("Frame")
+        composer.Name = "Composer"
+        composer.Position = UDim2.new(0, 0, 1, -54)
+        composer.Size = UDim2.new(1, 0, 0, 54)
+        composer.BackgroundTransparency = 1
+        composer.Parent = panel
+        local inputBox = Instance.new("TextBox")
+        inputBox.Name = "Input"
+        inputBox.Position = UDim2.new(0, 12, 0, 8)
+        inputBox.Size = UDim2.new(1, -84, 0, 40)
+        inputBox.BackgroundColor3 = inputBg
+        inputBox.BorderSizePixel = 0
+        inputBox.Font = bodyFont
+        inputBox.TextSize = 13
+        inputBox.TextColor3 = primaryText
+        inputBox.PlaceholderColor3 = mutedText
+        inputBox.PlaceholderText = "Write a message..."
+        inputBox.Text = ""
+        inputBox.ClearTextOnFocus = false
+        inputBox.TextXAlignment = Enum.TextXAlignment.Left
+        inputBox.TextTruncate = Enum.TextTruncate.AtEnd
+        inputBox.Parent = composer
+        addChatCorner(inputBox, 3)
+        local inputPadding = Instance.new("UIPadding")
+        inputPadding.PaddingLeft = UDim.new(0, 10)
+        inputPadding.Parent = inputBox
+        local sendBtn = Instance.new("TextButton")
+        sendBtn.Name = "Send"
+        sendBtn.AnchorPoint = Vector2.new(1, 0)
+        sendBtn.Position = UDim2.new(1, -12, 0, 8)
+        sendBtn.Size = UDim2.new(0, 58, 0, 40)
+        sendBtn.BackgroundColor3 = accentColor
+        sendBtn.BorderSizePixel = 0
+        sendBtn.AutoButtonColor = false
+        sendBtn.Font = headerFont
+        sendBtn.TextSize = 12
+        sendBtn.TextColor3 = Color3.new(1, 1, 1)
+        sendBtn.Text = "Send"
+        sendBtn.Parent = composer
+        addChatCorner(sendBtn, 3)
+        sendBtn.MouseEnter:Connect(function()
+            tweenChat(sendBtn, 0.15, Enum.EasingStyle.Quad, Enum.EasingDirection.Out, { BackgroundColor3 = accentColor:Lerp(Color3.new(1, 1, 1), 0.14) })
+        end)
+        sendBtn.MouseLeave:Connect(function()
+            tweenChat(sendBtn, 0.15, Enum.EasingStyle.Quad, Enum.EasingDirection.Out, { BackgroundColor3 = accentColor })
+        end)
+        local function submitChatMsg()
+            local trimmedText = tostring(inputBox.Text or ""):gsub("^%s+", ""):gsub("%s+$", "")
+            if trimmedText == "" then
+                return
+            end
+            if not ownerChat.send then
+                statusLabel.TextColor3 = dangerColor
+                statusLabel.Text = "Not connected yet, try again in a moment."
+                return
+            end
+            inputBox.Text = ""
+            statusLabel.TextColor3 = mutedText
+            statusLabel.Text = "Sending..."
+            pcall(ownerChat.send, trimmedText)
+        end
+        sendBtn.MouseButton1Click:Connect(submitChatMsg)
+        inputBox.FocusLost:Connect(function(enterPressed)
+            if enterPressed then
+                submitChatMsg()
+            end
+        end)
+        attachMobileKeyboardLift(panel, inputBox, UDim2.new(1, -14, 1, -14))
+        ownerChat.gui = chatGui
+        ownerChat.panel = panel
+        ownerChat.scroller = scroller
+        ownerChat.layout = msgLayout
+        ownerChat.empty = emptyLabel
+        ownerChat.input = inputBox
+        ownerChat.status = statusLabel
+        ownerChat.colors = {
+            panel = panelBg,
+            option = inputBg,
+            muted = mutedText,
+            white = primaryText,
+            danger = dangerColor,
+        }
+        return panel
+    end
+    local function appendChatMessage(sender, body, unusedTimestamp, msgId)
+        if not (ownerChat.scroller and ownerChat.scroller.Parent) then
+            return
+        end
+        if msgId and ownerChat.seen[msgId] then
+            return
+        end
+        if msgId then
+            ownerChat.seen[msgId] = true
+        end
+        if ownerChat.empty then
+            ownerChat.empty.Visible = false
+        end
+        local colors = ownerChat.colors or {}
+        local isOwner = sender == "owner"
+        local rowFrame = Instance.new("Frame")
+        rowFrame.Name = isOwner and "OwnerMessage" or "PlayerMessage"
+        rowFrame.BackgroundTransparency = 1
+        rowFrame.Size = UDim2.new(1, 0, 0, 0)
+        rowFrame.AutomaticSize = Enum.AutomaticSize.Y
+        rowFrame.LayoutOrder = ownerChat.messageSerial or 0
+        ownerChat.messageSerial = (ownerChat.messageSerial or 0) + 1
+        rowFrame.Parent = ownerChat.scroller
+        local rowLayout = Instance.new("UIListLayout")
+        rowLayout.FillDirection = Enum.FillDirection.Horizontal
+        rowLayout.HorizontalAlignment = isOwner and Enum.HorizontalAlignment.Left or Enum.HorizontalAlignment.Right
+        rowLayout.SortOrder = Enum.SortOrder.LayoutOrder
+        rowLayout.Parent = rowFrame
+        local bubble = Instance.new("TextLabel")
+        bubble.BackgroundColor3 = isOwner and (colors.option or Color3.fromRGB(33, 33, 40)) or accentColor
+        bubble.BorderSizePixel = 0
+        bubble.Size = UDim2.new(0, 0, 0, 0)
+        bubble.AutomaticSize = Enum.AutomaticSize.XY
+        bubble.Font = bodyFont
+        bubble.TextSize = 13
+        bubble.TextWrapped = true
+        bubble.TextColor3 = isOwner and (colors.white or Color3.fromRGB(255, 255, 255)) or Color3.new(1, 1, 1)
+        bubble.TextXAlignment = Enum.TextXAlignment.Left
+        bubble.TextYAlignment = Enum.TextYAlignment.Top
+        bubble.Text = tostring(body or "")
+        bubble.Parent = rowFrame
+        local bubbleConstraint = Instance.new("UISizeConstraint")
+        bubbleConstraint.MaxSize = Vector2.new(236, 2000)
+        bubbleConstraint.Parent = bubble
+        local bubbleCorner = Instance.new("UICorner")
+        bubbleCorner.CornerRadius = UDim.new(0, 3)
+        bubbleCorner.Parent = bubble
+        local bubblePadding = Instance.new("UIPadding")
+        bubblePadding.PaddingTop = UDim.new(0, 8)
+        bubblePadding.PaddingBottom = UDim.new(0, 8)
+        bubblePadding.PaddingLeft = UDim.new(0, 10)
+        bubblePadding.PaddingRight = UDim.new(0, 10)
+        bubblePadding.Parent = bubble
+        return bubble
+    end
+    ownerChat.scrollToBottom = function()
+        task.defer(function()
+            if not (ownerChat.scroller and ownerChat.layout) then
+                return
+            end
+            pcall(function()
+                ownerChat.scroller.CanvasPosition = Vector2.new(0, math.max(0, ownerChat.layout.AbsoluteContentSize.Y - ownerChat.scroller.AbsoluteSize.Y))
+            end)
+        end)
+    end
+    ownerChat.hideLauncherDot = function()
+        if ownerChat.launcherDot then
+            ownerChat.launcherDot.Visible = false
+        end
+    end
+    ownerChat.showLauncher = function()
+        if ownerChat.launcher and ownerChat.launcher.Parent then
+            return
+        end
+        local guiParent = getGuiParent()
+        if not guiParent then
+            return
+        end
+        destroyExistingGui("LuaProtectChatLauncher")
+        local launcherGui = Instance.new("ScreenGui")
+        launcherGui.Name = "LuaProtectChatLauncher"
+        launcherGui.ResetOnSpawn = false
+        applySafeInsets(launcherGui)
+        launcherGui.DisplayOrder = 44
+        pcall(function()
+            if syn and syn.protect_gui then
+                syn.protect_gui(launcherGui)
+            elseif protect_gui then
+                protect_gui(launcherGui)
+            end
+        end)
+        launcherGui.Parent = guiParent
+        local launcherBtn = Instance.new("TextButton")
+        launcherBtn.Name = "Launcher"
+        launcherBtn.AnchorPoint = Vector2.new(1, 1)
+        launcherBtn.Position = UDim2.new(1, -14, 1, -14)
+        launcherBtn.Size = UDim2.new(0, 116, 0, 40)
+        launcherBtn.BackgroundColor3 = themeBg
+        launcherBtn.BackgroundTransparency = 0.03
+        launcherBtn.BorderSizePixel = 0
+        launcherBtn.AutoButtonColor = false
+        launcherBtn.Font = headerFont
+        launcherBtn.TextSize = 12
+        launcherBtn.TextColor3 = themeText
+        launcherBtn.Text = "Support chat"
+        launcherBtn.Parent = launcherGui
+        local btnCorner = Instance.new("UICorner")
+        btnCorner.CornerRadius = UDim.new(0, 3)
+        btnCorner.Parent = launcherBtn
+        local btnStroke = Instance.new("UIStroke")
+        btnStroke.Color = themeBorder
+        btnStroke.Thickness = 1
+        btnStroke.Transparency = 0
+        btnStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+        btnStroke.Parent = launcherBtn
+        local unreadDot = Instance.new("Frame")
+        unreadDot.Name = "Unread"
+        unreadDot.AnchorPoint = Vector2.new(1, 0)
+        unreadDot.Position = UDim2.new(1, -3, 0, -1)
+        unreadDot.Size = UDim2.new(0, 9, 0, 9)
+        unreadDot.BackgroundColor3 = accentColor
+        unreadDot.BorderSizePixel = 0
+        unreadDot.Visible = false
+        unreadDot.Parent = launcherBtn
+        local dotCorner = Instance.new("UICorner")
+        dotCorner.CornerRadius = UDim.new(1, 0)
+        dotCorner.Parent = unreadDot
+        launcherBtn.MouseButton1Click:Connect(function()
+            pcall(function()
+                ownerChat.openPanel(true)
+            end)
+        end)
+        ownerChat.launcher = launcherGui
+        ownerChat.launcherDot = unreadDot
+    end
+    ownerChat.resetMessages = function()
+        ownerChat.seen = {}
+        if ownerChat.scroller then
+            for idx, child in ipairs(ownerChat.scroller:GetChildren()) do
+                if child:IsA("Frame") then
+                    child:Destroy()
+                end
+            end
+        end
+        if ownerChat.empty then
+            ownerChat.empty.Visible = true
+        end
+    end
+    ownerChat.renderHistory = function(messages)
+        ownerChat.resetMessages()
+        if type(messages) == "table" then
+            for idx, msgItem in ipairs(messages) do
+                if type(msgItem) == "table" then
+                    appendChatMessage(msgItem.from or msgItem.sender, msgItem.body, msgItem.at or msgItem.createdAt, msgItem.id)
+                end
+            end
+        end
+        ownerChat.scrollToBottom()
+    end
+    ownerChat.onOwnerMessage = function(msgData)
+        if ownerChat.showLauncher then
+            pcall(ownerChat.showLauncher)
+        end
+        if not ownerChat.open then
+            pcall(function()
+                ownerChat.openPanel(false)
+            end)
+        end
+        appendChatMessage("owner", msgData.body, msgData.at, msgData.id)
+        if not ownerChat.open then
+            if ownerChat.launcherDot then
+                ownerChat.launcherDot.Visible = true
+            end
+        else
+            ownerChat.hideLauncherDot()
+            ownerChat.scrollToBottom()
+        end
+    end
+    ownerChat.onSendResult = function(sendOk, errMsg, sentMsg)
+        if sendOk then
+            appendChatMessage("player", sentMsg.body, sentMsg.at, sentMsg.id)
+            if ownerChat.status then
+                ownerChat.status.TextColor3 = ownerChat.colors and ownerChat.colors.muted or Color3.fromRGB(150, 150, 162)
+                ownerChat.status.Text = ""
+            end
+            ownerChat.scrollToBottom()
+        elseif ownerChat.status then
+            ownerChat.status.TextColor3 = ownerChat.colors and ownerChat.colors.danger or Color3.fromRGB(248, 113, 113)
+            ownerChat.status.Text = tostring(errMsg or "Could not send your message.")
+        end
+    end
+    ownerChat.close = function()
+        ownerChat.open = false
+        if ownerChat.input then
+            pcall(function()
+                ownerChat.input:ReleaseFocus()
+            end)
+        end
+        if ownerChat.panel then
+            ownerChat.panel.Visible = false
+        end
+    end
+    feedbackUI = {}
+    function feedbackUI.close()
+
+        -- [10] Script Feedback / Star Rating Modal (LuaProtect.Feedback)
+
+        local gui = feedbackUI.gui
+        local reviewCard = gui and gui:FindFirstChild("ReviewCard")
+        feedbackUI.gui = nil
+        feedbackUI.hint = nil
+        feedbackUI.sendBtn = nil
+        feedbackUI.comment = nil
+        feedbackUI.stars = {}
+        feedbackUI.callback = nil
+        feedbackUI.busy = false
+        feedbackUI.isOpen = false
+        if not gui then
+            return
+        end
+        task.spawn(function()
+            pcall(function()
+                local closeTween = TweenInfo.new(0.2, Enum.EasingStyle.Quart, Enum.EasingDirection.In)
+                local backdrop = gui:FindFirstChild("Backdrop")
+                if reviewCard then
+                    TweenService:Create(reviewCard, closeTween, { BackgroundTransparency = 1, Position = UDim2.new(0.5, 0, 0.5, 16) }):Play()
+                end
+                if backdrop then
+                    TweenService:Create(backdrop, closeTween, { BackgroundTransparency = 1 }):Play()
+                end
+                for idx, desc in ipairs(gui:GetDescendants()) do
+                    if desc:IsA("TextLabel") or desc:IsA("TextButton") or desc:IsA("TextBox") then
+                        TweenService:Create(desc, closeTween, { TextTransparency = 1 }):Play()
+                    elseif desc:IsA("ImageLabel") then
+                        TweenService:Create(desc, closeTween, { ImageTransparency = 1 }):Play()
+                    elseif desc:IsA("UIStroke") then
+                        TweenService:Create(desc, closeTween, { Transparency = 1 }):Play()
+                    elseif desc:IsA("Frame") then
+                        TweenService:Create(desc, closeTween, { BackgroundTransparency = 1 }):Play()
+                    end
+                end
+            end)
+            task.wait(0.22)
+            pcall(function()
+                gui:Destroy()
+            end)
+        end)
+    end
+    function feedbackUI.onResult(result)
+        if type(result) ~= "table" then
+            return
+        end
+        feedbackUI.busy = false
+        local isOk = result.ok == true
+        if isOk then
+            if feedbackUI.sendBtn then
+                feedbackUI.sendBtn.Text = "Sent"
+            end
+            if feedbackUI.hint then
+                feedbackUI.hint.Text = "Thanks! Your review was saved."
+            end
+            task.delay(1.4, function()
+                pcall(feedbackUI.close)
+            end)
+        else
+            if feedbackUI.sendBtn then
+                feedbackUI.sendBtn.Text = "Send review"
+            end
+            if feedbackUI.hint then
+                feedbackUI.hint.Text = tostring(result.message or "Could not send your review.")
+            end
+        end
+        local cb = feedbackUI.callback
+        feedbackUI.callback = nil
+        if cb then
+            pcall(cb, isOk, result)
+        end
+    end
+    function feedbackUI.onOfferResult(offerResult)
+        local queuedOpts = feedbackUI.queued
+        feedbackUI.queued = nil
+        if type(offerResult) ~= "table" or offerResult.allowed ~= true then
+            feedbackUI.offerDenied = true
+            feedbackUI.offerMessage = type(offerResult) == "table" and offerResult.message or nil
+            return
+        end
+        feedbackUI.offerDenied = false
+        if queuedOpts then
+            pcall(feedbackUI.show, queuedOpts, true)
+        end
+    end
+    function feedbackUI.show(opts, skipOfferCheck)
+        opts = type(opts) == "table" and opts or {}
+        if not skipOfferCheck and feedbackUI.requestOffer then
+            if feedbackUI.offerDenied then
+                return false, feedbackUI.offerMessage
+            end
+            if feedbackUI.queued then
+                return true
+            end
+            feedbackUI.queued = opts
+            local reqOk = pcall(feedbackUI.requestOffer)
+            if not reqOk then
+                feedbackUI.queued = nil
+            else
+                task.delay(6, function()
+                    if feedbackUI.queued == opts then
+                        feedbackUI.queued = nil
+                        pcall(feedbackUI.show, opts, true)
+                    end
+                end)
+                return true
+            end
+        end
+        local guiParent = getGuiParent()
+        if not guiParent then
+            return false, "no GUI available"
+        end
+        if feedbackUI.isOpen then
+            pcall(feedbackUI.close)
+        end
+        destroyExistingGui("LuaProtectFeedback")
+        local accent = themeAccent or Color3.fromRGB(168, 85, 247)
+        local feedbackGui = Instance.new("ScreenGui")
+        feedbackGui.Name = "LuaProtectFeedback"
+        feedbackGui.ResetOnSpawn = false
+        feedbackGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+        applySafeInsets(feedbackGui)
+        feedbackGui.DisplayOrder = 35
+        pcall(function()
+            if syn and syn.protect_gui then
+                syn.protect_gui(feedbackGui)
+            elseif protect_gui then
+                protect_gui(feedbackGui)
+            end
+        end)
+        local parentOk = pcall(function()
+            feedbackGui.Parent = guiParent
+        end)
+        if not parentOk or not feedbackGui.Parent then
+            pcall(function()
+                feedbackGui.Parent = (localPlayer and (localPlayer:FindFirstChild("PlayerGui") or localPlayer:WaitForChild("PlayerGui", 5))) or CoreGui
+            end)
+        end
+        local backdrop = Instance.new("TextButton")
+        backdrop.Name = "Backdrop"
+        backdrop.Size = UDim2.new(1, 0, 1, 0)
+        backdrop.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+        backdrop.BackgroundTransparency = 1
+        backdrop.BorderSizePixel = 0
+        backdrop.Text = ""
+        backdrop.AutoButtonColor = false
+        backdrop.Parent = feedbackGui
+        local card = Instance.new("Frame")
+        card.Name = "ReviewCard"
+        card.AnchorPoint = Vector2.new(0.5, 0.5)
+        card.Position = UDim2.new(0.5, 0, 0.5, 16)
+        card.Size = UDim2.new(1, -24, 0, 0)
+        card.AutomaticSize = Enum.AutomaticSize.Y
+        card.BackgroundColor3 = themeBg
+        card.BackgroundTransparency = 1
+        card.BorderSizePixel = 0
+        card.Parent = feedbackGui
+        Instance.new("UICorner", card).CornerRadius = UDim.new(0, 3)
+        local sizeConstraint = Instance.new("UISizeConstraint")
+        sizeConstraint.MaxSize = Vector2.new(440, 600)
+        sizeConstraint.Parent = card
+        local cardStroke = Instance.new("UIStroke")
+        cardStroke.Color = Color3.fromRGB(45, 45, 45)
+        cardStroke.Transparency = 1
+        cardStroke.Parent = card
+        local cardPadding = Instance.new("UIPadding")
+        cardPadding.PaddingTop, cardPadding.PaddingBottom = UDim.new(0, 22), UDim.new(0, 22)
+        cardPadding.PaddingLeft, cardPadding.PaddingRight = UDim.new(0, 22), UDim.new(0, 22)
+        cardPadding.Parent = card
+        local cardLayout = Instance.new("UIListLayout")
+        cardLayout.FillDirection = Enum.FillDirection.Vertical
+        cardLayout.SortOrder = Enum.SortOrder.LayoutOrder
+        cardLayout.Padding = UDim.new(0, 14)
+        cardLayout.Parent = card
+        local headerFrame = Instance.new("Frame")
+        headerFrame.Size = UDim2.new(1, 0, 0, 36)
+        headerFrame.BackgroundTransparency = 1
+        headerFrame.LayoutOrder = 1
+        headerFrame.Parent = card
+        local iconBox = Instance.new("Frame")
+        iconBox.Size = UDim2.new(0, 36, 0, 36)
+        iconBox.BackgroundColor3 = accent
+        iconBox.BackgroundTransparency = 0.86
+        iconBox.BorderSizePixel = 0
+        iconBox.Parent = headerFrame
+        Instance.new("UICorner", iconBox).CornerRadius = UDim.new(0, 3)
+        local iconImg = Instance.new("ImageLabel")
+        iconImg.Size = UDim2.new(0, 22, 0, 22)
+        iconImg.AnchorPoint = Vector2.new(0.5, 0.5)
+        iconImg.Position = UDim2.new(0.5, 0, 0.5, 0)
+        iconImg.BackgroundTransparency = 1
+        iconImg.Image = "rbxassetid://10709752996"
+        iconImg.ImageColor3 = accent
+        iconImg.Parent = iconBox
+        local titleLabel = Instance.new("TextLabel")
+        titleLabel.Position = UDim2.new(0, 48, 0, 0)
+        titleLabel.Size = UDim2.new(1, -84, 1, 0)
+        titleLabel.BackgroundTransparency = 1
+        titleLabel.Font = headerFont
+        titleLabel.TextSize = 20
+        titleLabel.TextColor3 = themeText
+        titleLabel.TextXAlignment = Enum.TextXAlignment.Left
+        titleLabel.TextTruncate = Enum.TextTruncate.AtEnd
+        titleLabel.Text = tostring(opts.title or ((scriptName ~= "" and scriptName) or "Rate this script"))
+        titleLabel.Parent = headerFrame
+        local closeBtn = Instance.new("TextButton")
+        closeBtn.AnchorPoint = Vector2.new(1, 0.5)
+        closeBtn.Position = UDim2.new(1, 0, 0.5, 0)
+        closeBtn.Size = UDim2.new(0, 36, 0, 36)
+        closeBtn.BackgroundTransparency = 1
+        closeBtn.Font = headerFont
+        closeBtn.TextSize = 16
+        closeBtn.TextColor3 = themeMuted
+        closeBtn.Text = "\21"
+        closeBtn.Parent = headerFrame
+        renderCloseCross(closeBtn)
+        local msgLabel = Instance.new("TextLabel")
+        msgLabel.Size = UDim2.new(1, 0, 0, 0)
+        msgLabel.AutomaticSize = Enum.AutomaticSize.Y
+        msgLabel.BackgroundTransparency = 1
+        msgLabel.Font = bodyFont
+        msgLabel.TextSize = 15
+        msgLabel.TextColor3 = themeMuted
+        msgLabel.TextWrapped = true
+        msgLabel.TextXAlignment = Enum.TextXAlignment.Left
+        msgLabel.Text = tostring(opts.message or "Tap a star, then send. Only the developer sees your review.")
+        msgLabel.LayoutOrder = 2
+        msgLabel.Parent = card
+        feedbackUI.gui = feedbackGui
+        feedbackUI.stars = {}
+        feedbackUI.rating = 0
+        feedbackUI.busy = false
+        feedbackUI.isOpen = true
+        local starsFrame = Instance.new("Frame")
+        starsFrame.Name = "Stars"
+        starsFrame.Size = UDim2.new(1, 0, 0, 52)
+        starsFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+        starsFrame.BackgroundTransparency = 0.96
+        starsFrame.BorderSizePixel = 0
+        starsFrame.LayoutOrder = 3
+        starsFrame.Parent = card
+        Instance.new("UICorner", starsFrame).CornerRadius = UDim.new(0, 3)
+        local starsLayout = Instance.new("UIListLayout")
+        starsLayout.FillDirection = Enum.FillDirection.Horizontal
+        starsLayout.SortOrder = Enum.SortOrder.LayoutOrder
+        starsLayout.Padding = UDim.new(0, 8)
+        starsLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+        starsLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+        starsLayout.Parent = starsFrame
+        local function updateStarHighlight(hoverRating)
+            local activeStars = hoverRating or feedbackUI.rating
+            for idx, starBtn in ipairs(feedbackUI.stars) do
+                starBtn.TextColor3 = idx <= activeStars and themeText or themeMuted
+            end
+        end
+        for starIndex = 1, 5 do
+            local starBtn = Instance.new("TextButton")
+            starBtn.Name = "Star" .. starIndex
+            starBtn.Size = UDim2.new(0, 34, 0, 34)
+            starBtn.BackgroundTransparency = 1
+            starBtn.AutoButtonColor = false
+            starBtn.Font = Enum.Font.GothamBold
+            starBtn.TextSize = 24
+            starBtn.TextColor3 = themeMuted
+            starBtn.Text = "u{2605}" -- Note: obfuscator stripped leading backslash from "\u{2605}" star glyph
+            starBtn.LayoutOrder = starIndex
+            starBtn.Parent = starsFrame
+            table.insert(feedbackUI.stars, starBtn)
+            starBtn.MouseEnter:Connect(function()
+                updateStarHighlight(starIndex)
+            end)
+            starBtn.MouseLeave:Connect(function()
+                updateStarHighlight()
+            end)
+            starBtn.MouseButton1Click:Connect(function()
+                feedbackUI.rating = starIndex
+                updateStarHighlight()
+                if feedbackUI.hint then
+                    feedbackUI.hint.Text = ""
+                end
+            end)
+        end
+        local commentFrame = Instance.new("Frame")
+        commentFrame.Name = "CommentBox"
+        commentFrame.Size = UDim2.new(1, 0, 0, 88)
+        commentFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+        commentFrame.BackgroundTransparency = 0.96
+        commentFrame.BorderSizePixel = 0
+        commentFrame.LayoutOrder = 4
+        commentFrame.Parent = card
+        Instance.new("UICorner", commentFrame).CornerRadius = UDim.new(0, 3)
+        local commentBox = Instance.new("TextBox")
+        commentBox.Position = UDim2.new(0, 16, 0, 12)
+        commentBox.Size = UDim2.new(1, -32, 1, -24)
+        commentBox.BackgroundTransparency = 1
+        commentBox.Font = bodyFont
+        commentBox.TextSize = 15
+        commentBox.TextColor3 = themeText
+        commentBox.TextXAlignment = Enum.TextXAlignment.Left
+        commentBox.TextYAlignment = Enum.TextYAlignment.Top
+        commentBox.MultiLine = true
+        commentBox.TextWrapped = true
+        commentBox.PlaceholderText = tostring(opts.placeholder or "Anything to add? (optional)")
+        commentBox.PlaceholderColor3 = themeMuted
+        commentBox.Text = ""
+        commentBox.ClearTextOnFocus = false
+        commentBox.Parent = commentFrame
+        feedbackUI.comment = commentBox
+        local sendBtn = Instance.new("TextButton")
+        sendBtn.Name = "Send"
+        sendBtn.Size = UDim2.new(1, 0, 0, 44)
+        sendBtn.BackgroundColor3 = accent
+        sendBtn.AutoButtonColor = true
+        sendBtn.Font = headerFont
+        sendBtn.TextSize = 15
+        sendBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+        sendBtn.Text = "Send review"
+        sendBtn.LayoutOrder = 5
+        sendBtn.Parent = card
+        Instance.new("UICorner", sendBtn).CornerRadius = UDim.new(0, 3)
+        feedbackUI.sendBtn = sendBtn
+        local skipBtn = Instance.new("TextButton")
+        skipBtn.Name = "Skip"
+        skipBtn.Size = UDim2.new(1, 0, 0, 44)
+        skipBtn.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+        skipBtn.BackgroundTransparency = 0.94
+        skipBtn.BorderSizePixel = 0
+        skipBtn.AutoButtonColor = true
+        skipBtn.Font = headerFont
+        skipBtn.TextSize = 14
+        skipBtn.TextColor3 = themeText
+        skipBtn.Text = "Maybe later"
+        skipBtn.LayoutOrder = 6
+        skipBtn.Parent = card
+        Instance.new("UICorner", skipBtn).CornerRadius = UDim.new(0, 3)
+        local skipStroke = Instance.new("UIStroke")
+        skipStroke.Color = Color3.fromRGB(55, 55, 55)
+        skipStroke.Transparency = 0.5
+        skipStroke.Parent = skipBtn
+        local hintLabel = Instance.new("TextLabel")
+        hintLabel.Size = UDim2.new(1, 0, 0, 18)
+        hintLabel.BackgroundTransparency = 1
+        hintLabel.Font = bodyFont
+        hintLabel.TextSize = 13
+        hintLabel.TextColor3 = themeMuted
+        hintLabel.TextXAlignment = Enum.TextXAlignment.Left
+        hintLabel.Text = ""
+        hintLabel.LayoutOrder = 7
+        hintLabel.Parent = card
+        feedbackUI.hint = hintLabel
+        skipBtn.MouseButton1Click:Connect(function()
+            pcall(feedbackUI.close)
+        end)
+        closeBtn.MouseButton1Click:Connect(function()
+            pcall(feedbackUI.close)
+        end)
+        backdrop.MouseButton1Click:Connect(function()
+            pcall(feedbackUI.close)
+        end)
+        attachMobileKeyboardLift(card, commentBox, UDim2.new(0.5, 0, 0.5, 0))
+        feedbackUI.callback = type(opts.callback) == "function" and opts.callback or nil
+        local curSerial = (feedbackUI.serial or 0) + 1
+        feedbackUI.serial = curSerial
+        sendBtn.MouseButton1Click:Connect(function()
+            if feedbackUI.busy then
+                return
+            end
+            if feedbackUI.rating < 1 then
+                hintLabel.Text = "Pick a star rating first."
+                return
+            end
+            if not feedbackUI.send then
+                hintLabel.Text = "You are not connected right now."
+                return
+            end
+            feedbackUI.busy = true
+            sendBtn.Text = "..."
+            hintLabel.Text = ""
+            local sendOk = pcall(feedbackUI.send, feedbackUI.rating, commentBox.Text)
+            if not sendOk then
+                feedbackUI.busy = false
+                sendBtn.Text = "Send review"
+                hintLabel.Text = "Could not send that. Try again."
+                return
+            end
+            task.delay(12, function()
+                if feedbackUI.busy and feedbackUI.serial == curSerial then
+                    feedbackUI.busy = false
+                    if feedbackUI.sendBtn then
+                        feedbackUI.sendBtn.Text = "Send review"
+                    end
+                    if feedbackUI.hint then
+                        feedbackUI.hint.Text = "No answer from the server. Try again."
+                    end
+                end
+            end)
+        end)
+        local openTween = TweenInfo.new(0.25, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+        TweenService:Create(card, openTween, { BackgroundTransparency = 0.03, Position = UDim2.new(0.5, 0, 0.5, 0) }):Play()
+        TweenService:Create(backdrop, openTween, { BackgroundTransparency = 0.45 }):Play()
+        TweenService:Create(cardStroke, openTween, { Transparency = 0 }):Play()
+        return true
+    end
+    function feedbackUI.Request(selfOrOpts, opts)
+        if selfOrOpts ~= feedbackUI then
+            opts = selfOrOpts
+        end
+        return feedbackUI.show(opts)
+    end
+    feedbackUI.request = feedbackUI.Request
+    feedbackUI.Open = feedbackUI.Request
+    ownerChat.openPanel = function(focusInput)
+        local panel = ensureChatPanel()
+        if not panel then
+            return
+        end
+        ownerChat.open = true
+        panel.Visible = true
+        panel.BackgroundTransparency = 0.4
+        TweenService:Create(panel, TweenInfo.new(0.18, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), { BackgroundTransparency = 0.02 }):Play()
+        if ownerChat.status then
+            ownerChat.status.Text = ""
+        end
+        ownerChat.hideLauncherDot()
+        if not ownerChat.historyRequested and ownerChat.requestHistory then
+            ownerChat.historyRequested = true
+            pcall(ownerChat.requestHistory)
+        end
+        if focusInput and ownerChat.input then
+            pcall(function()
+                ownerChat.input:CaptureFocus()
+            end)
+        end
+        ownerChat.scrollToBottom()
+    end
+
+    -- [11] Console Notification Toast System & Logging Helpers
+
+    local MAX_TOASTS = 4
+    local TOAST_WIDTH = 340
+    local TOAST_UNUSED_HEIGHT = 68
+    local TOAST_MAX_CHARS = 1000
+    local toastOrder = 0
+    local activeToasts = {}
+    local recentToastTimes = {}
+    local getToastStyle = function(level)
+        if level == "error" then
+            return {
+                title = (displayName ~= "" and displayName ~= "Luaprotect" and displayName) or "LuaProtect Error",
+                accent = Color3.fromRGB(239, 68, 68),
+                icon = "rbxassetid://10747384394",
+                duration = 8,
+            }
+        elseif level == "warning" then
+            return {
+                title = (displayName ~= "" and displayName ~= "Luaprotect" and displayName) or "Warning",
+                accent = Color3.fromRGB(245, 158, 11),
+                icon = "rbxassetid://10709753149",
+                duration = 8,
+            }
+        elseif level == "success" then
+            return {
+                title = (displayName ~= "" and displayName ~= "Luaprotect" and displayName) or "LuaProtect",
+                accent = Color3.fromRGB(16, 185, 129),
+                icon = "rbxassetid://10709790644",
+                duration = 6,
+            }
+        end
+        return {
+            title = (displayName ~= "" and displayName ~= "Luaprotect" and displayName) or "LuaProtect",
+            accent = themeAccent or Color3.fromRGB(59, 130, 246),
+            icon = "rbxassetid://10709752996",
+            duration = 6,
+        }
+    end
+    local sanitizeToastText = function(rawText)
+        local cleaned = tostring(rawText or ""):gsub("\r", ""):gsub("^%s+", ""):gsub("%s+$", "")
+        if #cleaned > TOAST_MAX_CHARS then
+            cleaned = cleaned:sub(1, TOAST_MAX_CHARS - 3) .. "..."
+        end
+        return cleaned
+    end
+    local isErrorMessage = function(text)
+        local lowerText = string.lower(tostring(text or ""))
+        local errorKeywords = {
+            "error",
+            "failed",
+            "failure",
+            "could not",
+            "cannot",
+            "invalid key",
+            "banned",
+            "refused",
+            "rate limited",
+            "superseded",
+        }
+        for idx, kw in ipairs(errorKeywords) do
+            if lowerText:find(kw, 1, true) then
+                return true
+            end
+        end
+        return false
+    end
+    local isSuccessMessage = function(text)
+        local lowerText = string.lower(tostring(text or ""))
+        local successKeywords = { "connected", "authenticated", "success", "securely", "authorized", "loaded" }
+        for idx, kw in ipairs(successKeywords) do
+            if lowerText:find(kw, 1, true) then
+                return true
+            end
+        end
+        return false
+    end
+    local dismissToast = function(toastEntry, immediate)
+        if not toastEntry or toastEntry.removed then
+            return
+        end
+        toastEntry.removed = true
+        for idx, item in ipairs(activeToasts) do
+            if item == toastEntry then
+                table.remove(activeToasts, idx)
+                break
+            end
+        end
+        if not toastEntry.card or not toastEntry.card.Parent then
+            return
+        end
+        if immediate then
+            toastEntry.card:Destroy()
+            return
+        end
+        local fadeTween = TweenInfo.new(0.2, Enum.EasingStyle.Quart, Enum.EasingDirection.In)
+        pcall(function()
+            TweenService:Create(toastEntry.card, fadeTween, { BackgroundTransparency = 1, Position = UDim2.new(0, 24, 0, 0) }):Play()
+            if toastEntry.stroke then
+                TweenService:Create(toastEntry.stroke, fadeTween, { Transparency = 1 }):Play()
+            end
+            if toastEntry.iconFrame then
+                TweenService:Create(toastEntry.iconFrame, fadeTween, { BackgroundTransparency = 1 }):Play()
+            end
+            if toastEntry.iconImg then
+                TweenService:Create(toastEntry.iconImg, fadeTween, { ImageTransparency = 1 }):Play()
+            end
+            TweenService:Create(toastEntry.title, fadeTween, { TextTransparency = 1 }):Play()
+            local msgTween = TweenService:Create(toastEntry.message, fadeTween, { TextTransparency = 1 })
+            msgTween:Play()
+            msgTween.Completed:Connect(function()
+                if toastEntry.card then
+                    toastEntry.card:Destroy()
+                end
+            end)
+        end)
+    end
+    local disableNotifications = (runnerConfig.DISABLE_NOTIFICATIONS ~= nil and tonumber(runnerConfig.DISABLE_NOTIFICATIONS) == 1)
+    local showToast = function(level, rawMsg)
+        if disableNotifications and level ~= "error" then
+            return
+        end
+        pcall(function()
+            local msgText = sanitizeToastText(rawMsg)
+            if msgText == "" then
+                return
+            end
+            local nowTick = tick()
+            local dedupeKey = tostring(level) .. ":" .. msgText
+            if recentToastTimes[dedupeKey] and nowTick - recentToastTimes[dedupeKey] < 1.5 then
+                return
+            end
+            recentToastTimes[dedupeKey] = nowTick
+            for seenKey, seenAt in pairs(recentToastTimes) do
+                if nowTick - seenAt > 8 then
+                    recentToastTimes[seenKey] = nil
+                end
+            end
+            local guiParent = getGuiParent()
+            if not guiParent then
+                return
+            end
+            local toastGui = guiParent:FindFirstChild("LuaProtectConsoleNotifications")
+            if not toastGui then
+                toastGui = Instance.new("ScreenGui")
+                toastGui.Name = "LuaProtectConsoleNotifications"
+                toastGui.ResetOnSpawn = false
+                applySafeInsets(toastGui)
+                toastGui.DisplayOrder = 25
+                toastGui.Parent = guiParent
+            end
+            local stackFrame = toastGui:FindFirstChild("NotificationStack")
+            if not stackFrame then
+                stackFrame = Instance.new("Frame")
+                stackFrame.Name = "NotificationStack"
+                stackFrame.AnchorPoint = Vector2.new(1, 1)
+                stackFrame.Position = UDim2.new(1, -16, 1, -16)
+                stackFrame.Size = UDim2.new(0, TOAST_WIDTH, 0, 0)
+                stackFrame.AutomaticSize = Enum.AutomaticSize.Y
+                stackFrame.Active = false
+                stackFrame.BackgroundTransparency = 1
+                stackFrame.BorderSizePixel = 0
+                stackFrame.Parent = toastGui
+                local stackConstraint = Instance.new("UISizeConstraint")
+                stackConstraint.MaxSize = Vector2.new(TOAST_WIDTH, 720)
+                stackConstraint.MinSize = Vector2.new(0, 0)
+                stackConstraint.Parent = stackFrame
+                local stackLayout = Instance.new("UIListLayout")
+                stackLayout.Name = "StackLayout"
+                stackLayout.FillDirection = Enum.FillDirection.Vertical
+                stackLayout.HorizontalAlignment = Enum.HorizontalAlignment.Right
+                stackLayout.VerticalAlignment = Enum.VerticalAlignment.Bottom
+                stackLayout.SortOrder = Enum.SortOrder.LayoutOrder
+                stackLayout.Padding = UDim.new(0, 8)
+                stackLayout.Parent = stackFrame
+            end
+            while #activeToasts >= MAX_TOASTS do
+                dismissToast(activeToasts[1], true)
+            end
+            local style = getToastStyle(level)
+            toastOrder = toastOrder + 1
+            local card = Instance.new("Frame")
+            card.Name = "ConsoleToast"
+            card.LayoutOrder = toastOrder
+            card.Size = UDim2.new(1, 0, 0, 0)
+            card.AutomaticSize = Enum.AutomaticSize.Y
+            card.BackgroundColor3 = themeBg
+            card.BackgroundTransparency = 1
+            card.BorderSizePixel = 0
+            card.ClipsDescendants = true
+            card.Parent = stackFrame
+            local cardCorner = Instance.new("UICorner")
+            cardCorner.CornerRadius = UDim.new(0, 3)
+            cardCorner.Parent = card
+            local cardStroke = Instance.new("UIStroke")
+            cardStroke.Color = Color3.fromRGB(45, 45, 45)
+            cardStroke.Transparency = 1
+            cardStroke.Thickness = 1
+            cardStroke.Parent = card
+            local cardPadding = Instance.new("UIPadding")
+            cardPadding.PaddingTop = UDim.new(0, 12)
+            cardPadding.PaddingBottom = UDim.new(0, 12)
+            cardPadding.PaddingLeft = UDim.new(0, 14)
+            cardPadding.PaddingRight = UDim.new(0, 12)
+            cardPadding.Parent = card
+            local rowFrame = Instance.new("Frame")
+            rowFrame.Name = "Row"
+            rowFrame.Size = UDim2.new(1, 0, 0, 0)
+            rowFrame.AutomaticSize = Enum.AutomaticSize.Y
+            rowFrame.BackgroundTransparency = 1
+            rowFrame.BorderSizePixel = 0
+            rowFrame.Parent = card
+            local rowLayout = Instance.new("UIListLayout")
+            rowLayout.FillDirection = Enum.FillDirection.Horizontal
+            rowLayout.HorizontalAlignment = Enum.HorizontalAlignment.Left
+            rowLayout.VerticalAlignment = Enum.VerticalAlignment.Top
+            rowLayout.SortOrder = Enum.SortOrder.LayoutOrder
+            rowLayout.Padding = UDim.new(0, 10)
+            rowLayout.Parent = rowFrame
+            local iconFrame = Instance.new("Frame")
+            iconFrame.Name = "IconFrame"
+            iconFrame.Size = UDim2.new(0, 24, 0, 24)
+            iconFrame.BackgroundColor3 = style.accent
+            iconFrame.BackgroundTransparency = 1
+            iconFrame.BorderSizePixel = 0
+            iconFrame.LayoutOrder = 1
+            iconFrame.Parent = rowFrame
+            local iconCorner = Instance.new("UICorner")
+            iconCorner.CornerRadius = UDim.new(0, 3)
+            iconCorner.Parent = iconFrame
+            local iconImg = Instance.new("ImageLabel")
+            iconImg.Name = "Icon"
+            iconImg.Size = UDim2.new(0, 16, 0, 16)
+            iconImg.AnchorPoint = Vector2.new(0.5, 0.5)
+            iconImg.Position = UDim2.new(0.5, 0, 0.5, 0)
+            iconImg.BackgroundTransparency = 1
+            iconImg.BorderSizePixel = 0
+            iconImg.Image = style.icon
+            iconImg.ImageColor3 = style.accent
+            iconImg.ImageTransparency = 1
+            iconImg.Parent = iconFrame
+            local contentFrame = Instance.new("Frame")
+            contentFrame.Name = "Content"
+            contentFrame.Size = UDim2.new(1, -34, 0, 0)
+            contentFrame.AutomaticSize = Enum.AutomaticSize.Y
+            contentFrame.BackgroundTransparency = 1
+            contentFrame.BorderSizePixel = 0
+            contentFrame.LayoutOrder = 2
+            contentFrame.Parent = rowFrame
+            local contentLayout = Instance.new("UIListLayout")
+            contentLayout.FillDirection = Enum.FillDirection.Vertical
+            contentLayout.HorizontalAlignment = Enum.HorizontalAlignment.Left
+            contentLayout.SortOrder = Enum.SortOrder.LayoutOrder
+            contentLayout.Padding = UDim.new(0, 2)
+            contentLayout.Parent = contentFrame
+            local titleLabel = Instance.new("TextLabel")
+            titleLabel.Name = "Title"
+            titleLabel.Size = UDim2.new(1, 0, 0, 16)
+            titleLabel.BackgroundTransparency = 1
+            titleLabel.Font = headerFont
+            titleLabel.Text = style.title
+            titleLabel.TextSize = 13
+            titleLabel.TextColor3 = themeText
+            titleLabel.TextTransparency = 1
+            titleLabel.TextXAlignment = Enum.TextXAlignment.Left
+            titleLabel.TextYAlignment = Enum.TextYAlignment.Center
+            titleLabel.LayoutOrder = 1
+            titleLabel.Parent = contentFrame
+            local msgLabel = Instance.new("TextLabel")
+            msgLabel.Name = "Message"
+            msgLabel.Size = UDim2.new(1, 0, 0, 0)
+            msgLabel.AutomaticSize = Enum.AutomaticSize.Y
+            msgLabel.BackgroundTransparency = 1
+            msgLabel.Font = bodyFont
+            msgLabel.Text = msgText
+            msgLabel.TextSize = 12
+            msgLabel.TextColor3 = themeMuted
+            msgLabel.TextTransparency = 1
+            msgLabel.TextWrapped = true
+            msgLabel.TextTruncate = Enum.TextTruncate.None
+            msgLabel.TextXAlignment = Enum.TextXAlignment.Left
+            msgLabel.TextYAlignment = Enum.TextYAlignment.Top
+            msgLabel.LayoutOrder = 2
+            msgLabel.Parent = contentFrame
+            local toastObj = {
+                card = card,
+                stroke = cardStroke,
+                iconFrame = iconFrame,
+                iconImg = iconImg,
+                title = titleLabel,
+                message = msgLabel,
+                removed = false,
+            }
+            table.insert(activeToasts, toastObj)
+            card.Position = UDim2.new(0, 20, 0, 0)
+            local showTween = TweenInfo.new(0.25, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+            TweenService:Create(card, showTween, { BackgroundTransparency = 0.05, Position = UDim2.new(0, 0, 0, 0) }):Play()
+            TweenService:Create(cardStroke, showTween, { Transparency = 0 }):Play()
+            TweenService:Create(iconFrame, showTween, { BackgroundTransparency = 0.86 }):Play()
+            TweenService:Create(iconImg, showTween, { ImageTransparency = 0 }):Play()
+            TweenService:Create(titleLabel, showTween, { TextTransparency = 0 }):Play()
+            TweenService:Create(msgLabel, showTween, { TextTransparency = 0 }):Play()
+            task.delay(style.duration, function()
+                dismissToast(toastObj, false)
+            end)
+        end)
+    end
+    local function logErrorAndToast(msg, forceError)
+        local msgStr = tostring(msg or "")
+        warn("[" .. displayName .. "] " .. msgStr)
+        local toastLevel = (forceError or isErrorMessage(msgStr)) and "error" or "warning"
+        showToast(toastLevel, msgStr)
+    end
+
+    -- [12] Discord Account Linking Modal
+
+    local cancellableWait
+    local discordLinkState = nil
+    local discordAccent = themeAccent or Color3.fromRGB(88, 101, 242)
+    local formatSixDigitCode = function(code)
+        code = tostring(code or "")
+        if #code == 6 then
+            return code:sub(1, 3) .. " " .. code:sub(4, 6)
+        end
+        return code
+    end
+    local closeDiscordLinkUI = function(linkedSuccess)
+        local state = discordLinkState
+        if not state then
+            return
+        end
+        discordLinkState = nil
+        state.closed = true
+        task.spawn(function()
+            if linkedSuccess then
+                pcall(function()
+                    state.title.Text = "Discord linked"
+                    state.message.Text = "Starting the script..."
+                    state.codeLabel.Text = "Done"
+                    state.codeLabel.TextColor3 = Color3.fromRGB(16, 185, 129)
+                    state.timer.Text = ""
+                end)
+                task.wait(1.2)
+            end
+            pcall(function()
+                local closeTween = TweenInfo.new(0.25, Enum.EasingStyle.Quart, Enum.EasingDirection.In)
+                local gui = state.gui
+                local backdrop = gui and gui:FindFirstChild("Backdrop")
+                if backdrop then
+                    TweenService:Create(backdrop, closeTween, { BackgroundTransparency = 1 }):Play()
+                end
+                TweenService:Create(state.card, closeTween, { BackgroundTransparency = 1, Position = UDim2.new(0.5, 0, 0.5, 16) }):Play()
+                for idx, desc in ipairs(state.card:GetDescendants()) do
+                    if desc:IsA("TextLabel") or desc:IsA("TextButton") or desc:IsA("TextBox") then
+                        TweenService:Create(desc, closeTween, { TextTransparency = 1 }):Play()
+                        if desc.BackgroundTransparency < 1 then
+                            TweenService:Create(desc, closeTween, { BackgroundTransparency = 1 }):Play()
+                        end
+                    elseif desc:IsA("ImageLabel") or desc:IsA("ImageButton") then
+                        TweenService:Create(desc, closeTween, { ImageTransparency = 1 }):Play()
+                        if desc.BackgroundTransparency < 1 then
+                            TweenService:Create(desc, closeTween, { BackgroundTransparency = 1 }):Play()
+                        end
+                    elseif desc:IsA("UIStroke") then
+                        TweenService:Create(desc, closeTween, { Transparency = 1 }):Play()
+                    elseif desc:IsA("Frame") and desc.BackgroundTransparency < 1 then
+                        TweenService:Create(desc, closeTween, { BackgroundTransparency = 1 }):Play()
+                    end
+                end
+            end)
+            task.wait(0.3)
+            pcall(function()
+                if state.gui then
+                    state.gui:Destroy()
+                end
+            end)
+        end)
+    end
+    local showDiscordLinkUI = function(linkData, sendEvent)
+        local isEnterMode = linkData and linkData.mode == "discord"
+        local function refreshCode()
+            sendEvent({ event = "link_code_refresh" })
+        end
+        local codeStr = tostring(linkData and linkData.code or "")
+        local expiresAt = os.clock() + (tonumber(linkData and linkData.expiresIn) or 300)
+        local serverList = {}
+        if linkData and type(linkData.servers) == "table" then
+            for idx, srv in ipairs(linkData.servers) do
+                table.insert(serverList, tostring(srv))
+            end
+        end
+        if #serverList == 0 and linkData and linkData.server then
+            table.insert(serverList, tostring(linkData.server))
+        end
+        local instructionText
+        if #serverList == 1 then
+            instructionText = "Use /link with this code in the " .. serverList[1] .. " Discord server."
+        elseif #serverList > 1 then
+            local lastServer = table.remove(serverList)
+            instructionText = "Use /link with this code in any of these Discord servers: " .. table.concat(serverList, ", ") .. " or " .. lastServer .. "."
+        else
+            instructionText = "Use /link with this code in the script's Discord server."
+        end
+        if isEnterMode then
+            instructionText = instructionText:gsub("^Use /link with this code in", "Run /link in"):gsub("%.$", "") .. ", then enter the code it gives you here."
+        end
+        if discordLinkState and discordLinkState.card and discordLinkState.card.Parent then
+            if discordLinkState.enterMode then
+                discordLinkState.message.Text = instructionText
+                return
+            end
+            discordLinkState.code = codeStr
+            discordLinkState.expiresAt = expiresAt
+            discordLinkState.refreshing = false
+            discordLinkState.message.Text = instructionText
+            discordLinkState.codeLabel.Text = formatSixDigitCode(codeStr)
+            return
+        end
+        pcall(function()
+            local guiParent = getGuiParent()
+            if not guiParent then
+                return
+            end
+            destroyExistingGui("LuaProtectDiscordLink")
+            local linkGui = Instance.new("ScreenGui")
+            linkGui.Name = "LuaProtectDiscordLink"
+            linkGui.ResetOnSpawn = false
+            applySafeInsets(linkGui)
+            linkGui.DisplayOrder = 30
+            linkGui.Parent = guiParent
+            local backdrop = Instance.new("Frame")
+            backdrop.Name = "Backdrop"
+            backdrop.Size = UDim2.new(1, 0, 1, 0)
+            backdrop.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+            backdrop.BackgroundTransparency = 1
+            backdrop.BorderSizePixel = 0
+            backdrop.Active = true
+            backdrop.Parent = linkGui
+            local card = Instance.new("Frame")
+            card.Name = "LinkCard"
+            card.AnchorPoint = Vector2.new(0.5, 0.5)
+            card.Position = UDim2.new(0.5, 0, 0.5, 16)
+            card.Size = UDim2.new(1, -24, 0, 0)
+            card.AutomaticSize = Enum.AutomaticSize.Y
+            card.BackgroundColor3 = themeBg
+            card.BackgroundTransparency = 1
+            card.BorderSizePixel = 0
+            card.Parent = linkGui
+            Instance.new("UICorner", card).CornerRadius = UDim.new(0, 3)
+            local sizeConstraint = Instance.new("UISizeConstraint")
+            sizeConstraint.MaxSize = Vector2.new(440, 600)
+            sizeConstraint.Parent = card
+            local cardStroke = Instance.new("UIStroke")
+            cardStroke.Color = Color3.fromRGB(45, 45, 45)
+            cardStroke.Transparency = 1
+            cardStroke.Parent = card
+            local cardPadding = Instance.new("UIPadding")
+            cardPadding.PaddingTop, cardPadding.PaddingBottom = UDim.new(0, 22), UDim.new(0, 22)
+            cardPadding.PaddingLeft, cardPadding.PaddingRight = UDim.new(0, 22), UDim.new(0, 22)
+            cardPadding.Parent = card
+            local cardLayout = Instance.new("UIListLayout")
+            cardLayout.FillDirection = Enum.FillDirection.Vertical
+            cardLayout.SortOrder = Enum.SortOrder.LayoutOrder
+            cardLayout.Padding = UDim.new(0, 14)
+            cardLayout.Parent = card
+            local headerFrame = Instance.new("Frame")
+            headerFrame.Size = UDim2.new(1, 0, 0, 36)
+            headerFrame.BackgroundTransparency = 1
+            headerFrame.LayoutOrder = 1
+            headerFrame.Parent = card
+            local iconBox = Instance.new("Frame")
+            iconBox.Size = UDim2.new(0, 36, 0, 36)
+            iconBox.BackgroundColor3 = discordAccent
+            iconBox.BackgroundTransparency = 0.86
+            iconBox.BorderSizePixel = 0
+            iconBox.Parent = headerFrame
+            Instance.new("UICorner", iconBox).CornerRadius = UDim.new(0, 3)
+            local iconImg = Instance.new("ImageLabel")
+            iconImg.Size = UDim2.new(0, 22, 0, 22)
+            iconImg.AnchorPoint = Vector2.new(0.5, 0.5)
+            iconImg.Position = UDim2.new(0.5, 0, 0.5, 0)
+            iconImg.BackgroundTransparency = 1
+            iconImg.Image = "rbxassetid://10709752996"
+            iconImg.ImageColor3 = discordAccent
+            iconImg.Parent = iconBox
+            local titleLabel = Instance.new("TextLabel")
+            titleLabel.Position = UDim2.new(0, 48, 0, 0)
+            titleLabel.Size = UDim2.new(1, -48, 1, 0)
+            titleLabel.BackgroundTransparency = 1
+            titleLabel.Font = headerFont
+            titleLabel.TextSize = 20
+            titleLabel.TextColor3 = themeText
+            titleLabel.TextXAlignment = Enum.TextXAlignment.Left
+            titleLabel.Text = "Link your Discord to play"
+            titleLabel.Parent = headerFrame
+            local msgLabel = Instance.new("TextLabel")
+            msgLabel.Size = UDim2.new(1, 0, 0, 0)
+            msgLabel.AutomaticSize = Enum.AutomaticSize.Y
+            msgLabel.BackgroundTransparency = 1
+            msgLabel.Font = bodyFont
+            msgLabel.TextSize = 15
+            msgLabel.TextColor3 = themeMuted
+            msgLabel.TextWrapped = true
+            msgLabel.TextXAlignment = Enum.TextXAlignment.Left
+            msgLabel.Text = instructionText
+            msgLabel.LayoutOrder = 2
+            msgLabel.Parent = card
+            local codeBoxFrame = Instance.new("Frame")
+            codeBoxFrame.Size = UDim2.new(1, 0, 0, 64)
+            codeBoxFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+            codeBoxFrame.BackgroundTransparency = 0.96
+            codeBoxFrame.BorderSizePixel = 0
+            codeBoxFrame.LayoutOrder = 3
+            codeBoxFrame.Parent = card
+            Instance.new("UICorner", codeBoxFrame).CornerRadius = UDim.new(0, 3)
+            local codeField = Instance.new(isEnterMode and "TextBox" or "TextLabel")
+            if isEnterMode then
+                codeField.PlaceholderText = "000 000"
+                codeField.PlaceholderColor3 = themeMuted
+                codeField.ClearTextOnFocus = false
+            end
+            codeField.Position = UDim2.new(0, 16, 0, 0)
+            codeField.Size = UDim2.new(1, -110, 1, 0)
+            codeField.BackgroundTransparency = 1
+            codeField.Font = Enum.Font.RobotoMono
+            codeField.TextSize = 34
+            codeField.TextColor3 = themeText
+            codeField.TextXAlignment = Enum.TextXAlignment.Left
+            codeField.Text = isEnterMode and "" or formatSixDigitCode(codeStr)
+            codeField.Parent = codeBoxFrame
+            local actionBtn = Instance.new("TextButton")
+            actionBtn.AnchorPoint = Vector2.new(1, 0.5)
+            actionBtn.Position = UDim2.new(1, -12, 0.5, 0)
+            actionBtn.Size = UDim2.new(0, 80, 0, 38)
+            actionBtn.BackgroundColor3 = discordAccent
+            actionBtn.AutoButtonColor = true
+            actionBtn.Font = headerFont
+            actionBtn.TextSize = 15
+            actionBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+            actionBtn.Text = isEnterMode and "Link" or "Copy"
+            actionBtn.Parent = codeBoxFrame
+            Instance.new("UICorner", actionBtn).CornerRadius = UDim.new(0, 3)
+            local timerLabel = Instance.new("TextLabel")
+            timerLabel.Size = UDim2.new(1, 0, 0, 18)
+            timerLabel.BackgroundTransparency = 1
+            timerLabel.Font = bodyFont
+            timerLabel.TextSize = 13
+            timerLabel.TextColor3 = themeMuted
+            timerLabel.TextXAlignment = Enum.TextXAlignment.Left
+            timerLabel.Text = ""
+            timerLabel.LayoutOrder = 5
+            timerLabel.Parent = card
+            local inviteUrl = linkData and linkData.invite and tostring(linkData.invite) or nil
+            if inviteUrl and inviteUrl ~= "" then
+                local inviteFrame = Instance.new("Frame")
+                inviteFrame.Size = UDim2.new(1, 0, 0, 40)
+                inviteFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+                inviteFrame.BackgroundTransparency = 0.97
+                inviteFrame.BorderSizePixel = 0
+                inviteFrame.LayoutOrder = 4
+                inviteFrame.Parent = card
+                Instance.new("UICorner", inviteFrame).CornerRadius = UDim.new(0, 3)
+                local inviteLabel = Instance.new("TextLabel")
+                inviteLabel.Position = UDim2.new(0, 14, 0, 0)
+                inviteLabel.Size = UDim2.new(1, -110, 1, 0)
+                inviteLabel.BackgroundTransparency = 1
+                inviteLabel.Font = bodyFont
+                inviteLabel.TextSize = 14
+                inviteLabel.TextColor3 = themeMuted
+                inviteLabel.TextXAlignment = Enum.TextXAlignment.Left
+                inviteLabel.TextTruncate = Enum.TextTruncate.AtEnd
+                inviteLabel.Text = "Not in the server? " .. inviteUrl:gsub("^https?://", "")
+                inviteLabel.Parent = inviteFrame
+                local copyInviteBtn = Instance.new("TextButton")
+                copyInviteBtn.AnchorPoint = Vector2.new(1, 0.5)
+                copyInviteBtn.Position = UDim2.new(1, -8, 0.5, 0)
+                copyInviteBtn.Size = UDim2.new(0, 84, 0, 28)
+                copyInviteBtn.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+                copyInviteBtn.BackgroundTransparency = 0.9
+                copyInviteBtn.AutoButtonColor = true
+                copyInviteBtn.Font = headerFont
+                copyInviteBtn.TextSize = 13
+                copyInviteBtn.TextColor3 = themeText
+                copyInviteBtn.Text = "Copy invite"
+                copyInviteBtn.Parent = inviteFrame
+                Instance.new("UICorner", copyInviteBtn).CornerRadius = UDim.new(0, 3)
+                copyInviteBtn.MouseButton1Click:Connect(function()
+                    local copied = false
+                    pcall(function()
+                        local clipboardFn = setclipboard or toclipboard or (syn and syn.write_clipboard)
+                        if clipboardFn then
+                            clipboardFn(inviteUrl)
+                            copied = true
+                        end
+                    end)
+                    copyInviteBtn.Text = copied and "Copied" or "Open it"
+                    task.delay(1.5, function()
+                        if copyInviteBtn.Parent then
+                            copyInviteBtn.Text = "Copy invite"
+                        end
+                    end)
+                end)
+            end
+            discordLinkState = {
+                gui = linkGui,
+                card = card,
+                title = titleLabel,
+                message = msgLabel,
+                codeLabel = codeField,
+                timer = timerLabel,
+                code = codeStr,
+                expiresAt = expiresAt,
+                refreshing = false,
+                closed = false,
+                enterMode = isEnterMode,
+                submitBtn = actionBtn,
+            }
+            local curState = discordLinkState
+            if isEnterMode then
+                local function submitCode()
+                    local enteredCode = tostring(codeField.Text or ""):gsub("%s+", "")
+                    if not enteredCode:match("^%d%d%d%d%d%d$") then
+                        timerLabel.Text = "Enter the 6-digit code from /link."
+                        return
+                    end
+                    actionBtn.Text = "..."
+                    timerLabel.Text = "Checking the code..."
+                    sendEvent({ event = "link_code_submit", code = enteredCode })
+                end
+                actionBtn.MouseButton1Click:Connect(submitCode)
+                codeField.FocusLost:Connect(function(enterPressed)
+                    if enterPressed then
+                        submitCode()
+                    end
+                end)
+            end
+            if not isEnterMode then
+                actionBtn.MouseButton1Click:Connect(function()
+                    local copied = false
+                    pcall(function()
+                        local clipboardFn = setclipboard or toclipboard or (syn and syn.write_clipboard)
+                        if clipboardFn then
+                            clipboardFn(tostring(curState.code))
+                            copied = true
+                        end
+                    end)
+                    actionBtn.Text = copied and "Copied" or "Type it"
+                    task.delay(1.5, function()
+                        if actionBtn.Parent then
+                            actionBtn.Text = "Copy"
+                        end
+                    end)
+                end)
+            end
+            local openTween = TweenInfo.new(0.25, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+            TweenService:Create(card, openTween, { BackgroundTransparency = 0.03, Position = UDim2.new(0.5, 0, 0.5, 0) }):Play()
+            TweenService:Create(backdrop, openTween, { BackgroundTransparency = 0.45 }):Play()
+            TweenService:Create(cardStroke, openTween, { Transparency = 0 }):Play()
+            if not isEnterMode then
+                task.spawn(function()
+                    while not curState.closed and card.Parent do
+                        local secsLeft = math.max(0, math.floor(curState.expiresAt - os.clock()))
+                        if secsLeft > 0 then
+                            timerLabel.Text = string.format("Code expires in %d:%02d", math.floor(secsLeft / 60), secsLeft % 60)
+                        elseif not curState.refreshing then
+                            curState.refreshing = true
+                            timerLabel.Text = "Code expired - getting a new one..."
+                            pcall(refreshCode)
+                        end
+                        task.wait(1)
+                    end
+                end)
+            end
+        end)
+    end
+    local onDiscordLinkError = function(errText)
+        local state = discordLinkState
+        if not state or not state.enterMode then
+            return
+        end
+        pcall(function()
+            state.timer.Text = tostring(errText or "That code didn't work.")
+            if state.submitBtn then
+                state.submitBtn.Text = "Link"
+            end
+        end)
+    end
+    local function logInfoAndToast(msg)
+        local msgStr = tostring(msg or "")
+        print("[" .. displayName .. "] " .. msgStr)
+        local toastLevel = isSuccessMessage(msgStr) and "success" or "info"
+        showToast(toastLevel, msgStr)
+    end
+    local scriptStartTime = os.clock()
+    local function isWithinStartupWindow()
+        return (os.clock() - scriptStartTime) < 20
+    end
+    local function showWarningOrErrorToast(msg)
+        local msgStr = tostring(msg or "")
+        if msgStr == "" then
+            return
+        end
+        showToast(isErrorMessage(msgStr) and "error" or "warning", msgStr)
+    end
+    local function logWarn(msg)
+        local msgStr = tostring(msg or "")
+        if msgStr ~= "" then
+            warn("[" .. displayName .. "] " .. msgStr)
+        end
+    end
+
+    -- [13] Cryptography Primitives (HMAC-SHA256)
+
+    local crypto = {}
+    crypto.hmac = function(secretKey, message)
+        local band, rshift, lshift, bxor, bnot = bit32.band, bit32.rshift, bit32.lshift, bit32.bxor, bit32.bnot
+        local unpackFn = table.unpack or unpack
+        local rrotate = bit32.rrotate or function(val, bits) return bxor(rshift(val, bits), lshift(val, 32 - bits)) end
+        local function add32(v1, v2, v3, v4, v5)
+            return (v1 + v2 + (v3 or 0) + (v4 or 0) + (v5 or 0)) % 4294967296
+        end
+        local sha256Init = {
+            0x6a09e667,
+            0xbb67ae85,
+            0x3c6ef372,
+            0xa54ff53a,
+            0x510e527f,
+            0x9b05688c,
+            0x1f83d9ab,
+            0x5be0cd19,
+        }
+        local sha256K = {
+            0x428a2f98,
+            0x71374491,
+            0xb5c0fbcf,
+            0xe9b5dba5,
+            0x3956c25b,
+            0x59f111f1,
+            0x923f82a4,
+            0xab1c5ed5,
+            0xd807aa98,
+            0x12835b01,
+            0x243185be,
+            0x550c7dc3,
+            0x72be5d74,
+            0x80deb1fe,
+            0x9bdc06a7,
+            0xc19bf174,
+            0xe49b69c1,
+            0xefbe4786,
+            0x0fc19dc6,
+            0x240ca1cc,
+            0x2de92c6f,
+            0x4a7484aa,
+            0x5cb0a9dc,
+            0x76f988da,
+            0x983e5152,
+            0xa831c66d,
+            0xb00327c8,
+            0xbf597fc7,
+            0xc6e00bf3,
+            0xd5a79147,
+            0x06ca6351,
+            0x14292967,
+            0x27b70a85,
+            0x2e1b2138,
+            0x4d2c6dfc,
+            0x53380d13,
+            0x650a7354,
+            0x766a0abb,
+            0x81c2c92e,
+            0x92722c85,
+            0xa2bfe8a1,
+            0xa81a664b,
+            0xc24b8b70,
+            0xc76c51a3,
+            0xd192e819,
+            0xd6990624,
+            0xf40e3585,
+            0x106aa070,
+            0x19a4c116,
+            0x1e376c08,
+            0x2748774c,
+            0x34b0bcb5,
+            0x391c0cb3,
+            0x4ed8aa4a,
+            0x5b9cca4f,
+            0x682e6ff3,
+            0x748f82ee,
+            0x78a5636f,
+            0x84c87814,
+            0x8cc70208,
+            0x90befffa,
+            0xa4506ceb,
+            0xbef9a3f7,
+            0xc67178f2,
+        }
+        local function strToBytes(str)
+            local bytes = {}
+            for idx = 1, #str do
+                bytes[idx] = string.byte(str, idx)
+            end
+            return bytes
+        end
+        local function bytesToHex(byteArr)
+            local hexParts = {}
+            for idx = 1, #byteArr do
+                hexParts[idx] = string.format("%02x", byteArr[idx])
+            end
+            return table.concat(hexParts)
+        end
+        local function compressBlock(block, hashState)
+            local w = {}
+            for idx = 1, 16 do
+                w[idx] = add32(lshift(block[4 * idx - 3], 24), lshift(block[4 * idx - 2], 16), lshift(block[4 * idx - 1], 8), block[4 * idx])
+            end
+            for idx = 17, 64 do
+                local s0 = bxor(bxor(rrotate(w[idx - 15], 7), rrotate(w[idx - 15], 18)), rshift(w[idx - 15], 3))
+                local s1 = bxor(bxor(rrotate(w[idx - 2], 17), rrotate(w[idx - 2], 19)), rshift(w[idx - 2], 10))
+                w[idx] = add32(w[idx - 16], s0, w[idx - 7], s1)
+            end
+            local a, b, c, d, e, f, g, h = hashState[1], hashState[2], hashState[3], hashState[4], hashState[5], hashState[6], hashState[7], hashState[8]
+            for roundIdx = 1, 64 do
+                local S1 = bxor(bxor(rrotate(e, 6), rrotate(e, 11)), rrotate(e, 25))
+                local ch = bxor(band(e, f), band(bnot(e), g))
+                local temp1 = add32(h, S1, ch, sha256K[roundIdx], w[roundIdx])
+                local S0 = bxor(bxor(rrotate(a, 2), rrotate(a, 13)), rrotate(a, 22))
+                local maj = bxor(bxor(band(a, b), band(a, c)), band(b, c))
+                local temp2 = add32(S0, maj)
+                h = g
+                g = f
+                f = e
+                e = add32(d, temp1)
+                d = c
+                c = b
+                b = a
+                a = add32(temp1, temp2)
+            end
+            hashState[1] = add32(hashState[1], a)
+            hashState[2] = add32(hashState[2], b)
+            hashState[3] = add32(hashState[3], c)
+            hashState[4] = add32(hashState[4], d)
+            hashState[5] = add32(hashState[5], e)
+            hashState[6] = add32(hashState[6], f)
+            hashState[7] = add32(hashState[7], g)
+            hashState[8] = add32(hashState[8], h)
+        end
+        local function sha256Bytes(data)
+            local state = { unpackFn(sha256Init) }
+            local msgBytes = strToBytes(data)
+            local bitLen = #msgBytes * 8
+            msgBytes[#msgBytes + 1] = 0x80
+            while (#msgBytes % 64) ~= 56 do
+                msgBytes[#msgBytes + 1] = 0
+            end
+            for byteIdx = 7, 0, -1 do
+                msgBytes[#msgBytes + 1] = band(rshift(bitLen, byteIdx * 8), 0xFF)
+            end
+            for blkIdx = 1, #msgBytes / 64 do
+                local blk = {}
+                for idx = 1, 64 do
+                    blk[idx] = msgBytes[(blkIdx - 1) * 64 + idx]
+                end
+                compressBlock(blk, state)
+            end
+            local digest = {}
+            for idx, word in ipairs(state) do
+                for shiftIdx = 3, 0, -1 do
+                    digest[#digest + 1] = band(rshift(word, shiftIdx * 8), 0xFF)
+                end
+            end
+            return digest
+        end
+        local keyBytes = strToBytes(secretKey)
+        if #keyBytes > 64 then
+            keyBytes = sha256Bytes(secretKey)
+        end
+        while #keyBytes < 64 do
+            keyBytes[#keyBytes + 1] = 0
+        end
+        local ipad, opad = {}, {}
+        for idx = 1, 64 do
+            ipad[idx] = bxor(keyBytes[idx], 0x36)
+            opad[idx] = bxor(keyBytes[idx], 0x5C)
+        end
+        local innerChunks = {}
+        for idx, byteVal in ipairs(ipad) do
+            innerChunks[#innerChunks + 1] = string.char(byteVal)
+        end
+        for idx, byteVal in ipairs(strToBytes(message)) do
+            innerChunks[#innerChunks + 1] = string.char(byteVal)
+        end
+        local innerDigest = sha256Bytes(table.concat(innerChunks))
+        local outerChunks = {}
+        for idx, byteVal in ipairs(opad) do
+            outerChunks[#outerChunks + 1] = string.char(byteVal)
+        end
+        for idx, byteVal in ipairs(innerDigest) do
+            outerChunks[#outerChunks + 1] = string.char(byteVal)
+        end
+        return bytesToHex(sha256Bytes(table.concat(outerChunks)))
+    end
+
+    -- [14] FastKey Decryptor (Base64, ChaCha20, LZ4 Unpack, PolyHash)
+
+    local workerToken = {}
+    local activeWorkersTable = (function()
+        local envOk, envTbl = pcall(function() return (getgenv and getgenv()) or shared or _G end)
+        if not envOk or type(envTbl) ~= "table" then
+            return {}
+        end
+        if type(envTbl._lp_workers) ~= "table" then
+            envTbl._lp_workers = {}
+        end
+        return envTbl._lp_workers
+    end)()
+    local function getYieldBudget()
+        local now = os.clock()
+        activeWorkersTable[workerToken] = now
+        local workerCount = 0
+        for tok, seenAt in pairs(activeWorkersTable) do
+            if now - seenAt > 0.25 then
+                activeWorkersTable[tok] = nil
+            else
+                workerCount = workerCount + 1
+            end
+        end
+        return 0.009 / math.max(1, workerCount)
+    end
+    local blockDecryptor = {
+        sk = nil,
+        ct = {},
+        HEX = {},
+        B64 = {},
+    }
+    for digit = 0, 9 do
+        blockDecryptor.HEX[48 + digit] = digit
+    end
+    for hexIdx = 0, 5 do
+        blockDecryptor.HEX[97 + hexIdx] = 10 + hexIdx
+        blockDecryptor.HEX[65 + hexIdx] = 10 + hexIdx
+    end
+    do
+        local b64Alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+        for idx = 1, 64 do
+            blockDecryptor.B64[b64Alphabet:byte(idx)] = idx - 1
+        end
+    end
+    blockDecryptor.hexToBytes = function(hexStr)
+        local hexMap, bytesOut = blockDecryptor.HEX, {}
+        for pos = 1, #hexStr - 1, 2 do
+            bytesOut[#bytesOut + 1] = string.char((hexMap[hexStr:byte(pos)] or 0) * 16 + (hexMap[hexStr:byte(pos + 1)] or 0))
+        end
+        return table.concat(bytesOut)
+    end
+    blockDecryptor.toHex = function(rawStr)
+        local hexParts = {}
+        for idx = 1, #rawStr do
+            hexParts[idx] = string.format("%02x", rawStr:byte(idx))
+        end
+        return table.concat(hexParts)
+    end
+    blockDecryptor.b64decode = function(encodedStr)
+        local b64Map = {}
+        do
+            local alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+            for idx = 1, 64 do
+                b64Map[string.byte(alphabet, idx)] = idx - 1
+            end
+        end
+        local unpackFn, charFn, byteFn = table.unpack or unpack, string.char, string.byte
+        local band, rshift = bit32.band, bit32.rshift
+        local encodedLen, padCount = #encodedStr, 0
+        if byteFn(encodedStr, encodedLen) == 61 then
+            padCount = padCount + 1
+        end
+        if byteFn(encodedStr, encodedLen - 1) == 61 then
+            padCount = padCount + 1
+        end
+        local outChunks, chunkCount, pos = {}, 0, 1
+        local clockFn, lastYield, waitFn = os.clock, os.clock(), task and task.wait
+        while pos <= encodedLen do
+            local blockEnd = pos + 4095
+            if blockEnd > encodedLen then
+                blockEnd = encodedLen
+            end
+            local bytesChunk = { byteFn(encodedStr, pos, blockEnd) }
+            local decodedBytes, outLen = {}, 0
+            for idx = 1, #bytesChunk, 4 do
+                local val24 = (b64Map[bytesChunk[idx]] or 0) * 262144 + (b64Map[bytesChunk[idx + 1]] or 0) * 4096 + (b64Map[bytesChunk[idx + 2]] or 0) * 64 + (b64Map[bytesChunk[idx + 3]] or 0)
+                decodedBytes[outLen + 1] = rshift(val24, 16)
+                decodedBytes[outLen + 2] = band(rshift(val24, 8), 255)
+                decodedBytes[outLen + 3] = band(val24, 255)
+                outLen = outLen + 3
+            end
+            if blockEnd == encodedLen then
+                outLen = outLen - padCount
+            end
+            chunkCount = chunkCount + 1
+            outChunks[chunkCount] = charFn(unpackFn(decodedBytes, 1, outLen))
+            pos = blockEnd + 1
+            if waitFn and clockFn() - lastYield > getYieldBudget() then
+                waitFn()
+                lastYield = clockFn()
+            end
+        end
+        return table.concat(outChunks)
+    end
+    blockDecryptor.chacha = function(keyBytes, nonceBytes, cipherBytes, offset)
+        local bxor, lrotate = bit32.bxor, bit32.lrotate
+        local charFn, byteFn, subFn, unpackStr, packStr = string.char, string.byte, string.sub, string.unpack, string.pack
+        local function readU32LE(buf, pos)
+            local b0, b1, b2, b3 = byteFn(buf, pos, pos + 3)
+            return b0 + b1 * 256 + b2 * 65536 + b3 * 16777216
+        end
+        local MOD32 = 4294967296
+        local c0, c1, c2, c3 = 0x61707865, 0x3320646e, 0x79622d32, 0x6b206574
+        local k0, k1, k2, k3 = readU32LE(keyBytes, 1), readU32LE(keyBytes, 5), readU32LE(keyBytes, 9), readU32LE(keyBytes, 13)
+        local k4, k5, k6, k7 = readU32LE(keyBytes, 17), readU32LE(keyBytes, 21), readU32LE(keyBytes, 25), readU32LE(keyBytes, 29)
+        local n0, n1, n2 = readU32LE(nonceBytes, 1), readU32LE(nonceBytes, 5), readU32LE(nonceBytes, 9)
+        local blockFmt = "<I4I4I4I4I4I4I4I4I4I4I4I4I4I4I4I4"
+        local totalLen, cursor = #cipherBytes, offset + 1
+        local outChunks, outIdx, counter = {}, 0, 0
+        local chachaRounds = 4
+        local clockFn, lastYield = os.clock, os.clock()
+        while cursor <= totalLen do
+            local remain = totalLen - cursor + 1
+            local blockBytes
+            if remain >= 64 then
+                remain = 64
+                blockBytes = subFn(cipherBytes, cursor, cursor + 63)
+            else
+                blockBytes = subFn(cipherBytes, cursor, totalLen) .. string.rep("\0", 64 - remain)
+            end
+            local w0, w1, w2, w3, w4, w5, w6, w7, w8, w9, w10, w11, w12, w13, w14, w15 = unpackStr(blockFmt, blockBytes)
+            local s0, s1, s2, s3 = c0, c1, c2, c3
+            local s4, s5, s6, s7 = k0, k1, k2, k3
+            local s8, s9, s10, s11 = k4, k5, k6, k7
+            local s12, s13, s14, s15 = counter, n0, n1, n2
+            for roundIdx = 1, chachaRounds do
+                s0 = (s0 + s4) % MOD32
+                s12 = lrotate(bxor(s12, s0), 16)
+                s8 = (s8 + s12) % MOD32
+                s4 = lrotate(bxor(s4, s8), 12)
+                s0 = (s0 + s4) % MOD32
+                s12 = lrotate(bxor(s12, s0), 8)
+                s8 = (s8 + s12) % MOD32
+                s4 = lrotate(bxor(s4, s8), 7)
+                s1 = (s1 + s5) % MOD32
+                s13 = lrotate(bxor(s13, s1), 16)
+                s9 = (s9 + s13) % MOD32
+                s5 = lrotate(bxor(s5, s9), 12)
+                s1 = (s1 + s5) % MOD32
+                s13 = lrotate(bxor(s13, s1), 8)
+                s9 = (s9 + s13) % MOD32
+                s5 = lrotate(bxor(s5, s9), 7)
+                s2 = (s2 + s6) % MOD32
+                s14 = lrotate(bxor(s14, s2), 16)
+                s10 = (s10 + s14) % MOD32
+                s6 = lrotate(bxor(s6, s10), 12)
+                s2 = (s2 + s6) % MOD32
+                s14 = lrotate(bxor(s14, s2), 8)
+                s10 = (s10 + s14) % MOD32
+                s6 = lrotate(bxor(s6, s10), 7)
+                s3 = (s3 + s7) % MOD32
+                s15 = lrotate(bxor(s15, s3), 16)
+                s11 = (s11 + s15) % MOD32
+                s7 = lrotate(bxor(s7, s11), 12)
+                s3 = (s3 + s7) % MOD32
+                s15 = lrotate(bxor(s15, s3), 8)
+                s11 = (s11 + s15) % MOD32
+                s7 = lrotate(bxor(s7, s11), 7)
+                s0 = (s0 + s5) % MOD32
+                s15 = lrotate(bxor(s15, s0), 16)
+                s10 = (s10 + s15) % MOD32
+                s5 = lrotate(bxor(s5, s10), 12)
+                s0 = (s0 + s5) % MOD32
+                s15 = lrotate(bxor(s15, s0), 8)
+                s10 = (s10 + s15) % MOD32
+                s5 = lrotate(bxor(s5, s10), 7)
+                s1 = (s1 + s6) % MOD32
+                s12 = lrotate(bxor(s12, s1), 16)
+                s11 = (s11 + s12) % MOD32
+                s6 = lrotate(bxor(s6, s11), 12)
+                s1 = (s1 + s6) % MOD32
+                s12 = lrotate(bxor(s12, s1), 8)
+                s11 = (s11 + s12) % MOD32
+                s6 = lrotate(bxor(s6, s11), 7)
+                s2 = (s2 + s7) % MOD32
+                s13 = lrotate(bxor(s13, s2), 16)
+                s8 = (s8 + s13) % MOD32
+                s7 = lrotate(bxor(s7, s8), 12)
+                s2 = (s2 + s7) % MOD32
+                s13 = lrotate(bxor(s13, s2), 8)
+                s8 = (s8 + s13) % MOD32
+                s7 = lrotate(bxor(s7, s8), 7)
+                s3 = (s3 + s4) % MOD32
+                s14 = lrotate(bxor(s14, s3), 16)
+                s9 = (s9 + s14) % MOD32
+                s4 = lrotate(bxor(s4, s9), 12)
+                s3 = (s3 + s4) % MOD32
+                s14 = lrotate(bxor(s14, s3), 8)
+                s9 = (s9 + s14) % MOD32
+                s4 = lrotate(bxor(s4, s9), 7)
+            end
+            local xoredBlock = packStr(blockFmt, bxor(w0, (s0 + c0) % MOD32), bxor(w1, (s1 + c1) % MOD32), bxor(w2, (s2 + c2) % MOD32), bxor(w3, (s3 + c3) % MOD32), bxor(w4, (s4 + k0) % MOD32), bxor(w5, (s5 + k1) % MOD32), bxor(w6, (s6 + k2) % MOD32), bxor(w7, (s7 + k3) % MOD32), bxor(w8, (s8 + k4) % MOD32), bxor(w9, (s9 + k5) % MOD32), bxor(w10, (s10 + k6) % MOD32), bxor(w11, (s11 + k7) % MOD32), bxor(w12, (s12 + counter) % MOD32), bxor(w13, (s13 + n0) % MOD32), bxor(w14, (s14 + n1) % MOD32), bxor(w15, (s15 + n2) % MOD32))
+            outIdx = outIdx + 1
+            outChunks[outIdx] = remain == 64 and xoredBlock or subFn(xoredBlock, 1, remain)
+            cursor = cursor + remain
+            counter = counter + 1
+            if counter % 16 == 0 and clockFn() - lastYield > getYieldBudget() then
+                task.wait()
+                lastYield = clockFn()
+            end
+        end
+        return table.concat(outChunks)
+    end
+    blockDecryptor.unpack = function(packed)
+        local byteFn, subFn, charFn = string.byte, string.sub, string.char
+        local moveFn, unpackFn = table.move, table.unpack or unpack
+        local formatByte = byteFn(packed, 1)
+        if formatByte == 0 then
+            return subFn(packed, 2)
+        end
+        if formatByte ~= 1 then
+            return nil, "bad format"
+        end
+        local u0, u1, u2, u3 = byteFn(packed, 2, 5)
+        local expectedLen = u0 + u1 * 256 + u2 * 65536 + u3 * 16777216
+        local outBuf = table.create and table.create(expectedLen) or {}
+        local inLen, inPos, outLen = #packed, 6, 0
+        local clockFn, lastYield, opCount = os.clock, os.clock(), 0
+        while inPos <= inLen do
+            local tokenByte = byteFn(packed, inPos)
+            inPos = inPos + 1
+            local litLen = (tokenByte - tokenByte % 16) / 16
+            if litLen == 15 then
+                local extraLit
+                repeat
+                    extraLit = byteFn(packed, inPos)
+                    inPos = inPos + 1
+                    litLen = litLen + extraLit
+                until extraLit ~= 255
+            end
+            if litLen > 0 then
+                local litPos, litEnd = inPos, inPos + litLen - 1
+                while litPos <= litEnd do
+                    local chunkEnd = litPos + 3999
+                    if chunkEnd > litEnd then
+                        chunkEnd = litEnd
+                    end
+                    moveFn({ byteFn(packed, litPos, chunkEnd) }, 1, chunkEnd - litPos + 1, outLen + 1, outBuf)
+                    outLen = outLen + (chunkEnd - litPos + 1)
+                    litPos = chunkEnd + 1
+                end
+                inPos = litEnd + 1
+            end
+            if inPos > inLen then
+                break
+            end
+            local o0, o1 = byteFn(packed, inPos, inPos + 1)
+            inPos = inPos + 2
+            local matchOffset = o0 + o1 * 256
+            local matchLen = tokenByte % 16
+            if matchLen == 15 then
+                local extraMatch
+                repeat
+                    extraMatch = byteFn(packed, inPos)
+                    inPos = inPos + 1
+                    matchLen = matchLen + extraMatch
+                until extraMatch ~= 255
+            end
+            matchLen = matchLen + 4
+            local matchPos = outLen - matchOffset + 1
+            if matchOffset == 0 or matchPos < 1 then
+                return nil, "bad match"
+            end
+            if matchOffset >= matchLen then
+                moveFn(outBuf, matchPos, matchPos + matchLen - 1, outLen + 1)
+            else
+                for copyIdx = 0, matchLen - 1 do
+                    outBuf[outLen + 1 + copyIdx] = outBuf[matchPos + copyIdx]
+                end
+            end
+            outLen = outLen + matchLen
+            opCount = opCount + 1
+            if opCount % 32 == 0 and clockFn() - lastYield > getYieldBudget() then
+                task.wait()
+                lastYield = clockFn()
+            end
+        end
+        if outLen ~= expectedLen then
+            return nil, "length mismatch"
+        end
+        local strParts, partIdx = {}, 0
+        for slicePos = 1, outLen, 4000 do
+            partIdx = partIdx + 1
+            strParts[partIdx] = charFn(unpackFn(outBuf, slicePos, math.min(slicePos + 3999, outLen)))
+        end
+        return table.concat(strParts)
+    end
+    blockDecryptor.polyHash = function(inputData, base1, base2, base3, base4)
+        local byteFn = string.byte
+        local MOD_PRIME = 67108859
+        local h1, h2, h3, h4 = 0, 0, 0, 0
+        local dataLen = #inputData
+        local alignedLen = dataLen - dataLen % 3
+        local clockFn, lastYield, waitFn = os.clock, os.clock(), task and task.wait
+        for pos = 1, alignedLen, 3 do
+            if pos % 24576 == 1 and waitFn and clockFn() - lastYield > getYieldBudget() then
+                waitFn()
+                lastYield = clockFn()
+            end
+            local b0, b1, b2 = byteFn(inputData, pos, pos + 2)
+            local word24 = b0 * 65536 + b1 * 256 + b2
+            h1 = (h1 * base1 + word24) % MOD_PRIME
+            h2 = (h2 * base2 + word24) % MOD_PRIME
+            h3 = (h3 * base3 + word24) % MOD_PRIME
+            h4 = (h4 * base4 + word24) % MOD_PRIME
+        end
+        local rem = dataLen - alignedLen
+        if rem > 0 then
+            local tailWord
+            if rem == 1 then
+                tailWord = byteFn(inputData, alignedLen + 1)
+            else
+                local b0, b1 = byteFn(inputData, alignedLen + 1, alignedLen + 2)
+                tailWord = b0 * 256 + b1
+            end
+            h1 = (h1 * base1 + tailWord) % MOD_PRIME
+            h2 = (h2 * base2 + tailWord) % MOD_PRIME
+            h3 = (h3 * base3 + tailWord) % MOD_PRIME
+            h4 = (h4 * base4 + tailWord) % MOD_PRIME
+        end
+        local lenMod = dataLen % MOD_PRIME
+        return (h1 * base1 + lenMod) % MOD_PRIME, (h2 * base2 + lenMod) % MOD_PRIME, (h3 * base3 + lenMod) % MOD_PRIME, (h4 * base4 + lenMod) % MOD_PRIME
+    end
+    blockDecryptor.fullTag = function(sessionKey, blockId, blobBytes)
+        local MOD_PRIME = 67108859
+        local macHex = crypto.hmac(sessionKey, "fkmk:" .. blockId .. ":" .. #blobBytes .. ":" .. blockDecryptor.toHex(string.sub(blobBytes, 1, 44)))
+        local macWords = {}
+        for idx = 1, 8 do
+            macWords[idx] = tonumber(string.sub(macHex, (idx - 1) * 8 + 1, idx * 8), 16)
+        end
+        local p1, p2, p3, p4 = blockDecryptor.polyHash(blobBytes, 1 + macWords[1] % (MOD_PRIME - 1), 1 + macWords[2] % (MOD_PRIME - 1), 1 + macWords[3] % (MOD_PRIME - 1), 1 + macWords[4] % (MOD_PRIME - 1))
+        return string.format("%07x%07x%07x%07x", (p1 + macWords[5]) % MOD_PRIME, (p2 + macWords[6]) % MOD_PRIME, (p3 + macWords[7]) % MOD_PRIME, (p4 + macWords[8]) % MOD_PRIME)
+    end
+    blockDecryptor.decrypt = function(blockObj, blockId)
+        local key = (type(blockObj) == "table" and type(blockObj.k) == "string" and blockObj.k ~= "") and blockObj.k or blockDecryptor.sk
+        if type(key) ~= "string" or key == "" then
+            return nil, "no session key"
+        end
+        if type(blockObj) ~= "table" or type(blockObj.b) ~= "string" or type(blockObj.w) ~= "string" or #blockObj.b < 60 then
+            return nil, "bad block"
+        end
+        local blob = blockDecryptor.b64decode(blockObj.b)
+        blockObj.b = nil
+        if #blob < 44 then
+            return nil, "bad block"
+        end
+        if type(blockObj.s) ~= "string" or blockDecryptor.fullTag(key, blockId, blob) ~= blockObj.s then
+            markCheckpoint("blob MAC FAILED " .. tostring(blockId))
+            return nil, "blob MAC failed"
+        end
+        markCheckpoint("blob MAC ok " .. tostring(blockId))
+        local keyMask = blockDecryptor.hexToBytes(crypto.hmac(key, "fkwrap:" .. blockId))
+        local wrappedKey = blockDecryptor.hexToBytes(blockObj.w)
+        if #keyMask ~= 32 or #wrappedKey ~= 32 then
+            return nil, "bad key"
+        end
+        local unwrappedParts = {}
+        for idx = 1, 32 do
+            unwrappedParts[idx] = string.char(bit32.bxor(wrappedKey:byte(idx), keyMask:byte(idx)))
+        end
+        local dataKey = table.concat(unwrappedParts)
+        local dataKeyHex = blockDecryptor.toHex(dataKey)
+        local nonce = blob:sub(33, 44)
+        local cipherLen = #blob - 44
+        local lenLE = string.char(cipherLen % 256, math.floor(cipherLen / 256) % 256, math.floor(cipherLen / 65536) % 256, math.floor(cipherLen / 16777216) % 256)
+        if crypto.hmac(dataKeyHex, "lpfk4" .. nonce .. lenLE .. blob:sub(45, 44 + 8192)) ~= blockDecryptor.toHex(blob:sub(1, 32)) then
+            return nil, "integrity check failed"
+        end
+        local plainPacked = blockDecryptor.chacha(dataKey, nonce, blob, 44)
+        blob = nil
+        return blockDecryptor.unpack(plainPacked)
+    end
+    blockDecryptor.get = function(blockId)
+        local waited = 0
+        while not blockDecryptor.ct[blockId] and waited < 60 do
+            task.wait(0.1)
+            waited = waited + 0.1
+        end
+        local blockObj = blockDecryptor.ct[blockId]
+        if type(blockObj) ~= "table" then
+            return nil
+        end
+        if blockId == "fk_main" then
+            blockDecryptor.ct[blockId] = nil
+        end
+        markCheckpoint("preparing script")
+        local decStart = os.clock()
+        local decrypted, decErr = blockDecryptor.decrypt(blockObj, blockId)
+        decryptMetrics.ms = decryptMetrics.ms + (os.clock() - decStart) * 1000
+        markCheckpoint("script prepared")
+        if not decrypted then
+            logErrorAndToast("Encrypted script could not be unlocked (" .. tostring(decErr) .. ")")
+        end
+        return decrypted
+    end
+    pcall(function()
+        if getgenv then
+            getgenv().__LP_FK = blockDecryptor.get
+        end
+    end)
+    pcall(function()
+        if _G then
+            _G.__LP_FK = blockDecryptor.get
+        end
+    end)
+    markCheckpoint("loader started")
+    local hexXorDecrypt = function(hexCipher, keyStr)
+        local hexLookup = {}
+        for digit = 0, 9 do
+            hexLookup[48 + digit] = digit
+        end
+        for hexIdx = 0, 5 do
+            hexLookup[97 + hexIdx] = 10 + hexIdx
+            hexLookup[65 + hexIdx] = 10 + hexIdx
+        end
+        local CHUNK_SIZE = 4096
+        local YIELD_THRESHOLD = 262144
+        local unpackFn = table.unpack or unpack
+        local keyLen = #keyStr
+        local keyBytes = { string.byte(keyStr, 1, keyLen) }
+        local keySchedule = {}
+        for idx = 0, keyLen - 1 do
+            keySchedule[idx] = keyBytes[((idx + keyBytes[idx + 1]) % keyLen) + 1]
+        end
+        local bxor, charFn, byteFn, concatFn = bit32.bxor, string.char, string.byte, table.concat
+        local cipherLen = #hexCipher
+        local shouldYield = cipherLen > YIELD_THRESHOLD and task and task.wait
+        local outChunks = {}
+        local keyPos = 0
+        local lastYield = os.clock()
+        local inPos = 1
+        while inPos <= cipherLen do
+            local chunkEnd = inPos + CHUNK_SIZE - 1
+            if chunkEnd > cipherLen then
+                chunkEnd = cipherLen
+            end
+            local rawChunk = { byteFn(hexCipher, inPos, chunkEnd) }
+            local decodedBytes = {}
+            local decodedCount = 0
+            for idx = 1, #rawChunk - 1, 2 do
+                local hiNibble, loNibble = hexLookup[rawChunk[idx]], hexLookup[rawChunk[idx + 1]]
+                if hiNibble and loNibble then
+                    decodedCount = decodedCount + 1
+                    decodedBytes[decodedCount] = bxor(hiNibble * 16 + loNibble, keySchedule[keyPos])
+                    keyPos = keyPos + 1
+                    if keyPos == keyLen then
+                        keyPos = 0
+                    end
+                end
+            end
+            local charParts = {}
+            for partStart = 1, decodedCount, 1024 do
+                local partEnd = partStart + 1023
+                if partEnd > decodedCount then
+                    partEnd = decodedCount
+                end
+                charParts[#charParts + 1] = charFn(unpackFn(decodedBytes, partStart, partEnd))
+            end
+            outChunks[#outChunks + 1] = concatFn(charParts)
+            inPos = chunkEnd + 1
+            if shouldYield and os.clock() - lastYield > getYieldBudget() then
+                task.wait()
+                lastYield = os.clock()
+            end
+        end
+        return concatFn(outChunks)
+    end
+    local verifiedRunnerKey = nil
+    local function decryptPayloadWithToken(cipherHex, token)
+        return hexXorDecrypt(cipherHex, token .. (verifiedRunnerKey or runnerKey))
+    end
+
+    -- [16] Device ID / HWID & Executor Fingerprinting
+
+    local DEVICE_ID_FILE = "luaprotect_device.id"
+    local function getOrCreateDeviceId()
+        local deviceId
+        pcall(function()
+            if isfile and readfile and isfile(DEVICE_ID_FILE) then
+                local savedId = tostring(readfile(DEVICE_ID_FILE)):gsub("%s", "")
+                if savedId:match("^LP%-%x+$") and #savedId >= 35 then
+                    deviceId = savedId
+                end
+            end
+        end)
+        if deviceId then
+            return deviceId
+        end
+        pcall(function()
+            if not writefile then
+                return
+            end
+            local httpSvc = game:GetService("HttpService")
+            local newId = "LP-" .. (httpSvc:GenerateGUID(false) .. httpSvc:GenerateGUID(false)):gsub("[^%x]", ""):lower()
+            writefile(DEVICE_ID_FILE, newId)
+            if isfile and readfile and isfile(DEVICE_ID_FILE) and tostring(readfile(DEVICE_ID_FILE)):gsub("%s", "") == newId then
+                deviceId = newId
+            end
+        end)
+        return deviceId
+    end
+    local hwid = "Fallback-HWID-" .. tostring(userId)
+    pcall(function()
+        if gethwid then
+            hwid = gethwid()
+        elseif syn and syn.gethwid then
+            hwid = syn.gethwid()
+        else
+            hwid = getOrCreateDeviceId() or hwid
+        end
+    end)
+    local executorName = "Unknown"
+    pcall(function()
+        local function lookupGlobal(globalName)
+            if getgenv then
+                local genvOk, genvVal = pcall(function() return getgenv()[globalName] end)
+                if genvOk and genvVal ~= nil then
+                    return genvVal
+                end
+            end
+            if _G then
+                local gOk, gVal = pcall(function() return _G[globalName] end)
+                if gOk and gVal ~= nil then
+                    return gVal
+                end
+            end
+            if shared then
+                local sOk, sVal = pcall(function() return shared[globalName] end)
+                if sOk and sVal ~= nil then
+                    return sVal
+                end
+            end
+            local getterFn = ({
+                identifyexecutor = function() return identifyexecutor end,
+                getexecutorname = function() return getexecutorname end,
+                getexecutor = function() return getexecutor end,
+                getexecutorinfo = function() return getexecutorinfo end,
+            })[globalName]
+            if getterFn then
+                local getOk, getVal = pcall(getterFn)
+                if getOk and getVal ~= nil then
+                    return getVal
+                end
+            end
+            return nil
+        end
+        local identFn = lookupGlobal("identifyexecutor") or lookupGlobal("getexecutorname") or lookupGlobal("getexecutor") or (syn and syn.identifyexecutor) or (delta and delta.identifyexecutor) or (fluxus and fluxus.identifyexecutor)
+        if type(identFn) == "function" then
+            local idOk, execResult, execVersion = pcall(identFn)
+            if idOk and execResult then
+                if type(execResult) == "string" and execResult ~= "" then
+                    local verSuffix = (type(execVersion) == "string" and execVersion ~= "") and (" " .. execVersion) or ""
+                    executorName = execResult .. verSuffix
+                elseif type(execResult) == "table" then
+                    executorName = tostring(execResult.name or execResult.Name or execResult[1] or "Unknown")
+                end
+            end
+        end
+        if executorName == "Unknown" then
+            local infoFn = lookupGlobal("getexecutorinfo")
+            if type(infoFn) == "function" then
+                local infoOk, infoResult = pcall(infoFn)
+                if infoOk and infoResult then
+                    if type(infoResult) == "table" then
+                        executorName = tostring(infoResult.name or infoResult.Name or infoResult[1] or "Unknown")
+                    elseif type(infoResult) == "string" and infoResult ~= "" then
+                        executorName = infoResult
+                    end
+                end
+            end
+        end
+        if executorName == "Unknown" then
+            if lookupGlobal("POTASSIUM_LOADED") or lookupGlobal("potassium") then
+                executorName = "Potassium"
+            elseif lookupGlobal("SOLARA_LOADED") or lookupGlobal("solara") then
+                executorName = "Solara"
+            elseif lookupGlobal("WAVE_LOADED") or lookupGlobal("wave") then
+                executorName = "Wave"
+            elseif lookupGlobal("DELTA_LOADED") or lookupGlobal("delta") then
+                executorName = "Delta"
+            elseif lookupGlobal("CODEX_LOADED") or lookupGlobal("codex") then
+                executorName = "Codex"
+            elseif lookupGlobal("MACSPLOIT_LOADED") or lookupGlobal("macsploit") then
+                executorName = "MacSploit"
+            elseif lookupGlobal("VELOCITY_LOADED") or lookupGlobal("velocity") then
+                executorName = "Velocity"
+            elseif lookupGlobal("VOLT_LOADED") or lookupGlobal("volt") then
+                executorName = "Volt"
+            elseif lookupGlobal("XENO_LOADED") or lookupGlobal("xeno") then
+                executorName = "Xeno"
+            elseif lookupGlobal("SWIFT_LOADED") or lookupGlobal("swift") then
+                executorName = "Swift"
+            elseif lookupGlobal("KRNL_LOADED") or lookupGlobal("krnl") then
+                executorName = "KRNL"
+            elseif lookupGlobal("HYDROGEN_LOADED") or lookupGlobal("hydrogen") then
+                executorName = "Hydrogen"
+            elseif lookupGlobal("FLUXUS_LOADED") or lookupGlobal("fluxus") then
+                executorName = "Fluxus"
+            elseif lookupGlobal("ARCEUS_LOADED") or lookupGlobal("arceus") then
+                executorName = "Arceus"
+            elseif lookupGlobal("CELERY_LOADED") or lookupGlobal("celery") then
+                executorName = "Celery"
+            elseif lookupGlobal("APPLEWARE_LOADED") or lookupGlobal("appleware") then
+                executorName = "Appleware"
+            elseif lookupGlobal("CUBIX_LOADED") or lookupGlobal("cubix") then
+                executorName = "Cubix"
+            elseif lookupGlobal("NEZUR_LOADED") or lookupGlobal("nezur") then
+                executorName = "Nezur"
+            elseif lookupGlobal("REAL_LOADED") or lookupGlobal("real") then
+                executorName = "Real"
+            elseif lookupGlobal("MADIUM_LOADED") or lookupGlobal("madium") then
+                executorName = "Madium"
+            elseif lookupGlobal("COSMIC_LOADED") or lookupGlobal("cosmic") then
+                executorName = "Cosmic"
+            elseif syn then
+                executorName = "Synapse"
+            end
+        end
+    end)
+    local isAllowedHookExecutor = false
+    pcall(function()
+        local execLower = string.lower(tostring(executorName or ""))
+        isAllowedHookExecutor = execLower:find("xeno", 1, true) ~= nil or execLower:find("solara", 1, true) ~= nil or execLower:find("delta", 1, true) ~= nil or execLower:find("potassium", 1, true) ~= nil or execLower:find("arceus", 1, true) ~= nil or execLower:find("^real%f[%A]") ~= nil
+    end)
+    local isEnvTampered = false
+    pcall(function()
+        if type(math) ~= "table" or type(math.floor) ~= "function" then
+            isEnvTampered = true
+        end
+        if type(string) ~= "table" or type(string.byte) ~= "function" or type(string.char) ~= "function" then
+            isEnvTampered = true
+        end
+        if type(table) ~= "table" or type(table.concat) ~= "function" or type(table.insert) ~= "function" then
+            isEnvTampered = true
+        end
+        if type(bit32) ~= "table" or type(bit32.bxor) ~= "function" then
+            isEnvTampered = true
+        end
+    end)
+    if isEnvTampered then
+        runnerKey = string.reverse(tostring(runnerKey)) .. "_TAMPERED"
+    end
+
+    -- [17] Shared Cross-Execution Store & Direct Import Branch
+
+    local storeSlot = (scriptId ~= "" and scriptId ~= "TrQhGLajbtsI1znY") and tostring(scriptId) or "default"
+    local sharedStore = nil
+    pcall(function()
+        local envRoot = (getgenv and getgenv()) or shared or _G
+        if envRoot then
+            if type(envRoot._luaprotect_store) ~= "table" then
+                envRoot._luaprotect_store = {
+                    sockets = {},
+                    sessions = {},
+                    invocations = {},
+                    executed = {},
+                    keys = {},
+                    rids = {},
+                    run_ids = {},
+                }
+            end
+            sharedStore = envRoot._luaprotect_store
+            if type(sharedStore.closed) ~= "table" then
+                sharedStore.closed = setmetatable({}, { __mode = "k" })
+            end
+            if getgenv then
+                getgenv()._luaprotect_store = sharedStore
+            end
+            if shared then
+                shared._luaprotect_store = sharedStore
+            end
+            if _G then
+                _G._luaprotect_store = sharedStore
+            end
+        end
+    end)
+    if sharedStore then
+        if sharedStore.fk_keys and sharedStore.fk_keys[storeSlot] then
+            blockDecryptor.sk = sharedStore.fk_keys[storeSlot]
+        end
+    end
+    markCheckpoint("store ready")
+    local initGenv = getGenvSafe()
+    local existingSocket = (sharedStore and sharedStore.sockets[storeSlot]) or (storeSlot == "default" and ((initGenv and initGenv.sentinel_ws) or (shared and shared.sentinel_ws) or (_G and _G.sentinel_ws)) or nil)
+    local storedKey = (sharedStore and sharedStore.keys[storeSlot]) or (storeSlot == "default" and ((initGenv and initGenv._luaprotect_key) or (shared and shared._luaprotect_key) or (_G and _G._luaprotect_key)) or nil)
+    local storedRunnerId = (sharedStore and sharedStore.rids[storeSlot]) or (storeSlot == "default" and ((initGenv and initGenv._luaprotect_rid) or (shared and shared._luaprotect_rid) or (_G and _G._luaprotect_rid)) or nil)
+    local storedRunId = (sharedStore and sharedStore.run_ids[storeSlot]) or (storeSlot == "default" and ((initGenv and initGenv._luaprotect_run_id) or (shared and shared._luaprotect_run_id) or (_G and _G._luaprotect_run_id)) or nil)
+    if isContinuousReconnect then
+        if handoffRunnerId ~= "" then
+            storedRunnerId = handoffRunnerId
+        end
+        if handoffKey ~= "" then
+            storedKey = handoffKey
+        end
+        if handoffRunId ~= "" then
+            storedRunId = handoffRunId
+        end
+    end
+    local isNestedImport = ((runnerConfig.NESTED_IMPORT ~= nil and runnerConfig.NESTED_IMPORT ~= "") and runnerConfig.NESTED_IMPORT or "0") == "1"
+    local registerInvocationLater = false
+    local lastConnectAttemptAt = 0
+    local currentInvocationId = table.concat({
+        tostring(os.time()),
+        tostring(math.floor(os.clock() * 1000000)),
+        tostring(math.random(100000, 999999)),
+        tostring({}),
+    }, ":")
+    local activeInvocationId = (getGenvSafe() and getGenvSafe().sentinel_invocation) or (shared and shared.sentinel_invocation) or (_G and _G.sentinel_invocation)
+    if sharedStore and sharedStore.invocations[storeSlot] then
+        activeInvocationId = sharedStore.invocations[storeSlot]
+    elseif storeSlot ~= "default" then
+        activeInvocationId = nil
+    end
+    if not isNestedImport and not isContinuousReconnect then
+        if sharedStore then
+            sharedStore.invocations[storeSlot] = currentInvocationId
+        end
+        if storeSlot == "default" then
+            do
+                local genvRef = getGenvSafe()
+                if genvRef then
+                    genvRef.sentinel_invocation = currentInvocationId
+                end
+            end
+            if shared then
+                shared.sentinel_invocation = currentInvocationId
+            end
+            if _G then
+                _G.sentinel_invocation = currentInvocationId
+            end
+        end
+        activeInvocationId = currentInvocationId
+        if sharedStore then
+            sharedStore.executed[storeSlot] = {}
+        end
+        if storeSlot == "default" then
+            do
+                local genvRef = getGenvSafe()
+                if genvRef then
+                    genvRef._luaprotect_executed = {}
+                end
+            end
+            if shared then
+                shared._luaprotect_executed = {}
+            end
+            if _G then
+                _G._luaprotect_executed = {}
+            end
+        end
+    end
+    local directImportMode = false -- dead flag (when true, fetches /api/script-content/ directly)
+    if isNestedImport and not directImportMode then
+        registerInvocationLater = true
+    end
+    if directImportMode then
+        local importSucceeded = false
+        local requestFn = (syn and syn.request) or request or http_request or (http and http.request)
+        local importRunnerId, importKey = nil, nil
+        local lastApiError = nil
+        local lastRequestId = nil
+        do
+            local keyUrl = hostUrl .. "/api/runner-key?scriptId=" .. scriptId
+            local keyBody = nil
+            local maxAttempts = 3
+            for attempt = 1, maxAttempts do
+                keyBody = nil
+                lastApiError = nil
+                local tryHttpGet = false
+                if requestFn then
+                    local reqOk, resp = pcall(requestFn, { Url = keyUrl, Method = "GET" })
+                    if reqOk and resp then
+                        lastApiError = tostring(resp.StatusCode or resp.status or "unknown")
+                        lastRequestId = resp.Headers and (resp.Headers["X-LuaProtect-Request-Id"] or resp.Headers["x-luaprotect-request-id"])
+                        local respCode = tonumber(resp.StatusCode or resp.status)
+                        if respCode == 200 then
+                            keyBody = resp.Body
+                        elseif respCode == 429 then
+                            local retrySec = 5
+                            pcall(function()
+                                local hdrs = resp.Headers or resp.headers or {}
+                                local retryHdr = hdrs["Retry-After"] or hdrs["retry-after"]
+                                if retryHdr then
+                                    retrySec = tonumber(retryHdr) or 5
+                                end
+                            end)
+                            cancellableWait(retrySec)
+                        end
+                    else
+                        lastApiError = "request-error"
+                        tryHttpGet = true
+                    end
+                else
+                    tryHttpGet = true
+                end
+                if not keyBody and tryHttpGet and statusCode ~= 429 then -- Note: original loader references undefined global 'statusCode'
+                    local getOk, getBody = pcall(function() return game:HttpGet(keyUrl) end)
+                    if getOk then
+                        keyBody = getBody
+                    else
+                        lastApiError = lastApiError or "httpget-error"
+                    end
+                end
+                if keyBody then
+                    break
+                end
+            end
+            if keyBody then
+                local decOk, keyJson = pcall(HttpService.JSONDecode, HttpService, keyBody)
+                if decOk and keyJson and keyJson.runnerId and keyJson.key then
+                    importRunnerId = tostring(keyJson.runnerId)
+                    importKey = tostring(keyJson.key)
+                end
+            end
+        end
+        if importKey and importRunnerId then
+            local contentUrl = hostUrl .. ("/api/script-content/") .. scriptId
+            local timestampStr = tostring(os.time())
+            pcall(function()
+                local serverNow = workspace:GetServerTimeNow()
+                if serverNow and serverNow > 0 then
+                    timestampStr = tostring(math.floor(serverNow))
+                end
+            end)
+            local nonceChars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+            local nonceParts = {}
+            local rng = Random.new()
+            for idx = 1, 16 do
+                local charIdx = rng:NextInteger(1, #nonceChars)
+                table.insert(nonceParts, nonceChars:sub(charIdx, charIdx))
+            end
+            nonceParts = table.concat(nonceParts)
+            local sigInput = tostring(userId) .. "." .. tostring(hwid) .. "." .. timestampStr .. "." .. nonceParts .. ".0"
+            local sigHex = crypto.hmac(importKey, sigInput)
+            local scriptBody = nil
+            local signedOk = false
+            if requestFn then
+                local reqOk, resp = pcall(requestFn, {
+                    Url = contentUrl,
+                    Method = "GET",
+                    Headers = {
+                        ["X-Signature"] = sigHex,
+                        ["X-Timestamp"] = timestampStr,
+                        ["X-Nonce"] = nonceParts,
+                        ["X-User-Id"] = tostring(userId),
+                        ["X-Hwid"] = tostring(hwid),
+                        ["X-Runner-Id"] = importRunnerId,
+                    },
+                })
+                if reqOk and resp and resp.StatusCode == 200 then
+                    scriptBody = resp.Body
+                    signedOk = true
+                end
+            end
+            if not scriptBody and not signedOk then
+                lastApiError = lastApiError or "signed-request-failed"
+            end
+            if scriptBody then
+                local refused = false
+                if not signedOk then
+                    if scriptBody:sub(1, 1) == "{" then
+                        pcall(function()
+                            local errJson = HttpService:JSONDecode(scriptBody)
+                            if errJson and (errJson.error or errJson.message) then
+                                logErrorAndToast("Import error: " .. tostring(errJson.error or errJson.message))
+                            end
+                        end)
+                        refused = true
+                    elseif scriptBody:sub(1, 2) == "--" then
+                        logErrorAndToast("Import refused: " .. scriptBody:sub(1, 120))
+                        refused = true
+                    end
+                end
+                if not refused then
+                    scriptBody = scriptBody:gsub("\239\187\191", "")
+                    scriptBody = scriptBody:gsub("\226\128[\139-\143]", "")
+                    local loadedFn, loadErr = loadstring(scriptBody)
+                    if loadedFn then
+                        importSucceeded = true
+                        local execOk, execErr = pcall(loadedFn)
+                        if not execOk then
+                            logErrorAndToast("Import execution error: " .. tostring(execErr))
+                        end
+                    else
+                        logErrorAndToast("Import loadstring error: " .. tostring(loadErr))
+                    end
+                end
+            else
+                local detailSuffix = lastApiError and (" (API check " .. tostring(lastApiError) .. (lastRequestId and (", request " .. tostring(lastRequestId)) or "") .. ")") or ""
+                showWarningOrErrorToast("Failed to import script " .. scriptId .. detailSuffix)
+            end
+        else
+            showWarningOrErrorToast("Could not mint import key for " .. scriptId .. " - falling back to live delivery")
+        end
+        if importSucceeded then
+            return
+        end
+        registerInvocationLater = true
+    end
+    if registerInvocationLater and not isContinuousReconnect then
+        if sharedStore then
+            sharedStore.invocations[storeSlot] = currentInvocationId
+        end
+        if storeSlot == "default" then
+            do
+                local genvRef = getGenvSafe()
+                if genvRef then
+                    genvRef.sentinel_invocation = currentInvocationId
+                end
+            end
+            if shared then
+                shared.sentinel_invocation = currentInvocationId
+            end
+            if _G then
+                _G.sentinel_invocation = currentInvocationId
+            end
+        end
+        activeInvocationId = currentInvocationId
+    end
+
+    -- [18] Runner Credentials & HMAC-Signed HTTP Requests
+
+    local function ensureRunnerCredentials(forceRefresh)
+        if not forceRefresh and runnerKey and runnerKey ~= "" and runnerKey ~= ("{{" .. "RUNNER_KEY}}") and runnerId and runnerId ~= "" and runnerId ~= ("{{" .. "RUNNER_ID}}") then
+            if sharedStore then
+                sharedStore.keys[storeSlot] = runnerKey
+                sharedStore.rids[storeSlot] = runnerId
+            end
+            if storeSlot == "default" then
+                do
+                    local genvRef = getGenvSafe()
+                    if genvRef then
+                        genvRef._luaprotect_key = runnerKey
+                        genvRef._luaprotect_rid = runnerId
+                    end
+                end
+                if shared then
+                    shared._luaprotect_key = runnerKey
+                    shared._luaprotect_rid = runnerId
+                end
+                if _G then
+                    _G._luaprotect_key = runnerKey
+                    _G._luaprotect_rid = runnerId
+                end
+            end
+            return true
+        end
+        if isContinuousReconnect and not forceRefresh then
+            if not storedRunnerId or not storedRunId or not storedKey then
+                logErrorAndToast("Cannot restore continuous session identity; please re-execute the script")
+                return false
+            end
+            runnerId = tostring(storedRunnerId)
+            runnerKey = tostring(storedKey)
+            return true
+        end
+        local keyUrl = hostUrl .. ("/api/runner-key")
+        if scriptId ~= "" and scriptId ~= "TrQhGLajbtsI1znY" then
+            keyUrl = keyUrl .. "?scriptId=" .. scriptId
+        end
+        local respBody = nil
+        local lastStatus = nil
+        local maxAttempts = 3
+        for attempt = 1, maxAttempts do
+            respBody = nil
+            lastStatus = nil
+            local tryHttpGet = false
+            local httpStatus = nil
+            local requestFn = (syn and syn.request) or request or http_request or (http and http.request)
+            if requestFn then
+                local reqOk, resp = pcall(requestFn, {
+                    Url = keyUrl,
+                    url = keyUrl,
+                    Method = "GET",
+                    method = "GET",
+                    Headers = {
+                        ["User-Agent"] = ("Roblox/WinInet"),
+                    },
+                })
+                if reqOk and type(resp) == "table" then
+                    httpStatus = tonumber(resp.StatusCode or resp.status or resp.status_code)
+                    lastStatus = tostring(httpStatus or "unknown")
+                    if httpStatus == 200 then
+                        respBody = resp.Body or resp.body
+                    elseif httpStatus == 429 then
+                        local retrySec = 5
+                        pcall(function()
+                            local hdrs = resp.Headers or resp.headers or {}
+                            local retryHdr = hdrs["Retry-After"] or hdrs["retry-after"]
+                            if retryHdr then
+                                retrySec = tonumber(retryHdr) or 5
+                            end
+                        end)
+                        cancellableWait(retrySec)
+                    else
+                        tryHttpGet = true
+                    end
+                else
+                    lastStatus = "request-error"
+                    tryHttpGet = true
+                end
+            else
+                tryHttpGet = true
+            end
+            if not respBody and tryHttpGet and (not httpStatus or httpStatus ~= 429) then
+                local getOk, getBody = pcall(function() return game:HttpGet(keyUrl) end)
+                if getOk and getBody and getBody ~= "" then
+                    respBody = getBody
+                else
+                    lastStatus = lastStatus or "httpget-error"
+                end
+            end
+            if respBody then
+                break
+            end
+            if attempt < maxAttempts then
+                task.wait(attempt * 1.5)
+            end
+        end
+        if respBody then
+            local decOk, keyJson = pcall(HttpService.JSONDecode, HttpService, respBody)
+            if decOk and keyJson and keyJson.runnerId and keyJson.key then
+                runnerId = keyJson.runnerId
+                runnerKey = keyJson.key
+                if sharedStore then
+                    sharedStore.keys[storeSlot] = keyJson.key
+                    sharedStore.rids[storeSlot] = keyJson.runnerId
+                end
+                if storeSlot == "default" then
+                    do
+                        local genvRef = getGenvSafe()
+                        if genvRef then
+                            genvRef._luaprotect_key = keyJson.key
+                            genvRef._luaprotect_rid = keyJson.runnerId
+                        end
+                    end
+                    if shared then
+                        shared._luaprotect_key = keyJson.key
+                        shared._luaprotect_rid = keyJson.runnerId
+                    end
+                    if _G then
+                        _G._luaprotect_key = keyJson.key
+                        _G._luaprotect_rid = keyJson.runnerId
+                    end
+                end
+                return true
+            end
+        end
+        logErrorAndToast("Failed to fetch runner key (API check " .. tostring(lastStatus or "unknown") .. ")")
+        return false
+    end
+    markCheckpoint("closing old socket")
+    pcall(function()
+        local oldSocket = (sharedStore and sharedStore.sockets[storeSlot])
+        if not oldSocket and storeSlot == "default" then
+            oldSocket = (getgenv and getgenv().sentinel_ws) or (shared and shared.sentinel_ws) or (_G and _G.sentinel_ws)
+        end
+        if sharedStore then
+            sharedStore.sockets[storeSlot] = nil
+        end
+        if storeSlot == "default" then
+            if getgenv and getgenv().sentinel_ws == oldSocket then
+                getgenv().sentinel_ws = nil
+            end
+            if shared and shared.sentinel_ws == oldSocket then
+                shared.sentinel_ws = nil
+            end
+            if _G and _G.sentinel_ws == oldSocket then
+                _G.sentinel_ws = nil
+            end
+        end
+    end)
+    markCheckpoint("old socket closed")
+    decryptMetrics.gc()
+    if storeSlot == "default" then
+        do
+            local genvRef = getGenvSafe()
+            if genvRef then
+                genvRef.sentinel_reconnect = false
+            end
+        end
+    end
+    local function signedPostRequest(url, bodyObj, isReconnect)
+        local bodyJson = jsonEncode(bodyObj)
+        local timestampStr = tostring(os.time())
+        pcall(function()
+            local serverNow = workspace:GetServerTimeNow()
+            if serverNow and serverNow > 0 then
+                timestampStr = tostring(math.floor(serverNow))
+            end
+        end)
+        local nonceChars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+        local nonceParts = {}
+        local rng = Random.new()
+        for idx = 1, 16 do
+            local charIdx = rng:NextInteger(1, #nonceChars)
+            table.insert(nonceParts, nonceChars:sub(charIdx, charIdx))
+        end
+        nonceParts = table.concat(nonceParts)
+        local reconnectFlag = (function(flagVal) return flagVal and "1" or "0" end)(isReconnect)
+        local sigInput = tostring(userId) .. "." .. tostring(hwid) .. "." .. timestampStr .. "." .. nonceParts .. "." .. reconnectFlag .. "." .. tostring(bodyObj.sessionId or "") .. "." .. tostring(bodyObj.runId or "")
+        local signingKey = runnerKey
+        local isAuthTokenReq = url:find("/api/auth/token", 1, true) ~= nil
+        local sigHex = crypto.hmac(signingKey, sigInput)
+        local headers = {
+            ["Content-Type"] = "application/json",
+            ["User-Agent"] = ("Roblox/WinInet"),
+            ["X-Signature"] = sigHex,
+            ["X-Timestamp"] = timestampStr,
+            ["X-Nonce"] = nonceParts,
+        }
+        local requestFn = (syn and syn.request) or request or http_request or (http and http.request)
+        if requestFn then
+            local reqOk, resp = pcall(requestFn, { Url = url, Method = "POST", Headers = headers, Body = bodyJson })
+            if reqOk and type(resp) == "table" then
+                local statusCode = tonumber(resp.StatusCode or resp.status or resp.status_code) or (resp.Success == true and 200 or nil)
+                resp = {
+                    StatusCode = statusCode,
+                    Body = resp.Body or resp.body or "",
+                    Headers = resp.Headers or resp.headers,
+                }
+                if not statusCode then
+                    return false, "NETWORK_ERROR response had no status code"
+                end
+                if statusCode <= 0 then
+                    return false, "NETWORK_ERROR HTTP " .. tostring(statusCode) .. " (no response from the server)"
+                end
+                if resp.StatusCode == 200 then
+                    if isAuthTokenReq then
+                        verifiedRunnerKey = signingKey
+                    end
+                    return true, resp.Body
+                elseif resp.StatusCode == 429 then
+                    local retrySec = 5
+                    pcall(function()
+                        local hdrs = resp.Headers or resp.headers or {}
+                        local retryHdr = hdrs["Retry-After"] or hdrs["retry-after"]
+                        if retryHdr then
+                            retrySec = tonumber(retryHdr) or 5
+                        end
+                    end)
+                    return false, "RATE_LIMITED", retrySec
+                elseif resp.StatusCode == 409 then
+                    return false, "SUPERSEDED"
+                elseif resp.StatusCode == 423 then
+                    local retrySec = 5
+                    local errCode = "WRONG_GAME"
+                    local errMsg = "This script is locked to a different game."
+                    pcall(function()
+                        local hdrs = resp.Headers or resp.headers or {}
+                        local retryHdr = hdrs["Retry-After"] or hdrs["retry-after"]
+                        if retryHdr then
+                            retrySec = tonumber(retryHdr) or 5
+                        end
+                        local errJson = HttpService:JSONDecode(resp.Body)
+                        if errJson then
+                            if errJson.error then
+                                errCode = tostring(errJson.error)
+                            end
+                            if errJson.message then
+                                errMsg = tostring(errJson.message)
+                            end
+                        end
+                    end)
+                    return false, errCode, retrySec, errMsg
+                elseif resp.StatusCode == 403 then
+                    return false, "BANNED:" .. tostring(resp.Body)
+                elseif resp.StatusCode >= 500 or resp.StatusCode == 408 then
+                    local retrySec = 5
+                    pcall(function()
+                        local hdrs = resp.Headers or resp.headers or {}
+                        local retryHdr = hdrs["Retry-After"] or hdrs["retry-after"]
+                        if retryHdr then
+                            retrySec = tonumber(retryHdr) or 5
+                        end
+                    end)
+                    local codeNum = tonumber(resp.StatusCode) or 0
+                    local statusMsg
+                    if codeNum == 502 or codeNum == 503 or codeNum == 504 then
+                        statusMsg = "Server is restarting (HTTP " .. tostring(codeNum) .. ") - reconnecting"
+                    elseif codeNum == 408 then
+                        statusMsg = "Server timed out (HTTP 408) - reconnecting"
+                    else
+                        statusMsg = "Server error (HTTP " .. tostring(codeNum) .. ") - reconnecting"
+                    end
+                    return false, "SERVER_ERROR " .. statusMsg, retrySec
+                else
+                    return false, "HTTP " .. tostring(resp.StatusCode) .. ": " .. tostring(resp.Body)
+                end
+            end
+            return false, "NETWORK_ERROR " .. tostring(resp)
+        end
+        local postOk, postRes = pcall(function()
+            return HttpService:PostAsync(url, bodyJson, Enum.HttpContentType.ApplicationJson)
+        end)
+        if not postOk then
+            local errStr = tostring(postRes)
+            if errStr:find("SUPERSEDED", 1, true) or errStr:find("409", 1, true) then
+                return false, "SUPERSEDED"
+            end
+            return false, "NETWORK_ERROR " .. errStr
+        end
+        if isAuthTokenReq then
+            verifiedRunnerKey = signingKey
+        end
+        return postOk, postRes
+    end
+
+    -- [19] WebSocket Connection & HTTPS Long-Polling Fallback Transport
+
+    local function connectWebSocket(wsEndpoint)
+        local errors = {}
+        local function tryWsConnect(providerName, connectFn)
+            local connOk, wsConn = pcall(connectFn, wsEndpoint)
+            if connOk and wsConn then
+                if sharedStore then
+                    local keepList = sharedStore.keep
+                    if not keepList then
+                        keepList = {}
+                        sharedStore.keep = keepList
+                    end
+                    keepList[#keepList + 1] = wsConn
+                end
+                return wsConn
+            end
+            errors[#errors + 1] = providerName .. ": " .. (connOk and "returned nothing" or tostring(wsConn):gsub("%s+", " "):sub(1, 120))
+        end
+        local socket
+        if WebSocket and WebSocket.connect then
+            socket = tryWsConnect("WebSocket.connect", WebSocket.connect)
+            if socket then
+                return socket
+            end
+        end
+        if WebSocket and WebSocket.new then
+            socket = tryWsConnect("WebSocket.new", WebSocket.new)
+            if socket then
+                return socket
+            end
+        end
+        if websocket and websocket.connect then
+            socket = tryWsConnect("websocket.connect", websocket.connect)
+            if socket then
+                return socket
+            end
+        end
+        if syn and syn.websocket and syn.websocket.connect then
+            socket = tryWsConnect("syn.websocket", syn.websocket.connect)
+            if socket then
+                return socket
+            end
+        end
+        return nil, (#errors > 0 and table.concat(errors, "; ") or "no WebSocket API")
+    end
+    local httpFallback = { failStreak = 0, skipDelay = false, untilAt = 0 }
+    httpFallback.diagSent, httpFallback.diagSeen = 0, {}
+    function httpFallback.diag(kind, msg, detail, phase)
+        pcall(function()
+            local requestFn = httpFallback.requestFn()
+            if not requestFn or (httpFallback.diagSent >= 8 and kind ~= "gave_up") or httpFallback.diagSent >= 12 then
+                return
+            end
+            local dedupeKey = tostring(kind) .. "|" .. tostring(msg)
+            local nowSec = os.time()
+            if httpFallback.diagSeen[dedupeKey] and nowSec - httpFallback.diagSeen[dedupeKey] < 30 then
+                return
+            end
+            httpFallback.diagSeen[dedupeKey] = nowSec
+            httpFallback.diagSent = httpFallback.diagSent + 1
+            local eventObj = {
+                kind = kind,
+                message = tostring(msg or ""):sub(1, 400),
+                detail = ((detail and tostring(detail) or "") .. (checkpoint > 0 and (" [checkpoint " .. checkpoint .. "]") or "")):sub(1, 1500),
+                phase = phase,
+                executor = tostring(executorName),
+                scriptId = scriptId,
+                userId = tostring(userId),
+                version = nil and ("ctn " .. tostring(nil)) or "plain",
+                placeId = tostring(game.PlaceId),
+                transport = (httpFallback.active() and "https" or "ws"),
+                wsHost = wsUrl:match("^wss?://([^/:]+)"),
+                attempts = httpFallback.diagSent,
+            }
+            task.spawn(function()
+                pcall(requestFn, {
+                    Url = hostUrl .. "/api/runner-diag",
+                    Method = "POST",
+                    Headers = {
+                        ["Content-Type"] = "application/json",
+                    },
+                    Body = jsonEncode({
+                        events = { eventObj },
+                    }),
+                })
+            end)
+        end)
+    end
+    function httpFallback.requestFn()
+        return (syn and syn.request) or request or http_request or (http and http.request)
+    end
+    function httpFallback.hasWsApi()
+        return ((WebSocket and (WebSocket.connect or WebSocket.new)) or websocket or (syn and syn.websocket)) ~= nil
+    end
+    function httpFallback.active()
+        local pollUntil = (sharedStore and sharedStore.pollUntil) or httpFallback.untilAt
+        return os.time() < pollUntil
+    end
+    function httpFallback.noteWsFailure(reasonMsg, immediate)
+        httpFallback.failStreak = httpFallback.failStreak + (immediate and 2 or 1)
+        httpFallback.diag("ws_failed", reasonMsg or "WebSocket failed", "failure " .. httpFallback.failStreak, "connect")
+        if httpFallback.failStreak < 2 or httpFallback.active() or not httpFallback.requestFn() then
+            return false
+        end
+        httpFallback.failStreak = 0
+        httpFallback.untilAt = os.time() + 1800
+        if sharedStore then
+            sharedStore.pollUntil = httpFallback.untilAt
+        end
+        httpFallback.skipDelay = true
+        httpFallback.diag("fallback_on", "WebSocket blocked; switched to the HTTPS fallback", reasonMsg, "connect")
+        return true
+    end
+    function httpFallback.call(action, payloadObj)
+        local requestFn = httpFallback.requestFn()
+        if not requestFn then
+            return 0, ""
+        end
+        local reqOk, resp = pcall(requestFn, {
+            Url = hostUrl .. "/api/lp/" .. action,
+            Method = "POST",
+            Headers = {
+                ["Content-Type"] = "application/json",
+                ["User-Agent"] = ("Roblox/WinInet"),
+            },
+            Body = jsonEncode(payloadObj),
+        })
+        if not reqOk or type(resp) ~= "table" then
+            return 0, tostring(resp)
+        end
+        local statusCode = tonumber(resp.StatusCode or resp.status or resp.status_code) or (resp.Success == true and 200 or 0)
+        return statusCode, resp.Body or resp.body or ""
+    end
+    function httpFallback.open(authToken)
+        local openStatus, openBody = httpFallback.call("open", { token = authToken })
+        if openStatus ~= 200 then
+            return nil, (openStatus == 0 and ("no response (" .. tostring(openBody):sub(1, 100) .. ")") or ("HTTP " .. tostring(openStatus) .. " " .. tostring(openBody):gsub("%s+", " "):sub(1, 100)))
+        end
+        local decOk, openJson = pcall(HttpService.JSONDecode, HttpService, openBody)
+        if not decOk or type(openJson) ~= "table" or type(openJson.sid) ~= "string" then
+            return nil, "unexpected open response"
+        end
+        local sid = openJson.sid
+        local pollSocket = {}
+        local isClosed = false
+        local listeners = {
+            message = {},
+            close = {},
+            error = {},
+        }
+        local function makeSignal(handlerList)
+            return {
+                Connect = function(selfObj, handler)
+                    handlerList[#handlerList + 1] = handler
+                    return {
+                        Disconnect = function()
+                            for idx, item in ipairs(handlerList) do
+                                if item == handler then
+                                    table.remove(handlerList, idx)
+                                    break
+                                end
+                            end
+                        end,
+                    }
+                end,
+            }
+        end
+        pollSocket.OnMessage, pollSocket.OnClose, pollSocket.OnError = makeSignal(listeners.message), makeSignal(listeners.close), makeSignal(listeners.error)
+        local function emitClose(closeCode, closeReason)
+            if isClosed then
+                return
+            end
+            isClosed = true
+            for idx, cb in ipairs({ table.unpack(listeners.close) }) do
+                task.spawn(cb, closeCode, closeReason)
+            end
+        end
+        local sendQueue, sendSeq, isFlushing = {}, 0, false
+        local function flushSendQueue()
+            if isFlushing or isClosed then
+                return
+            end
+            isFlushing = true
+            task.spawn(function()
+                local failCount = 0
+                while #sendQueue > 0 and not isClosed do
+                    local batchCount, batchBytes = 0, 0
+                    for idx = 1, math.min(#sendQueue, 32) do
+                        if batchCount > 0 and batchBytes + #sendQueue[idx] > 180000 then
+                            break
+                        end
+                        batchCount, batchBytes = batchCount + 1, batchBytes + #sendQueue[idx]
+                    end
+                    local framesBatch = {}
+                    for idx = 1, batchCount do
+                        framesBatch[idx] = sendQueue[idx]
+                    end
+                    local sendStatus = httpFallback.call("send", { sid = sid, seq = sendSeq, f = framesBatch })
+                    if sendStatus == 200 then
+                        failCount = 0
+                        for idx = 1, batchCount do
+                            table.remove(sendQueue, 1)
+                        end
+                        sendSeq = sendSeq + batchCount
+                    elseif sendStatus == 404 or sendStatus == 409 then
+                        break
+                    elseif sendStatus == 400 or sendStatus == 413 then
+                        for idx = 1, batchCount do
+                            table.remove(sendQueue, 1)
+                        end
+                        sendSeq = sendSeq + batchCount
+                    else
+                        failCount = failCount + 1
+                        if failCount > 5 then
+                            emitClose(1006, "poll transport error (upload failed)")
+                            break
+                        end
+                        task.wait(math.min(0.5 * 2 ^ failCount, 8))
+                    end
+                end
+                isFlushing = false
+            end)
+        end
+        function pollSocket:Send(frameData)
+            if isClosed then
+                error("socket closed")
+            end
+            sendQueue[#sendQueue + 1] = tostring(frameData)
+            task.defer(flushSendQueue)
+        end
+        function pollSocket:Close()
+            if isClosed then
+                return
+            end
+            task.spawn(httpFallback.call, "close", { sid = sid })
+            emitClose(1000, "")
+        end
+        task.spawn(function()
+            local ackSeq, pollFailures = 0, 0
+            while not isClosed do
+                local pollStart = os.clock()
+                local pollStatus, pollBody = httpFallback.call("poll", { sid = sid, ack = ackSeq })
+                if isClosed then
+                    break
+                end
+                if pollStatus == 200 then
+                    local decOk, pollJson = pcall(HttpService.JSONDecode, HttpService, pollBody)
+                    if decOk and type(pollJson) == "table" then
+                        pollFailures = 0
+                        local startSeq = tonumber(pollJson.s) or (ackSeq + 1)
+                        local frames = type(pollJson.f) == "table" and pollJson.f or {}
+                        for idx, frame in ipairs(frames) do
+                            if startSeq + idx - 1 == ackSeq + 1 then
+                                ackSeq = ackSeq + 1
+                                for idx2, cb in ipairs({ table.unpack(listeners.message) }) do
+                                    task.spawn(cb, frame)
+                                end
+                            end
+                        end
+                        if type(pollJson.c) == "table" then
+                            emitClose(tonumber(pollJson.c[1]) or 1006, tostring(pollJson.c[2] or ""))
+                            break
+                        end
+                        if #frames == 0 and os.clock() - pollStart < 1 then
+                            task.wait(1)
+                        end
+                    else
+                        pollFailures = pollFailures + 1
+                        task.wait(1)
+                    end
+                elseif pollStatus == 404 then
+                    emitClose(1006, "session expired")
+                    break
+                elseif pollStatus == 429 then
+                    task.wait(2)
+                else
+                    pollFailures = pollFailures + 1
+                    if pollFailures >= 6 then
+                        emitClose(1006, "poll transport error (" .. tostring(pollStatus) .. ")")
+                        break
+                    end
+                    task.wait(math.min(0.5 * 2 ^ pollFailures, 8))
+                end
+            end
+        end)
+        return pollSocket
+    end
+
+    -- [20] Session State, Script Key Discovery & Key Entry Modal
+
+    local lastFailureReason = nil
+    local BASE_MAX_RETRIES = 5
+    local EXTENDED_MAX_RETRIES = 12
+    local lastFailTransient = false
+    local MIN_RETRY_DELAY = 2
+    local MAX_RETRY_DELAY = 60
+    local MIN_HEALTHY_UPTIME = 10
+    local connectedAt = nil
+    local wasHealthyConnection = false
+    local MAX_CAPACITY_RETRIES = 6
+    local CAPACITY_BASE_DELAY = 10
+    local serverAtCapacity = false
+    local sessionSuperseded = false
+    local heartbeatThread = nil
+    local function safeSocketSend(sock, data)
+        if not sock then
+            return false
+        end
+        local closedSet = sharedStore and sharedStore.closed
+        if closedSet and closedSet[sock] then
+            return false
+        end
+        if sock.Send then
+            sock:Send(data)
+        elseif sock.send then
+            sock:send(data)
+        end
+        return true
+    end
+    local function safeSocketClose(sock)
+        if not sock then
+            return
+        end
+        local closedSet = sharedStore and sharedStore.closed
+        if closedSet then
+            if closedSet[sock] then
+                return
+            end
+            closedSet[sock] = true
+        end
+        pcall(function()
+            if sock.Close then
+                sock:Close()
+            elseif sock.close then
+                sock:close()
+            elseif sock.Disconnect then
+                sock:Disconnect()
+            elseif sock.disconnect then
+                sock:disconnect()
+            end
+        end)
+    end
+    markCheckpoint("session starting")
+    local prevSessionId = 0
+    if sharedStore and type(sharedStore.sessions[storeSlot]) == "number" then
+        prevSessionId = sharedStore.sessions[storeSlot]
+    elseif storeSlot == "default" then
+        local genvRef = getGenvSafe()
+        if genvRef and type(genvRef.sentinel_session) == "number" then
+            prevSessionId = math.max(prevSessionId, genvRef.sentinel_session)
+        end
+        if shared and type(shared.sentinel_session) == "number" then
+            prevSessionId = math.max(prevSessionId, shared.sentinel_session)
+        end
+        if _G and type(_G.sentinel_session) == "number" then
+            prevSessionId = math.max(prevSessionId, _G.sentinel_session)
+        end
+    end
+    local sessionId = (isContinuousReconnect and tonumber(handoffSessionId)) or (isContinuousReconnect and prevSessionId) or (prevSessionId + 1)
+    local runId = (isContinuousReconnect and storedRunId) or (tostring(os.time()) .. "-" .. tostring(math.random(100000, 999999)) .. "-" .. tostring(sessionId))
+    if sharedStore then
+        sharedStore.sessions[storeSlot] = sessionId
+    end
+    if storeSlot == "default" then
+        do
+            local genvRef = getGenvSafe()
+            if genvRef then
+                genvRef.sentinel_session = sessionId
+            end
+        end
+        if shared then
+            shared.sentinel_session = sessionId
+        end
+        if _G then
+            _G.sentinel_session = sessionId
+        end
+    end
+    local function isSessionActive()
+        if sessionSuperseded then
+            return false
+        end
+        if not isContinuousReconnect and activeInvocationId then
+            if sharedStore and sharedStore.invocations[storeSlot] then
+                if sharedStore.invocations[storeSlot] ~= activeInvocationId then
+                    return false
+                end
+            elseif storeSlot == "default" then
+                local genvRef = getGenvSafe()
+                if genvRef and genvRef.sentinel_invocation and genvRef.sentinel_invocation ~= activeInvocationId then
+                    return false
+                end
+                if shared and shared.sentinel_invocation and shared.sentinel_invocation ~= activeInvocationId then
+                    return false
+                end
+                if _G and _G.sentinel_invocation and _G.sentinel_invocation ~= activeInvocationId then
+                    return false
+                end
+            end
+        end
+        if sharedStore and type(sharedStore.sessions[storeSlot]) == "number" then
+            if sharedStore.sessions[storeSlot] > sessionId then
+                return false
+            end
+        elseif storeSlot == "default" then
+            local genvRef = getGenvSafe()
+            if genvRef and type(genvRef.sentinel_session) == "number" and genvRef.sentinel_session > sessionId then
+                return false
+            end
+            if shared and type(shared.sentinel_session) == "number" and shared.sentinel_session > sessionId then
+                return false
+            end
+            if _G and type(_G.sentinel_session) == "number" and _G.sentinel_session > sessionId then
+                return false
+            end
+        end
+        return true
+    end
+    cancellableWait = function(seconds)
+        if seconds <= 0 then
+            return
+        end
+        if seconds > 120 then
+            seconds = 120
+        end
+        for secIdx = seconds - 1, 0, -1 do
+            if not isSessionActive() then
+                return
+            end
+            task.wait(1)
+        end
+    end
+    if sharedStore and sharedStore.sockets[storeSlot] then
+        sharedStore.sockets[storeSlot] = nil
+    elseif storeSlot == "default" then
+        local genvRef = getGenvSafe()
+        if genvRef and genvRef.sentinel_ws then
+            genvRef.sentinel_ws = nil
+        end
+        if shared and shared.sentinel_ws then
+            shared.sentinel_ws = nil
+        end
+        if _G and _G.sentinel_ws then
+            _G.sentinel_ws = nil
+        end
+    end
+    local preScannedScriptKey = nil
+    pcall(function()
+        local function extractScriptKey(envTable)
+            if type(envTable) ~= "table" then
+                return nil
+            end
+            local rawKey = envTable.script_key or envTable.Script_Key or envTable.SCRIPT_KEY or envTable.key or envTable.Key
+            if rawKey ~= nil and tostring(rawKey):match("%S") then
+                return rawKey
+            end
+            return nil
+        end
+        if getgenv then
+            preScannedScriptKey = extractScriptKey(getgenv())
+        end
+        if not preScannedScriptKey and _G then
+            preScannedScriptKey = extractScriptKey(_G)
+        end
+        if not preScannedScriptKey and shared then
+            preScannedScriptKey = extractScriptKey(shared)
+        end
+        if not preScannedScriptKey then
+            for envLevel = 1, 12 do
+                local fenvTable, fenvStatus = getfenvSafe(envLevel)
+                if fenvStatus ~= "ok" then
+                    break
+                end
+                preScannedScriptKey = extractScriptKey(fenvTable)
+                if preScannedScriptKey then
+                    break
+                end
+            end
+        end
+    end)
+    local function getScriptKey()
+        local foundKey = nil
+        pcall(function()
+            if getgenv and (getgenv().script_key or getgenv().key) then
+                foundKey = getgenv().script_key or getgenv().key
+            elseif _G and (_G.script_key or _G.key) then
+                foundKey = _G.script_key or _G.key
+            elseif shared and (shared.script_key or shared.key) then
+                foundKey = shared.script_key or shared.key
+            elseif getfenv then
+                for envLevel = 1, 12 do
+                    local fenvTable, fenvStatus = getfenvSafe(envLevel)
+                    if fenvStatus ~= "ok" then
+                        break
+                    end
+                    if fenvTable and (fenvTable.script_key or fenvTable.key) then
+                        foundKey = fenvTable.script_key or fenvTable.key
+                    end
+                    if foundKey then
+                        break
+                    end
+                end
+            end
+        end)
+        if foundKey == nil then
+            foundKey = preScannedScriptKey
+        end
+        return foundKey and tostring(foundKey):gsub("^%s*(.-)%s*$", "%1") or ""
+    end
+    checkpoint = 0
+    if not ensureRunnerCredentials() then
+        return
+    end
+    if not isContinuousReconnect then
+        runId = tostring(runnerId) .. ":" .. runId
+    end
+    if sharedStore then
+        sharedStore.run_ids[storeSlot] = runId
+    end
+    if storeSlot == "default" then
+        do
+            local genvRef = getGenvSafe()
+            if genvRef then
+                genvRef._luaprotect_run_id = runId
+            end
+        end
+        if shared then
+            shared._luaprotect_run_id = runId
+        end
+        if _G then
+            _G._luaprotect_run_id = runId
+        end
+    end
+    local connectionState = { pre = nil, rxAt = nil }
+    connectionState.body = function(keyCodeArg, reconnectArg)
+        return {
+            userId = userId,
+            username = playerName,
+            placeId = placeId,
+            jobId = jobId,
+            gameId = gameId,
+            hwid = hwid,
+            scriptId = scriptId,
+            scriptName = scriptName,
+            executor = executorName,
+            keyCode = keyCodeArg,
+            runnerId = runnerId,
+            isReconnect = reconnectArg or false,
+            sessionId = sessionId,
+            runId = runId,
+            caps = { chunks = true, fk = true, sec2 = true, sec3 = true },
+        }
+    end
+    if not isContinuousReconnect and isSessionActive() then
+        local preAuth = { done = false }
+        connectionState.pre = preAuth
+        task.spawn(function()
+            local authStart = os.clock()
+            local authPack = table.pack(pcall(signedPostRequest, hostUrl .. "/api/auth/token", connectionState.body(getScriptKey(), false), false))
+            if authPack[1] then
+                preAuth.r = { authPack[2], authPack[3], authPack[4], authPack[5] }
+            else
+                preAuth.r = { false, "NETWORK_ERROR " .. tostring(authPack[2]) }
+            end
+            preAuth.ms = (os.clock() - authStart) * 1000
+            preAuth.done = true
+            markCheckpoint("auth reply")
+            if preAuth.waiter then
+                task.spawn(preAuth.waiter)
+            end
+        end)
+    end
+    local keyPromptClosed = false
+    local showKeyPromptUI = function(onKeySubmitted, overrideKeyFlowUrl)
+        local guiParent = getGuiParent()
+        if not guiParent then
+            return
+        end
+        destroyExistingGui("LuaProtectKeyUI")
+        local keyGui = Instance.new("ScreenGui")
+        keyGui.Name = "LuaProtectKeyUI"
+        keyGui.ResetOnSpawn = false
+        keyGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+        applySafeInsets(keyGui)
+        keyGui.DisplayOrder = 35
+        pcall(function()
+            if syn and syn.protect_gui then
+                syn.protect_gui(keyGui)
+            elseif protect_gui then
+                protect_gui(keyGui)
+            end
+        end)
+        local parentOk = pcall(function()
+            keyGui.Parent = guiParent
+        end)
+        if not parentOk or not keyGui.Parent then
+            pcall(function()
+                keyGui.Parent = (localPlayer and (localPlayer:FindFirstChild("PlayerGui") or localPlayer:WaitForChild("PlayerGui", 5))) or CoreGui
+            end)
+        end
+        local backdrop = Instance.new("TextButton")
+        backdrop.Name = "Backdrop"
+        backdrop.Size = UDim2.new(1, 0, 1, 0)
+        backdrop.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+        backdrop.BackgroundTransparency = 1
+        backdrop.BorderSizePixel = 0
+        backdrop.Text = ""
+        backdrop.AutoButtonColor = false
+        backdrop.Parent = keyGui
+        local card = Instance.new("Frame")
+        card.Name = "KeyCard"
+        card.AnchorPoint = Vector2.new(0.5, 0.5)
+        card.Position = UDim2.new(0.5, 0, 0.5, 16)
+        card.Size = UDim2.new(1, -24, 0, 0)
+        card.AutomaticSize = Enum.AutomaticSize.Y
+        card.BackgroundColor3 = themeBg
+        card.BackgroundTransparency = 1
+        card.BorderSizePixel = 0
+        card.Parent = keyGui
+        Instance.new("UICorner", card).CornerRadius = UDim.new(0, 3)
+        local sizeConstraint = Instance.new("UISizeConstraint")
+        sizeConstraint.MaxSize = Vector2.new(440, 600)
+        sizeConstraint.Parent = card
+        local cardStroke = Instance.new("UIStroke")
+        cardStroke.Color = Color3.fromRGB(45, 45, 45)
+        cardStroke.Transparency = 1
+        cardStroke.Parent = card
+        local cardPadding = Instance.new("UIPadding")
+        cardPadding.PaddingTop, cardPadding.PaddingBottom = UDim.new(0, 22), UDim.new(0, 22)
+        cardPadding.PaddingLeft, cardPadding.PaddingRight = UDim.new(0, 22), UDim.new(0, 22)
+        cardPadding.Parent = card
+        local cardLayout = Instance.new("UIListLayout")
+        cardLayout.FillDirection = Enum.FillDirection.Vertical
+        cardLayout.SortOrder = Enum.SortOrder.LayoutOrder
+        cardLayout.Padding = UDim.new(0, 14)
+        cardLayout.Parent = card
+        local headerFrame = Instance.new("Frame")
+        headerFrame.Size = UDim2.new(1, 0, 0, 36)
+        headerFrame.BackgroundTransparency = 1
+        headerFrame.LayoutOrder = 1
+        headerFrame.Parent = card
+        local iconBox = Instance.new("Frame")
+        iconBox.Size = UDim2.new(0, 36, 0, 36)
+        iconBox.BackgroundColor3 = themeAccent or Color3.fromRGB(168, 85, 247)
+        iconBox.BackgroundTransparency = 0.86
+        iconBox.BorderSizePixel = 0
+        iconBox.Parent = headerFrame
+        Instance.new("UICorner", iconBox).CornerRadius = UDim.new(0, 3)
+        local iconImg = Instance.new("ImageLabel")
+        iconImg.Size = UDim2.new(0, 22, 0, 22)
+        iconImg.AnchorPoint = Vector2.new(0.5, 0.5)
+        iconImg.Position = UDim2.new(0.5, 0, 0.5, 0)
+        iconImg.BackgroundTransparency = 1
+        iconImg.Image = "rbxassetid://10709752996"
+        iconImg.ImageColor3 = themeAccent or Color3.fromRGB(168, 85, 247)
+        iconImg.Parent = iconBox
+        local titleLabel = Instance.new("TextLabel")
+        titleLabel.Position = UDim2.new(0, 48, 0, 0)
+        titleLabel.Size = UDim2.new(1, -84, 1, 0)
+        titleLabel.BackgroundTransparency = 1
+        titleLabel.Font = headerFont
+        titleLabel.TextSize = 20
+        titleLabel.TextColor3 = themeText
+        titleLabel.TextXAlignment = Enum.TextXAlignment.Left
+        titleLabel.Text = (scriptName ~= "" and scriptName) or "Authentication Required"
+        titleLabel.Parent = headerFrame
+        local closeBtn = Instance.new("TextButton")
+        closeBtn.AnchorPoint = Vector2.new(1, 0.5)
+        closeBtn.Position = UDim2.new(1, 0, 0.5, 0)
+        closeBtn.Size = UDim2.new(0, 36, 0, 36)
+        closeBtn.BackgroundTransparency = 1
+        closeBtn.Font = headerFont
+        closeBtn.TextSize = 16
+        closeBtn.TextColor3 = themeMuted
+        closeBtn.Text = "\21"
+        closeBtn.Parent = headerFrame
+        renderCloseCross(closeBtn)
+        if discordInviteUrl ~= "" then
+            titleLabel.Size = UDim2.new(1, -118, 1, 0)
+            local discordColor = Color3.fromRGB(88, 101, 242)
+            local discordBtn = Instance.new("TextButton")
+            discordBtn.Name = "DiscordBtn"
+            discordBtn.AnchorPoint = Vector2.new(1, 0.5)
+            discordBtn.Position = UDim2.new(1, -46, 0.5, 0)
+            discordBtn.Size = UDim2.new(0, 34, 0, 34)
+            discordBtn.BackgroundColor3 = discordColor
+            discordBtn.BorderSizePixel = 0
+            discordBtn.AutoButtonColor = true
+            discordBtn.Text = ""
+            discordBtn.Parent = headerFrame
+            Instance.new("UICorner", discordBtn).CornerRadius = UDim.new(0, 6)
+            local discordIconUrl = nil
+            if type(discordIconUrl) == "string" and discordIconUrl ~= "" then
+                local discordImg = Instance.new("ImageLabel")
+                discordImg.AnchorPoint = Vector2.new(0.5, 0.5)
+                discordImg.Position = UDim2.new(0.5, 0, 0.5, 0)
+                discordImg.Size = UDim2.new(0, 18, 0, 18)
+                discordImg.BackgroundTransparency = 1
+                discordImg.Image = discordIconUrl
+                discordImg.ScaleType = Enum.ScaleType.Fit
+                discordImg.Parent = discordBtn
+            else
+                local function addLogoPart(partSize, partPos, partRot, partCorner, partColor)
+                    local partFrame = Instance.new("Frame")
+                    partFrame.AnchorPoint = Vector2.new(0.5, 0.5)
+                    partFrame.Size = partSize
+                    partFrame.Position = partPos
+                    partFrame.Rotation = partRot or 0
+                    partFrame.BackgroundColor3 = partColor or Color3.fromRGB(255, 255, 255)
+                    partFrame.BorderSizePixel = 0
+                    partFrame.Active = false
+                    partFrame.Parent = discordBtn
+                    Instance.new("UICorner", partFrame).CornerRadius = partCorner
+                    return partFrame
+                end
+                local whiteColor = Color3.fromRGB(255, 255, 255)
+                addLogoPart(UDim2.new(0, 5, 0, 5), UDim2.new(0.5, -7, 0.5, -6), 45, UDim.new(0, 1), whiteColor)
+                addLogoPart(UDim2.new(0, 5, 0, 5), UDim2.new(0.5, 7, 0.5, -6), 45, UDim.new(0, 1), whiteColor)
+                addLogoPart(UDim2.new(0, 18, 0, 13), UDim2.new(0.5, 0, 0.5, 1), 0, UDim.new(0, 6), whiteColor)
+                addLogoPart(UDim2.new(0, 3, 0, 5), UDim2.new(0.5, -3.5, 0.5, 1), 0, UDim.new(1, 0), discordColor)
+                addLogoPart(UDim2.new(0, 3, 0, 5), UDim2.new(0.5, 3.5, 0.5, 1), 0, UDim.new(1, 0), discordColor)
+            end
+            discordBtn.MouseButton1Click:Connect(function()
+                local copied = false
+                pcall(function()
+                    local clipboardFn = setclipboard or toclipboard or (syn and syn.write_clipboard)
+                    if clipboardFn then
+                        clipboardFn(discordInviteUrl)
+                        copied = true
+                    end
+                end)
+                pcall(function()
+                    local openUrlFn = openurl or (syn and syn.open_url)
+                    if openUrlFn then
+                        openUrlFn(discordInviteUrl)
+                    end
+                end)
+                if copied then
+                    discordBtn.BackgroundColor3 = Color3.fromRGB(59, 165, 93)
+                end
+                task.delay(1.5, function()
+                    if discordBtn.Parent then
+                        discordBtn.BackgroundColor3 = discordColor
+                    end
+                end)
+            end)
+        end
+        local promptLabel = Instance.new("TextLabel")
+        promptLabel.Size = UDim2.new(1, 0, 0, 0)
+        promptLabel.AutomaticSize = Enum.AutomaticSize.Y
+        promptLabel.BackgroundTransparency = 1
+        promptLabel.Font = bodyFont
+        promptLabel.TextSize = 15
+        promptLabel.TextColor3 = themeMuted
+        promptLabel.TextWrapped = true
+        promptLabel.TextXAlignment = Enum.TextXAlignment.Left
+        promptLabel.Text = "Please enter your access key to continue."
+        promptLabel.LayoutOrder = 2
+        promptLabel.Parent = card
+        local inputRow = Instance.new("Frame")
+        inputRow.Size = UDim2.new(1, 0, 0, 52)
+        inputRow.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+        inputRow.BackgroundTransparency = 0.96
+        inputRow.BorderSizePixel = 0
+        inputRow.LayoutOrder = 3
+        inputRow.Parent = card
+        Instance.new("UICorner", inputRow).CornerRadius = UDim.new(0, 3)
+        local keyInput = Instance.new("TextBox")
+        keyInput.Position = UDim2.new(0, 16, 0, 0)
+        keyInput.Size = UDim2.new(1, -114, 1, 0)
+        keyInput.BackgroundTransparency = 1
+        keyInput.Font = bodyFont
+        keyInput.TextSize = 15
+        keyInput.TextColor3 = themeText
+        keyInput.TextXAlignment = Enum.TextXAlignment.Left
+        keyInput.PlaceholderText = "Paste your key here..."
+        keyInput.PlaceholderColor3 = themeMuted
+        keyInput.Text = ""
+        keyInput.ClearTextOnFocus = false
+        keyInput.Parent = inputRow
+        local submitBtn = Instance.new("TextButton")
+        submitBtn.AnchorPoint = Vector2.new(1, 0.5)
+        submitBtn.Position = UDim2.new(1, -8, 0.5, 0)
+        submitBtn.Size = UDim2.new(0, 96, 0, 44)
+        submitBtn.BackgroundColor3 = themeAccent or Color3.fromRGB(168, 85, 247)
+        submitBtn.AutoButtonColor = true
+        submitBtn.Font = headerFont
+        submitBtn.TextSize = 15
+        submitBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+        submitBtn.Text = "Continue"
+        submitBtn.Parent = inputRow
+        Instance.new("UICorner", submitBtn).CornerRadius = UDim.new(0, 3)
+        local activeFlowUrl = (overrideKeyFlowUrl ~= nil and overrideKeyFlowUrl ~= "") and overrideKeyFlowUrl or keyFlowUrl
+        activeFlowUrl = (activeFlowUrl and activeFlowUrl ~= "") and tostring(activeFlowUrl):gsub("^%s*(.-)%s*$", "%1") or ""
+        local statusLabel = Instance.new("TextLabel")
+        statusLabel.Size = UDim2.new(1, 0, 0, 18)
+        statusLabel.BackgroundTransparency = 1
+        statusLabel.Font = bodyFont
+        statusLabel.TextSize = 13
+        statusLabel.TextColor3 = themeMuted
+        statusLabel.TextXAlignment = Enum.TextXAlignment.Left
+        statusLabel.Text = ""
+        statusLabel.LayoutOrder = (activeFlowUrl ~= "") and 5 or 4
+        statusLabel.Parent = card
+        local getKeyBtn = nil
+        if activeFlowUrl ~= "" then
+            getKeyBtn = Instance.new("TextButton")
+            getKeyBtn.Name = "GetKeyBtn"
+            getKeyBtn.Size = UDim2.new(1, 0, 0, 44)
+            getKeyBtn.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+            getKeyBtn.BackgroundTransparency = 0.94
+            getKeyBtn.BorderSizePixel = 0
+            getKeyBtn.AutoButtonColor = true
+            getKeyBtn.Font = headerFont
+            getKeyBtn.TextSize = 14
+            getKeyBtn.TextColor3 = themeText
+            getKeyBtn.Text = "Get Key"
+            getKeyBtn.LayoutOrder = 4
+            getKeyBtn.Parent = card
+            Instance.new("UICorner", getKeyBtn).CornerRadius = UDim.new(0, 3)
+            local getKeyStroke = Instance.new("UIStroke")
+            getKeyStroke.Color = Color3.fromRGB(55, 55, 55)
+            getKeyStroke.Transparency = 0.5
+            getKeyStroke.Parent = getKeyBtn
+            getKeyBtn.MouseButton1Click:Connect(function()
+                local copied = false
+                pcall(function()
+                    local clipboardFn = setclipboard or toclipboard or (syn and syn.write_clipboard)
+                    if clipboardFn then
+                        clipboardFn(activeFlowUrl)
+                        copied = true
+                    end
+                end)
+                pcall(function()
+                    local openUrlFn = openurl or (syn and syn.open_url)
+                    if openUrlFn then
+                        openUrlFn(activeFlowUrl)
+                    end
+                end)
+                if copied then
+                    getKeyBtn.Text = "Link Copied to Clipboard!"
+                    statusLabel.Text = "Key link copied to clipboard. Complete checkpoints in your browser."
+                else
+                    getKeyBtn.Text = "Open in Browser"
+                    statusLabel.Text = "Complete checkpoints: " .. activeFlowUrl
+                end
+                task.delay(2.5, function()
+                    if getKeyBtn.Parent then
+                        getKeyBtn.Text = "Get Key"
+                    end
+                    if statusLabel.Parent and (statusLabel.Text == "Key link copied to clipboard. Complete checkpoints in your browser." or statusLabel.Text:find("Complete checkpoints:", 1, true)) then
+                        statusLabel.Text = ""
+                    end
+                end)
+            end)
+        end
+        local isClosing = false
+        local function closeKeyUI()
+            if isClosing then
+                return
+            end
+            isClosing = true
+            keyPromptClosed = true
+            pcall(function()
+                if keyInput then
+                    keyInput:ReleaseFocus()
+                end
+            end)
+            task.spawn(function()
+                pcall(function()
+                    local closeTween = TweenInfo.new(0.25, Enum.EasingStyle.Quart, Enum.EasingDirection.In)
+                    TweenService:Create(card, closeTween, { BackgroundTransparency = 1, Position = UDim2.new(0.5, 0, 0.5, 16) }):Play()
+                    TweenService:Create(backdrop, closeTween, { BackgroundTransparency = 1 }):Play()
+                    TweenService:Create(cardStroke, closeTween, { Transparency = 1 }):Play()
+                    for idx, desc in ipairs(card:GetDescendants()) do
+                        if desc:IsA("TextLabel") or desc:IsA("TextButton") or desc:IsA("TextBox") then
+                            TweenService:Create(desc, closeTween, { TextTransparency = 1 }):Play()
+                            if desc.BackgroundTransparency < 1 then
+                                TweenService:Create(desc, closeTween, { BackgroundTransparency = 1 }):Play()
+                            end
+                        elseif desc:IsA("ImageLabel") or desc:IsA("ImageButton") then
+                            TweenService:Create(desc, closeTween, { ImageTransparency = 1 }):Play()
+                            if desc.BackgroundTransparency < 1 then
+                                TweenService:Create(desc, closeTween, { BackgroundTransparency = 1 }):Play()
+                            end
+                        elseif desc:IsA("UIStroke") then
+                            TweenService:Create(desc, closeTween, { Transparency = 1 }):Play()
+                        elseif desc:IsA("Frame") then
+                            TweenService:Create(desc, closeTween, { BackgroundTransparency = 1 }):Play()
+                        end
+                    end
+                end)
+                task.wait(0.3)
+                pcall(function()
+                    if keyGui then
+                        keyGui:Destroy()
+                    end
+                end)
+            end)
+            task.delay(1, function()
+                pcall(function()
+                    if keyGui and keyGui.Parent then
+                        keyGui:Destroy()
+                    end
+                end)
+            end)
+        end
+        closeBtn.MouseButton1Click:Connect(function()
+            onKeySubmitted("")
+            closeKeyUI()
+        end)
+        backdrop.MouseButton1Click:Connect(function()
+            closeKeyUI()
+        end)
+        attachMobileKeyboardLift(card, keyInput, UDim2.new(0.5, 0, 0.5, 0))
+        local function handleSubmit()
+            local enteredKey = keyInput.Text:gsub("^%s*(.-)%s*$", "%1")
+            if enteredKey ~= "" then
+                submitBtn.Text = "..."
+                statusLabel.Text = "Checking key..."
+                onKeySubmitted(enteredKey)
+                closeKeyUI()
+            end
+        end
+        submitBtn.MouseButton1Click:Connect(handleSubmit)
+        keyInput.FocusLost:Connect(function(enterPressed)
+            if enterPressed then
+                handleSubmit()
+            end
+        end)
+        local openTween = TweenInfo.new(0.25, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+        TweenService:Create(card, openTween, { BackgroundTransparency = 0.03, Position = UDim2.new(0.5, 0, 0.5, 0) }):Play()
+        TweenService:Create(backdrop, openTween, { BackgroundTransparency = 0.45 }):Play()
+        TweenService:Create(cardStroke, openTween, { Transparency = 0 }):Play()
+    end
+    markCheckpoint("loader ready")
+
+    -- [21] Main Connection, Sec2 Transport, Frame Dispatch & Execution
+
+    local runnerKeyRefreshCount = 0
+    local function connectAndRun(isReconnect)
+        if not isSessionActive() then
+            return nil, true, "SUPERSEDED"
+        end
+        checkpoint = 0
+        local currentKey = getScriptKey()
+        markCheckpoint("connecting")
+        local authOk, authResp, retryAfterSec, serverMsg
+        local preReq = connectionState.pre
+        connectionState.pre = nil
+        if preReq then
+            if not preReq.done then
+                preReq.waiter = coroutine.running()
+                coroutine.yield()
+            end
+            authOk, authResp, retryAfterSec, serverMsg = preReq.r[1], preReq.r[2], preReq.r[3], preReq.r[4]
+            sessionDiag.netMs = sessionDiag.netMs + preReq.ms
+        else
+            local reqStart = os.clock()
+            authOk, authResp, retryAfterSec, serverMsg = signedPostRequest(hostUrl .. "/api/auth/token", connectionState.body(currentKey, isReconnect), isReconnect)
+            sessionDiag.netMs = sessionDiag.netMs + (os.clock() - reqStart) * 1000
+        end
+        sessionDiag.tries = sessionDiag.tries + 1
+        if authOk then
+            sessionDiag.rlStreak = 0
+        end
+        if not authOk then
+            if authResp == "RATE_LIMITED" then
+                sessionDiag.rlStreak = (sessionDiag.rlStreak or 0) + 1
+                local waitSec = math.floor((retryAfterSec or 15) + math.random() * 3 + math.min((sessionDiag.rlStreak - 1) * 2, 20) + 0.5)
+                lastFailureReason = "rate limited by the server (HTTP 429)"
+                sessionDiag.lastFailWs = false
+                sessionDiag.note("auth: rate limited, waiting " .. waitSec .. "s")
+                cancellableWait(waitSec)
+                return nil, false, "SHED"
+            elseif authResp == "WRONG_GAME" or authResp == "GAME_RESTRICTED" then
+                logErrorAndToast(serverMsg or "Wrong game - this script is locked to a different game", true)
+                return nil, true, nil
+            elseif authResp == "EXECUTOR_RESTRICTED" then
+                logErrorAndToast(serverMsg or "Your executor is not approved for this script. Your account is NOT suspended - the script owner only allows specific executors.", true)
+                return nil, true, nil
+            elseif authResp and authResp:find("SUPERSEDED", 1, true) then
+                sessionSuperseded = true
+                return nil, true, "SUPERSEDED"
+            elseif authResp and (authResp:find("KEY_REQUIRED") or authResp:find("Key Required")) then
+                local existingKey = getScriptKey()
+                local serverKeyFlowUrl = nil
+                pcall(function()
+                    local errJson = HttpService:JSONDecode((tostring(authResp):gsub("^BANNED:", "")))
+                    if errJson and errJson.keyFlowUrl then
+                        serverKeyFlowUrl = errJson.keyFlowUrl
+                    end
+                end)
+                local hasKeyFlow = (serverKeyFlowUrl ~= nil and serverKeyFlowUrl ~= "") or (keyFlowUrl ~= "" and keyFlowUrl ~= "")
+                if existingKey == "" and (showKeyPrompt or hasKeyFlow) then
+                    local enteredKey
+                    local promptDone = false
+                    showKeyPromptUI(function(submittedKey)
+                        enteredKey = submittedKey
+                        promptDone = true
+                    end, serverKeyFlowUrl)
+                    local promptStart = os.clock()
+                    local promptDeadline = os.clock() + 900
+                    sessionDiag.keyPromptOpen = true
+                    while not promptDone and isSessionActive() and os.clock() < promptDeadline do
+                        task.wait(0.1)
+                    end
+                    sessionDiag.keyPromptOpen = false
+                    sessionDiag.keyMs = sessionDiag.keyMs + (os.clock() - promptStart) * 1000
+                    if enteredKey and enteredKey ~= "" then
+                        do
+                            local genvRef = getGenvSafe()
+                            if genvRef then
+                                genvRef.script_key = enteredKey
+                            end
+                        end
+                        if _G then
+                            _G.script_key = enteredKey
+                        end
+                        local retryOk, retryDone, retryKind = connectAndRun(isReconnect)
+                        if not retryOk then
+                            local genvRef = getGenvSafe()
+                            if genvRef and genvRef.script_key == enteredKey then
+                                genvRef.script_key = nil
+                            end
+                            if _G and _G.script_key == enteredKey then
+                                _G.script_key = nil
+                            end
+                        end
+                        return retryOk, retryDone, retryKind
+                    end
+                end
+                local errText
+                if existingKey == "" then
+                    errText = "No key set. Use: script_key = \"YOUR_KEY\" then re-execute."
+                else
+                    local serverReason = ""
+                    pcall(function()
+                        local errJson = HttpService:JSONDecode((tostring(authResp):gsub("^BANNED:", "")))
+                        if errJson and (errJson.message or errJson.error) then
+                            serverReason = errJson.message or errJson.error
+                        end
+                    end)
+                    errText = "Invalid key: \"" .. existingKey .. "\". " .. (serverReason ~= "" and serverReason or "Key not recognised.")
+                end
+                sessionSuperseded = true
+                logErrorAndToast(errText, true)
+                return nil, true, nil
+            elseif authResp and type(authResp) == "string" and authResp:sub(1, 7) == "BANNED:" then
+                local banText = "You are banned."
+                pcall(function()
+                    local banJsonStr = authResp:sub(8)
+                    local banJson = HttpService:JSONDecode(banJsonStr)
+                    if banJson then
+                        banText = tostring(banJson.message or banJson.reason or banJson.error or "You are banned.")
+                    end
+                end)
+                logErrorAndToast(banText, true)
+                return nil, true, banText
+            elseif authResp:find("SERVER_ERROR", 1, true) then
+                local serverErrMsg = authResp:gsub("^SERVER_ERROR ", "")
+                lastFailureReason = serverErrMsg
+                sessionDiag.lastFailWs = false
+                sessionDiag.note("auth: " .. serverErrMsg)
+                sessionDiag.srvErrStreak = (sessionDiag.srvErrStreak or 0) + 1
+                rotateAllHosts()
+                if sessionDiag.srvErrStreak >= 3 or not serverErrMsg:find("restarting", 1, true) then
+                    httpFallback.diag("network", serverErrMsg, "attempt " .. sessionDiag.srvErrStreak, "auth")
+                end
+                return nil, false, "TRANSIENT"
+            elseif authResp:find("NETWORK_ERROR", 1, true) then
+                local netErrMsg = authResp:gsub("^NETWORK_ERROR ", "")
+                lastFailureReason = "network error (" .. netErrMsg .. ")"
+                sessionDiag.lastFailWs = false
+                sessionDiag.note("auth: network error " .. netErrMsg)
+                httpFallback.diag("network", netErrMsg, nil, "auth")
+                rotateAllHosts()
+                return nil, false, "TRANSIENT"
+            elseif authResp:find("Runner session expired", 1, true) and runnerKeyRefreshCount < 3 then
+                runnerKeyRefreshCount = runnerKeyRefreshCount + 1
+                if runnerKeyRefreshCount > 1 then
+                    task.wait(runnerKeyRefreshCount)
+                end
+                if not ensureRunnerCredentials(true) then
+                    return nil, true
+                end
+                return connectAndRun(isReconnect)
+            else
+                logErrorAndToast("Auth failed: " .. tostring(authResp):gsub("%s+", " "):sub(1, 140))
+                return nil, true
+            end
+        end
+        local jsonOk, authData = pcall(HttpService.JSONDecode, HttpService, authResp)
+        if not jsonOk or not authData or not authData.token then
+            logErrorAndToast("Bad auth response: " .. tostring(authResp):gsub("%s+", " "):sub(1, 140))
+            lastFailureReason = "unexpected response from the server"
+            sessionDiag.lastFailWs = false
+            sessionDiag.note("auth: unexpected response " .. tostring(authResp):gsub("%s+", " "):sub(1, 80))
+            return nil, false, "TRANSIENT"
+        end
+        runnerKeyRefreshCount = 0
+        sessionDiag.srvErrStreak = 0
+        if type(authData.fk) == "string" and authData.fk ~= "" then
+            blockDecryptor.sk = authData.fk
+            if sharedStore then
+                sharedStore.fk_keys = sharedStore.fk_keys or {}
+                sharedStore.fk_keys[storeSlot] = blockDecryptor.sk
+            end
+        end
+        lastConnectAttemptAt = os.clock()
+        do
+            local genvRef = getGenvSafe()
+            if genvRef then
+                genvRef._luaprotect_last_connect_attempt = lastConnectAttemptAt
+            end
+        end
+        checkpoint = 0
+        local openStart = os.clock()
+        local useHttpFallback = httpFallback.active() or not httpFallback.hasWsApi()
+        local socket, openErr
+        sessionDiag.serverClose = nil
+        if useHttpFallback then
+            socket, openErr = httpFallback.open(authData.token)
+        else
+            socket, openErr = connectWebSocket(wsUrl .. "?token=" .. authData.token)
+        end
+        sessionDiag.netMs = sessionDiag.netMs + (os.clock() - openStart) * 1000
+        if not socket and not useHttpFallback then
+            httpFallback.noteWsFailure("WebSocket could not open: " .. tostring(openErr), true)
+        end
+        if not socket and useHttpFallback then
+            httpFallback.diag("fallback_failed", "HTTPS fallback could not open a session", openErr, "connect")
+        end
+        if not socket then
+            lastFailureReason = (useHttpFallback and "HTTPS fallback could not open: " or "WebSocket could not open: ") .. tostring(openErr or "unknown")
+            sessionDiag.lastFailWs = not useHttpFallback
+            sessionDiag.note("auth ok; " .. lastFailureReason)
+            return nil, false, "TRANSIENT"
+        end
+        sessionDiag.note("auth ok; " .. (useHttpFallback and "HTTPS session" or "WebSocket") .. " open")
+        if sharedStore then
+            sharedStore.sockets[storeSlot] = socket
+        end
+        if storeSlot == "default" then
+            do
+                local genvRef = getGenvSafe()
+                if genvRef then
+                    genvRef.sentinel_ws = socket
+                end
+            end
+            if shared then
+                shared.sentinel_ws = socket
+            end
+            if _G then
+                _G.sentinel_ws = socket
+            end
+        end
+        connectedAt = os.clock()
+        local recentErrorReports = {}
+        local function sendScriptReport(errMsg, stackTrace)
+            local msgStr = tostring(errMsg)
+            local nowSec = os.time()
+            if recentErrorReports[msgStr] and (nowSec - recentErrorReports[msgStr]) < 3 then
+                return
+            end
+            recentErrorReports[msgStr] = nowSec
+            pcall(function()
+                if socket then
+                    local reportJson = jsonEncode({
+                        type = "script_report",
+                        level = "error",
+                        message = msgStr,
+                        stackTrace = tostring(stackTrace or ""),
+                    })
+                    safeSocketSend(socket, reportJson)
+                end
+            end)
+        end
+        task.spawn(function()
+            pcall(function()
+                local function isHttpSpyName(candidate)
+                    if type(candidate) ~= "string" or #candidate > 200 then
+                        return false
+                    end
+                    local lower = candidate:lower()
+                    return lower:find("httpspy", 1, true) ~= nil or lower:find("http spy", 1, true) ~= nil or lower:find("http_spy", 1, true) ~= nil
+                end
+                local spyDetected
+                local envList = { getGenvSafe(), _G, shared }
+                for idx, envObj in ipairs(envList) do
+                    if type(envObj) == "table" and not spyDetected then
+                        for idx2, spyGlobal in ipairs({
+                            "HttpSpy",
+                            "httpspy",
+                            "HTTPSpy",
+                            "HTTPSPY",
+                            "http_spy",
+                            "HttpSpyLoaded",
+                            "HttpSpy_Loaded",
+                        }) do
+                            local rawOk, rawVal = pcall(function() return rawget(envObj, spyGlobal) end)
+                            if rawOk and rawVal ~= nil then
+                                spyDetected = "spy global " .. spyGlobal
+                                break
+                            end
+                        end
+                    end
+                end
+                if spyDetected and socket then
+                    local warnJson = jsonEncode({
+                        type = "script_report",
+                        level = "warn",
+                        message = "HTTP spy detected (" .. spyDetected .. ")",
+                        stackTrace = "executor " .. tostring(executorName),
+                    })
+                    safeSocketSend(socket, warnJson)
+                end
+            end)
+        end)
+        local function sendPerfReport(totalTimeMs, blockedMs, payloadKb, perfStats)
+            if not socket then
+                return
+            end
+            local times = milestoneTimes
+            if not (times["connecting"] and times["connected"] and times["script downloaded"]) then
+                return
+            end
+            local function roundMs(val)
+                return math.floor((tonumber(val) or 0) + 0.5)
+            end
+            local devInfo = {}
+            pcall(function()
+                local userInput = game:GetService("UserInputService")
+                local hasTouch, hasKeyboard, hasGamepad = userInput.TouchEnabled, userInput.KeyboardEnabled, userInput.GamepadEnabled
+                if game:GetService("GuiService"):IsTenFootInterface() or (hasGamepad and not hasKeyboard and not hasTouch) then
+                    devInfo.d = "console"
+                elseif hasTouch and not hasKeyboard then
+                    devInfo.d = (workspace.CurrentCamera and workspace.CurrentCamera.ViewportSize.X >= 900) and "tablet" or "mobile"
+                elseif hasKeyboard then
+                    devInfo.d = "pc"
+                else
+                    devInfo.d = "other"
+                end
+            end)
+            pcall(function()
+                devInfo.mem = roundMs(game:GetService("Stats"):GetTotalMemoryUsageMb())
+            end)
+            local trailParts = {}
+            for idx, entry in ipairs(milestoneTrail) do
+                trailParts[idx] = entry[1] .. "=" .. roundMs(entry[2])
+            end
+            local perfJson = jsonEncode({
+                type = "perf_report",
+                v = 1,
+                run = runId,
+                rc = isContinuousReconnect,
+                t = roundMs(totalTimeMs),
+                blk = roundMs(blockedMs),
+                kb = payloadKb,
+                ex = roundMs(perfStats.execMs),
+                dn = perfStats.done,
+                st = roundMs(perfStats.stall),
+                hz = perfStats.hitches,
+                mx = roundMs(perfStats.maxFrame),
+                fp = roundMs(perfStats.fps),
+                dc = roundMs(perfStats.decPre),
+                dr = roundMs(perfStats.decRun),
+                ob = roundMs(perfStats.obfMs),
+                bl = roundMs(perfStats.base),
+                se = roundMs(perfStats.settle),
+                nt = sessionDiag.tries,
+                nm = roundMs(sessionDiag.netMs),
+                kw = roundMs(sessionDiag.keyMs),
+                m = {
+                    conn0 = roundMs(times["connecting"]),
+                    conn1 = roundMs(times["connected"]),
+                    dl = roundMs(times["script downloaded"]),
+                },
+                dev = devInfo,
+                tr = table.concat(trailParts, ";"),
+            })
+            safeSocketSend(socket, perfJson)
+        end
+        local pendingChunk = nil
+        local socketConnections = {}
+        pcall(function()
+            local ScriptContext = game:GetService("ScriptContext")
+            local errorCount = 0
+            local errorConn = ScriptContext.Error:Connect(function(errMsg, errStack, errScript)
+                if errScript ~= nil then
+                    return
+                end
+                local msgText = tostring(errMsg or "")
+                if msgText == "" or msgText:find("[LuaProtect]", 1, true) then
+                    return
+                end
+                errorCount = errorCount + 1
+                if errorCount > 25 then
+                    return
+                end
+                sendScriptReport(msgText, tostring(errStack or ""))
+            end)
+            if errorConn then
+                table.insert(socketConnections, errorConn)
+            end
+        end)
+        local function bindSocketEvent(pascalEvent, lowerEvent, callback)
+            pcall(function()
+                local signal = socket[pascalEvent] or socket[lowerEvent]
+                if signal and (typeof(signal) == "RBXScriptSignal" or signal.Connect) then
+                    local conn = signal:Connect(callback)
+                    if conn then
+                        table.insert(socketConnections, conn)
+                    end
+                end
+            end)
+            pcall(function()
+                if not socket[pascalEvent] and not socket[lowerEvent] then
+                    socket[pascalEvent] = callback
+                    socket[lowerEvent] = callback
+                end
+            end)
+        end
+        local decryptErrorShown = false
+        local lastFrameDiag = ""
+        markCheckpoint("connected")
+        workerQueue.stale = function() return not isSessionActive() end
+        local function executeScriptPayload(scriptSrc)
+            connectionState.rxAt = os.clock()
+            markCheckpoint("script downloaded")
+            if scriptSrc:sub(1, 3) == "\239\187\191" then
+                scriptSrc = scriptSrc:sub(4)
+            end
+            if scriptSrc:find("--[=[ ", 1, true) then
+                scriptSrc = scriptSrc:gsub("%-%-%[=%[ [^%]]*%]=%]", function(commentBlock)
+                    return (commentBlock:gsub("\239\187\191", ""):gsub("\226\128[\139-\143]", ""))
+                end)
+            end
+            if scriptSrc:sub(1, 2) ~= "--" then
+                if scriptSrc:sub(1, 1) == "{" then
+                    return
+                end
+                if not decryptErrorShown then
+                    decryptErrorShown = true
+                    logErrorAndToast("Error: received a payload that could not be decrypted; please re-execute the script.", true)
+                    sendScriptReport("Undecryptable payload (session key mismatch" .. (isEnvTampered and ", environment flagged as tampered" or "") .. ", executor " .. tostring(executorName) .. ")" .. lastFrameDiag, "")
+                end
+                return
+            end
+            local isKickPayload = scriptSrc:sub(1, 21) == "-- [LuaProtect Kick]\n"
+            if isKickPayload then
+                if not isSessionActive() then
+                    return
+                end
+                local kickFn, kickErr = loadstring(scriptSrc)
+                if not kickFn then
+                    logErrorAndToast("Kick payload error: " .. tostring(kickErr))
+                    return
+                end
+                pcall(kickFn)
+                return
+            end
+            if not isSessionActive() then
+                return
+            end
+            local executedSet = (sharedStore and sharedStore.executed[storeSlot])
+            if not executedSet and storeSlot == "default" then
+                local genvRef = getGenvSafe()
+                executedSet = (genvRef and genvRef._luaprotect_executed) or (shared and shared._luaprotect_executed)
+            end
+            if not executedSet then
+                executedSet = {}
+                if sharedStore then
+                    sharedStore.executed[storeSlot] = executedSet
+                end
+                if storeSlot == "default" then
+                    local genvRef = getGenvSafe()
+                    if genvRef then
+                        genvRef._luaprotect_executed = executedSet
+                    else
+                        shared._luaprotect_executed = executedSet
+                    end
+                end
+            end
+            if not isSessionActive() then
+                return
+            end
+            local payloadFingerprint = tostring(#scriptSrc) .. ":" .. scriptSrc:sub(1, 256) .. scriptSrc:sub(-256)
+            if executedSet[payloadFingerprint] then
+                logErrorAndToast("Script already executed in this session; skipping duplicate execution", true)
+                return
+            end
+            local executedCount = 0
+            for entryKey in pairs(executedSet) do
+                executedCount = executedCount + 1
+            end
+            if executedCount > 16 then
+                for entryKey in pairs(executedSet) do
+                    executedSet[entryKey] = nil
+                end
+            end
+            executedSet[payloadFingerprint] = true
+            local isBlockedPayload = scriptSrc:sub(1, 23) == "-- [LuaProtect Blocked]"
+            local compileHooked, hookReason = false, nil
+            if not isAllowedHookExecutor then
+                compileHooked, hookReason = isCompileHooked()
+            end
+            if not compileHooked then
+                local nccHooked, nccReason = detectNativeClosureTamper()
+                if nccHooked then
+                    if not tamperReported then
+                        tamperReported = true
+                        pcall(function()
+                            if socket then
+                                safeSocketSend(socket, jsonEncode({
+                                    type = "tamper_detection",
+                                    reason = tostring(nccReason),
+                                    executor = tostring(executorName),
+                                }))
+                            end
+                        end)
+                    end
+                    if blockOnNccHook then
+                        compileHooked, hookReason = true, nccReason
+                    end
+                end
+            end
+            if compileHooked then
+                logErrorAndToast("Error: the script was not started because your executor (" .. tostring(executorName) .. ") looks like it hooks loadstring. Use a different executor, or tell the script owner if you think this is wrong.", true)
+                pcall(function()
+                    sendScriptReport("Tamper detected: compile primitive hooked", "reason=" .. tostring(hookReason) .. " executor=" .. tostring(executorName))
+                end)
+                return
+            end
+            local compileLock = (function()
+                local genvOk, genvObj = pcall(function() return (getgenv and getgenv()) or shared or _G end)
+                if not genvOk or type(genvObj) ~= "table" then
+                    return nil
+                end
+                if type(genvObj._lp_compile) ~= "table" then
+                    genvObj._lp_compile = { at = 0 }
+                end
+                return genvObj._lp_compile
+            end)()
+            if compileLock then
+                local lockWaitStart = os.clock()
+                while compileLock.busy and os.clock() - compileLock.at < 20 and os.clock() - lockWaitStart < 30 do
+                    task.wait(0.05)
+                end
+                compileLock.busy = true
+                compileLock.at = os.clock()
+            end
+            local execChunkName = "=" .. tostring(scriptName ~= "" and scriptName or "LuaProtect")
+            local compileOk, compiledFn, compileErr
+            local workerCompileRes = compileInWorker(scriptSrc, execChunkName)
+            if workerCompileRes then
+                compileOk, compiledFn, compileErr = workerCompileRes.ok, workerCompileRes.fn, workerCompileRes.err
+            else
+                compileOk, compiledFn, compileErr = pcall(compileFunc or loadstring, scriptSrc, execChunkName)
+            end
+            if not compileOk then
+                compiledFn, compileErr = nil, tostring(compiledFn)
+            end
+            if compileLock then
+                task.wait()
+                compileLock.busy = false
+            end
+            if not isSessionActive() then
+                return
+            end
+            if not compiledFn then
+                logErrorAndToast("Loadstring error: " .. tostring(compileErr), true)
+                sendScriptReport("Loadstring compilation error: " .. tostring(compileErr), debug and debug.traceback and debug.traceback() or "")
+                return
+            end
+            markCheckpoint("script loaded")
+            storageClient.expose()
+            local perfState = nil
+            if not isBlockedPayload and not perfReported then
+                perfReported = true
+                local execStart = os.clock()
+                local preExecMs, payloadSizeKb, perfClosed = (execStart - bootStartClock) * 1000, math.floor(#scriptSrc / 1024), false
+                local baselineFrameMs = 17
+                if frameMonitor.n >= 30 then
+                    local accumSamples, halfSamples = 0, frameMonitor.n / 2
+                    for bucketIdx = 0, 100 do
+                        accumSamples = accumSamples + (frameMonitor.base[bucketIdx] or 0)
+                        if accumSamples >= halfSamples then
+                            baselineFrameMs = math.max(8, bucketIdx * 2 + 1)
+                            break
+                        end
+                    end
+                end
+                local hitchWarnMs, hitchCritMs = math.max(34, baselineFrameMs * 1.6), math.max(100, baselineFrameMs * 3)
+                perfState = {
+                    execMs = 0,
+                    done = false,
+                    stall = 0,
+                    hitches = 0,
+                    maxFrame = 0,
+                    fps = 0,
+                    base = baselineFrameMs,
+                    settle = 0,
+                    decPre = decryptMetrics.ms,
+                    decRun = 0,
+                    obfMs = 0,
+                }
+                local frameCount, lastHitchAt, firstFrameElapsed = 0, nil, nil
+                local removingConn = nil
+                local function finalizePerfReport()
+                    if perfClosed then
+                        return
+                    end
+                    perfClosed = true
+                    if removingConn then
+                        pcall(function()
+                            removingConn:Disconnect()
+                        end)
+                        removingConn = nil
+                    end
+                    frameMonitor.win = nil
+                    if frameMonitor.conn then
+                        pcall(function()
+                            frameMonitor.conn:Disconnect()
+                        end)
+                    end
+                    local totalExecSec = math.max(0.001, os.clock() - execStart)
+                    perfState.fps = frameCount / totalExecSec
+                    if lastHitchAt then
+                        perfState.settle = (lastHitchAt - execStart) * 1000
+                    end
+                    if not perfState.done then
+                        perfState.execMs = totalExecSec * 1000
+                        perfState.decRun = decryptMetrics.ms - perfState.decPre
+                    end
+                    pcall(sendPerfReport, preExecMs, (firstFrameElapsed or totalExecSec) * 1000, payloadSizeKb, perfState)
+                end
+                frameMonitor.win = function(frameMs, frameTime)
+                    frameCount = frameCount + 1
+                    if not firstFrameElapsed then
+                        firstFrameElapsed = frameTime - execStart
+                        frameMs = firstFrameElapsed * 1000
+                    end
+                    if frameMs > hitchWarnMs then
+                        perfState.stall = perfState.stall + (frameMs - baselineFrameMs)
+                        lastHitchAt = frameTime
+                    end
+                    if frameMs >= hitchCritMs then
+                        perfState.hitches = perfState.hitches + 1
+                    end
+                    if frameMs > perfState.maxFrame then
+                        perfState.maxFrame = frameMs
+                    end
+                end
+                pcall(task.delay, 30, finalizePerfReport)
+                task.spawn(function()
+                    while not perfClosed do
+                        task.wait(1)
+                        if not isSessionActive() then
+                            perfClosed = true
+                            frameMonitor.win = nil
+                            if removingConn then
+                                pcall(function()
+                                    removingConn:Disconnect()
+                                end)
+                                removingConn = nil
+                            end
+                            break
+                        end
+                    end
+                end)
+                pcall(function()
+                    removingConn = Players.PlayerRemoving:Connect(function(leavingPlayer)
+                        if leavingPlayer == localPlayer then
+                            finalizePerfReport()
+                        end
+                    end)
+                end)
+                perfState.startedAt = execStart
+            end
+            local chalTimestamp = tostring(os.time())
+            pcall(function()
+                local serverTime = workspace:GetServerTimeNow()
+                if serverTime and serverTime > 0 then
+                    chalTimestamp = tostring(math.floor(serverTime))
+                end
+            end)
+            local nonceAlphabet = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+            local nonceParts = {}
+            pcall(function()
+                local rng = Random.new()
+                for idx = 1, 16 do
+                    local charIdx = rng:NextInteger(1, #nonceAlphabet)
+                    table.insert(nonceParts, nonceAlphabet:sub(charIdx, charIdx))
+                end
+            end)
+            local nonce = table.concat(nonceParts)
+            local sigMsg = tostring(userId) .. "." .. tostring(hwid) .. "." .. chalTimestamp .. "." .. nonce .. "." .. "0" .. "." .. tostring(sessionId) .. "." .. tostring(runId)
+            local signature = crypto.hmac(runnerKey, sigMsg)
+            if workerCompileRes ~= nil and workerQueue.needed == true then
+                pcall(function()
+                    safeSocketSend(socket, jsonEncode({ type = "runner_path", worker = true }))
+                end)
+            end
+            local errStr = function(tracebackHandler)
+                local errVal = tostring(tracebackHandler)
+                if debug and debug.traceback then
+                    return debug.traceback(errVal, 2)
+                end
+                return errVal
+            end
+            local execOk, execErr
+            local workerExecRes = workerCompileRes and runInWorker(compiledFn, errStr, userId, hwid, scriptId, runnerId, sessionId, runId, hostUrl, chalTimestamp, nonce, signature)
+            if workerExecRes then
+                execOk, execErr = workerExecRes.ok, workerExecRes.err
+            else
+                execOk, execErr = xpcall(compiledFn, errStr, userId, hwid, scriptId, runnerId, sessionId, runId, hostUrl, chalTimestamp, nonce, signature)
+            end
+            markCheckpoint("script finished")
+            pcall(task.delay, 1, decryptMetrics.gc)
+            if perfState and perfState.startedAt then
+                perfState.done = true
+                perfState.execMs = (os.clock() - perfState.startedAt) * 1000
+                perfState.decRun = decryptMetrics.ms - perfState.decPre
+                perfState.obfMs = math.max(0, perfState.execMs - perfState.decRun)
+            end
+            if not isBlockedPayload then
+                if not execOk then
+                    logErrorAndToast("Execution error: " .. tostring(execErr))
+                    local missingGlobalsInfo = ""
+                    if tostring(execErr):find("call a nil value", 1, true) then
+                        pcall(function()
+                            local genvTbl = getGenvSafe() or {}
+                            local missingList = {}
+                            for idx, globalSym in ipairs({
+                                "getgenv",
+                                "getrenv",
+                                "getfenv",
+                                "setfenv",
+                                "loadstring",
+                                "newcclosure",
+                                "hookfunction",
+                                "hookmetamethod",
+                                "checkcaller",
+                                "getgc",
+                                "getconnections",
+                                "getnamecallmethod",
+                                "setreadonly",
+                                "request",
+                                "http_request",
+                                "getrawmetatable",
+                                "clonefunction",
+                                "cloneref",
+                                "gethui",
+                            }) do
+                                if genvTbl[globalSym] == nil and rawget(_G, globalSym) == nil and _G[globalSym] == nil then
+                                    missingList[#missingList + 1] = globalSym
+                                end
+                            end
+                            missingGlobalsInfo = " | executor " .. tostring(executorName) .. " lacks: " .. table.concat(missingList, ",")
+                        end)
+                    end
+                    sendScriptReport(tostring(execErr) .. missingGlobalsInfo, debug and debug.traceback and debug.traceback() or "")
+                else
+                end
+            end
+        end
+        local function isValidPlaintextPayload(text)
+            if type(text) ~= "string" or text == "" then
+                return false
+            end
+            local prefix3 = text:sub(1, 3)
+            return prefix3:sub(1, 2) == "--" or prefix3:sub(1, 1) == "{" or prefix3 == "\239\187\191"
+        end
+        local sec2Transport = {
+            keys = {},
+            seen = {},
+            seenN = 0,
+            WINDOW = 120000 * 1024,
+        }
+        sec2Transport.decrypt = function(frameStr, keyCandidate)
+            local derivedKeys = sec2Transport.keys[keyCandidate]
+            if not derivedKeys then
+                derivedKeys = {
+                    enc = blockDecryptor.hexToBytes(crypto.hmac(keyCandidate, "lp2enc|" .. authData.token)),
+                    mac = crypto.hmac(keyCandidate, "lp2mac|" .. authData.token),
+                }
+                sec2Transport.keys[keyCandidate] = derivedKeys
+            end
+            local rawFrame = blockDecryptor.b64decode(string.sub(frameStr, 2))
+            local rawLen = #rawFrame
+            if rawLen < 36 then
+                return nil, "short"
+            end
+            local cipherLen = rawLen - 36
+            local seqBytes, nonceBytes = string.sub(rawFrame, 1, 8), string.sub(rawFrame, 9, 20)
+            local lenLE = string.char(cipherLen % 256, math.floor(cipherLen / 256) % 256, math.floor(cipherLen / 65536) % 256, math.floor(cipherLen / 16777216) % 256)
+            local headSlice = string.sub(rawFrame, 21, 20 + math.min(cipherLen, 8192))
+            local tailSlice = ""
+            if cipherLen > 8192 then
+                tailSlice = string.sub(rawFrame, 21 + math.max(8192, cipherLen - 4096), 20 + cipherLen)
+            end
+            if string.sub(crypto.hmac(derivedKeys.mac, "lp2f" .. seqBytes .. nonceBytes .. lenLE .. headSlice .. tailSlice), 1, 32) ~= blockDecryptor.toHex(string.sub(rawFrame, rawLen - 15, rawLen)) then
+                return nil, "tag"
+            end
+            local s0, s1, s2, s3, s4, s5, s6, s7 = string.byte(seqBytes, 1, 8)
+            local seqNum = s0 + s1 * 256 + s2 * 65536 + s3 * 16777216 + (s4 + s5 * 256 + s6 * 65536 + s7 * 16777216) * 4294967296
+            if sec2Transport.seen[seqNum] or seqNum + sec2Transport.WINDOW < (sec2Transport.max or 0) then
+                return nil, "replay"
+            end
+            sec2Transport.seen[seqNum] = true
+            sec2Transport.seenN = sec2Transport.seenN + 1
+            if seqNum > (sec2Transport.max or 0) then
+                sec2Transport.max = seqNum
+            end
+            if sec2Transport.seenN > 256 then
+                local cutoffSeq = sec2Transport.max - sec2Transport.WINDOW
+                for seenSeq in pairs(sec2Transport.seen) do
+                    if seenSeq < cutoffSeq then
+                        sec2Transport.seen[seenSeq] = nil
+                        sec2Transport.seenN = sec2Transport.seenN - 1
+                    end
+                end
+            end
+            return blockDecryptor.chacha(derivedKeys.enc, nonceBytes, string.sub(rawFrame, 1, 20 + cipherLen), 20)
+        end
+        local decryptFrameInner
+        local function decryptFrame(rawFrame)
+            local decStart = os.clock()
+            local decOk, decResult = decryptFrameInner(rawFrame)
+            decryptMetrics.ms = decryptMetrics.ms + (os.clock() - decStart) * 1000
+            return decOk, decResult
+        end
+        decryptFrameInner = function(rawFrame)
+            if string.byte(rawFrame, 1) == 126 then
+                local candidateKeys = {
+                    verifiedRunnerKey or runnerKey,
+                    runnerKey,
+                    storedKey,
+                    runnerConfig.RUNNER_KEY,
+                    authData.key,
+                    sharedStore and sharedStore.keys[storeSlot] or nil,
+                }
+                local triedKeys, lastErr = {}, "tag"
+                for keyIdx = 1, 6 do
+                    local candKey = candidateKeys[keyIdx]
+                    if type(candKey) == "string" and candKey ~= "" and not triedKeys[candKey] then
+                        triedKeys[candKey] = true
+                        local pcallOk, plainOut, decErr = pcall(sec2Transport.decrypt, rawFrame, candKey)
+                        if pcallOk and plainOut then
+                            if candKey ~= (verifiedRunnerKey or runnerKey) then
+                                verifiedRunnerKey = candKey
+                            end
+                            if not sec2Transport.active then
+                                markCheckpoint("transport v2 on")
+                            end
+                            sec2Transport.active = true
+                            return true, plainOut
+                        end
+                        lastErr = pcallOk and tostring(decErr) or tostring(plainOut)
+                        if lastErr == "replay" then
+                            break
+                        end
+                    end
+                end
+                lastFrameDiag = " [v2 frame " .. tostring(#rawFrame) .. " chars rejected: " .. lastErr .. "]"
+                return false, "frame rejected (" .. lastErr .. ")"
+            end
+            if sec2Transport.active then
+                lastFrameDiag = " [legacy frame refused on a sec2 session]"
+                return false, "legacy frame refused"
+            end
+            local legacyOk, legacyRes = pcall(decryptPayloadWithToken, rawFrame, authData.token)
+            if legacyOk and isValidPlaintextPayload(legacyRes) then
+                return legacyOk, legacyRes
+            end
+            if #rawFrame > 2000000 then
+                return legacyOk, legacyRes
+            end
+            local triedLegacyKeys = {
+                [tostring(verifiedRunnerKey or runnerKey)] = true,
+            }
+            local fallbackKeys = {
+                runnerKey,
+                storedKey,
+                runnerConfig.RUNNER_KEY,
+                authData.key,
+                sharedStore and sharedStore.keys[storeSlot] or nil,
+            }
+            for keyIdx = 1, #fallbackKeys do
+                local candKey = fallbackKeys[keyIdx]
+                if type(candKey) == "string" and candKey ~= "" and not triedLegacyKeys[candKey] then
+                    triedLegacyKeys[candKey] = true
+                    local tryOk, tryRes = pcall(hexXorDecrypt, rawFrame, authData.token .. candKey)
+                    if tryOk and isValidPlaintextPayload(tryRes) then
+                        verifiedRunnerKey = candKey
+                        return tryOk, tryRes
+                    end
+                end
+            end
+            lastFrameDiag = " [frame " .. tostring(#rawFrame) .. " chars, starts " .. tostring(rawFrame:sub(1, 12)) .. ", keys tried " .. tostring(#fallbackKeys) .. "]"
+            return legacyOk, legacyRes
+        end
+        storageClient.send = function(msgObj)
+            local msgJson = jsonEncode(msgObj)
+            safeSocketSend(socket, msgJson)
+        end
+        if next(storageClient.subs) ~= nil then
+            task.spawn(storageClient.resubscribe)
+        end
+        questionHandler.send = function(bcastId, questionText)
+            local qJson = jsonEncode({
+                type = "broadcast_question",
+                broadcastId = tostring(bcastId),
+                text = tostring(questionText):sub(1, 200),
+            })
+            safeSocketSend(socket, qJson)
+        end
+        pollHandler.send = function(bcastId, optionIdx)
+            local vJson = jsonEncode({
+                type = "broadcast_vote",
+                broadcastId = tostring(bcastId),
+                option = tonumber(optionIdx) or 0,
+            })
+            safeSocketSend(socket, vJson)
+        end
+        feedbackUI.send = function(rating, comment)
+            safeSocketSend(socket, jsonEncode({
+                type = "script_review",
+                rating = tonumber(rating) or 0,
+                comment = tostring(comment or ""):sub(1, 500),
+            }))
+        end
+        feedbackUI.requestOffer = function()
+            safeSocketSend(socket, jsonEncode({ type = "review_offer" }))
+        end
+        ownerChat.send = function(chatText)
+            local cJson = jsonEncode({ type = "chat_send", text = tostring(chatText):sub(1, 400) })
+            safeSocketSend(socket, cJson)
+        end
+        ownerChat.requestHistory = function()
+            safeSocketSend(socket, jsonEncode({ type = "chat_history" }))
+        end
+        local function onSocketMessage(rawMsg)
+            task.spawn(function()
+                local handlerOk, handlerErr = pcall(function()
+                    local isJsonFrame = rawMsg:sub(1, 1) == "{"
+                    local frameOk, frameData
+                    if isJsonFrame then
+                        frameOk, frameData = true, rawMsg
+                    else
+                        frameOk, frameData = decryptFrame(rawMsg)
+                    end
+                    if not frameOk then
+                        local hasExecuted = false
+                        pcall(function()
+                            hasExecuted = (sharedStore and next(sharedStore.executed[storeSlot] or {}) ~= nil)
+                        end)
+                        if not hasExecuted and not decryptErrorShown and not tostring(frameData):find("replay", 1, true) then
+                            decryptErrorShown = true
+                            logErrorAndToast("Error: received data from the server that could not be decrypted; please re-execute the script.", true)
+                            sendScriptReport("Undecryptable frame: " .. tostring(frameData) .. lastFrameDiag, "")
+                        end
+                        return
+                    end
+                    if frameData:sub(1, 1) == "{" then
+                        local jsonOk, evt = pcall(HttpService.JSONDecode, HttpService, frameData)
+                        if isJsonFrame and jsonOk and type(evt) == "table" and evt.lp_event == "close_reason" then
+                            sessionDiag.serverClose = { code = tonumber(evt.code), reason = tostring(evt.reason or ""):sub(1, 160) }
+                            return
+                        end
+                        if isJsonFrame and not (jsonOk and type(evt) == "table" and (evt.lp_chunk ~= nil or evt.lp_event == "fk_blocks")) then
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and (evt.lp_event == "superseded" or evt.lp_event == "SUPERSEDED") then
+                            sessionSuperseded = true
+                            safeSocketClose(socket)
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "discord_link_required" then
+                            showDiscordLinkUI(evt, function(replyTbl)
+                                local replyJson = jsonEncode(replyTbl)
+                                safeSocketSend(socket, replyJson)
+                            end)
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "fk_blocks" then
+                            if type(evt.blocks) == "table" then
+                                for blockId, blockData in pairs(evt.blocks) do
+                                    if type(blockId) == "string" and type(blockData) == "table" and type(blockData.b) == "string" and type(blockData.w) == "string" then
+                                        blockData.k = blockDecryptor.sk
+                                        blockDecryptor.ct[blockId] = blockData
+                                    end
+                                end
+                                markCheckpoint("download complete")
+                            end
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "discord_link_error" then
+                            onDiscordLinkError(evt.message)
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "discord_linked" then
+                            task.spawn(closeDiscordLinkUI, true)
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "admin_announcement" then
+                            showAnnouncement(evt.title, evt.message, evt.duration, evt.color, evt.prefix, evt.verified, evt.ask, evt.id, evt.poll)
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "storage_result" then
+                            local pendingReq = storageClient.pending[tostring(evt.id)]
+                            if pendingReq then
+                                pendingReq.result = evt
+                                pendingReq.done = true
+                            end
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "storage_change" then
+                            if storageClient.dispatch then
+                                task.spawn(storageClient.dispatch, evt)
+                            end
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "chat_history" then
+                            task.spawn(function()
+                                pcall(ownerChat.renderHistory, evt.messages)
+                            end)
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "chat_message" then
+                            task.spawn(function()
+                                pcall(ownerChat.onOwnerMessage, evt)
+                            end)
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "review_result" then
+                            task.spawn(function()
+                                pcall(feedbackUI.onResult, evt)
+                            end)
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "review_offer_result" then
+                            task.spawn(function()
+                                pcall(feedbackUI.onOfferResult, evt)
+                            end)
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "chat_result" then
+                            pcall(ownerChat.onSendResult, evt.ok == true, evt.message, evt)
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "question_result" then
+                            if questionHandler.onResult then
+                                pcall(questionHandler.onResult, evt.ok == true, evt.message)
+                            end
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "poll_result" then
+                            if pollHandler.onResult then
+                                pcall(pollHandler.onResult, evt.ok == true, evt.message, evt.option, evt.counts, evt.total)
+                            end
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_event == "integrity_challenge" then
+                            task.spawn(function()
+                                local nonce = tostring(evt.nonce or "")
+                                local seed = tostring(evt.seed or "")
+                                local tampered = false
+                                local tamperReason = ""
+                                local chalInput = nonce .. "." .. seed .. "." .. tostring(runId or "") .. "." .. tostring(sessionId or "") .. "." .. (tampered and "1" or "0")
+                                local chalKey = runnerKey
+                                if sec2Transport.active then
+                                    chalKey = crypto.hmac(runnerKey, "lp2int|" .. authData.token)
+                                end
+                                local chalSig = crypto.hmac(chalKey, chalInput)
+                                local chalPayload = jsonEncode({
+                                    event = ("integrity_response"),
+                                    timestamp = os.time(),
+                                    challengeResponse = chalSig,
+                                    tampered = tampered,
+                                    reason = tamperReason,
+                                })
+                                pcall(function()
+                                    safeSocketSend(socket, chalPayload)
+                                end)
+                            end)
+                            return
+                        end
+                        if jsonOk and type(evt) == "table" and evt.lp_chunk then
+                            connectionState.rxAt = os.clock()
+                            if evt.lp_chunk == "s" then
+                                pendingChunk = {
+                                    id = evt.id,
+                                    total = tonumber(evt.total) or 0,
+                                    len = tonumber(evt.len) or 0,
+                                    parts = {},
+                                    raw = (isJsonFrame and evt.raw == true),
+                                }
+                            elseif evt.lp_chunk == "d" and pendingChunk and evt.id == pendingChunk.id then
+                                local chunkSeq = tonumber(evt.seq) or (#pendingChunk.parts + 1)
+                                pendingChunk.parts[chunkSeq] = tostring(evt.data or "")
+                            elseif evt.lp_chunk == "e" and pendingChunk and evt.id == pendingChunk.id then
+                                local assembledPayload = table.concat(pendingChunk.parts)
+                                local expectedLen = pendingChunk.len
+                                local isRawChunk = pendingChunk.raw
+                                pendingChunk = nil
+                                if #assembledPayload == expectedLen then
+                                    local chunkOk, chunkPlain
+                                    if isRawChunk then
+                                        chunkOk, chunkPlain = true, assembledPayload
+                                    else
+                                        chunkOk, chunkPlain = decryptFrame(assembledPayload)
+                                    end
+                                    if isRawChunk and chunkPlain:sub(1, 1) ~= "{" then
+                                        chunkOk = false
+                                        chunkPlain = "raw payload is not an event"
+                                    end
+                                    if chunkOk and chunkPlain:sub(1, 1) == "{" then
+                                        local evtOk, chunkEvt = pcall(HttpService.JSONDecode, HttpService, chunkPlain)
+                                        if evtOk and type(chunkEvt) == "table" and chunkEvt.lp_event == "fk_blocks" and type(chunkEvt.blocks) == "table" then
+                                            for blockId, blockData in pairs(chunkEvt.blocks) do
+                                                if type(blockId) == "string" and type(blockData) == "table" and type(blockData.b) == "string" and type(blockData.w) == "string" then
+                                                    blockData.k = blockDecryptor.sk
+                                                    blockDecryptor.ct[blockId] = blockData
+                                                end
+                                            end
+                                            markCheckpoint("download complete")
+                                        end
+                                        assembledPayload = nil
+                                        chunkPlain = nil
+                                    elseif chunkOk then
+                                        executeScriptPayload(chunkPlain)
+                                        assembledPayload = nil
+                                        chunkPlain = nil
+                                    else
+                                        logErrorAndToast("Chunk decryption error: " .. tostring(chunkPlain))
+                                        sendScriptReport("chunked script decryption failed: " .. tostring(chunkPlain), "")
+                                    end
+                                else
+                                    logErrorAndToast("Script download was incomplete; please re-execute the script.", true)
+                                    sendScriptReport("chunked script reassembly failed (length mismatch)", "")
+                                end
+                            end
+                            return
+                        end
+                    end
+                    executeScriptPayload(frameData)
+                    rawMsg = nil
+                    frameData = nil
+                end)
+                if not handlerOk then
+                    logErrorAndToast("Error: could not process data from the server (" .. tostring(handlerErr) .. "); please re-execute the script.", true)
+                    sendScriptReport("Frame handler error: " .. tostring(handlerErr) .. lastFrameDiag, "")
+                end
+            end)
+        end
+        bindSocketEvent("OnMessage", "onmessage", onSocketMessage)
+        local socketClosed = false
+        local heartbeatFails = 0
+        local onCloseCallback = nil
+        heartbeatThread = task.spawn(function()
+            while socket and not socketClosed do
+                task.wait(30)
+                if socketClosed then
+                    break
+                end
+                if not isSessionActive() then
+                    safeSocketClose(socket)
+                    break
+                end
+                local hbJson = jsonEncode({ event = "heartbeat", timestamp = os.time() })
+                local sendMissing = false
+                local hbOk = pcall(function()
+                    if not safeSocketSend(socket, hbJson) then
+                        sendMissing = true
+                    end
+                end)
+                if sendMissing then
+                    break
+                end
+                if hbOk then
+                    heartbeatFails = 0
+                else
+                    heartbeatFails = heartbeatFails + 1
+                    if heartbeatFails >= 2 and onCloseCallback then
+                        task.spawn(onCloseCallback)
+                        break
+                    end
+                end
+            end
+        end)
+        local function onSocketClose(codeOrTable, reasonOrTable)
+            if socketClosed then
+                return
+            end
+            socketClosed = true
+            local genvRef = getGenvSafe()
+            if genvRef and type(genvRef._luaprotect_last_connect_attempt) == "number" then
+                local lastAttempt = genvRef._luaprotect_last_connect_attempt
+                if lastAttempt ~= lastConnectAttemptAt and (os.clock() - lastAttempt) < 3 then
+                    sessionSuperseded = true
+                end
+            end
+            local closeCode = tonumber(codeOrTable)
+            local closeReason = type(reasonOrTable) == "string" and reasonOrTable or ""
+            local function extractCloseMeta(metaObj)
+                if type(metaObj) ~= "table" and type(metaObj) ~= "userdata" then
+                    return nil, nil
+                end
+                local extractedCode, extractedReason
+                pcall(function()
+                    extractedCode = tonumber(metaObj.code or metaObj.Code or metaObj.statusCode or metaObj.status or metaObj.closeCode)
+                    extractedReason = metaObj.reason or metaObj.Reason or metaObj.message or metaObj.Message
+                end)
+                return extractedCode, extractedReason and tostring(extractedReason) or nil
+            end
+            local codeFromFirst, reasonFromFirst = extractCloseMeta(codeOrTable)
+            if codeFromFirst then
+                closeCode = codeFromFirst
+            end
+            if reasonFromFirst and reasonFromFirst ~= "" then
+                closeReason = reasonFromFirst
+            end
+            if not closeCode then
+                local codeFromSecond, reasonFromSecond = extractCloseMeta(reasonOrTable)
+                closeCode = codeFromSecond or tonumber(reasonOrTable)
+                if reasonFromSecond and reasonFromSecond ~= "" then
+                    closeReason = reasonFromSecond
+                end
+            end
+            local srvClose = sessionDiag.serverClose
+            sessionDiag.serverClose = nil
+            if srvClose then
+                if not closeCode then
+                    closeCode = srvClose.code
+                end
+                if closeReason == "" and srvClose.reason then
+                    closeReason = srvClose.reason
+                end
+            end
+            local uptimeSec = connectedAt and (os.clock() - connectedAt) or 0
+            local noCodeOrReason = closeReason == "" and not closeCode
+            if closeReason ~= "" then
+                lastFailureReason = closeReason
+            elseif closeCode then
+                lastFailureReason = "closed by server (code " .. tostring(closeCode) .. ")"
+            else
+                lastFailureReason = "connection dropped after " .. string.format("%.0f", uptimeSec) .. "s with no close code (executor WebSocket or network)"
+            end
+            sessionDiag.lastFailWs = noCodeOrReason or closeReason:find("transport error", 1, true) ~= nil
+            sessionDiag.note((useHttpFallback and "HTTPS session" or "WebSocket") .. " closed after " .. string.format("%.0f", uptimeSec) .. "s: " .. lastFailureReason .. (closeCode and (" [" .. tostring(closeCode) .. "]") or ""))
+            if closeCode == 4008 or closeReason:find("Superseded", 1, true) then
+                sessionSuperseded = true
+            end
+            if not useHttpFallback then
+                local wsUptime = connectedAt and (os.clock() - connectedAt) or 0
+                if closeReason:find("transport error", 1, true) or (noCodeOrReason and wsUptime < 5) then
+                    if wsUptime < 5 then
+                        rotateWsHost()
+                    end
+                    httpFallback.noteWsFailure((closeReason ~= "" and closeReason or "dropped with no close code") .. " (after " .. string.format("%.0f", wsUptime) .. "s)")
+                elseif wsUptime >= 5 then
+                    httpFallback.failStreak = 0
+                end
+            elseif closeReason:find("poll transport error", 1, true) then
+                httpFallback.diag("fallback_failed", closeReason, nil, "running")
+            end
+            if closeCode == 1012 or closeReason:find("Server restarting", 1, true) then
+                lastFailTransient = true
+            end
+            serverAtCapacity = closeCode == 4013 or closeCode == 4029 or closeReason:find("at capacity", 1, true) ~= nil or closeReason:find("Too many concurrent", 1, true) ~= nil
+            if heartbeatThread then
+                task.cancel(heartbeatThread)
+            end
+            pendingChunk = nil
+            for idx, conn in ipairs(socketConnections) do
+                pcall(function()
+                    conn:Disconnect()
+                end)
+            end
+            table.clear(socketConnections)
+            safeSocketClose(socket)
+            if sharedStore and sharedStore.sockets[storeSlot] == socket then
+                sharedStore.sockets[storeSlot] = nil
+            end
+            do
+                local genvRef = getGenvSafe()
+                if genvRef and genvRef.sentinel_ws == socket then
+                    genvRef.sentinel_ws = nil
+                end
+            end
+            if shared and shared.sentinel_ws == socket then
+                shared.sentinel_ws = nil
+            end
+            if _G and _G.sentinel_ws == socket then
+                _G.sentinel_ws = nil
+            end
+            if connectedAt then
+                local aliveSec = os.clock() - connectedAt
+                if aliveSec >= MIN_HEALTHY_UPTIME then
+                    wasHealthyConnection = true
+                end
+                connectedAt = nil
+            end
+            local closeParts = {}
+            if codeOrTable ~= nil and type(codeOrTable) == "number" then
+                table.insert(closeParts, "code=" .. tostring(codeOrTable))
+            end
+            if codeOrTable ~= nil and type(codeOrTable) == "string" and codeOrTable ~= "" then
+                table.insert(closeParts, "code=" .. codeOrTable)
+            end
+            if reasonOrTable ~= nil and tostring(reasonOrTable) ~= "" and type(reasonOrTable) ~= "userdata" then
+                table.insert(closeParts, "reason=" .. tostring(reasonOrTable))
+            end
+            local closeSummary = (#closeParts > 0) and (" (" .. table.concat(closeParts, ", ") .. ")") or " (connection dropped, no close code)"
+            if isSessionActive() then
+            end
+        end
+        onCloseCallback = onSocketClose
+        bindSocketEvent("OnClose", "onclose", onSocketClose)
+        local function onSocketError(errArg)
+            onSocketClose()
+        end
+        bindSocketEvent("OnError", "onerror", onSocketError)
+        return socket, false
+    end
+
+    -- [22] Teleport Handoff, Kick Watcher, Arrival Watchdog & Reconnect Loop
+
+    local continuousSessionEnabled = ((runnerConfig.CONTINUOUS_SESSION ~= nil and runnerConfig.CONTINUOUS_SESSION ~= "") and runnerConfig.CONTINUOUS_SESSION or "0") == "1"
+    local handoffRegistered = false
+    local function registerTeleportHandoff()
+        if not continuousSessionEnabled or handoffRegistered then
+            return
+        end
+        handoffRegistered = true
+        local lastErrBody = nil
+        for attempt = 1, 5 do
+            local ok, respBody, retrySec = signedPostRequest(hostUrl .. "/api/runner-handoff", {
+                userId = userId,
+                hwid = hwid,
+                scriptId = scriptId,
+                runnerId = runnerId,
+                sessionId = sessionId,
+                runId = runId,
+            }, false)
+            if ok and respBody then
+                local decOk, handoffJson = pcall(HttpService.JSONDecode, HttpService, respBody)
+                if decOk and handoffJson and handoffJson.token then
+                    local reconnectUrl = hostUrl .. "/api/runner-reconnect/" .. scriptId .. "?handoff=" .. tostring(handoffJson.token)
+                    local queuedLoader = string.format("local u=%q for i=1,8 do local ok,s=pcall(function() return game:HttpGet(u) end) if ok and type(s)==\"string\" and #s>0 then local f=loadstring(s) if f then return f() end end task.wait(math.min(i*2,10)) end", reconnectUrl)
+                    pcall(function()
+                        if syn and syn.queue_on_teleport then
+                            syn.queue_on_teleport(queuedLoader)
+                        elseif queue_on_teleport then
+                            queue_on_teleport(queuedLoader)
+                        elseif krnl and krnl.queue_on_teleport then
+                            krnl.queue_on_teleport(queuedLoader)
+                        end
+                    end)
+                    return
+                end
+            end
+            lastErrBody = tostring(respBody or "")
+            if lastErrBody == "SUPERSEDED" or lastErrBody:sub(1, 7) == "BANNED:" then
+                handoffRegistered = false
+                showWarningOrErrorToast("Teleport handoff not registered: " .. lastErrBody:sub(1, 120))
+                return
+            end
+            if attempt < 5 then
+                task.wait(math.max(attempt * 2, tonumber(retrySec) or 0))
+            end
+        end
+        handoffRegistered = false
+        showWarningOrErrorToast("Could not register continuous-session handoff: " .. tostring(lastErrBody or "unknown"):sub(1, 120))
+    end
+    task.spawn(function()
+        local guiOk, guiSvc = pcall(function() return game:GetService("GuiService") end)
+        if not guiOk or not guiSvc then
+            return
+        end
+        local function isKickMessage(msgArg)
+            local lowerMsg = tostring(msgArg or ""):lower()
+            if lowerMsg == "" then
+                return false
+            end
+            return lowerMsg:find("idle", 1, true) ~= nil or lowerMsg:find("kicked", 1, true) ~= nil or lowerMsg:find("banned", 1, true) ~= nil or lowerMsg:find("disconnected", 1, true) ~= nil or lowerMsg:find("lost connection", 1, true) ~= nil or lowerMsg:find("error code: 27", 1, true) ~= nil or lowerMsg:find("error code: 26", 1, true) ~= nil
+        end
+        local function handleGameDisconnect(kickMsg)
+            if sessionSuperseded then
+                return
+            end
+            sessionSuperseded = true
+            if heartbeatThread then
+                pcall(task.cancel, heartbeatThread)
+            end
+            local activeSock = sharedStore and sharedStore.sockets[storeSlot]
+            if not activeSock and storeSlot == "default" then
+                local genvRef = getGenvSafe()
+                activeSock = (genvRef and genvRef.sentinel_ws) or (shared and shared.sentinel_ws) or (_G and _G.sentinel_ws)
+            end
+            if activeSock then
+                safeSocketClose(activeSock)
+            end
+            showWarningOrErrorToast("Left the game (" .. tostring(kickMsg) .. "); disconnected from LuaProtect")
+        end
+        pcall(function()
+            local errConn
+            errConn = guiSvc.ErrorMessageChanged:Connect(function()
+                if not isSessionActive() then
+                    pcall(function()
+                        errConn:Disconnect()
+                    end)
+                    return
+                end
+                local errMsg = ""
+                pcall(function()
+                    errMsg = guiSvc:GetErrorMessage()
+                end)
+                if errMsg == "" then
+                    pcall(function()
+                        errMsg = guiSvc.ErrorMessage
+                    end)
+                end
+                if isKickMessage(errMsg) then
+                    handleGameDisconnect(errMsg)
+                end
+            end)
+        end)
+    end)
+    task.spawn(function()
+        task.wait(25)
+        local function waitForKeyPrompt()
+            while sessionDiag.keyPromptOpen and isSessionActive() and not sessionSuperseded do
+                task.wait(1)
+            end
+        end
+        for tryNum = 1, 3 do
+            waitForKeyPrompt()
+            if not isSessionActive() or sessionSuperseded then
+                return
+            end
+            local hasExecuted = false
+            pcall(function()
+                hasExecuted = (sharedStore and next(sharedStore.executed[storeSlot] or {}) ~= nil)
+            end)
+            if hasExecuted then
+                return
+            end
+            local rxWaitSec = 0
+            while connectionState.rxAt and os.clock() - connectionState.rxAt < 90 and rxWaitSec < 180 and isSessionActive() and not sessionSuperseded do
+                task.wait(5)
+                rxWaitSec = rxWaitSec + 5
+                pcall(function()
+                    hasExecuted = (sharedStore and next(sharedStore.executed[storeSlot] or {}) ~= nil)
+                end)
+                if hasExecuted then
+                    return
+                end
+            end
+            local activeSock = sharedStore and sharedStore.sockets[storeSlot]
+            if not activeSock then
+                local sockWaitSec = 0
+                while not (sharedStore and sharedStore.sockets[storeSlot]) and not sessionDiag.gaveUp and sockWaitSec < 60 and isSessionActive() and not sessionSuperseded do
+                    task.wait(5)
+                    sockWaitSec = sockWaitSec + 5
+                end
+                waitForKeyPrompt()
+                local sockWaitSec2 = 0
+                while not (sharedStore and sharedStore.sockets[storeSlot]) and not sessionDiag.gaveUp and sockWaitSec2 < 30 and isSessionActive() and not sessionSuperseded do
+                    task.wait(2)
+                    sockWaitSec2 = sockWaitSec2 + 2
+                end
+                activeSock = sharedStore and sharedStore.sockets[storeSlot]
+            end
+            if not activeSock then
+                if not sessionDiag.gaveUp then
+                    logErrorAndToast("Could not start the script. Check your connection, then re-execute it.")
+                end
+                return
+            end
+            if tryNum == 3 then
+                logErrorAndToast("Connected, but the server never delivered the script. Re-execute it; if this keeps happening, tell the script owner.")
+                return
+            end
+            logErrorAndToast("Connected, but the script has not arrived yet - reconnecting (try " .. tryNum .. "/2)")
+            safeSocketClose(activeSock)
+            task.wait(20)
+        end
+    end)
+    task.spawn(function()
+        local loopOk, loopErr = pcall(function()
+            local failCount = 0
+            local capacityRetries = 0
+            local shedRetries = 0
+            local skipBackoff = false
+            local useExtendedRetries = false
+            local isReconnectMode = isContinuousReconnect
+            while isSessionActive() do
+                local currentSock = (sharedStore and sharedStore.sockets[storeSlot])
+                if not currentSock and storeSlot == "default" then
+                    currentSock = (getGenvSafe() and getGenvSafe().sentinel_ws) or (shared and shared.sentinel_ws) or (_G and _G.sentinel_ws)
+                end
+                if currentSock then
+                    task.wait(1)
+                else
+                    if wasHealthyConnection then
+                        failCount = 0
+                        wasHealthyConnection = false
+                        useExtendedRetries = true
+                    end
+                    local reconnectFlag = isReconnectMode
+                    if reconnectFlag and not isContinuousReconnect and sharedStore then
+                        local hasExecuted = false
+                        pcall(function()
+                            hasExecuted = next(sharedStore.executed[storeSlot] or {}) ~= nil
+                        end)
+                        reconnectFlag = hasExecuted
+                    end
+                    local didCapacityWait = false
+                    if serverAtCapacity then
+                        serverAtCapacity = false
+                        didCapacityWait = true
+                        capacityRetries = capacityRetries + 1
+                        if capacityRetries > MAX_CAPACITY_RETRIES then
+                            logErrorAndToast("The server is busy and could not be reached after several attempts. Please re-execute the script in a minute.")
+                            break
+                        end
+                        local capDelay = math.min(CAPACITY_BASE_DELAY * (2 ^ (capacityRetries - 1)), 120)
+                        capDelay = capDelay * (0.75 + math.random() * 0.5) + math.random() * 5
+                        showWarningOrErrorToast("Server busy - retrying in " .. string.format("%.0f", capDelay) .. "s...")
+                        cancellableWait(capDelay)
+                    else
+                        failCount = failCount + 1
+                        if failCount > ((useExtendedRetries or lastFailTransient) and EXTENDED_MAX_RETRIES or BASE_MAX_RETRIES) and not httpFallback.active() and httpFallback.requestFn() and not sessionSuperseded and (sessionDiag.lastFailWs or tostring(lastFailureReason or ""):find("transport error", 1, true)) then
+                            httpFallback.failStreak = 1
+                            httpFallback.noteWsFailure()
+                            failCount = math.max(0, BASE_MAX_RETRIES - 1)
+                        end
+                        if failCount > ((useExtendedRetries or lastFailTransient) and EXTENDED_MAX_RETRIES or BASE_MAX_RETRIES) then
+                            if not sessionSuperseded and isSessionActive() then
+                                local hasRequiredApis = ((syn and syn.request) or request or http_request or (http and http.request)) ~= nil and ((WebSocket and (WebSocket.connect or WebSocket.new)) or websocket or (syn and syn.websocket)) ~= nil
+                                local scriptWasRunning = false
+                                pcall(function()
+                                    scriptWasRunning = sharedStore ~= nil and next(sharedStore.executed[storeSlot] or {}) ~= nil
+                                end)
+                                httpFallback.diag("gave_up", lastFailureReason or "no attempt reached the server", "retries " .. tostring(failCount) .. (scriptWasRunning and ", script was running" or ", script not started") .. (httpFallback.active() and ", on HTTPS fallback" or "") .. " | " .. table.concat(sessionDiag.trail, " | "), scriptWasRunning and "running" or "connect")
+                                if hasRequiredApis and scriptWasRunning then
+                                    if not sessionDiag.slowReconnectWarned then
+                                        sessionDiag.slowReconnectWarned = true
+                                        showWarningOrErrorToast("Reconnecting to LuaProtect... the script keeps running.")
+                                    end
+                                    failCount = EXTENDED_MAX_RETRIES
+                                    useExtendedRetries = true
+                                    sessionDiag.keepTrying = true
+                                elseif hasRequiredApis then
+                                    logErrorAndToast("Could not connect to the server. The script was not started; please re-execute it.")
+                                else
+                                    logErrorAndToast("Your executor is missing features LuaProtect needs. Try a supported executor (Delta, Wave, Synapse, Krnl, Fluxus, Swift, Macsploit).", true)
+                                end
+                            end
+                            if not sessionDiag.keepTrying then
+                                sessionDiag.gaveUp = true
+                                break
+                            end
+                            sessionDiag.keepTrying = false
+                        end
+                    end
+                    if httpFallback.skipDelay then
+                        httpFallback.skipDelay = false
+                        failCount = math.max(0, failCount - 1)
+                    elseif skipBackoff then
+                        skipBackoff = false
+                    elseif not didCapacityWait and (failCount > 1 or isReconnectMode) then
+                        local backoffDelay = math.max(1.5, math.min(MIN_RETRY_DELAY * (2 ^ (failCount - 1)), (lastFailTransient and not isReconnectMode) and 5 or MAX_RETRY_DELAY))
+                        backoffDelay = backoffDelay * (0.75 + math.random() * 0.5) + math.random() * 3
+                        cancellableWait(backoffDelay)
+                    end
+                    if not isSessionActive() then
+                        break
+                    end
+                    local connOk, isFatal, failKind = connectAndRun(reconnectFlag)
+                    lastFailTransient = (not connOk) and failKind == "TRANSIENT"
+                    if (not connOk) and failKind == "SHED" then
+                        shedRetries = shedRetries + 1
+                        if shedRetries <= 60 then
+                            failCount = math.max(0, failCount - 1)
+                            skipBackoff = true
+                        end
+                    elseif connOk then
+                        shedRetries = 0
+                    end
+                    if isFatal then
+                        break
+                    end
+                    if connOk then
+                        isReconnectMode = true
+                        sessionDiag.slowReconnectWarned = false
+                        registerTeleportHandoff()
+                        if storeSlot == "default" then
+                            local genvRef = getGenvSafe()
+                            if genvRef then
+                                genvRef.sentinel_auth_passed = true
+                            elseif shared then
+                                shared.sentinel_auth_passed = true
+                            end
+                        end
+                    end
+                end
+            end
+            local finalSocket = (sharedStore and sharedStore.sockets[storeSlot])
+            local finalGenv = getGenvSafe()
+            if not finalSocket and storeSlot == "default" then
+                finalSocket = (finalGenv and finalGenv.sentinel_ws) or (shared and shared.sentinel_ws) or (_G and _G.sentinel_ws)
+            end
+            local shouldCloseFinal = false
+            if sharedStore and sharedStore.sockets[storeSlot] == finalSocket then
+                shouldCloseFinal = true
+                sharedStore.sockets[storeSlot] = nil
+            end
+            if finalGenv and finalGenv.sentinel_ws == finalSocket then
+                shouldCloseFinal = true
+                finalGenv.sentinel_ws = nil
+            end
+            if shared and shared.sentinel_ws == finalSocket then
+                shouldCloseFinal = true
+                shared.sentinel_ws = nil
+            end
+            if _G and _G.sentinel_ws == finalSocket then
+                shouldCloseFinal = true
+                _G.sentinel_ws = nil
+            end
+            if not sessionSuperseded and shouldCloseFinal then
+                safeSocketClose(finalSocket)
+            end
+            if heartbeatThread then
+                task.cancel(heartbeatThread)
+            end
+        end)
+        if not loopOk then
+            logErrorAndToast("Internal error: " .. tostring(loopErr) .. " - please re-execute the script.")
+        end
+    end)
+end, function(xpcallErr) return xpcallErr end)
+if not mainOk then
+    reportFatalError(mainErr)
+end
